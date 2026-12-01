@@ -2,7 +2,7 @@
 
 ## Scope and release status
 
-Round 13 keeps the approved Round 11A opening five, retires QA as the current test host, and makes `main` the only production deployment source. Levels 6, 7, and 8 have been released to production. Level 8 — Grand Weave is the 14×14 stretch level. The production release at source `e89fb976453ee19ec7f0abd025cb97c8b504560a` completed successfully in [workflow run 45948865219](https://github.com/mirpkered/arrow-adventure/actions/runs/45948865219); independent live verification confirmed the same source SHA, HTTP 200, and nine required assets.
+Round 13 keeps the approved Round 11A opening five, retires QA as the current test host, and makes `main` the only production deployment source. Levels 6–9 are now released to production. Level 8 — Grand Weave is the 14×14 stretch level; Level 9 — The Vast Weave is the 16×16 expansion. The Level 9 production release at source `0961fc21c386062d6b9c5bdbd456208de1d7632e` completed successfully in [workflow run 46744114488](https://github.com/mirpkered/arrow-adventure/actions/runs/46744114488). Independent live verification confirmed that source SHA, HTTP 200, nine required assets, and the Level 9 identifiers in the JavaScript.
 
 The QA Pages site and scheduled QA-to-production synchronizer are paused. The QA repository and history are retained. `ENABLE_TEMPORARY_PRODUCTION_SYNC` is `false`, and its workflow is disabled. Feature work stays on `round-13/large-grid-expansion`; direct production release occurs only after validation and normal fast-forward promotion to `main`. See [baseline and recovery record](ROUND_13_BASELINE.md) and [release procedure](QA_ENVIRONMENT.md).
 
@@ -109,7 +109,7 @@ The nine-level catalog took 23.14 seconds for the benchmark validation pass. Pro
 
 The production Actions run emitted a non-blocking GitHub warning that the current `checkout@v4`, `configure-pages@v5`, `setup-node@v4`, and `upload-artifact@v4` actions target Node.js 20 and runners are forcing Node.js 24. The run completed successfully; action-version maintenance should be scheduled before GitHub removes compatibility.
 
-Round 13A separately corrected Level 7's visually confusing head-to-tail approaches and deployed that correction to production at `d9847d4ecb41aa14e92c8a1717185ae28b0486cb` ([workflow run 46731444015](https://github.com/mirpkered/arrow-adventure/actions/runs/46731444015)). The 16×16 Level 9 candidate is described in [the Round 13A report](ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md); until its own production workflow succeeds, it is branch content, not deployed game content.
+Round 13A corrected Level 7's visually confusing head-to-tail approaches and deployed that correction at `d9847d4ecb41aa14e92c8a1717185ae28b0486cb` ([workflow run 46731444015](https://github.com/mirpkered/arrow-adventure/actions/runs/46731444015)). The subsequent Level 9 release is documented in [the Round 13A report](ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
 
 The production workflow checks the exact source revision, installs with `npm ci`, runs the full tests, typecheck and `/arrow-adventure/` build, verifies QA-only code is absent, stamps source metadata, deploys Pages, then checks the live page and assets. No QA deployment record or workflow is required. The separate QA repository and run history are retained for possible restoration.
 

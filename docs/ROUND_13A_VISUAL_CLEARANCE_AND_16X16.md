@@ -60,7 +60,7 @@ The correction was released as `d9847d4ecb41aa14e92c8a1717185ae28b0486cb` from t
 
 ## Milestone B — Level 9, 16×16
 
-Status: implementation and validation complete on `round-13a/visual-clearance-and-16x16`; production promotion is the remaining release step.
+Status: implemented, validated, and deployed to production. Physical iPhone review of Level 9 and the corrected Level 7 arrows remains outstanding.
 
 ### Frozen level
 
@@ -110,6 +110,6 @@ All are static SVGs rendered from the frozen game geometry and styling, not Safa
 
 After `npm ci`, the complete automated suite passed **145 tests across 21 files**. The scalability comparison is split into exact-vs-graph checks at or below the 20-arrow cap and graph proof/replay checks above it; all three larger current levels pass. TypeScript passed; the production build completed with base `/arrow-adventure/`; the production artifact verifier confirmed the manifest, two application assets and exclusion of QA modules. The all-level visual-clearance audit covered 190 arrows across nine levels and found zero risks and zero heads initially pointing toward their own tails. Geometry, graph certificate and simulator replay passed. Production dependencies have zero reported `npm audit --omit=dev` vulnerabilities. The full development dependency audit reports one high-severity transitive `ws` advisory in the development toolchain; it is not present in production dependencies. `git diff --check` passed (Git emitted only line-ending normalization warnings for JSON/Markdown/TypeScript files).
 
-The release checkpoint `checkpoint/round-13a-before-level9-production` has been created and pushed at the current production SHA `d9847d4ecb41aa14e92c8a1717185ae28b0486cb`. The exact Level 9 source SHA, production Actions run and independent live verification will be recorded after the deployment finishes.
+The release checkpoint `checkpoint/round-13a-before-level9-production` is pushed at the prior production SHA `d9847d4ecb41aa14e92c8a1717185ae28b0486cb`. Level 9 was released at source `0961fc21c386062d6b9c5bdbd456208de1d7632e` in [production workflow run 46744114488](https://github.com/mirpkered/arrow-adventure/actions/runs/46744114488). GitHub Actions passed its tests, TypeScript, build, artifact isolation, deploy, and live verification. Independent verification confirmed the live `deployment.json` source commit and workflow URL, page HTTP 200, nine required assets, and JavaScript containing the Level 9 stable ID, title, and final arrow ID. The final report-only production sync may advance the source SHA without changing gameplay.
 
 QA remains paused. Round 13A production candidates are not pushed to a QA-triggered branch; the production-only workflow remains the sole active release path.
