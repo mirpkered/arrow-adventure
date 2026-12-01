@@ -9,6 +9,7 @@ import { loadGameSave, loadSettings, prefersDarkTheme, retireIncompatibleProgres
 import { showLaunchSplash } from './app/launchSplash';
 import { arrowCompositionBounds, BoardViewport } from './app/viewport';
 import { boardGridMarkup } from './app/boardGrid';
+import { renderLevelSelect, selectableLevel } from './app/levelSelect';
 import type { Arrow, Level, Point } from './game/types';
 import { legalMoves } from './game/stateAudit';
 import type { DiagnosticFlags, QABoardSnapshot } from './qa/qaPanel';
@@ -16,6 +17,7 @@ import './style.css';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const QA_MODE = import.meta.env.DEV || import.meta.env.VITE_QA_MODE === 'true';
+const PRELAUNCH_LEVEL_SELECT = import.meta.env.VITE_ENABLE_PRELAUNCH_LEVEL_SELECT === 'true';
 const BASE = import.meta.env.BASE_URL;
 const storageKeys = storageKeysFor(import.meta.env.VITE_QA_MODE === 'true' ? 'qa' : 'production');
 const actionGate = createActionGate(220);
@@ -31,7 +33,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () 
   if (settings.appearance === 'automatic') applyAppearance();
 });
 
-type Screen = 'title' | 'settings' | 'credits' | 'game' | 'pause' | 'complete' | 'out' | 'prototype-select';
+type Screen = 'title' | 'level-select' | 'settings' | 'credits' | 'game' | 'pause' | 'complete' | 'out' | 'prototype-select';
 let screen: Screen = 'title';
 let settingsReturn: 'title' | 'pause' = 'title';
 let savedGame: GameSave | null = storage ? loadGameSave(storage, CURATED_LEVELS, storageKeys) : null;
@@ -43,6 +45,7 @@ type QAPrototypeReturnState = {
   redArrowIds: string[];
   notice: string;
   temporaryQARun: boolean;
+  testSession: boolean;
   screen: 'game' | 'pause' | 'out';
 };
 let prototypeReviewModule: QAPrototypeReviewModule | undefined;
@@ -57,6 +60,7 @@ let hearts = 3;
 let redArrowIds = new Set<string>();
 let busy = false;
 let temporaryQARun = false;
+let testSession = false;
 let qaHighlightedArrowId: string | null = null;
 let notice = '';
 let animatingId: string | null = null;
@@ -106,12 +110,13 @@ function activeSave(levelComplete = screen === 'complete'): GameSave {
 
 /** Saves only stable board states. Animation frames are never persisted. */
 function persistProgress(levelComplete = screen === 'complete'): void {
-  if (!storage || !shouldPersistProgress(activePrototype ? 'prototype-review' : 'adventure', busy) || (QA_MODE && temporaryQARun)) return;
+  const kind = activePrototype ? 'prototype-review' : testSession ? 'prelaunch-level-select' : 'adventure';
+  if (!storage || !shouldPersistProgress(kind, busy) || (QA_MODE && temporaryQARun)) return;
   const next = activeSave(levelComplete);
   if (saveGame(storage, next, storageKeys)) savedGame = next;
 }
 
-function startLevel(number: number, temporaryQA = false): void {
+function startLevel(number: number, temporaryQA = false, isTestSession = false): void {
   animationToken += 1;
   actionGate.reset();
   const entry = getLevel(number);
@@ -119,6 +124,7 @@ function startLevel(number: number, temporaryQA = false): void {
   activePrototype = null;
   prototypeReturnState = null;
   temporaryQARun = temporaryQA;
+  testSession = isTestSession;
   qaHighlightedArrowId = null;
   session = { levelNumber: entry.number };
   catalogEntry = entry;
@@ -133,7 +139,7 @@ function startLevel(number: number, temporaryQA = false): void {
   screen = 'game';
   viewport.reset(level.width, level.height);
   cameraNeedsFit = true;
-  if (!temporaryQARun) persistProgress(false);
+  if (!temporaryQARun && !testSession) persistProgress(false);
   render();
 }
 
@@ -148,6 +154,7 @@ function continueGame(): void {
   activePrototype = null;
   prototypeReturnState = null;
   temporaryQARun = false;
+  testSession = false;
   const entry = CURATED_LEVELS.find(({ id }) => id === save.currentLevelId) ?? CURATED_LEVELS[0];
   catalogEntry = entry;
   level = entry.puzzle;
@@ -177,6 +184,7 @@ function capturePrototypeReturnState(): QAPrototypeReturnState {
     redArrowIds: [...redArrowIds],
     notice,
     temporaryQARun,
+    testSession,
     screen: screen === 'pause' || screen === 'out' ? screen : 'game',
   };
 }
@@ -187,6 +195,7 @@ function enterPrototypeReview(): void {
   animationToken += 1;
   actionGate.reset();
   activePrototype = null;
+  testSession = false;
   qaHighlightedArrowId = null;
   screen = 'prototype-select';
   render();
@@ -205,6 +214,7 @@ function startPrototypeReview(id: string): void {
   hearts = selection.run.hearts;
   redArrowIds = new Set();
   temporaryQARun = true;
+  testSession = false;
   qaHighlightedArrowId = null;
   notice = '';
   busy = false;
@@ -239,6 +249,7 @@ function leavePrototypeReview(): void {
   redArrowIds = new Set(saved.redArrowIds);
   notice = saved.notice;
   temporaryQARun = saved.temporaryQARun;
+  testSession = saved.testSession;
   busy = false;
   animatingId = null;
   qaHighlightedArrowId = null;
@@ -394,7 +405,7 @@ function attemptMove(id: string): void {
     if (completeLevel(arrows)) {
       screen = 'complete';
       audio.play('level');
-      if (!activePrototype) {
+      if (!activePrototype && !testSession) {
         completedIds.add(catalogEntry.id);
         const next = advanceSession(session, CURATED_LEVELS.length);
         if (next) session = next;
@@ -538,6 +549,7 @@ function renderTitle(): void {
     <nav class="title-actions" aria-label="Main menu">
       <button class="primary-button title-play" data-action="play"><span class="title-play-icon" aria-hidden="true">➜</span>PLAY</button>
       ${hasSave ? `<button class="secondary-button title-continue" data-action="continue"><span>CONTINUE</span><small>LEVEL ${continueLevel} <b aria-hidden="true">→</b></small></button>` : ''}
+      ${PRELAUNCH_LEVEL_SELECT ? '<button class="secondary-button title-level-select" data-action="level-select">SELECT LEVEL</button>' : ''}
       <div class="title-secondary-actions">
         <button class="secondary-button title-secondary" data-action="settings"><span class="title-action-icon" aria-hidden="true">⚙</span><span>Settings</span></button>
         <button class="secondary-button title-secondary" data-action="credits"><span class="title-action-icon" aria-hidden="true">✦</span><span>Credits</span></button>
@@ -545,6 +557,12 @@ function renderTitle(): void {
       <span class="title-signature">MIRPWORKS · LET’S PLAY A GAME</span>
     </nav>
   </main>`;
+}
+
+function renderLevelSelection(): void {
+  const markup = renderLevelSelect(CURATED_LEVELS, completedIds, PRELAUNCH_LEVEL_SELECT);
+  if (!markup) { screen = 'title'; renderTitle(); return; }
+  app.innerHTML = markup;
 }
 
 function renderSettings(): void {
@@ -578,8 +596,8 @@ function renderGame(): void {
   const isPaused = screen === 'pause';
   const isOut = screen === 'out';
   const prototypeLetter = prototypeHudLetter();
-  const returnAction = activePrototype ? 'prototype-select' : 'title';
-  const returnLabel = activePrototype ? 'CHOOSE ANOTHER PROTOTYPE' : 'RETURN TO TITLE';
+  const returnAction = activePrototype ? 'prototype-select' : testSession ? 'level-select' : 'title';
+  const returnLabel = activePrototype ? 'CHOOSE ANOTHER PROTOTYPE' : testSession ? 'SELECT ANOTHER LEVEL' : 'RETURN TO TITLE';
   app.innerHTML = `<main class="app-screen game-screen">
     <header class="game-header">
       <button id="level-hold" class="level-trigger" type="button" aria-label="${activePrototype ? `Prototype ${prototypeLetter}, ${escapeHtml(activePrototype.name)}` : `Level ${catalogEntry.number}`}${QA_MODE ? '. Hold for QA settings' : ''}" title="${activePrototype ? `Prototype ${prototypeLetter} - ${escapeHtml(activePrototype.name)}` : `Level ${catalogEntry.number}`}" ><span class="level-kicker">${activePrototype ? 'PROTOTYPE' : 'LEVEL'}</span><strong>${activePrototype ? prototypeLetter : catalogEntry.number}</strong></button>
@@ -591,8 +609,8 @@ function renderGame(): void {
     <div class="prompt-row" aria-live="polite">${escapeHtml(notice || 'Find an arrow with a clear path out.')}</div>
     ${boardMarkup()}
     <footer class="game-bottom"><span>${activePrototype ? `Prototype ${prototypeLetter} - ` : ''}${arrows.length} ${arrows.length === 1 ? 'arrow' : 'arrows'} remaining</span><span class="level-progress">${activePrototype ? `PROTOTYPE ${prototypeLetter} / ${prototypeReviewModule?.PROTOTYPE_REVIEWS.length ?? 3}` : `${catalogEntry.number} / ${CURATED_LEVELS.length}`}</span></footer>
-    ${isPaused ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2><button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button></section></div>` : ''}
-    ${isOut ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="out-title"><span class="eyebrow">THREE HEARTS USED</span><h2 id="out-title">Try another route.</h2><button class="primary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="${returnAction}">${returnLabel}</button></section></div>` : ''}
+    ${isPaused ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : testSession ? 'PRELAUNCH TEST' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2><button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
+    ${isOut ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="out-title"><span class="eyebrow">THREE HEARTS USED</span><h2 id="out-title">Try another route.</h2><button class="primary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
   </main>`;
   bindQATrigger();
   if (cameraNeedsFit) {
@@ -606,6 +624,15 @@ function renderCompletion(): void {
     app.innerHTML = prototypeReviewModule.renderPrototypeReviewCompletion(prototypeHudLetter(), level.arrows.length);
     return;
   }
+  if (testSession) {
+    app.innerHTML = `<main class="app-screen completion-screen"><div class="completion-symbol">✳</div><span class="eyebrow">TEST LEVEL ${catalogEntry.number} COMPLETE</span><h1>Test complete.</h1><p>This run did not change Adventure Mode progress.</p>
+      <div class="completion-stat"><span>Arrows cleared</span><b>${level.arrows.length} / ${level.arrows.length}</b></div>
+      <button class="primary-button" data-action="test-replay">REPLAY LEVEL</button>
+      ${PRELAUNCH_LEVEL_SELECT ? '<button class="secondary-button" data-action="level-select">SELECT ANOTHER LEVEL</button>' : ''}
+      <button class="quiet-button" data-action="title">RETURN TO TITLE</button>
+    </main>`;
+    return;
+  }
   const next = getNextCuratedLevel(catalogEntry);
   app.innerHTML = `<main class="app-screen completion-screen"><div class="completion-symbol">✳</div><span class="eyebrow">${next ? `LEVEL ${catalogEntry.number} COMPLETE` : 'ADVENTURE COMPLETE'}</span><h1>${next ? 'All clear.' : 'Beautifully untangled.'}</h1><p>${next ? 'Every arrow found a way out.' : 'You cleared every puzzle in the adventure.'}</p>
     <div class="completion-stat"><span>Arrows cleared</span><b>${level.arrows.length} / ${level.arrows.length}</b></div>
@@ -617,6 +644,7 @@ function renderCompletion(): void {
 function render(): void {
   applyAppearance();
   if (screen === 'title') renderTitle();
+  else if (screen === 'level-select') renderLevelSelection();
   else if (screen === 'settings') renderSettings();
   else if (screen === 'credits') renderCredits();
   else if (screen === 'prototype-select') renderPrototypeSelection();
@@ -670,6 +698,12 @@ app.addEventListener('click', (event) => {
   const action = element.dataset.action;
   if (action === 'play') startNewGame();
   if (action === 'continue') continueGame();
+  if (action === 'level-select' && PRELAUNCH_LEVEL_SELECT && !activePrototype && !busy) { screen = 'level-select'; render(); return; }
+  if (action === 'select-level' && screen === 'level-select' && PRELAUNCH_LEVEL_SELECT && !busy) {
+    const entry = selectableLevel(CURATED_LEVELS, Number(element.dataset.levelNumber), PRELAUNCH_LEVEL_SELECT);
+    if (entry) startLevel(entry.number, false, true);
+    return;
+  }
   if (action === 'settings') openSettings();
   if (action === 'credits') { screen = 'credits'; render(); }
   if (action === 'back') returnFromSettings();
@@ -680,10 +714,15 @@ app.addEventListener('click', (event) => {
   if (action === 'resume' && screen === 'pause') { screen = 'game'; render(); }
   if (action === 'restart' && (screen === 'game' || screen === 'pause' || screen === 'out')) {
     if (activePrototype) startPrototypeReview(activePrototype.id);
-    else startLevel(catalogEntry.number);
+    else startLevel(catalogEntry.number, temporaryQARun, testSession);
   }
-  if (action === 'title') { if (!busy) persistProgress(screen === 'complete'); screen = 'title'; render(); }
-  if (action === 'next' && screen === 'complete') {
+  if (action === 'test-replay' && screen === 'complete' && testSession && PRELAUNCH_LEVEL_SELECT) startLevel(catalogEntry.number, false, true);
+  if (action === 'title' && !busy) {
+    if (!testSession) persistProgress(screen === 'complete');
+    testSession = false;
+    screen = 'title'; render();
+  }
+  if (action === 'next' && screen === 'complete' && !testSession) {
     const next = getNextCuratedLevel(catalogEntry);
     if (next) startLevel(next.number); else { persistProgress(true); screen = 'title'; render(); }
   }

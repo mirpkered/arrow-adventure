@@ -80,7 +80,8 @@ describe('isolated prototype review mode', () => {
     expect(shouldPersistProgress('adventure', false)).toBe(true);
     expect(shouldPersistProgress('adventure', true)).toBe(false);
     expect(shouldPersistProgress('prototype-review', false)).toBe(false);
-    expect(mainSource).toContain("shouldPersistProgress(activePrototype ? 'prototype-review' : 'adventure', busy)");
+    expect(shouldPersistProgress('prelaunch-level-select', false)).toBe(false);
+    expect(mainSource).toContain("const kind = activePrototype ? 'prototype-review' : testSession ? 'prelaunch-level-select' : 'adventure'");
     expect(mainSource).toContain("if (QA_MODE) {");
     expect(mainSource).toContain("import('./qa/prototypeReview')");
   });
@@ -91,7 +92,7 @@ describe('isolated prototype review mode', () => {
     expect(mainSource).toContain("if (action === 'prototype-restart' && activePrototype) startPrototypeReview(activePrototype.id)");
     expect(mainSource).toContain("if (action === 'prototype-select' && activePrototype) returnToPrototypeSelection()");
     expect(mainSource).toContain("if (action === 'prototype-return' && screen === 'prototype-select') leavePrototypeReview()");
-    expect(mainSource).toContain('if (!activePrototype) {');
+    expect(mainSource).toContain('if (!activePrototype && !testSession) {');
     expect(qaPanelSource).toContain('data-prototype-review');
     expect(styleSource).toContain('.prototype-review-card');
   });

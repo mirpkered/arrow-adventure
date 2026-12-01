@@ -2,7 +2,7 @@ import type { Arrow, Level } from './types';
 
 export type LevelRun = { arrows: Arrow[]; hearts: number };
 export type PrototypeSession = { levelNumber: number };
-export type ProgressSessionKind = 'adventure' | 'prototype-review';
+export type ProgressSessionKind = 'adventure' | 'prototype-review' | 'prelaunch-level-select';
 
 /** Prototype review runs share gameplay, but never write Adventure Mode saves. */
 export function shouldPersistProgress(kind: ProgressSessionKind, busy: boolean): boolean {

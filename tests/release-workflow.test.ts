@@ -8,6 +8,7 @@ const archivedSync = read('../docs/archive/sync-qa-production.yml');
 const productionBuildVerifier = read('../scripts/verify-production-build.mjs');
 const productionDeployVerifier = read('../scripts/verify-production-deployment.mjs');
 const productionStamp = read('../scripts/stamp-production-build.mjs');
+const levelSelectBuildVerifier = read('../scripts/verify-prelaunch-level-select.mjs');
 
 describe('production-only release pipeline', () => {
   it('tests, typechecks, builds, and deploys the exact main revision without consulting QA', () => {
@@ -17,6 +18,11 @@ describe('production-only release pipeline', () => {
     expect(pagesWorkflow).toContain('npm test');
     expect(pagesWorkflow).toContain('npm run typecheck');
     expect(pagesWorkflow).toContain('npm run build -- --base=/arrow-adventure/');
+    expect(pagesWorkflow).toContain("VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'");
+    expect(pagesWorkflow).toContain("VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'");
+    expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled');
+    expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist enabled');
+    expect(levelSelectBuildVerifier).toContain('Public-launch build');
     expect(pagesWorkflow).toContain('scripts/verify-production-build.mjs');
     expect(pagesWorkflow).toContain('scripts/stamp-production-build.mjs');
     expect(pagesWorkflow).toContain('actions/upload-pages-artifact@v3');

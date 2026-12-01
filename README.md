@@ -16,7 +16,7 @@ The board fits the available viewport, supports pinch zoom and panning, and has 
 
 ## Menus and settings
 
-The full-screen title scene uses an original static portrait landscape at `public/branding/arrow-adventure-title-scene.svg`; the approved square logo remains unchanged for icons and credits. It presents Play, Continue, Settings, and Credits, with the correct Mirpworks spelling. The in-game menu offers resume, restart, settings, and return to title. Settings save Light/Dark/Automatic appearance, optional background music, and independently optional sound effects. Background music is a quiet synthesized original loop; it is off by default. The game does not pause or replace music from Apple Music, Spotify, or other services.
+The full-screen title scene uses an original static portrait landscape at `public/branding/arrow-adventure-title-scene.svg`; the approved square logo remains unchanged for icons and credits. During prelaunch development, it presents Play, Continue, Select Level, Settings, and Credits. Select Level opens a mobile-friendly list generated from the active catalog. A selected test run is temporary and isolated: it never writes campaign completion, position, arrows, or hearts, and a refresh ends the test run. The pause menu can restart, select another level, or return to the title. The selector is controlled by the production build's `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` flag; change its value from `true` to `false` in `.github/workflows/pages.yml` for the public-launch build. The disabled variant is built and checked in the same release workflow. The in-game menu offers resume, restart, settings, and return to title. Settings save Light/Dark/Automatic appearance, optional background music, and independently optional sound effects. Background music is a quiet synthesized original loop; it is off by default. The game does not pause or replace music from Apple Music, Spotify, or other services.
 
 ## Local development and validation
 
@@ -39,7 +39,9 @@ $env:VITE_CANDIDATE_SHA='local-preview'
 npm run build
 ```
 
-Developer diagnostics are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. Historical prototype definitions and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
+To preview the prelaunch level selector locally, set `$env:VITE_ENABLE_PRELAUNCH_LEVEL_SELECT='true'` before running Vite or building. The production workflow sets this flag explicitly for the current prelaunch game and also builds a disabled public-launch variant to verify that the selector and test-session navigation are removed.
+
+Developer diagnostics and QA Prototype Review are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. The temporary prelaunch Level Select is separate from those diagnostics and launches only active Adventure catalog entries. Historical prototype definitions and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
 
 ## Deployment
 
@@ -57,7 +59,8 @@ Validated changes are developed on feature branches, then safely fast-forwarded 
 - `src/app/persistence.ts` — versioned local progress/settings with separate QA and production keys.
 - `src/app/audio.ts` — optional synthesized music and original sound effects using Web Audio.
 - `src/app/launchSplash.ts` — one-time Mirpworks splash sequence adapted from Word Search Adventure.
-- `src/main.ts` — title/menu flow, SVG board, delegated touch handling, rAF movement and save orchestration.
+- `src/main.ts` — title/menu flow, in-memory prelaunch test sessions, SVG board, delegated touch handling, rAF movement and save orchestration.
+- `src/app/levelSelect.ts` — catalog-driven temporary level selector and guarded direct level lookup.
 - `src/qa/qaPanel.ts` — development/QA-only testing controls, dynamically imported.
 
 Puzzle geometry and collision assumptions are documented in [Game Design](docs/GAME_DESIGN.md). The exact all-state solvability audit and Level 4 reconstruction are in [Solvability Audit](docs/SOLVABILITY_AUDIT.md). The repeatable process for curated content is in [Level Authoring](docs/LEVEL_AUTHORING.md).
@@ -70,7 +73,7 @@ The [Round 11 compactness report](docs/ROUND_11_COMPACTNESS.md) documents the fi
 - Round 11 uses schema v4 content-version migration and preserves completed-level credit and unrelated appearance/audio settings.
 - Round 11A's c05 investigation, correction, and motion-frame previews are in [docs/ROUND_11A_C05.md](docs/ROUND_11A_C05.md).
 - Round 11 previews are renderer-generated, not browser captures. The five-level foundation and c05 correction were physically reviewed on iPhone before this production transition.
-- Historical prototypes remain outside the Adventure catalog. The production build verifies that QA modules, prototype selection, and QA metadata are absent.
-- Levels 6–8 have passed the developer's physical iPhone playtest for movement, progression, controls, and general interaction. Level 7's corrected routes and the new Level 9 still need follow-up iPhone review.
+- Historical prototypes remain outside the Adventure catalog. Production builds verify that QA modules, QA Prototype Review, and QA metadata are absent; the public-launch build also verifies that prelaunch Level Select is absent.
+- The developer has physically approved all Round 13A iPhone checks, including the Level 7 visual corrections and Level 9 fit, touch selection, movement, progression, and saving.
 - Round 13A rejects arrows whose rendered head approaches their own tail within 0.5 board cells during movement; Level 7 g23/g29 were corrected and g24 was reversed to preserve an acyclic blocker graph. Level 9 — The Vast Weave uses 16×16 cells and 50 arrows. See [Round 13A visual-clearance and Level 9 report](docs/ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
 - Free Play, tutorials, black holes, switches, gates, portals, and additional chapters are future work.

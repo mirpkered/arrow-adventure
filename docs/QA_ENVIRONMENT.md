@@ -13,6 +13,10 @@ Feature work stays on a named development branch. After the candidate passes the
 
 The deployment workflow has no dependency on `arrow-adventure-qa`, `qa-deployment.json`, or a QA run URL. Production uses its own local-storage namespace and no QA data is imported.
 
+## Temporary prelaunch Level Select
+
+The production game may include a temporary **Select Level** title-menu option during prelaunch. This is a campaign-independent test launcher, not a QA environment: it lists only frozen active Adventure catalog entries and runs the selected level in memory. It never writes the selected test's board state, hearts, completion, or position over normal Continue progress. The production workflow explicitly builds this prelaunch version with `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'` and separately builds/verifies a public-launch variant with the flag false. To remove the option for launch, change the production build flag to `'false'` in `.github/workflows/pages.yml`; no QA workflow or repository is involved.
+
 ## QA retirement state
 
 Round 13 intentionally paused the previous QA environment before changing production release behavior:
