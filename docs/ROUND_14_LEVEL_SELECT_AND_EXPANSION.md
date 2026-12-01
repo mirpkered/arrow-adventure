@@ -11,7 +11,7 @@
 
 ## Milestone A — Temporary Level Select
 
-Status: implemented and locally validated; production release pending.
+Status: deployed to production from `71580aa19651a7c7c6dec2dfd82d768f890f8dbc`; live metadata and application assets were verified.
 
 The main menu's optional **Select Level** opens a safe-area-aware scroll list generated from `CURATED_LEVELS`. Each active catalog row shows its number, title, grid dimensions, and completion marker. No prototype/archive content is included. The entry point and direct selection both require the compile-time `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` flag.
 
@@ -21,16 +21,24 @@ Test runs do not save arrows, hearts, completion IDs, current level, or progress
 
 Prelaunch production explicitly sets `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'` in `.github/workflows/pages.yml`. The same workflow builds the `'false'` variant and verifies the selector/test-session strings are absent, then builds and verifies the enabled production artifact. For public launch, change the production flag to `'false'`; no manual menu-code deletion is needed. The [documented interaction walkthrough](previews/round-14/level-select-walkthrough.md) explains the flow.
 
-Local validation to date: 148 tests across 22 files passed before the final style regression was added; the selector/title/release focused set then passed 9 tests, TypeScript passed, and both enabled and disabled production builds passed their feature-flag and production-artifact checks. The full release workflow will rerun the final suite before deployment.
+The production-only workflow run [46754954769](https://github.com/mirpkered/arrow-adventure/actions/runs/46754954769) passed and deployed the exact source SHA. Live verification confirmed the page, nine application assets, and `deployment.json` returned the expected source revision and workflow run. At deployment time the full suite passed 149 tests across 22 files, TypeScript passed, and both enabled and disabled production builds passed their feature-flag and artifact-isolation checks.
 
 ## Milestone B — Level 10, 18×18
 
-Status: not started.
+Status: implemented and under full regression validation on `round-14/18x18-and-20x20-levels`; production promotion follows only after all release checks pass.
+
+Level 10 — **The Great Tangle** (`first-flight-010`) is authored on an 18×18 true visible grid with 62 arrows. It uses a frozen deterministic Hamiltonian weave over all 361 visible intersections, split into 62 routes at 61 verified handoffs. The accepted level has 299 arrow route units, 26 short routes (≤4 units), 34 medium routes (>4 to 14), and 2 long routes (>14). It reports 76 interleaved arrow pairs, 237 blocker links, dependency depth 44, five initial safe moves, 100% adjacent-grid coverage, and 1.0-unit minimum and median segment spacing. The measured large-gap ratio is 0.00%. The exit direction mix is 20 south, 12 west, 15 east, and 15 north.
+
+Validation uses the complete static blocker-DAG certificate and replay through the gameplay simulator; it is not exhaustive subset enumeration. The exact state enumerator remains capped at 20 arrows. A conservative swept-route broad phase now filters distant arrows once per movement; the full collision geometry still resolves every possible contact at each deterministic animation sample. The full suite passed **153 tests across 23 files**, TypeScript passed, and the enabled prelaunch production build passed artifact checks. The disabled public-launch variant also passed, with Level Select strings excluded. `git diff --check` passed.
+
+The local authoring benchmark (Node/Vite module run, not a browser frame-rate test) measured Level 10 geometry validation at 58 ms, cold blocker-DAG certificate plus simulator replay at 1.82 s, and one initial legal move against the full board at 4.26 ms. The broad phase retained 656 of 3,782 directed arrow pairs as possible contacts. The comparison Level 8 figures were 60 ms, 642 ms, and 2.89 ms respectively; Level 9 was 52 ms, 681 ms, and 0.40 ms. The certificate and move timings are CPU/environment dependent.
+
+Static previews are in [docs/previews/round-14-large-grid](previews/round-14-large-grid/README.md). They are generated from frozen coordinates and use the game’s renderer dimensions and styling; the portrait assets are static renderer previews, not Safari screenshots. The preview files have not been directly visually inspected in this environment, and the level still needs physical iPhone playtesting.
 
 ## Milestone C — Level 11, 20×20
 
-Status: not started; conditional on Level 10, proof scalability, and phone-scale selection quality.
+Status: not started. It remains conditional on successful Level 10 production deployment, proof scalability, and phone-scale selection quality. No 20×20 content is included in the active catalog.
 
 ## Releases
 
-No Round 14 changes have been deployed yet. The latest live production release remains source `d8be2d4124770ddd91fb90218f61d6fe4df213fe`.
+The Level Select release is live at `71580aa19651a7c7c6dec2dfd82d768f890f8dbc`. The ten-level candidate is not yet deployed. Production remains the current playtest environment; QA and the temporary synchronizer remain paused.

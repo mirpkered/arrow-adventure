@@ -4,13 +4,13 @@
 
 Round 14 adds a temporary production **Select Level** menu so each active campaign level can be tested without replaying earlier boards. Selected levels run in memory and do not overwrite normal Continue progress or completed-level credit. `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` is enabled for current production and has an explicit disabled build check for public launch. The production-only workflow and paused QA environment remain unchanged.
 
-The released campaign currently contains nine levels through Level 9 — The Vast Weave (16×16, 50 arrows). Level 10 (18×18) is the next planned content milestone; Level 11 (20×20) is conditional on solver certification and phone-scale selection quality. Existing nine-level catalog content remains frozen.
+The campaign now contains ten levels through Level 10 — The Great Tangle (18×18, 62 arrows). Level 11 (20×20) is a conditional next milestone, gated on proof certification, interaction performance, and phone-scale selection quality. The first nine catalog definitions remain frozen.
 
 ## Current foundation — Round 13A
 
 The production-only release workflow is active. QA Pages and the temporary QA-to-production synchronizer are paused; validated development branches move to `main`, where Actions independently validates and deploys the production build. Recovery and restoration instructions are in [QA environment and release procedures](QA_ENVIRONMENT.md).
 
-First Flight keeps the five physically approved Round 11A levels and adds Level 6 (10×10, 20 arrows), Level 7 (12×12, 30 arrows), Level 8 (14×14, 40 arrows), and Level 9 — The Vast Weave (16×16, 50 arrows). Levels 1–6 pass exhaustive reachable-state enumeration. Levels 7–9 pass the complete static blocker-DAG proof for the current removal-only rules. Appending Level 9 preserves existing progress and board saves.
+First Flight keeps the five physically approved Round 11A levels and adds Level 6 (10×10, 20 arrows), Level 7 (12×12, 30 arrows), Level 8 (14×14, 40 arrows), Level 9 — The Vast Weave (16×16, 50 arrows), and Level 10 — The Great Tangle (18×18, 62 arrows). Levels 1–6 pass exhaustive reachable-state enumeration. Levels 7–10 pass the complete static blocker-DAG proof for the current removal-only rules. Appending new levels preserves existing progress and board saves.
 
 ## Round 13 — larger boards and proof scalability
 

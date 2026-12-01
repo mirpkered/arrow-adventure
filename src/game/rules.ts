@@ -1,5 +1,5 @@
 import type { Arrow, GridSpecification, Level, MoveResult, Point } from './types';
-import { arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, headTailSurfaceClearance, segmentDistance, ARROW_COLLISION_WIDTH, LEGACY_GRID_SPECIFICATION, PATH_POINT_OFFSET, isBoardGridIntersection, pointToPolylineDistance, toBoardPoint, toPathPoint } from './geometry';
+import { arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, headTailSurfaceClearance, segmentDistance, ARROW_COLLISION_WIDTH, GEOMETRY_EPSILON, LEGACY_GRID_SPECIFICATION, PATH_POINT_OFFSET, isBoardGridIntersection, pointToPolylineDistance, toBoardPoint, toPathPoint } from './geometry';
 
 /** Maximum sweep sampling interval, in board-cell distances. */
 export const COLLISION_STEP = 0.05;
@@ -230,13 +230,17 @@ export function simulateMove(arrow: Arrow, others: Arrow[], width: number, heigh
   const totalRoute = arrow.path.slice(1).reduce((sum, point, index) => sum + distance(arrow.path[index], point), 0);
   const exitDistance = Math.hypot(width, height) + 2;
   const maxTravel = totalRoute + exitDistance;
+  // The moving body can only occupy its authored route plus the final exit
+  // ray. Discard distant arrows once, before frame sampling, rather than
+  // testing every board arrow at every collision step.
+  const possibleBlockers = others.filter((other) => movementMayCollideWithArrow(arrow, other, width, height, grid));
   const intervals = Math.ceil(maxTravel / COLLISION_STEP);
   let lastSafeTravel = 0;
   for (let index = 1; index <= intervals; index += 1) {
     const traveled = Math.min(maxTravel, index * COLLISION_STEP);
     const frame = moveArrowDistance(arrow, traveled, grid.pathOffset);
     const moving = { ...arrow, path: frame.map((point) => toPathPoint(point, grid.pathOffset)) };
-    const blocker = others.find((other) => arrowsCollide(moving, other, COLLISION_STEP, grid.pathOffset));
+    const blocker = possibleBlockers.find((other) => arrowsCollide(moving, other, COLLISION_STEP, grid.pathOffset));
     if (blocker) {
       let low = lastSafeTravel;
       let high = traveled;
@@ -256,6 +260,36 @@ export function simulateMove(arrow: Arrow, others: Arrow[], width: number, heigh
   return { ok: false, blockedBy: 'boundary', travelDistance: maxTravel };
 }
 
+/** Conservative swept-path broad phase for gameplay and blocker construction.
+ * A retracting body stays on its original route and extends only along its
+ * final exit ray. Both arrowheads remain within one cell of their respective
+ * centerlines (the approved head is 0.36 cells long, with less than 0.2 cells
+ * of collision tolerance), so centerline segment distance above one cell
+ * cannot collide. False positives are permitted; false negatives are not.
+ * Every positive result is still resolved by the full gameplay simulator.
+ */
+export function movementMayCollideWithArrow(arrow: Arrow, other: Arrow, width: number, height: number, grid: GridSpecification = LEGACY_GRID_SPECIFICATION): boolean {
+  const direction = exitDirection(arrow);
+  const magnitude = Math.hypot(direction.x, direction.y);
+  const routeLength = arrow.path.slice(1).reduce((sum, point, index) => sum + distance(arrow.path[index], point), 0);
+  const rayLength = routeLength + Math.hypot(width, height) + 2;
+  const route = arrow.path.map((point) => toBoardPoint(point, grid.pathOffset));
+  const endpoint = route.at(-1)!;
+  route.push({ x: endpoint.x + direction.x / magnitude * rayLength, y: endpoint.y + direction.y / magnitude * rayLength });
+  const stationary = other.path.map((point) => toBoardPoint(point, grid.pathOffset));
+  const movingSegments = route.slice(1).map((point, index) => ({ a: route[index], b: point }));
+  const stationarySegments = stationary.slice(1).map((point, index) => ({ a: stationary[index], b: point }));
+  const clearance = 1 + GEOMETRY_EPSILON;
+  for (const left of movingSegments) for (const right of stationarySegments) {
+    if (Math.max(left.a.x, left.b.x) + clearance < Math.min(right.a.x, right.b.x)
+      || Math.max(right.a.x, right.b.x) + clearance < Math.min(left.a.x, left.b.x)
+      || Math.max(left.a.y, left.b.y) + clearance < Math.min(right.a.y, right.b.y)
+      || Math.max(right.a.y, right.b.y) + clearance < Math.min(left.a.y, left.b.y)) continue;
+    if (segmentDistance(left, right) <= clearance) return true;
+  }
+  return false;
+}
+
 /** Pairwise exits are sufficient because every other arrow is stationary during a move. */
 const blockerCache = new Map<string, Map<string, Set<string>>>();
 const solutionCache = new Map<string, string[] | null>();
@@ -273,9 +307,12 @@ export function buildExitBlockers(level: Level): Map<string, Set<string>> {
   const key = puzzleKey(level);
   const cached = blockerCache.get(key);
   if (cached) return cached;
+  const grid = level.grid ?? LEGACY_GRID_SPECIFICATION;
+  for (const arrow of level.arrows) validateArrow(arrow, level.width, level.height, level.number, grid);
   const blockers = new Map(level.arrows.map(({ id }) => [id, new Set<string>()]));
   for (const arrow of level.arrows) for (const other of level.arrows) {
     if (arrow.id === other.id) continue;
+    if (!movementMayCollideWithArrow(arrow, other, level.width, level.height, grid)) continue;
     if (!simulateMove(arrow, [other], level.width, level.height, level.grid).ok) blockers.get(arrow.id)!.add(other.id);
   }
   if (blockerCache.size >= 64) blockerCache.clear();

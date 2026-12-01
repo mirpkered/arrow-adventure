@@ -1,6 +1,6 @@
 # Arrow Adventure
 
-Arrow Adventure is a mobile-first, advertisement-free puzzle game from MIRPWORKS. Clear each board by selecting winding arrows in an order that lets their heads follow their paths and their bodies trail behind. The approved Round 11A foundation continues through nine First Flight levels: Levels 1–5, larger 10×10, 12×12, and 14×14 boards, and the new 16×16 Level 9 — The Vast Weave. Round 13A also corrects three visually confusing Level 7 routes while preserving its completion credit and restarting only incompatible in-progress Level 7 boards.
+Arrow Adventure is a mobile-first, advertisement-free puzzle game from MIRPWORKS. Clear each board by selecting winding arrows in an order that lets their heads follow their paths and their bodies trail behind. The approved Round 11A foundation continues through ten First Flight levels: the five opening puzzles, larger 10×10 through 16×16 boards, and Level 10 — The Great Tangle (18×18, 62 arrows). Round 13A also corrected visually confusing Level 7 routes while preserving its completion credit and restarting only incompatible in-progress Level 7 boards.
 
 Production: <https://mirpkered.github.io/arrow-adventure/>
 

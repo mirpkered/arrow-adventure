@@ -15,7 +15,7 @@ const routeLengths = [
 
 describe('Round 13A Level 9 — The Vast Weave', () => {
   it('freezes the 16×16 true-grid puzzle and preserves the opening progression', () => {
-    expect(CURATED_LEVELS).toHaveLength(9);
+    expect(CURATED_LEVELS).toHaveLength(10);
     expect(entry).toMatchObject({
       id: 'first-flight-009', number: 9, title: 'The Vast Weave',
       catalogVersion: 'first-flight-r4-large-grid', contentVersion: 1,
@@ -28,7 +28,7 @@ describe('Round 13A Level 9 — The Vast Weave', () => {
       .toBe('bf16ccdb72ccea84ae79f74cf1b29c6a9c69cc9fa92364c23623779148c4452e');
     expect(getCuratedLevel(9)?.id).toBe('first-flight-009');
     expect(getNextCuratedLevel(CURATED_LEVELS[7])?.id).toBe('first-flight-009');
-    expect(getNextCuratedLevel(entry)).toBeUndefined();
+    expect(getNextCuratedLevel(entry)?.id).toBe('first-flight-010');
     expect(boardGridMarkup(16, 16, false, entry.puzzle.grid).match(/M /g)).toHaveLength(34);
   });
 
