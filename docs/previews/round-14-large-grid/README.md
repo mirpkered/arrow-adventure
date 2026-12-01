@@ -2,7 +2,7 @@
 
 These are static SVG renders of the exact frozen catalog coordinates using Arrow Adventure's light palette, visible unit grid, 0.12-unit arrow body, arrowhead geometry, and tail marker. Phone previews are fitted to a 390×622 play area inside a 390×844 portrait mock viewport using the same occupied-bounds fit calculation as the BoardViewport class; they are renderer previews, not Safari captures.
 
-[10-level campaign contact sheet](./contact-sheet.svg)
+[11-level campaign contact sheet](./contact-sheet.svg)
 
 ### Level 6 — Larger Weave
 
@@ -70,3 +70,17 @@ These are static SVG renders of the exact frozen catalog coordinates using Arrow
 
 **Composition:** 76 interleaved pairs; 1135 close segment contacts; 237 blocking links; dependency depth 44; 5 initial legal moves; 100.0% adjacent-grid path coverage; 0.00% large-gap area.
 **Route lengths (units):** 2:2, 3:16, 4:8, 5:29, 6:4, 13:1, 16:1, 17:1. Exit headings: south 20, west 12, east 15, north 15.
+
+### Level 11 — The Labyrinth
+
+20×20 visible cells · 75 arrows · 366 route units · IDs first-flight-011 · content v1 · seed 14110.
+
+- [Full-board preview](./level-11-full.svg)
+- [390×844 portrait preview](./level-11-iphone-390x844.svg)
+- [Arrow-ID diagnostic](./level-11-arrow-ids.svg)
+- [Grid and route-coverage diagnostic](./level-11-grid-coverage.svg)
+- [Density comparison with Level 10](./level-11-density-summary.svg)
+- [Route-length and blocking summary](./level-11-route-and-blocking.svg)
+
+**Composition:** 91 interleaved pairs; 1404 close segment contacts; 325 blocking links; dependency depth 49; 6 initial legal moves; 98.4% adjacent-grid path coverage; 0.00% large-gap area.
+**Route lengths (units):** 2:3, 3:18, 4:11, 5:33, 6:6, 7:1, 18:3. Exit headings: south 20, north 21, west 13, east 21.

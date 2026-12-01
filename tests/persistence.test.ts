@@ -365,6 +365,22 @@ describe('local game persistence', () => {
     expect(saveGame(storage, level10Save)).toBe(true);
     expect(loadGameSave(storage, CURATED_LEVELS)).toEqual(level10Save);
     expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
+
+    const level11 = CURATED_LEVELS[10];
+    const level11Save = {
+      version: 4 as const,
+      catalogVersion: level11.catalogVersion,
+      contentVersion: level11.contentVersion,
+      currentLevelId: level11.id,
+      completedLevelIds: CURATED_LEVELS.slice(0, 10).map(({ id }) => id),
+      remainingArrowIds: level11.puzzle.arrows.slice(9).map(({ id }) => id),
+      redArrowIds: [level11.puzzle.arrows[9].id],
+      hearts: 2,
+      levelComplete: false,
+    };
+    expect(saveGame(storage, level11Save)).toBe(true);
+    expect(loadGameSave(storage, CURATED_LEVELS)).toEqual(level11Save);
+    expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
   });
 
   it('upgrades the catalog revision without resetting an unchanged saved board', () => {

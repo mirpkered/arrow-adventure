@@ -1,6 +1,6 @@
 # Arrow Adventure
 
-Arrow Adventure is a mobile-first, advertisement-free puzzle game from MIRPWORKS. Clear each board by selecting winding arrows in an order that lets their heads follow their paths and their bodies trail behind. The approved Round 11A foundation continues through ten First Flight levels: the five opening puzzles, larger 10×10 through 16×16 boards, and Level 10 — The Great Tangle (18×18, 62 arrows). Round 13A also corrected visually confusing Level 7 routes while preserving its completion credit and restarting only incompatible in-progress Level 7 boards.
+Arrow Adventure is a mobile-first, advertisement-free puzzle game from MIRPWORKS. Clear each board by selecting winding arrows in an order that lets their heads follow their paths and their bodies trail behind. The approved Round 11A foundation continues through eleven First Flight levels: the five opening puzzles and larger 10×10 through 20×20 boards, ending with Level 11 — The Labyrinth (20×20, 75 arrows). Round 13A also corrected visually confusing Level 7 routes while preserving its completion credit and restarting only incompatible in-progress Level 7 boards.
 
 Production: <https://mirpkered.github.io/arrow-adventure/>
 
@@ -49,7 +49,7 @@ Validated changes are developed on feature branches, then safely fast-forwarded 
 
 ## Architecture
 
-- `src/game/catalog.ts` and `src/game/adventure-catalog.json` — nine frozen First Flight levels: the Round 11A opening five and dense 10×10, 12×12, 14×14, and 16×16 additions. Stable IDs, content versions, exact visible-grid specifications, geometry and visual-clearance checks, and solvability certificates are preserved. Levels through 6 receive exhaustive state audits; Levels 7–9 use the complete static blocker-DAG proof for the current removal-only rules. Round 10 definitions remain archived in `src/game/archive/adventure-catalog-first-flight-r2.json`.
+- `src/game/catalog.ts` and `src/game/adventure-catalog.json` — eleven frozen First Flight levels: the Round 11A opening five and dense boards from 10×10 through 20×20. Stable IDs, content versions, exact visible-grid specifications, geometry and visual-clearance checks, and solvability certificates are preserved. Levels through 6 receive exhaustive state audits; Levels 7–11 use the complete static blocker-DAG proof for the current removal-only rules. Round 10 definitions remain archived in `src/game/archive/adventure-catalog-first-flight-r2.json`.
 - `src/game/prototypes/round9c-prototypes.json`, `round9d-prototypes.json`, `round9e-square-15.json`, `round9f-square-7.json`, `round9g-square-7-weave.json`, and `round9h-square-true-7.json` — eight Round 9C/D QA review boards plus separate, frozen Round 9E–9H experiments; A–H and the explicit Round 9H choice are loaded only by QA Prototype Review, never by Adventure Mode.
 - `src/game/archive/catalog-round8.ts` and `adventure-catalog-first-flight-r1.json` — non-playable archives of the former six-level release definitions and ten provisional Round 9 levels.
 - `src/game/geometry.ts`, `src/game/rules.ts`, `src/game/density.ts`, `src/game/stateAudit.ts` — shared board-coordinate transforms, fixed collision envelopes, grid and segment validation, distance-based body movement, solver, exact reachable-state audit through 20 arrows, and a static blocker-graph proof for the current removal-only rules.
@@ -69,11 +69,12 @@ The [Round 11 compactness report](docs/ROUND_11_COMPACTNESS.md) documents the fi
 
 ## Current scope and limitations
 
-- The Round 11A opening five retain their stable IDs, dimensions, routes, and content versions; Level 3 c05 uses the corrected exit orientation. Levels 6–9 are appended as frozen 10×10, 12×12, 14×14, and 16×16 puzzles.
+- The Round 11A opening five retain their stable IDs, dimensions, routes, and content versions; Level 3 c05 uses the corrected exit orientation. Levels 6–11 are appended as frozen 10×10, 12×12, 14×14, 16×16, 18×18, and 20×20 puzzles.
 - Round 11 uses schema v4 content-version migration and preserves completed-level credit and unrelated appearance/audio settings.
 - Round 11A's c05 investigation, correction, and motion-frame previews are in [docs/ROUND_11A_C05.md](docs/ROUND_11A_C05.md).
 - Round 11 previews are renderer-generated, not browser captures. The five-level foundation and c05 correction were physically reviewed on iPhone before this production transition.
 - Historical prototypes remain outside the Adventure catalog. Production builds verify that QA modules, QA Prototype Review, and QA metadata are absent; the public-launch build also verifies that prelaunch Level Select is absent.
 - The developer has physically approved all Round 13A iPhone checks, including the Level 7 visual corrections and Level 9 fit, touch selection, movement, progression, and saving.
 - Round 13A rejects arrows whose rendered head approaches their own tail within 0.5 board cells during movement; Level 7 g23/g29 were corrected and g24 was reversed to preserve an acyclic blocker graph. Level 9 — The Vast Weave uses 16×16 cells and 50 arrows. See [Round 13A visual-clearance and Level 9 report](docs/ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
+- Round 14 adds Level 10 — The Great Tangle (18×18, 62 arrows) and Level 11 — The Labyrinth (20×20, 75 arrows). Levels 7–11 use the static blocker-DAG certificate for the current removal-only rules; Level 11’s full contact sheet and diagnostics are in [the Round 14 preview index](docs/previews/round-14-large-grid/README.md). The static previews are renderer output, not Safari captures; physical iPhone review of Levels 10 and 11 remains outstanding.
 - Free Play, tutorials, black holes, switches, gates, portals, and additional chapters are future work.

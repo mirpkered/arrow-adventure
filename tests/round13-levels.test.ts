@@ -15,7 +15,7 @@ const expectedRouteLengths = [
 
 describe('Round 13 larger Adventure Mode content', () => {
   it('adds frozen, deterministic true-grid Levels 6 through 8 without changing the opening five', () => {
-    expect(CURATED_LEVELS).toHaveLength(10);
+    expect(CURATED_LEVELS).toHaveLength(11);
     expect(levels6To8.map(({ id, number, authoringSeed, contentVersion }) => [id, number, authoringSeed, contentVersion])).toEqual([
       ['first-flight-006', 6, 13309, 1], ['first-flight-007', 7, 14825, 2], ['first-flight-008', 8, 17727, 1],
     ]);
@@ -45,7 +45,8 @@ describe('Round 13 larger Adventure Mode content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[6])?.id).toBe('first-flight-008');
     expect(getNextCuratedLevel(CURATED_LEVELS[7])?.id).toBe('first-flight-009');
     expect(getNextCuratedLevel(CURATED_LEVELS[8])?.id).toBe('first-flight-010');
-    expect(getNextCuratedLevel(CURATED_LEVELS[9])).toBeUndefined();
+    expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
+    expect(getNextCuratedLevel(CURATED_LEVELS[10])).toBeUndefined();
     expect(() => validateCuratedLevels()).not.toThrow();
   });
 

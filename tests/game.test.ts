@@ -23,9 +23,9 @@ const makeArrow = (id: string, path: Point[]): Arrow => ({ id, path });
 
 describe('Round 11 curated catalog', () => {
   it('keeps the five stable opening levels and appends ordered large-grid progression', () => {
-    expect(CURATED_LEVELS).toHaveLength(10);
-    expect(CURATED_LEVELS.map(({number}) => number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-    expect(CURATED_LEVELS.map(({id}) => id)).toEqual(Array.from({length:10}, (_, index) => `first-flight-${String(index + 1).padStart(3, '0')}`));
+    expect(CURATED_LEVELS).toHaveLength(11);
+    expect(CURATED_LEVELS.map(({number}) => number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+    expect(CURATED_LEVELS.map(({id}) => id)).toEqual(Array.from({length:11}, (_, index) => `first-flight-${String(index + 1).padStart(3, '0')}`));
     expect(CURATED_LEVELS.slice(0, 5).map(({title}) => title)).toEqual(['First Steps', 'Close Quarters', 'Winding Paths', 'The Weave', 'First Challenge']);
     expect(CURATED_LEVELS.slice(0, 5).map(({difficulty}) => difficulty)).toEqual(['intro', 'easy', 'easy-medium', 'medium', 'medium-hard']);
     expect(CURATED_LEVELS.every(({composition}) => composition === 'abstract')).toBe(true);
@@ -115,7 +115,7 @@ describe('Round 11 curated catalog', () => {
   });
   it('rejects duplicate IDs, numbering gaps and mismatched puzzle metadata', () => {
     const duplicateId = CURATED_LEVELS.map((entry, index) => index === 1 ? { ...entry, id: CURATED_LEVELS[0].id } : entry);
-    const numberingGap = CURATED_LEVELS.map((entry, index) => index === 1 ? { ...entry, number: 11, puzzle: { ...entry.puzzle, number: 11 } } : entry);
+    const numberingGap = CURATED_LEVELS.map((entry, index) => index === 1 ? { ...entry, number: 99, puzzle: { ...entry.puzzle, number: 99 } } : entry);
     const mismatchedPuzzle = CURATED_LEVELS.map((entry, index) => index === 0 ? { ...entry, puzzle: { ...entry.puzzle, number: 2 } } : entry);
     expect(() => validateCuratedLevels(duplicateId)).toThrow(/duplicate level ID/i);
     expect(() => validateCuratedLevels(numberingGap)).toThrow(/contiguously/i);
