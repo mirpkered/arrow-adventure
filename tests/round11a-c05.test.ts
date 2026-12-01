@@ -7,8 +7,10 @@ import {
   findSelfHeadClearanceIssue,
 } from '../src/game/geometry';
 import {
+  auditArrowVisualClearance,
   completeLevel,
   exitDirection,
+  MIN_VISUAL_HEAD_TAIL_CLEARANCE,
   moveArrowDistance,
   simulateMove,
   solveLevel,
@@ -66,24 +68,25 @@ describe('Round 11A Level 3 c05 tail-approach correction', () => {
       { x: 7, y: 4 }, { x: 6, y: 4 }, { x: 5, y: 4 }, { x: 5, y: 3 },
       { x: 6, y: 3 }, { x: 6, y: 2 }, { x: 7, y: 2 }, { x: 7, y: 3 },
     ]);
-    validateArrow(oldArrow, level.width, level.height, level.number, level.grid);
-    const initialBlock = simulateMove(oldArrow, level.arrows.filter(({ id }) => id !== 'c05'), level.width, level.height, level.grid);
-    expect(initialBlock).toMatchObject({ ok: false, blockedBy: 'c09' });
-    const afterBlockerRemoval = simulateMove(oldArrow, level.arrows.filter(({ id }) => id !== 'c05' && id !== 'c09'), level.width, level.height, level.grid);
-    expect(afterBlockerRemoval.ok).toBe(true);
-    const fullTravel = simulateMove(oldArrow, [], level.width, level.height, level.grid);
-    expect(fullTravel.ok).toBe(true);
+    const visualAudit = auditArrowVisualClearance(oldArrow, level.width, level.height, level.grid);
+    expect(visualAudit.headInitiallyPointsTowardOriginalTail).toBe(true);
+    expect(visualAudit.minimumHeadTailSurfaceClearance).toBeLessThan(MIN_VISUAL_HEAD_TAIL_CLEARANCE);
+    expect(visualAudit.selfBodyCollision).toBeUndefined();
+    expect(visualAudit.completedExit).toBe(true);
+    expect(() => validateArrow(oldArrow, level.width, level.height, level.number, level.grid))
+      .toThrow(/visually confusing head\/tail approach/i);
+    const observedTravel = visualAudit.framesChecked * 0.05;
     const nearTailFrame = moveArrowDistance(oldArrow, 0.5, level.grid!.pathOffset);
     expect(nearTailFrame.at(-1)!.y).toBeGreaterThan(3);
     expect(nearTailFrame.at(-1)!.y).toBeLessThan(4);
     expect(nearTailFrame[0].x).toBeLessThan(7);
     expect(moveArrowDistance(oldArrow, 1, level.grid!.pathOffset).at(-1)).toEqual({ x: 7, y: 4 });
-    for (let travel = 0; travel <= fullTravel.travelDistance + 1e-8; travel += 0.05) {
-      const frame = moveArrowDistance(oldArrow, Math.min(travel, fullTravel.travelDistance), level.grid!.pathOffset);
+    for (let travel = 0; travel <= observedTravel + 1e-8; travel += 0.05) {
+      const frame = moveArrowDistance(oldArrow, Math.min(travel, observedTravel), level.grid!.pathOffset);
       expect(findSelfBodyClearanceIssue(frame, 0.05, level.grid!.pathOffset)).toBeUndefined();
       expect(findSelfHeadClearanceIssue(frame, 0.05, level.grid!.pathOffset)).toBeUndefined();
     }
-    const oldSurfaceGap = minimumHeadTailSurfaceClearance(oldArrow, fullTravel.travelDistance);
+    const oldSurfaceGap = minimumHeadTailSurfaceClearance(oldArrow, observedTravel);
     expect(oldSurfaceGap).toBeGreaterThan(0);
     expect(oldSurfaceGap).toBeLessThan(0.35);
   });

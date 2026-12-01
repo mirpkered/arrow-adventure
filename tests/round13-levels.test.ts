@@ -16,7 +16,7 @@ describe('Round 13 larger Adventure Mode content', () => {
   it('adds frozen, deterministic true-grid Levels 6 through 8 without changing the opening five', () => {
     expect(CURATED_LEVELS).toHaveLength(8);
     expect(largeLevels.map(({ id, number, authoringSeed, contentVersion }) => [id, number, authoringSeed, contentVersion])).toEqual([
-      ['first-flight-006', 6, 13309, 1], ['first-flight-007', 7, 14825, 1], ['first-flight-008', 8, 17727, 1],
+      ['first-flight-006', 6, 13309, 1], ['first-flight-007', 7, 14825, 2], ['first-flight-008', 8, 17727, 1],
     ]);
     expect(largeLevels.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([[10, 10, 20], [12, 12, 30], [14, 14, 40]]);
     for (const [levelIndex, entry] of largeLevels.entries()) {
@@ -55,7 +55,7 @@ describe('Round 13 larger Adventure Mode content', () => {
       const puzzle = entry.puzzle;
       const graph = auditBlockerGraph(puzzle);
       expect(graph).toMatchObject({ method: 'static-blocker-dag', stateEnumeration: false, completeGuarantee: true,
-        arrowCount: levelIndex === 0 ? 30 : 40, blockerEdges: levelIndex === 0 ? 66 : 95,
+        arrowCount: levelIndex === 0 ? 30 : 40, blockerEdges: levelIndex === 0 ? 62 : 95,
         dependencyCycles: [] });
       expect(graph.initialLegalMoves).toEqual(levelIndex === 0
         ? ['g02', 'g04', 'g05', 'g29']
@@ -79,7 +79,7 @@ describe('Round 13 larger Adventure Mode content', () => {
   it('measures full-board occupancy, path variety, dependencies, and close-path selection', () => {
     const expectations = [
       { routeUnits: 101, interleaved: 17, contacts: 317, edges: 31, depth: 5, opening: 5, coverage: 0.9801980198019802 },
-      { routeUnits: 139, interleaved: 24, contacts: 461, edges: 66, depth: 7, opening: 4, coverage: 0.9856115107913669 },
+      { routeUnits: 139, interleaved: 24, contacts: 463, edges: 62, depth: 7, opening: 4, coverage: 0.9856115107913669 },
       { routeUnits: 185, interleaved: 36, contacts: 629, edges: 95, depth: 11, opening: 9, coverage: 0.9945945945945946 },
     ];
     largeLevels.forEach((entry, index) => {

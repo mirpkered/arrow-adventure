@@ -8,6 +8,10 @@ export const ARROW_COLLISION_WIDTH = 0.18;
 export const ARROW_HEAD_WIDTH = 0.15;
 /** Kept as a conservative collision bound for the widest former head preset. */
 export const ARROW_MAX_RENDERED_WIDTH = 0.18;
+/** Visible tail dot radius and outline width, also used by motion-clearance diagnostics. */
+export const TAIL_MARKER_RADIUS = 0.09;
+export const TAIL_MARKER_STROKE_WIDTH = 0.025;
+export const ARROW_HEAD_STROKE_WIDTH = 0.025;
 /** Existing half-unit coordinates define a real, globally aligned fine grid. */
 export const BOARD_GRID_SPACING = 0.5;
 export const PATH_POINT_OFFSET = 0.5;
@@ -168,6 +172,23 @@ export function findSelfHeadClearanceIssue(path: Point[], extraClearance = 0, pa
     }
   }
   return nearest;
+}
+
+/**
+ * Signed visible-space gap between the moving arrowhead and its retracting
+ * tail marker. Uses the rendered triangle, its outline, and the tail circle's
+ * fill/outline footprint instead of comparing grid vertices alone.
+ */
+export function headTailSurfaceClearance(path: Point[], pathOffset = PATH_POINT_OFFSET): number {
+  if (path.length < 2) return Number.POSITIVE_INFINITY;
+  const tail = toBoardPoint(path[0], pathOffset);
+  const head = arrowHeadTriangle(path, ARROW_MAX_RENDERED_WIDTH, pathOffset);
+  const gapToTriangle = pointInPolygon(tail, head)
+    ? 0
+    : Math.min(...segments([...head, head[0]]).map((edge) => pointSegmentDistance(tail, edge)));
+  const tailOuterRadius = TAIL_MARKER_RADIUS + TAIL_MARKER_STROKE_WIDTH / 2;
+  const headOuterStroke = ARROW_HEAD_STROKE_WIDTH / 2;
+  return gapToTriangle - tailOuterRadius - headOuterStroke;
 }
 
 function pointInPolygon(point: Point, polygon: Point[]): boolean {

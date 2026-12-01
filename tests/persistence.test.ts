@@ -280,6 +280,41 @@ describe('local game persistence', () => {
     expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
   });
 
+  it('restarts only an in-progress Level 7 board after the visual-clearance correction', () => {
+    const level7 = CURATED_LEVELS[6];
+    expect(level7.contentVersion).toBe(2);
+    const prior = {
+      version: 4,
+      catalogVersion: level7.catalogVersion,
+      contentVersion: 1,
+      currentLevelId: level7.id,
+      completedLevelIds: CURATED_LEVELS.slice(0, 6).map(({ id }) => id),
+      remainingArrowIds: ['g23', 'g24', 'g29'],
+      redArrowIds: ['g23'],
+      hearts: 1,
+      levelComplete: false,
+    };
+    const settings = JSON.stringify({ version: 1, appearance: 'dark', backgroundMusic: true, soundEffects: false });
+    const { storage, data } = storageFixture({
+      [PRODUCTION_STORAGE_KEYS.game]: JSON.stringify(prior),
+      [PRODUCTION_STORAGE_KEYS.settings]: settings,
+    });
+
+    const migrated = loadGameSave(storage, CURATED_LEVELS)!;
+    expect(migrated).toEqual({
+      version: 4,
+      catalogVersion: level7.catalogVersion,
+      contentVersion: 2,
+      currentLevelId: level7.id,
+      completedLevelIds: prior.completedLevelIds,
+      remainingArrowIds: level7.puzzle.arrows.map(({ id }) => id),
+      redArrowIds: [],
+      hearts: 3,
+      levelComplete: false,
+    });
+    expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
+  });
+
   it('upgrades the catalog revision without resetting an unchanged saved board', () => {
     const level = CURATED_LEVELS[2];
     const previous = {

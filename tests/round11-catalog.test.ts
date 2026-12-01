@@ -21,7 +21,7 @@ describe('Round 11 compactness refinement', () => {
     ]);
     expect(CURATED_LEVELS).toHaveLength(8);
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 1, 1]);
+    expect(CURATED_LEVELS.map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 2, 1]);
     expect(fingerprint(round10)).toBe('ec345f51cdf681be57f044c9bd62c88600715ff0efd65c55c05979a48a6ba8c0');
     for (const entry of CURATED_LEVELS) {
       const { puzzle } = entry;
@@ -103,12 +103,12 @@ describe('Round 11 compactness refinement', () => {
   it('adds dense 10×10, 12×12, and 14×14 puzzles with exact/graph certificates and stable fingerprints', () => {
     const large = CURATED_LEVELS.slice(5);
     expect(large.map(({ id, authoringSeed, contentVersion }) => [id, authoringSeed, contentVersion])).toEqual([
-      ['first-flight-006', 13309, 1], ['first-flight-007', 14825, 1], ['first-flight-008', 17727, 1],
+      ['first-flight-006', 13309, 1], ['first-flight-007', 14825, 2], ['first-flight-008', 17727, 1],
     ]);
     expect(large.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([[10, 10, 20], [12, 12, 30], [14, 14, 40]]);
     const expectedHashes = [
       '45c271cfd0f4ee3e06861df354beae8268563ea74985da621231a5428761447e',
-      'a45addaed4ccc5491bf0b1f925d0b63cfca3d6375c6f243a40a537a8d8ed77d4',
+      '9f200a0053c18a3c5a623bf2ed89f91597465dff3028495b3b8b29ee5298c5da',
       '1dd5053b4150f4a3737c28ca3532af84c0072e97394f072f0f1b75a0cf6970d8',
     ];
     const expectedRoutes = [
@@ -132,11 +132,11 @@ describe('Round 11 compactness refinement', () => {
       const isolated = Object.entries(metrics.interleavedPairsByArrow)
         .filter(([id, degree]) => degree === 0 && metrics.blockersByArrow[id] === 0).map(([id]) => id);
       expect(isolated, `${entry.id} isolated arrows`).toEqual(index === 2 ? ['g05'] : []);
-      expect(metrics.blockingDependencies).toBe([31, 66, 95][index]);
+      expect(metrics.blockingDependencies).toBe([31, 62, 95][index]);
       expect(metrics.dependencyDepth).toBe([5, 7, 11][index]);
       expect(metrics.initiallyRemovable).toBe([5, 4, 9][index]);
       expect(metrics.interleavedPairs).toBe([17, 24, 36][index]);
-      expect(metrics.closeSegmentContacts).toBe([317, 461, 629][index]);
+      expect(metrics.closeSegmentContacts).toBe([317, 463, 629][index]);
       if (index === 0) {
         const exact = auditReachableStates(puzzle);
         expect(exact).toMatchObject({ reachableStates: 2206, legalTransitions: 9163, terminalStates: 1, deadlocks: [], dependencyCycles: [] });

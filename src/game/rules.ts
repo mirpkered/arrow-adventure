@@ -1,12 +1,23 @@
 import type { Arrow, GridSpecification, Level, MoveResult, Point } from './types';
-import { arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, segmentDistance, ARROW_COLLISION_WIDTH, LEGACY_GRID_SPECIFICATION, PATH_POINT_OFFSET, isBoardGridIntersection, pointToPolylineDistance, toBoardPoint, toPathPoint } from './geometry';
+import { arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, headTailSurfaceClearance, segmentDistance, ARROW_COLLISION_WIDTH, LEGACY_GRID_SPECIFICATION, PATH_POINT_OFFSET, isBoardGridIntersection, pointToPolylineDistance, toBoardPoint, toPathPoint } from './geometry';
 
 /** Maximum sweep sampling interval, in board-cell distances. */
 export const COLLISION_STEP = 0.05;
 /** Kept as a compatibility export for callers that describe sub-grid samples. */
 export const MOVE_SUBSTEPS = 1 / COLLISION_STEP;
 export const TOUCH_PICK_RADIUS = 0.75;
+/** Minimum visible surface gap between an arrowhead and its retracting tail. */
+export const MIN_VISUAL_HEAD_TAIL_CLEARANCE = 0.5;
 const validatedSelfMotion = new WeakMap<Arrow, string>();
+
+export type ArrowVisualClearanceAudit = {
+  framesChecked: number;
+  headInitiallyPointsTowardOriginalTail: boolean;
+  minimumHeadTailSurfaceClearance: number;
+  travelAtMinimumClearance: number;
+  selfBodyCollision?: { travelDistance: number; type: 'body' | 'head'; segmentAIndex: number; segmentBIndex?: number; clearance: number; threshold: number };
+  completedExit: boolean;
+};
 
 /** Deterministic closest-path hit testing, used for mouse and touch alike. */
 export function nearestArrowAt(point: Point, arrows: Arrow[], radius = TOUCH_PICK_RADIUS, pathOffset = LEGACY_GRID_SPECIFICATION.pathOffset): string | undefined {
@@ -103,21 +114,56 @@ function selfMotionSignature(arrow: Arrow, width: number, height: number, grid: 
  */
 export function validateArrowSelfTraversal(arrow: Arrow, width: number, height: number, levelNumber?: number, grid: GridSpecification = LEGACY_GRID_SPECIFICATION): void {
   const label = `Level ${levelNumber ?? 'unknown'} arrow ${arrow.id}`;
+  const audit = auditArrowVisualClearance(arrow, width, height, grid);
+  if (audit.selfBodyCollision) {
+    const issue = audit.selfBodyCollision;
+    throw new Error(`${label}: moving ${issue.type} self-collision at travel ${issue.travelDistance.toFixed(3)} cells, segments ${issue.segmentAIndex}${issue.segmentBIndex === undefined ? '' : ` and ${issue.segmentBIndex}`}; measured clearance ${issue.clearance.toFixed(4)} cells, required > ${issue.threshold.toFixed(3)}`);
+  }
+  if (audit.minimumHeadTailSurfaceClearance < MIN_VISUAL_HEAD_TAIL_CLEARANCE) {
+    throw new Error(`${label}: visually confusing head/tail approach at travel ${audit.travelAtMinimumClearance.toFixed(3)} cells; rendered surface clearance ${audit.minimumHeadTailSurfaceClearance.toFixed(4)} cells, required ≥ ${MIN_VISUAL_HEAD_TAIL_CLEARANCE.toFixed(2)} cells${audit.headInitiallyPointsTowardOriginalTail ? ' (head initially points toward original tail)' : ''}`);
+  }
+  if (!audit.completedExit) throw new Error(`${label}: exit geometry did not fully clear the board`);
+}
+
+/**
+ * Samples the exact flexible-body interpolation used by gameplay and measures
+ * rendered head-to-tail proximity at every frame. The 0.5-cell visual floor
+ * is calibrated against the Round 11A c05 report: its old orientation measured
+ * under 0.35 cells, while the corrected same-corridor orientation exceeds 0.65.
+ */
+export function auditArrowVisualClearance(arrow: Arrow, width: number, height: number, grid: GridSpecification = LEGACY_GRID_SPECIFICATION): ArrowVisualClearanceAudit {
   const direction = exitDirection(arrow);
   const routeLength = arrow.path.slice(1).reduce((sum, point, index) => sum + distance(arrow.path[index], point), 0);
   const maximumTravel = routeLength + Math.hypot(width, height) + 2;
   const samples = Math.ceil(maximumTravel / COLLISION_STEP);
+  const tail = arrow.path[0];
+  const head = arrow.path.at(-1)!;
+  const towardTailX = tail.x - head.x;
+  const towardTailY = tail.y - head.y;
+  const headInitiallyPointsTowardOriginalTail = towardTailX * direction.x + towardTailY * direction.y > 0
+    && Math.abs(towardTailX * direction.y - towardTailY * direction.x) <= 1e-8;
+  let minimumHeadTailSurfaceClearance = Number.POSITIVE_INFINITY;
+  let travelAtMinimumClearance = 0;
+  let selfBodyCollision: ArrowVisualClearanceAudit['selfBodyCollision'];
+  let framesChecked = 0;
+  let completedExit = false;
   for (let step = 0; step <= samples; step += 1) {
     const traveled = Math.min(maximumTravel, step * COLLISION_STEP);
     const centers = moveArrowDistance(arrow, traveled, grid.pathOffset);
     const movingPath = centers.map((point) => toPathPoint(point, grid.pathOffset));
+    framesChecked += 1;
+    const headTailGap = headTailSurfaceClearance(movingPath, grid.pathOffset);
+    if (headTailGap < minimumHeadTailSurfaceClearance) {
+      minimumHeadTailSurfaceClearance = headTailGap;
+      travelAtMinimumClearance = traveled;
+    }
     const bodyIssue = findSelfBodyClearanceIssue(movingPath, COLLISION_STEP, grid.pathOffset);
-    if (bodyIssue) throw new Error(`${label}: moving body self-collision at travel ${traveled.toFixed(3)} cells, segments ${bodyIssue.segmentAIndex} and ${bodyIssue.segmentBIndex}, near (${bodyIssue.point.x.toFixed(3)}, ${bodyIssue.point.y.toFixed(3)}); measured clearance ${bodyIssue.clearance.toFixed(4)} cells, required > ${bodyIssue.threshold.toFixed(3)}`);
+    if (bodyIssue && !selfBodyCollision) selfBodyCollision = { travelDistance: traveled, type: 'body', segmentAIndex: bodyIssue.segmentAIndex, segmentBIndex: bodyIssue.segmentBIndex, clearance: bodyIssue.clearance, threshold: bodyIssue.threshold };
     const headIssue = findSelfHeadClearanceIssue(movingPath, COLLISION_STEP, grid.pathOffset);
-    if (headIssue) throw new Error(`${label}: arrowhead self-collision at travel ${traveled.toFixed(3)} cells, head versus segment ${headIssue.segmentAIndex}, near (${headIssue.point.x.toFixed(3)}, ${headIssue.point.y.toFixed(3)}); measured clearance ${headIssue.clearance.toFixed(4)} cells, required > ${headIssue.threshold.toFixed(3)}`);
-    if (fullyExited(movingPath, width, height, direction, grid)) return;
+    if (headIssue && !selfBodyCollision) selfBodyCollision = { travelDistance: traveled, type: 'head', segmentAIndex: headIssue.segmentAIndex, clearance: headIssue.clearance, threshold: headIssue.threshold };
+    if (fullyExited(movingPath, width, height, direction, grid)) { completedExit = true; break; }
   }
-  throw new Error(`${label}: exit geometry did not fully clear the board`);
+  return { framesChecked, headInitiallyPointsTowardOriginalTail, minimumHeadTailSurfaceClearance, travelAtMinimumClearance, selfBodyCollision, completedExit };
 }
 
 export function validateLevel(level: Level): void {
