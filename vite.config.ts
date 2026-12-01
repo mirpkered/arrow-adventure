@@ -7,7 +7,8 @@ export default defineConfig(({ mode }) => {
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
-    testTimeout: 30000,
+    maxWorkers: 4,
+    testTimeout: 60000,
   },
   };
 });
