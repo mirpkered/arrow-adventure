@@ -5,19 +5,17 @@ import { buildExitBlockers, simulateMove, solveLevel } from '../src/game/rules';
 import type { Level } from '../src/game/types';
 
 describe('scalable static-blocker solvability certificate', () => {
-  it('agrees with exhaustive state enumeration for every current Adventure level', () => {
-    for (const { puzzle } of CURATED_LEVELS) {
+  it('agrees with exhaustive state enumeration for every current level within the exact audit cap', () => {
+    for (const { puzzle } of CURATED_LEVELS.filter(({ puzzle }) => puzzle.arrows.length <= MAX_EXACT_AUDIT_ARROWS)) {
       const graph = auditBlockerGraph(puzzle);
       expect(graph.method).toBe('static-blocker-dag');
       expect(graph.stateEnumeration).toBe(false);
       expect(graph.completeGuarantee).toBe(true);
       expect(graph.dependencyCycles).toEqual([]);
-      if (puzzle.arrows.length <= MAX_EXACT_AUDIT_ARROWS) {
-        const exact = auditReachableStates(puzzle);
-        expect(graph.initialLegalMoves).toEqual(exact.initialLegalMoves);
-        expect(graph.dependencyCycles).toEqual(exact.dependencyCycles);
-        expect(exact.deadlocks).toEqual([]);
-      }
+      const exact = auditReachableStates(puzzle);
+      expect(graph.initialLegalMoves).toEqual(exact.initialLegalMoves);
+      expect(graph.dependencyCycles).toEqual(exact.dependencyCycles);
+      expect(exact.deadlocks).toEqual([]);
       expect(graph.removalSequence).toHaveLength(puzzle.arrows.length);
 
       let remaining = [...puzzle.arrows];
@@ -29,6 +27,25 @@ describe('scalable static-blocker solvability certificate', () => {
       expect(remaining).toEqual([]);
     }
   });
+
+  it('certifies and replays every current level above the exact-enumeration cap', () => {
+    for (const { puzzle } of CURATED_LEVELS.filter(({ puzzle }) => puzzle.arrows.length > MAX_EXACT_AUDIT_ARROWS)) {
+      const graph = auditBlockerGraph(puzzle);
+      expect(graph.method).toBe('static-blocker-dag');
+      expect(graph.stateEnumeration).toBe(false);
+      expect(graph.completeGuarantee).toBe(true);
+      expect(graph.dependencyCycles).toEqual([]);
+      expect(graph.removalSequence).toHaveLength(puzzle.arrows.length);
+
+      let remaining = [...puzzle.arrows];
+      for (const id of graph.removalSequence) {
+        const moving = remaining.find((arrow) => arrow.id === id)!;
+        expect(simulateMove(moving, remaining.filter((arrow) => arrow.id !== id), puzzle.width, puzzle.height, puzzle.grid).ok).toBe(true);
+        remaining = remaining.filter((arrow) => arrow.id !== id);
+      }
+      expect(remaining).toEqual([]);
+    }
+  }, 60_000);
 
   it('matches full multi-obstacle gameplay legality at every subset of several authored small boards', () => {
     for (const { puzzle } of CURATED_LEVELS.slice(0, 2)) {

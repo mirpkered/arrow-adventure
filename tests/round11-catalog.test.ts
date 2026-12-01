@@ -19,9 +19,9 @@ describe('Round 11 compactness refinement', () => {
     expect(CURATED_LEVELS.slice(0, 5).map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
       [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 15],
     ]);
-    expect(CURATED_LEVELS).toHaveLength(8);
+    expect(CURATED_LEVELS).toHaveLength(9);
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 2, 1]);
+    expect(CURATED_LEVELS.map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 2, 1, 1]);
     expect(fingerprint(round10)).toBe('ec345f51cdf681be57f044c9bd62c88600715ff0efd65c55c05979a48a6ba8c0');
     for (const entry of CURATED_LEVELS) {
       const { puzzle } = entry;
@@ -101,7 +101,7 @@ describe('Round 11 compactness refinement', () => {
   });
 
   it('adds dense 10×10, 12×12, and 14×14 puzzles with exact/graph certificates and stable fingerprints', () => {
-    const large = CURATED_LEVELS.slice(5);
+    const large = CURATED_LEVELS.slice(5, 8);
     expect(large.map(({ id, authoringSeed, contentVersion }) => [id, authoringSeed, contentVersion])).toEqual([
       ['first-flight-006', 13309, 1], ['first-flight-007', 14825, 2], ['first-flight-008', 17727, 1],
     ]);

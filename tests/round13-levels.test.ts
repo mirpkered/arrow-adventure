@@ -6,6 +6,7 @@ import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel, validateCuratedLe
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
 
 const largeLevels = CURATED_LEVELS.slice(5);
+const levels6To8 = CURATED_LEVELS.slice(5, 8);
 const expectedRouteLengths = [
   [1, 8, 7, 6, 5, 1, 5, 7, 8, 8, 1, 7, 3, 2, 8, 7, 4, 8, 2, 3],
   [1, 7, 4, 3, 3, 3, 3, 7, 5, 7, 3, 2, 3, 7, 6, 7, 2, 6, 6, 1, 4, 5, 7, 3, 7, 6, 6, 5, 7, 3],
@@ -14,12 +15,12 @@ const expectedRouteLengths = [
 
 describe('Round 13 larger Adventure Mode content', () => {
   it('adds frozen, deterministic true-grid Levels 6 through 8 without changing the opening five', () => {
-    expect(CURATED_LEVELS).toHaveLength(8);
-    expect(largeLevels.map(({ id, number, authoringSeed, contentVersion }) => [id, number, authoringSeed, contentVersion])).toEqual([
+    expect(CURATED_LEVELS).toHaveLength(9);
+    expect(levels6To8.map(({ id, number, authoringSeed, contentVersion }) => [id, number, authoringSeed, contentVersion])).toEqual([
       ['first-flight-006', 6, 13309, 1], ['first-flight-007', 7, 14825, 2], ['first-flight-008', 8, 17727, 1],
     ]);
-    expect(largeLevels.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([[10, 10, 20], [12, 12, 30], [14, 14, 40]]);
-    for (const [levelIndex, entry] of largeLevels.entries()) {
+    expect(levels6To8.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([[10, 10, 20], [12, 12, 30], [14, 14, 40]]);
+    for (const [levelIndex, entry] of levels6To8.entries()) {
       const { puzzle } = entry;
       expect(puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
       expect(new Set(puzzle.arrows.map(({ id }) => id)).size).toBe(puzzle.arrows.length);
@@ -42,7 +43,8 @@ describe('Round 13 larger Adventure Mode content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[4])?.id).toBe('first-flight-006');
     expect(getNextCuratedLevel(CURATED_LEVELS[5])?.id).toBe('first-flight-007');
     expect(getNextCuratedLevel(CURATED_LEVELS[6])?.id).toBe('first-flight-008');
-    expect(getNextCuratedLevel(CURATED_LEVELS[7])).toBeUndefined();
+    expect(getNextCuratedLevel(CURATED_LEVELS[7])?.id).toBe('first-flight-009');
+    expect(getNextCuratedLevel(CURATED_LEVELS[8])).toBeUndefined();
     expect(() => validateCuratedLevels()).not.toThrow();
   });
 
@@ -51,7 +53,7 @@ describe('Round 13 larger Adventure Mode content', () => {
     const exact = auditReachableStates(level6);
     expect(exact).toMatchObject({ exact: true, reachableStates: 2206, legalTransitions: 9163, terminalStates: 1, deadlocks: [], dependencyCycles: [] });
 
-    for (const [levelIndex, entry] of largeLevels.slice(1).entries()) {
+    for (const [levelIndex, entry] of levels6To8.slice(1).entries()) {
       const puzzle = entry.puzzle;
       const graph = auditBlockerGraph(puzzle);
       expect(graph).toMatchObject({ method: 'static-blocker-dag', stateEnumeration: false, completeGuarantee: true,
@@ -82,7 +84,7 @@ describe('Round 13 larger Adventure Mode content', () => {
       { routeUnits: 139, interleaved: 24, contacts: 463, edges: 62, depth: 7, opening: 4, coverage: 0.9856115107913669 },
       { routeUnits: 185, interleaved: 36, contacts: 629, edges: 95, depth: 11, opening: 9, coverage: 0.9945945945945946 },
     ];
-    largeLevels.forEach((entry, index) => {
+    levels6To8.forEach((entry, index) => {
       const { puzzle } = entry; const expected = expectations[index];
       const metrics = analyzeLevel(puzzle);
       expect(metrics.pathLengths.reduce((sum, length) => sum + length, 0)).toBe(expected.routeUnits);

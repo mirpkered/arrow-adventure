@@ -1,18 +1,18 @@
 # Arrow Adventure Roadmap
 
-## Current foundation — Round 13, Milestone D
+## Current foundation — Round 13A
 
 The production-only release workflow is active. QA Pages and the temporary QA-to-production synchronizer are paused; validated development branches move to `main`, where Actions independently validates and deploys the production build. Recovery and restoration instructions are in [QA environment and release procedures](QA_ENVIRONMENT.md).
 
-First Flight keeps the five physically approved Round 11A levels and adds Level 6 (10×10, 20 arrows), Level 7 (12×12, 30 arrows), and Level 8 (14×14, 40 arrows). Level 6 passes exhaustive reachable-state enumeration. Levels 7 and 8 pass the complete static blocker-DAG proof for the current removal-only rules. Catalog additions preserve existing save credit and in-progress boards; only an explicit per-level content-version change invalidates that board.
+First Flight keeps the five physically approved Round 11A levels and adds Level 6 (10×10, 20 arrows), Level 7 (12×12, 30 arrows), Level 8 (14×14, 40 arrows), and Level 9 — The Vast Weave (16×16, 50 arrows). Levels 1–6 pass exhaustive reachable-state enumeration. Levels 7–9 pass the complete static blocker-DAG proof for the current removal-only rules. Appending Level 9 preserves existing progress and board saves.
 
 ## Round 13 — larger boards and proof scalability
 
-Level 7 is the 12×12 step with 30 arrows, 169/169 intersections occupied, 24 interleaved pairs, 62 blocker links, and dependency depth 7. Round 13A corrected its visually confusing g23/g29 head-to-tail movement and reversed g24 to preserve a blocker DAG. Level 7 is now content version 2; existing completion credit remains, while an in-progress stale Level 7 board restarts. Level 8 is a dense 14×14 board with 40 arrows, all 225 intersections occupied, 36 interleaved pairs, 95 blocker links, and dependency depth 11. Each has a complete graph certificate and simulator-replayed removal order. The developer has physically tested the Round 13 large-board controls and progression; follow-up iPhone review remains necessary for the corrected Level 7 visual geometry and any new Level 9 candidate.
+Level 7 is 12×12 with 30 arrows, 169/169 intersections occupied, 24 interleaved pairs, 62 blocker links, and dependency depth 7. Round 13A corrected visually confusing g23/g29 head-to-tail movement and reversed g24 to preserve a DAG; Level 7 is content version 2, so completion credit remains and a stale in-progress board restarts. Level 8 is 14×14 with 40 arrows, 225/225 intersections occupied, 36 interleaved pairs, 95 blocker links, and depth 11. Level 9 is 16×16 with 50 arrows, 289/289 intersections occupied, 42 interleaved pairs, 104 blocker links, and depth 16. It has 239 route units, 99.16% adjacent-grid path coverage, and zero sampled large-gap area. All three use complete graph certificates and simulator-replayed removal orders. The new Level 9 is a static-renderer and automated-test candidate; it still needs physical iPhone review.
 
 The exact reachable-state enumerator remains capped at 20 arrows and reports actual subset and transition totals. Above that cap, a static blocker DAG can establish all-state completion without enumerating subsets because a move is legal exactly when no remaining arrow individually blocks it, and successful moves only remove static obstacles. The graph certificate is complete only for these rules. Future moving obstacles, switches, gates, portals, or other state changes need a separate proof or exact method.
 
-The next research size is 16×16. Do not enlarge boards just to hit a target arrow count; visual cohesion, geometry, and proof are release conditions. The 14×14 level includes one isolated but immediately removable one-unit arrow (`g05`); future large-board curation should continue to favor tighter interaction without obscuring short routes.
+The 16×16 milestone is now implemented as frozen catalog content. Larger grids remain a future experiment. Do not enlarge boards just to hit a target arrow count; composition, geometry, and proof remain release conditions. Level 8's short route `g05` has no multi-segment interleaving or blocker edge but does have close path contacts; Level 9's 50 arrows each have close contacts with other paths.
 
 ## Release gates
 

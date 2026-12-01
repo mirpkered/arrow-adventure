@@ -315,6 +315,42 @@ describe('local game persistence', () => {
     expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
   });
 
+  it('preserves Level 8 progress and round-trips an in-progress Level 9 board without a catalog reset', () => {
+    const level8 = CURATED_LEVELS[7];
+    const level9 = CURATED_LEVELS[8];
+    const settings = JSON.stringify({ version: 1, appearance: 'automatic', backgroundMusic: true, soundEffects: false });
+    const { storage, data } = storageFixture({ [PRODUCTION_STORAGE_KEYS.settings]: settings });
+    const level8Save = {
+      version: 4 as const,
+      catalogVersion: level8.catalogVersion,
+      contentVersion: level8.contentVersion,
+      currentLevelId: level8.id,
+      completedLevelIds: CURATED_LEVELS.slice(0, 7).map(({ id }) => id),
+      remainingArrowIds: level8.puzzle.arrows.slice(2).map(({ id }) => id),
+      redArrowIds: [level8.puzzle.arrows[2].id],
+      hearts: 2,
+      levelComplete: false,
+    };
+    expect(saveGame(storage, level8Save)).toBe(true);
+    expect(loadGameSave(storage, CURATED_LEVELS)).toEqual(level8Save);
+    expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
+
+    const level9Save = {
+      version: 4 as const,
+      catalogVersion: level9.catalogVersion,
+      contentVersion: level9.contentVersion,
+      currentLevelId: level9.id,
+      completedLevelIds: CURATED_LEVELS.slice(0, 8).map(({ id }) => id),
+      remainingArrowIds: level9.puzzle.arrows.slice(5).map(({ id }) => id),
+      redArrowIds: [level9.puzzle.arrows[5].id],
+      hearts: 1,
+      levelComplete: false,
+    };
+    expect(saveGame(storage, level9Save)).toBe(true);
+    expect(loadGameSave(storage, CURATED_LEVELS)).toEqual(level9Save);
+    expect(data.get(PRODUCTION_STORAGE_KEYS.settings)).toBe(settings);
+  });
+
   it('upgrades the catalog revision without resetting an unchanged saved board', () => {
     const level = CURATED_LEVELS[2];
     const previous = {

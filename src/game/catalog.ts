@@ -57,8 +57,10 @@ export function validateCuratedLevels(entries: readonly CuratedLevel[] = CURATED
       : entry.difficulty === 'easy-medium' ? 3 : entry.difficulty === 'medium' ? 5 : 7;
     if (metrics.interleavedPairs < requiredInterleavedPairs
       || metrics.closeSegmentContacts < entry.puzzle.arrows.length * 3) throw new Error(entry.id + ' is too spatially separated to publish');
-    const isolatedArrows = Object.entries(metrics.interleavedPairsByArrow)
-      .filter(([id, degree]) => degree === 0 && metrics.blockersByArrow[id] === 0);
+    // Interleaving is a multi-segment visual relationship; very short arrows
+    // can still be integrated when they have close neighboring contacts.
+    const isolatedArrows = Object.entries(metrics.closeSegmentContactsByArrow)
+      .filter(([id, contacts]) => contacts === 0 && metrics.blockersByArrow[id] === 0);
     const isolatedLimit = entry.difficulty === 'intro' || entry.difficulty === 'easy' || entry.difficulty === 'easy-medium' ? 2 : 1;
     if (isolatedArrows.length > isolatedLimit) throw new Error(`${entry.id} has ${isolatedArrows.length} arrows disconnected from the shared weave`);
     if (metrics.dependencyDepth < 2 || metrics.initiallyRemovable === 0

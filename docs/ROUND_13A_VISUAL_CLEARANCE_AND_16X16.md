@@ -56,10 +56,60 @@ The first full regression run exposed an outdated Round 11A test expectation: it
 
 Validation for this correction milestone: 139/139 tests across 20 files passed; TypeScript passed; the production build completed for `/arrow-adventure/`; `verify-production-build.mjs` confirmed the base path, manifest and QA-module exclusion; the all-eight-level 140-arrow motion-clearance audit had no findings; `git diff --check` passed. These are desktop Node/static-render validations. The original issue was physically reported on iPhone; follow-up iPhone review of the correction remains outstanding.
 
-Release details are recorded here after deployment: source commit, checkpoint, Actions run, and live source-SHA verification.
+The correction was released as `d9847d4ecb41aa14e92c8a1717185ae28b0486cb` from the isolated Round 13A branch and fast-forwarded to `main`. The production deployment completed in [Actions run 46731444015](https://github.com/mirpkered/arrow-adventure/actions/runs/46731444015). Independent verification read the same source SHA from the live deployment, returned HTTP 200, and found nine required assets. The pre-release recovery tag is `checkpoint/round-13a-before-level7-production`; the post-correction checkpoint is `checkpoint/round-13a-after-level7-clearance`.
 
 ## Milestone B — Level 9, 16×16
 
-Status: in progress. Do not consider the level part of Adventure Mode until its geometry, visual clearance, blocker-DAG solvability certificate, runtime replay, touch/viewport checks, progression/save tests and production build pass. Its final title, arrow count, frozen fingerprint, density/dependency measurements, benchmark and deployment source will be added here only after the candidate is complete.
+Status: implementation and validation complete on `round-13a/visual-clearance-and-16x16`; production promotion is the remaining release step.
+
+### Frozen level
+
+- **Level 9 — The Vast Weave**, stable ID `first-flight-009`, content version 1, fingerprint `bf16ccdb72ccea84ae79f74cf1b29c6a9c69cc9fa92364c23623779148c4452e`. The accepted routes are kept as frozen JSON; no generator seed is claimed as a route-for-route reconstruction method.
+- The board is a true 16×16 rectangular grid: 16 visible cells per axis and 17×17 integer intersections. All 50 routes are orthogonal and use no half-step or diagonal coordinates.
+- The candidate is frozen JSON. The deterministic grid-forest and route-orientation helpers are offline authoring tools only; the runtime does not generate routes.
+- Level 8 remains unchanged. Level 8 now advances to Level 9; Level 9 is the end of the current catalog. Adding the new level keeps catalog version and save schema v4, so completed levels, settings and compatible active boards are retained. No save reset is needed.
+
+### Composition and dependencies
+
+| Measure | Level 9 result |
+| --- | ---: |
+| Arrows / total route units | 50 / 239 |
+| Route lengths | 1 unit: 4; 2–3: 11; 4–6: 21; 7: 14 |
+| Exit headings | east 13; west 12; north 7; south 18 |
+| Distinct occupied intersections | 289 / 289 |
+| Adjacent-grid path coverage | 99.16% |
+| Neighbor spacing | min / p10 / median / p90: 1 grid unit |
+| Sampled large-gap ratio | 0% |
+| Interleaved pairs / close segment contacts | 42 / 838 |
+| Blocker links / dependency depth | 104 / 16 |
+| Initial legal moves | 13: `h01`, `h03`, `h06`, `h07`, `h12`, `h15`, `h22`, `h28`, `h30`, `h45`, `h46`, `h47`, `h48` |
+
+The 50 arrows vary from one to seven route units; four are one-unit exits, while 46 have at least two units. The lattice is fully occupied by distinct route vertices and the design has no sampled large-gap area. These measurements establish packing, not aesthetic approval. The static preview is a compact field of short and medium orthogonal routes; physical iPhone review should decide whether the route silhouettes feel sufficiently distinct and readable at fitted scale.
+
+### Proof and runtime checks
+
+The 20-arrow exact subset-audit limit remains unchanged. Level 9 is **not** represented as an exhaustive reachable-state enumeration. Its complete static blocker-DAG certificate has 104 directed blocking links, no cycles, 13 initial sinks/legal moves, and a 50-arrow removal witness. Each witness move passed `simulateMove` against the current remaining arrows. Under the current static-obstacle, whole-arrow-removal rules, the acyclic graph proves that every reachable nonterminal state retains a route to completion. The separate exact-audit call correctly rejects this 50-arrow puzzle as over its bound.
+
+The catalog test validates all arrows, exact integer-grid routing, footprint, content fingerprint, touch selection and board fitting. Level 9 fit/zoom/pan-reset and hit selection were exercised by unit tests at 320×568, 390×844, 430×932, and 1280×800. These are simulated viewport and board-camera tests, not browser screenshots or physical iPhone checks.
+
+On the Windows Node authoring benchmark, Level 9 blocker graph construction took 4.86 s, graph certificate 2.05 s, solver witness generation 0.27 ms, and 100 full-board simulator calls 554.78 ms (about 5.55 ms per call). The whole nine-level validation benchmark took 21.80 s. Sampled process RSS rose from about 96 MB to 157 MB; this is not a peak or browser-memory guarantee. Level 8 comparison: graph construction 3.04 s, certificate 1.28 s, solver 0.29 ms, and 100 full-board simulator calls 621.86 ms. Graph construction is an offline release check, not per-frame or per-tap gameplay work.
+
+### Previews
+
+- [Nine-level contact sheet](previews/round-13-large-grid/contact-sheet.svg)
+- [Level 9 full board](previews/round-13-large-grid/level-9-full.svg)
+- [Level 9 fitted 390×844 portrait render](previews/round-13-large-grid/level-9-iphone-390x844.svg)
+- [Arrow-ID diagnostic](previews/round-13-large-grid/level-9-arrow-ids.svg)
+- [Grid and route coverage](previews/round-13-large-grid/level-9-grid-coverage.svg)
+- [Level 8 versus Level 9 density](previews/round-13-large-grid/level-9-density-summary.svg)
+- [Route-length and blocking summary](previews/round-13-large-grid/level-9-route-and-blocking.svg)
+
+All are static SVGs rendered from the frozen game geometry and styling, not Safari captures. A rendered candidate preview was visually inspected during authoring. Physical iPhone review of the corrected Level 7 arrows and new Level 9 remains outstanding.
+
+### Validation status
+
+After `npm ci`, the complete automated suite passed **145 tests across 21 files**. The scalability comparison is split into exact-vs-graph checks at or below the 20-arrow cap and graph proof/replay checks above it; all three larger current levels pass. TypeScript passed; the production build completed with base `/arrow-adventure/`; the production artifact verifier confirmed the manifest, two application assets and exclusion of QA modules. The all-level visual-clearance audit covered 190 arrows across nine levels and found zero risks and zero heads initially pointing toward their own tails. Geometry, graph certificate and simulator replay passed. Production dependencies have zero reported `npm audit --omit=dev` vulnerabilities. The full development dependency audit reports one high-severity transitive `ws` advisory in the development toolchain; it is not present in production dependencies. `git diff --check` passed (Git emitted only line-ending normalization warnings for JSON/Markdown/TypeScript files).
+
+The release checkpoint `checkpoint/round-13a-before-level9-production` has been created and pushed at the current production SHA `d9847d4ecb41aa14e92c8a1717185ae28b0486cb`. The exact Level 9 source SHA, production Actions run and independent live verification will be recorded after the deployment finishes.
 
 QA remains paused. Round 13A production candidates are not pushed to a QA-triggered branch; the production-only workflow remains the sole active release path.

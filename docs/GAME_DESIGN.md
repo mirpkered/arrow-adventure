@@ -1,6 +1,6 @@
 # Shared-Board Game Design
 
-> **Round 13 baseline:** Production's active catalog is `first-flight-r4-large-grid`: the five approved Round 11A First Flight levels plus frozen 10×10 Level 6, 12×12 Level 7, and 14×14 Level 8. Level 3 is content version 3 after the targeted c05 orientation correction; other opening levels remain version 2; Levels 6–8 are content version 1. Round 10 layouts remain archived. QA Pages and the temporary synchronization workflow are paused; production releases use the independent validation workflow. See [Roadmap](ROADMAP.md), [Round 11 Compactness](ROUND_11_COMPACTNESS.md), [Round 11A c05 correction](ROUND_11A_C05.md), and [Round 13 Large-Grid Expansion](ROUND_13_LARGE_GRID_EXPANSION.md).
+> **Round 13A baseline:** Production's active catalog is `first-flight-r4-large-grid`: the five approved Round 11A First Flight levels plus frozen 10×10 Level 6, 12×12 Level 7, 14×14 Level 8, and 16×16 Level 9. Level 3 is content version 3 after the c05 correction; Level 7 is content version 2 after the g23/g29 visual-clearance fix; remaining level contents are version 1 or 2 as frozen. QA Pages and temporary synchronization are paused; production releases use the independent validation workflow. See [Roadmap](ROADMAP.md), [Round 11 Compactness](ROUND_11_COMPACTNESS.md), [Round 11A c05 correction](ROUND_11A_C05.md), [Round 13 Large-Grid Expansion](ROUND_13_LARGE_GRID_EXPANSION.md), and [Round 13A Visual Clearance and 16×16](ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
 
 ## Active prototype rules
 

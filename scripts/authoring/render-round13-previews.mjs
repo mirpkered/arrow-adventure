@@ -15,6 +15,8 @@ try {
     routeUnits: analyzeLevel(entry.puzzle).pathLengths.reduce((sum, length) => sum + length, 0),
     adjacentCoverage: density.measureComposition(entry.puzzle, 1.01).adjacentGridPathRatio,
     largeGapRatio: density.measureFootprintDensity(entry).largeGapRatio,
+    exitDirections: density.measureComposition(entry.puzzle).exitDirections,
+    routeLengthDistribution: routeLengthDistribution(analyzeLevel(entry.puzzle).pathLengths),
   }]));
 } finally { await server.close(); }
 
@@ -27,6 +29,7 @@ for (const entry of catalog.levels.filter((item) => item.number >= 6)) {
   writeFileSync(`${outputDirectory}/${prefix}-arrow-ids.svg`, renderBoard(entry, 1100, 900, { ids: true, heading: `LEVEL ${number} — ARROW IDS`, subtitle: 'Frozen route geometry · IDs positioned on actual paths' }));
   writeFileSync(`${outputDirectory}/${prefix}-grid-coverage.svg`, renderBoard(entry, 1100, 900, { grid: true, coverage: true, coordinates: true, heading: `LEVEL ${number} — GRID / ROUTE COVERAGE`, subtitle: 'Every displayed intersection occupied · circles mark authored route vertices' }));
   writeFileSync(`${outputDirectory}/${prefix}-density-summary.svg`, renderDensityComparison(catalog.levels[number - 2], entry, measures.get(number - 1), report));
+  if (number === 9) writeFileSync(`${outputDirectory}/${prefix}-route-and-blocking.svg`, renderRouteAndBlockingSummary(entry, report));
 }
 writeFileSync(`${outputDirectory}/contact-sheet.svg`, renderContactSheet(catalog.levels, measures));
 writeFileSync(`${outputDirectory}/README.md`, reportMarkdown(catalog.levels.filter(({ number }) => number >= 6), measures, catalog.levels.length));
@@ -144,9 +147,35 @@ function reportMarkdown(newLevels, allMeasures, catalogLength) {
   const rows = newLevels.map((entry) => {
     const m = allMeasures.get(entry.number);
     const base = `./level-${entry.number}`;
-    return `### Level ${entry.number} — ${entry.title}\n\n${entry.puzzle.width}×${entry.puzzle.height} visible cells · ${entry.puzzle.arrows.length} arrows · ${m.routeUnits} route units · IDs ${entry.id} · content v${entry.contentVersion} · seed ${entry.authoringSeed}.\n\n- [Full-board preview](${base}-full.svg)\n- [390×844 portrait preview](${base}-iphone-390x844.svg)\n- [Arrow-ID diagnostic](${base}-arrow-ids.svg)\n- [Grid and route-coverage diagnostic](${base}-grid-coverage.svg)\n- [Density comparison with Level ${entry.number - 1}](${base}-density-summary.svg)\n\n**Composition:** ${m.interleavedPairs} interleaved pairs; ${m.closeSegmentContacts} close segment contacts; ${m.blockingDependencies} blocking links; dependency depth ${m.dependencyDepth}; ${m.initiallyRemovable} initial legal moves; ${(m.adjacentCoverage * 100).toFixed(1)}% adjacent-grid path coverage; ${(m.largeGapRatio * 100).toFixed(2)}% large-gap area.\n`;
+    const analysisLink = entry.number === 9 ? `\n- [Route-length and blocking summary](${base}-route-and-blocking.svg)` : '';
+    const seed = Number.isInteger(entry.authoringSeed) ? ` · seed ${entry.authoringSeed}` : '';
+    return `### Level ${entry.number} — ${entry.title}\n\n${entry.puzzle.width}×${entry.puzzle.height} visible cells · ${entry.puzzle.arrows.length} arrows · ${m.routeUnits} route units · IDs ${entry.id} · content v${entry.contentVersion}${seed}.\n\n- [Full-board preview](${base}-full.svg)\n- [390×844 portrait preview](${base}-iphone-390x844.svg)\n- [Arrow-ID diagnostic](${base}-arrow-ids.svg)\n- [Grid and route-coverage diagnostic](${base}-grid-coverage.svg)\n- [Density comparison with Level ${entry.number - 1}](${base}-density-summary.svg)${analysisLink}\n\n**Composition:** ${m.interleavedPairs} interleaved pairs; ${m.closeSegmentContacts} close segment contacts; ${m.blockingDependencies} blocking links; dependency depth ${m.dependencyDepth}; ${m.initiallyRemovable} initial legal moves; ${(m.adjacentCoverage * 100).toFixed(1)}% adjacent-grid path coverage; ${(m.largeGapRatio * 100).toFixed(2)}% large-gap area.\n**Route lengths (units):** ${m.routeLengthDistribution.map(([length, count]) => `${length}:${count}`).join(', ')}. Exit headings: ${Object.entries(m.exitDirections).map(([direction, count]) => `${direction} ${count}`).join(', ')}.\n`;
   }).join('\n');
   return `# Round 13 Large-Grid Previews\n\nThese are static SVG renders of the exact frozen catalog coordinates using Arrow Adventure's light palette, visible unit grid, 0.12-unit arrow body, arrowhead geometry, and tail marker. Phone previews are fitted to a 390×622 play area inside a 390×844 portrait mock viewport using the same occupied-bounds fit calculation as the BoardViewport class; they are renderer previews, not Safari captures.\n\n[${catalogLength}-level campaign contact sheet](./contact-sheet.svg)\n\n${rows}`;
+}
+function routeLengthDistribution(lengths) {
+  const counts = new Map();
+  for (const length of lengths) counts.set(length, (counts.get(length) ?? 0) + 1);
+  return [...counts.entries()].sort(([a], [b]) => a - b);
+}
+function renderRouteAndBlockingSummary(entry, metrics) {
+  const width = 1000; const height = 580; const chartX = 130; const chartY = 125; const chartW = 560; const chartH = 270;
+  const maxCount = Math.max(...metrics.routeLengthDistribution.map(([, count]) => count));
+  const bars = metrics.routeLengthDistribution.map(([length, count], index) => {
+    const gap = 8; const barW = (chartW - gap * (metrics.routeLengthDistribution.length - 1)) / metrics.routeLengthDistribution.length;
+    const x = chartX + index * (barW + gap); const barH = count / maxCount * chartH;
+    return `<rect x="${x}" y="${chartY + chartH - barH}" width="${barW}" height="${barH}" rx="5" fill="#30373e"/><text x="${x + barW / 2}" y="${chartY + chartH - barH - 9}" class="small" text-anchor="middle">${count}</text><text x="${x + barW / 2}" y="${chartY + chartH + 23}" class="small" text-anchor="middle">${length}</text>`;
+  }).join('');
+  const directionRows = Object.entries(metrics.exitDirections).map(([direction, count], index) => `<text x="745" y="${170 + index * 31}" class="small">${esc(direction)}</text><text x="940" y="${170 + index * 31}" class="title" text-anchor="end">${count}</text>`).join('');
+  const summary = [
+    `Blocker links: ${metrics.blockingDependencies}`,
+    `Dependency depth: ${metrics.dependencyDepth}`,
+    `Initial legal moves: ${metrics.initiallyRemovable}`,
+    `Interleaved pairs: ${metrics.interleavedPairs}`,
+    `Grid path coverage: ${(metrics.adjacentCoverage * 100).toFixed(1)}%`,
+    'Proof: static blocker-DAG certificate; not exact subset enumeration',
+  ].map((line, index) => `<text x="130" y="${478 + index * 19}" class="small">${esc(line)}</text>`).join('');
+  return svg(width, height, `<text x="32" y="40" class="heading">LEVEL 9 · ROUTE AND BLOCKING SUMMARY</text><text x="32" y="66" class="meta">50 arrows · 239 route units · 16×16 visible cells</text><text x="130" y="104" class="title">Route length distribution</text><path d="M ${chartX} ${chartY + chartH} H ${chartX + chartW}" stroke="#bfc5c3"/>${bars}<text x="${chartX + chartW / 2}" y="${chartY + chartH + 48}" class="small" text-anchor="middle">Route length (grid units)</text><text x="745" y="130" class="title">Exit headings</text>${directionRows}${summary}`);
 }
 function pct(value) { return `${(value * 100).toFixed(value < .01 ? 2 : 1)}%`; }
 function esc(value) { return String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;'); }
