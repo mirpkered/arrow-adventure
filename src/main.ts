@@ -5,7 +5,7 @@ import { advanceSession, createRun, loseHeart, shouldPersistProgress, type Proto
 import { ARROW_STROKE_WIDTH, PATH_POINT_OFFSET, arrowHeadTriangle, toBoardPoint, toPathPoint } from './game/geometry';
 import { GameAudio } from './app/audio';
 import { movementDuration, NORMAL_MOVE_SPEED, RETURN_MOVE_SPEED } from './app/motion';
-import { loadGameSave, loadSettings, prefersDarkTheme, retireIncompatibleProgress, saveGame, saveSettings, storageKeysFor, type Appearance, type GameSave, type PlayerSettings, type StorageLike } from './app/persistence';
+import { campaignTarget, loadGameSave, loadSettings, prefersDarkTheme, retireIncompatibleProgress, saveGame, saveSettings, storageKeysFor, type Appearance, type GameSave, type PlayerSettings, type StorageLike } from './app/persistence';
 import { showLaunchSplash } from './app/launchSplash';
 import { arrowCompositionBounds, BoardViewport } from './app/viewport';
 import { boardGridMarkup } from './app/boardGrid';
@@ -94,26 +94,14 @@ function applyStrokeWidth(): void {
 
 function getLevel(number: number) { return getCuratedLevel(number); }
 
-function activeSave(levelComplete = screen === 'complete'): GameSave {
-  return {
-    version: 4,
-    catalogVersion: catalogEntry.catalogVersion,
-    contentVersion: catalogEntry.contentVersion,
-    currentLevelId: catalogEntry.id,
-    completedLevelIds: [...completedIds],
-    remainingArrowIds: levelComplete ? [] : arrows.map(({ id }) => id),
-    redArrowIds: [...redArrowIds].filter((id) => arrows.some((arrow) => arrow.id === id)),
-    hearts,
-    levelComplete,
-  };
-}
-
-/** Saves only stable board states. Animation frames are never persisted. */
-function persistProgress(levelComplete = screen === 'complete'): void {
+/** Animation frames are never persisted; only campaign identity and completion credits are saved. */
+function persistProgress(completed = false): void {
   const kind = activePrototype ? 'prototype-review' : testSession ? 'prelaunch-level-select' : 'adventure';
-  if (!storage || !shouldPersistProgress(kind, busy) || (QA_MODE && temporaryQARun)) return;
-  const next = activeSave(levelComplete);
-  if (saveGame(storage, next, storageKeys)) savedGame = next;
+  if (!shouldPersistProgress(kind, busy) || temporaryQARun) return;
+  const nextLevel = completed ? getNextCuratedLevel(catalogEntry) : undefined;
+  const next: GameSave = { version: 5, currentLevelId: nextLevel?.id ?? catalogEntry.id, completedLevelIds: [...completedIds] };
+  savedGame = next;
+  if (storage) saveGame(storage, next, storageKeys);
 }
 
 function startLevel(number: number, temporaryQA = false, isTestSession = false): void {
@@ -136,6 +124,7 @@ function startLevel(number: number, temporaryQA = false, isTestSession = false):
   notice = '';
   busy = false;
   animatingId = null;
+  leavePending = false;
   screen = 'game';
   viewport.reset(level.width, level.height);
   cameraNeedsFit = true;
@@ -149,26 +138,23 @@ function startNewGame(): void {
 }
 
 function continueGame(): void {
-  const save = storage ? loadGameSave(storage, CURATED_LEVELS, storageKeys) : savedGame;
+  const save = savedGame ?? (storage ? loadGameSave(storage, CURATED_LEVELS, storageKeys) : null);
   if (!save) { startNewGame(); return; }
-  activePrototype = null;
-  prototypeReturnState = null;
-  temporaryQARun = false;
-  testSession = false;
-  const entry = CURATED_LEVELS.find(({ id }) => id === save.currentLevelId) ?? CURATED_LEVELS[0];
-  catalogEntry = entry;
-  level = entry.puzzle;
-  session = { levelNumber: entry.number };
   completedIds = new Set(save.completedLevelIds);
-  arrows = level.arrows.filter(({ id }) => save.remainingArrowIds.includes(id)).map((arrow) => ({ ...arrow, path: arrow.path.map((point) => ({ ...point })) }));
-  hearts = save.hearts;
-  redArrowIds = new Set(save.redArrowIds);
-  notice = '';
-  busy = false;
-  animatingId = null;
-  screen = save.levelComplete ? 'complete' : save.hearts === 0 ? 'out' : 'game';
-  viewport.reset(level.width, level.height);
-  cameraNeedsFit = true;
+  const entry = campaignTarget(save, CURATED_LEVELS);
+  if (entry) startLevel(entry.number);
+  else { screen = 'title'; render(); }
+}
+
+let leavePending = false;
+function leaveForTitle(): void {
+  animationToken += 1;
+  testSession = false;
+  leavePending = false;
+  arrows = [];
+  redArrowIds.clear();
+  hearts = 3;
+  screen = 'title';
   render();
 }
 
@@ -219,6 +205,7 @@ function startPrototypeReview(id: string): void {
   notice = '';
   busy = false;
   animatingId = null;
+  leavePending = false;
   screen = 'game';
   viewport.reset(level.width, level.height);
   cameraNeedsFit = true;
@@ -353,7 +340,6 @@ function finishStableAction(): void {
   busy = false;
   actionGate.reset();
   if (hearts <= 0) screen = 'out';
-  persistProgress(false);
   render();
 }
 
@@ -411,7 +397,7 @@ function attemptMove(id: string): void {
         if (next) session = next;
         persistProgress(true);
       }
-    } else persistProgress(false);
+    }
     render();
   });
 }
@@ -535,9 +521,10 @@ function inspectCurrentBoard(selectedArrowId?: string): QABoardSnapshot {
 }
 
 function renderTitle(): void {
-  const hasSave = !!savedGame;
-  const savedLevelNumber = savedGame ? CURATED_LEVELS.find(({ id }) => id === savedGame!.currentLevelId)?.number ?? 1 : 1;
-  const continueLevel = savedGame ? savedGame.levelComplete ? Math.min(savedLevelNumber + 1, CURATED_LEVELS.length) : savedLevelNumber : 1;
+  const adventureDone = !!savedGame && !campaignTarget(savedGame, CURATED_LEVELS);
+  const hasSave = !!savedGame && !!campaignTarget(savedGame, CURATED_LEVELS);
+  const savedLevelNumber = savedGame ? campaignTarget(savedGame, CURATED_LEVELS)?.number ?? 1 : 1;
+  const continueLevel = savedLevelNumber;
   app.innerHTML = `<main class="app-screen title-screen">
     <img class="title-landscape" src="${BASE}branding/arrow-adventure-title-scene.svg" alt="" aria-hidden="true" />
     <div class="title-atmosphere" aria-hidden="true"></div>
@@ -548,6 +535,7 @@ function renderTitle(): void {
     </header>
     <nav class="title-actions" aria-label="Main menu">
       <button class="primary-button title-play" data-action="play"><span class="title-play-icon" aria-hidden="true">➜</span>PLAY</button>
+      ${adventureDone ? '<p>ADVENTURE COMPLETE � Play to replay</p>' : ''}
       ${hasSave ? `<button class="secondary-button title-continue" data-action="continue"><span>CONTINUE</span><small>LEVEL ${continueLevel} <b aria-hidden="true">→</b></small></button>` : ''}
       ${PRELAUNCH_LEVEL_SELECT ? '<button class="secondary-button title-level-select" data-action="level-select">SELECT LEVEL</button>' : ''}
       <div class="title-secondary-actions">
@@ -609,8 +597,9 @@ function renderGame(): void {
     <div class="prompt-row" aria-live="polite">${escapeHtml(notice || 'Find an arrow with a clear path out.')}</div>
     ${boardMarkup()}
     <footer class="game-bottom"><span>${activePrototype ? `Prototype ${prototypeLetter} - ` : ''}${arrows.length} ${arrows.length === 1 ? 'arrow' : 'arrows'} remaining</span><span class="level-progress">${activePrototype ? `PROTOTYPE ${prototypeLetter} / ${prototypeReviewModule?.PROTOTYPE_REVIEWS.length ?? 3}` : `${catalogEntry.number} / ${CURATED_LEVELS.length}`}</span></footer>
-    ${isPaused ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : testSession ? 'PRELAUNCH TEST' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2><button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
-    ${isOut ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="out-title"><span class="eyebrow">THREE HEARTS USED</span><h2 id="out-title">Try another route.</h2><button class="primary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
+    ${leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true"><h2>Leave level?</h2><p>Your current puzzle will restart when you return.</p><button class="primary-button" data-action="keep-playing">KEEP PLAYING</button><button class="secondary-button" data-action="leave-level">LEAVE LEVEL</button></section></div>` : ''}
+    ${isPaused && !leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : testSession ? 'PRELAUNCH TEST' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2><button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
+    ${isOut && !leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="out-title"><span class="eyebrow">THREE HEARTS USED</span><h2 id="out-title">Try another route.</h2><button class="primary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
   </main>`;
   bindQATrigger();
   if (cameraNeedsFit) {
@@ -696,6 +685,7 @@ app.addEventListener('click', (event) => {
     saveSettingsNow(); render(); return;
   }
   const action = element.dataset.action;
+  if (leavePending && action !== 'keep-playing' && action !== 'leave-level') return;
   if (action === 'play') startNewGame();
   if (action === 'continue') continueGame();
   if (action === 'level-select' && PRELAUNCH_LEVEL_SELECT && !activePrototype && !busy) { screen = 'level-select'; render(); return; }
@@ -710,17 +700,20 @@ app.addEventListener('click', (event) => {
   if (action === 'prototype-return' && screen === 'prototype-select') leavePrototypeReview();
   if (action === 'prototype-select' && activePrototype) returnToPrototypeSelection();
   if (action === 'prototype-restart' && activePrototype) startPrototypeReview(activePrototype.id);
-  if (action === 'pause' && screen === 'game' && !busy) { screen = 'pause'; persistProgress(false); render(); }
+  if (action === 'pause' && screen === 'game' && !busy) { screen = 'pause'; render(); }
   if (action === 'resume' && screen === 'pause') { screen = 'game'; render(); }
   if (action === 'restart' && (screen === 'game' || screen === 'pause' || screen === 'out')) {
     if (activePrototype) startPrototypeReview(activePrototype.id);
     else startLevel(catalogEntry.number, temporaryQARun, testSession);
   }
   if (action === 'test-replay' && screen === 'complete' && testSession && PRELAUNCH_LEVEL_SELECT) startLevel(catalogEntry.number, false, true);
+  if (action === 'keep-playing') { leavePending = false; render(); return; }
+  if (action === 'leave-level') { leaveForTitle(); return; }
   if (action === 'title' && !busy) {
-    if (!testSession) persistProgress(screen === 'complete');
-    testSession = false;
-    screen = 'title'; render();
+    const progressed = arrows.length !== level.arrows.length || hearts !== 3 || redArrowIds.size > 0;
+    if (!testSession && !activePrototype && ['game', 'pause', 'out'].includes(screen) && progressed) {
+      leavePending = true; render();
+    } else leaveForTitle();
   }
   if (action === 'next' && screen === 'complete' && !testSession) {
     const next = getNextCuratedLevel(catalogEntry);
@@ -737,6 +730,7 @@ app.addEventListener('click', (event) => {
 app.addEventListener('keydown', (event) => {
   const arrow = (event.target as Element).closest<SVGGElement>('[data-arrow]');
   if (arrow && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); if (arrow.dataset.arrow) attemptMove(arrow.dataset.arrow); }
+  if (leavePending) return;
   if (event.key === 'Escape' && screen === 'game' && !busy) { screen = 'pause'; render(); }
   if (event.key === 'Escape' && screen === 'pause') { screen = 'game'; render(); }
   if (event.key === 'Escape' && screen === 'settings') returnFromSettings();
@@ -767,6 +761,6 @@ if (QA_MODE) {
       onPrototypeReview: enterPrototypeReview,
       candidateSha: import.meta.env.VITE_CANDIDATE_SHA,
     });
-    if (screen === 'game' || screen === 'pause' || screen === 'out') render();
+    if (!busy && (screen === 'game' || screen === 'pause' || screen === 'out')) render();
   });
 }

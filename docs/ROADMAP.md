@@ -1,5 +1,9 @@
 # Arrow Adventure Roadmap
 
+## Round 14A: fresh unfinished levels
+
+Completion persists; unfinished board state does not. Continue opens a fresh current unfinished level. Schema v5 migrates explicit completion credit from v3/v4 while preserving independent settings. Pause and Settings retain the live board in memory. Level Select stays isolated. See [Persistence](PERSISTENCE.md).
+
 ## Current foundation — Round 14 prelaunch development
 
 Round 14 adds a temporary production **Select Level** menu so each active campaign level can be tested without replaying earlier boards. Selected levels run in memory and do not overwrite normal Continue progress or completed-level credit. `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` is enabled for current production and has an explicit disabled build check for public launch. The production-only workflow and paused QA environment remain unchanged.

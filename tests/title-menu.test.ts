@@ -9,13 +9,9 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   window.localStorage.clear();
   const campaignLevel = CURATED_LEVELS[5];
   const campaignSave = {
-    version: 4,
-    catalogVersion: campaignLevel.catalogVersion,
-    contentVersion: campaignLevel.contentVersion,
+    version: 5,
     currentLevelId: campaignLevel.id,
     completedLevelIds: CURATED_LEVELS.slice(0, 5).map(({ id }) => id),
-    remainingArrowIds: campaignLevel.puzzle.arrows.map(({ id }) => id),
-    redArrowIds: [], hearts: 2, levelComplete: false,
   };
   const campaignSaveJson = JSON.stringify(campaignSave);
   window.localStorage.setItem(storageKeysFor('production').game, campaignSaveJson);
@@ -73,9 +69,9 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('5 arrows remaining');
   activate('pause');
   activate('title');
-  expect(app.querySelector('[data-action="continue"]')?.textContent).toContain('LEVEL 1');
+  expect(app.querySelector('[data-action="continue"]')?.textContent).toContain('LEVEL 6');
   activate('continue');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('5 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('20 arrows remaining');
   vi.runOnlyPendingTimers();
   vi.useRealTimers();
 });

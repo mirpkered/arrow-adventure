@@ -8,7 +8,7 @@ Separate QA Pages deployment is paused while larger boards are developed and tes
 
 ## Play
 
-The Mirpworks startup splash leads to the title menu. Choose **Play** to begin at Level 1, or **Continue** to restore the last stable board state. Progress and settings save locally on this device. The game uses save schema v4 and catalog `first-flight-r4-large-grid`. Catalog additions preserve compatible in-progress boards; per-level content versions restart only a board whose geometry changed. Completed-level credit and appearance/audio preferences remain intact.
+The Mirpworks startup splash leads to the title menu. Play begins at Level 1; Continue starts the current unfinished campaign level fresh, with every arrow, three hearts, and no red marks. Completion persists. Unfinished board state does not. Schema v5 stores only current level identity and completed-level IDs. Existing v3/v4 completion credit and valid selection migrate safely; settings stay independent. Pausing, opening Settings, or switching apps while the page remains alive preserves the board in memory. Leaving a progressed puzzle asks for confirmation. Reloading or reopening starts it fresh. Once the campaign is complete, Continue is hidden until new levels are added.
 
 Tap an arrow to try to clear it. It follows its winding route, then travels in its final heading until its whole body exits. If blocked, the arrow moves to the collision point, turns red, and returns along its path; it stays red until successfully cleared. Each failed attempt costs one of three hearts, including a repeat attempt on a red arrow. Restart resets the level and hearts. There is no undo, timer, advertising, or monetization.
 
@@ -70,7 +70,7 @@ The [Round 11 compactness report](docs/ROUND_11_COMPACTNESS.md) documents the fi
 ## Current scope and limitations
 
 - The Round 11A opening five retain their stable IDs, dimensions, routes, and content versions; Level 3 c05 uses the corrected exit orientation. Levels 6–11 are appended as frozen 10×10, 12×12, 14×14, 16×16, 18×18, and 20×20 puzzles.
-- Round 11 uses schema v4 content-version migration and preserves completed-level credit and unrelated appearance/audio settings.
+- Round 14A uses schema v5 progression-only migration and preserves completed-level credit and unrelated appearance/audio settings.
 - Round 11A's c05 investigation, correction, and motion-frame previews are in [docs/ROUND_11A_C05.md](docs/ROUND_11A_C05.md).
 - Round 11 previews are renderer-generated, not browser captures. The five-level foundation and c05 correction were physically reviewed on iPhone before this production transition.
 - Historical prototypes remain outside the Adventure catalog. Production builds verify that QA modules, QA Prototype Review, and QA metadata are absent; the public-launch build also verifies that prelaunch Level Select is absent.
