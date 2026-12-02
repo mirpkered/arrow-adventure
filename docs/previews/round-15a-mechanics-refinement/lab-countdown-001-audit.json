@@ -1,0 +1,79 @@
+{
+  "id": "lab-countdown-001",
+  "title": "Countdown 5",
+  "group": "Countdown Blockers",
+  "grid": [
+    7,
+    7
+  ],
+  "arrows": 6,
+  "devices": [
+    {
+      "id": "count-5",
+      "kind": "countdown",
+      "at": {
+        "x": 5,
+        "y": 3
+      },
+      "initialCount": 5
+    }
+  ],
+  "routeLengthUnits": 8,
+  "routeLengthDistribution": {
+    "short": 6,
+    "medium": 0,
+    "long": 0
+  },
+  "initialLegalMoves": 5,
+  "reachableStates": 33,
+  "successfulTransitions": 81,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 73.55,
+  "closeArrowPairs": 1,
+  "blockerLinks": 0,
+  "blockerEdges": [],
+  "countdownUnlocks": [
+    {
+      "id": "count-5",
+      "initial": 5,
+      "afterSuccessfulRemovals": 5
+    }
+  ],
+  "portalWitnesses": [],
+  "absorptionWitnesses": [],
+  "minimumHeadTailClearance": 0.969,
+  "completeSolution": [
+    {
+      "arrowId": "top-a",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "top-b",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "low-a",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "low-b",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "bottom",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "locked",
+      "outcome": "exit",
+      "portals": []
+    }
+  ]
+}

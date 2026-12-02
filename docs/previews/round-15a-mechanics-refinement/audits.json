@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "lab-countdown-001",
+    "title": "Countdown 5",
+    "group": "Countdown Blockers",
+    "grid": [
+      7,
+      7
+    ],
+    "arrows": 6,
+    "devices": [
+      {
+        "id": "count-5",
+        "kind": "countdown",
+        "at": {
+          "x": 5,
+          "y": 3
+        },
+        "initialCount": 5
+      }
+    ],
+    "routeLengthUnits": 8,
+    "routeLengthDistribution": {
+      "short": 6,
+      "medium": 0,
+      "long": 0
+    },
+    "initialLegalMoves": 5,
+    "reachableStates": 33,
+    "successfulTransitions": 81,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 73.55,
+    "closeArrowPairs": 1,
+    "blockerLinks": 0,
+    "blockerEdges": [],
+    "countdownUnlocks": [
+      {
+        "id": "count-5",
+        "initial": 5,
+        "afterSuccessfulRemovals": 5
+      }
+    ],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 0.969,
+    "completeSolution": [
+      {
+        "arrowId": "top-a",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "top-b",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "low-a",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "low-b",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "bottom",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "locked",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-countdown-002",
+    "title": "Double Block",
+    "group": "Countdown Blockers",
+    "grid": [
+      8,
+      8
+    ],
+    "arrows": 8,
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 6,
+          "y": 2
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-6",
+        "kind": "countdown",
+        "at": {
+          "x": 5,
+          "y": 7
+        },
+        "initialCount": 6
+      }
+    ],
+    "routeLengthUnits": 9,
+    "routeLengthDistribution": {
+      "short": 8,
+      "medium": 0,
+      "long": 0
+    },
+    "initialLegalMoves": 6,
+    "reachableStates": 114,
+    "successfulTransitions": 345,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 159.88,
+    "closeArrowPairs": 0,
+    "blockerLinks": 0,
+    "blockerEdges": [],
+    "countdownUnlocks": [
+      {
+        "id": "count-3",
+        "initial": 3,
+        "afterSuccessfulRemovals": 3
+      },
+      {
+        "id": "count-6",
+        "initial": 6,
+        "afterSuccessfulRemovals": 6
+      }
+    ],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 0.969,
+    "completeSolution": [
+      {
+        "arrowId": "a",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "b",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "c",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "lock-three",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "d",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "e",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "lock-six",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "f",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-countdown-003",
+    "title": "Locked Weave",
+    "group": "Countdown Blockers",
+    "grid": [
+      10,
+      10
+    ],
+    "arrows": 16,
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 8
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-7",
+        "kind": "countdown",
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "initialCount": 7
+      }
+    ],
+    "routeLengthUnits": 84,
+    "routeLengthDistribution": {
+      "short": 4,
+      "medium": 4,
+      "long": 8
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 584,
+    "successfulTransitions": 2011,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 1510.56,
+    "closeArrowPairs": 32,
+    "blockerLinks": 22,
+    "blockerEdges": [
+      [
+        "g01",
+        "g03"
+      ],
+      [
+        "g04",
+        "g01"
+      ],
+      [
+        "g04",
+        "g02"
+      ],
+      [
+        "g06",
+        "g02"
+      ],
+      [
+        "g10",
+        "g02"
+      ],
+      [
+        "g14",
+        "g02"
+      ],
+      [
+        "g04",
+        "g03"
+      ],
+      [
+        "g06",
+        "g03"
+      ],
+      [
+        "g07",
+        "g03"
+      ],
+      [
+        "g10",
+        "g03"
+      ],
+      [
+        "g13",
+        "g03"
+      ],
+      [
+        "g05",
+        "g04"
+      ],
+      [
+        "g05",
+        "g08"
+      ],
+      [
+        "g14",
+        "g05"
+      ],
+      [
+        "g10",
+        "g06"
+      ],
+      [
+        "g13",
+        "g07"
+      ],
+      [
+        "g08",
+        "g15"
+      ],
+      [
+        "g11",
+        "g09"
+      ],
+      [
+        "g13",
+        "g09"
+      ],
+      [
+        "g11",
+        "g10"
+      ],
+      [
+        "g14",
+        "g10"
+      ],
+      [
+        "g12",
+        "g16"
+      ]
+    ],
+    "countdownUnlocks": [
+      {
+        "id": "count-3",
+        "initial": 3,
+        "afterSuccessfulRemovals": 3
+      },
+      {
+        "id": "count-7",
+        "initial": 7,
+        "afterSuccessfulRemovals": 7
+      }
+    ],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 0.681,
+    "completeSolution": [
+      {
+        "arrowId": "g02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g03",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g01",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g13",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g15",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g14",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g16",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g12",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-portal-cardinal-001",
+    "title": "Cardinal Portal",
+    "group": "Portals",
+    "grid": [
+      9,
+      9
+    ],
+    "arrows": 4,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 0,
+          "y": 0
+        },
+        "partner": "P"
+      }
+    ],
+    "routeLengthUnits": 4,
+    "routeLengthDistribution": {
+      "short": 4,
+      "medium": 0,
+      "long": 0
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 16,
+    "successfulTransitions": 32,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 44.85,
+    "closeArrowPairs": 0,
+    "blockerLinks": 0,
+    "blockerEdges": [],
+    "countdownUnlocks": [],
+    "portalWitnesses": [
+      {
+        "arrowId": "east",
+        "portals": [
+          "P"
+        ],
+        "direction": "east"
+      },
+      {
+        "arrowId": "north",
+        "portals": [
+          "P"
+        ],
+        "direction": "north"
+      },
+      {
+        "arrowId": "south",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "west",
+        "portals": [
+          "P"
+        ],
+        "direction": "west"
+      }
+    ],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 0.969,
+    "completeSolution": [
+      {
+        "arrowId": "east",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "west",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "north",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "south",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lab-portal-diagonal-001",
+    "title": "Diagonal Portal",
+    "group": "Portals",
+    "grid": [
+      10,
+      10
+    ],
+    "arrows": 4,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 7,
+          "y": 6
+        },
+        "partner": "P"
+      }
+    ],
+    "routeLengthUnits": 5.66,
+    "routeLengthDistribution": {
+      "short": 4,
+      "medium": 0,
+      "long": 0
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 16,
+    "successfulTransitions": 32,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 44.69,
+    "closeArrowPairs": 0,
+    "blockerLinks": 0,
+    "blockerEdges": [],
+    "countdownUnlocks": [],
+    "portalWitnesses": [
+      {
+        "arrowId": "northeast",
+        "portals": [
+          "P"
+        ],
+        "direction": "northeast"
+      },
+      {
+        "arrowId": "northwest",
+        "portals": [
+          "P"
+        ],
+        "direction": "northwest"
+      },
+      {
+        "arrowId": "southeast",
+        "portals": [
+          "P"
+        ],
+        "direction": "southeast"
+      },
+      {
+        "arrowId": "southwest",
+        "portals": [
+          "P"
+        ],
+        "direction": "southwest"
+      }
+    ],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 1.383,
+    "completeSolution": [
+      {
+        "arrowId": "northeast",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "northwest",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "southeast",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "southwest",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lab-portal-junction-001",
+    "title": "Portal Junction",
+    "group": "Portals",
+    "grid": [
+      12,
+      12
+    ],
+    "arrows": 16,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 6,
+          "y": 7
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "partner": "P"
+      }
+    ],
+    "routeLengthUnits": 71,
+    "routeLengthDistribution": {
+      "short": 2,
+      "medium": 9,
+      "long": 5
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 528,
+    "successfulTransitions": 1735,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 1075.29,
+    "closeArrowPairs": 31,
+    "blockerLinks": 24,
+    "blockerEdges": [
+      [
+        "g01",
+        "g04"
+      ],
+      [
+        "g01",
+        "g05"
+      ],
+      [
+        "g10",
+        "g01"
+      ],
+      [
+        "g13",
+        "g01"
+      ],
+      [
+        "g03",
+        "g02"
+      ],
+      [
+        "g06",
+        "g02"
+      ],
+      [
+        "g09",
+        "g02"
+      ],
+      [
+        "g11",
+        "g02"
+      ],
+      [
+        "g12",
+        "g02"
+      ],
+      [
+        "g15",
+        "g02"
+      ],
+      [
+        "g03",
+        "g06"
+      ],
+      [
+        "g03",
+        "g07"
+      ],
+      [
+        "g08",
+        "g04"
+      ],
+      [
+        "g16",
+        "g04"
+      ],
+      [
+        "g08",
+        "g05"
+      ],
+      [
+        "g11",
+        "g06"
+      ],
+      [
+        "g15",
+        "g06"
+      ],
+      [
+        "g07",
+        "g14"
+      ],
+      [
+        "g10",
+        "g08"
+      ],
+      [
+        "g13",
+        "g08"
+      ],
+      [
+        "g12",
+        "g09"
+      ],
+      [
+        "g13",
+        "g10"
+      ],
+      [
+        "g16",
+        "g10"
+      ],
+      [
+        "g15",
+        "g11"
+      ]
+    ],
+    "countdownUnlocks": [],
+    "portalWitnesses": [
+      {
+        "arrowId": "g07",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "g14",
+        "portals": [
+          "Q"
+        ],
+        "direction": "south"
+      }
+    ],
+    "absorptionWitnesses": [],
+    "minimumHeadTailClearance": 0.681,
+    "completeSolution": [
+      {
+        "arrowId": "g02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g01",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g12",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g13",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g14",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ]
+      },
+      {
+        "arrowId": "g07",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "g03",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g15",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g16",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-hole-001",
+    "title": "Into the Void",
+    "group": "Black Holes",
+    "grid": [
+      6,
+      6
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 5,
+          "y": 2
+        }
+      }
+    ],
+    "routeLengthUnits": 7,
+    "routeLengthDistribution": {
+      "short": 2,
+      "medium": 1,
+      "long": 0
+    },
+    "initialLegalMoves": 2,
+    "reachableStates": 6,
+    "successfulTransitions": 7,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 8.44,
+    "closeArrowPairs": 0,
+    "blockerLinks": 1,
+    "blockerEdges": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "countdownUnlocks": [],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [
+      "a"
+    ],
+    "minimumHeadTailClearance": 1.969,
+    "completeSolution": [
+      {
+        "arrowId": "b",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "a",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "c",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-hole-weave-001",
+    "title": "The Hungry Weave",
+    "group": "Black Holes",
+    "grid": [
+      12,
+      12
+    ],
+    "arrows": 16,
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "routeLengthUnits": 71,
+    "routeLengthDistribution": {
+      "short": 2,
+      "medium": 9,
+      "long": 5
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 528,
+    "successfulTransitions": 1735,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 712.65,
+    "closeArrowPairs": 31,
+    "blockerLinks": 24,
+    "blockerEdges": [
+      [
+        "g01",
+        "g04"
+      ],
+      [
+        "g01",
+        "g05"
+      ],
+      [
+        "g10",
+        "g01"
+      ],
+      [
+        "g13",
+        "g01"
+      ],
+      [
+        "g03",
+        "g02"
+      ],
+      [
+        "g06",
+        "g02"
+      ],
+      [
+        "g09",
+        "g02"
+      ],
+      [
+        "g11",
+        "g02"
+      ],
+      [
+        "g12",
+        "g02"
+      ],
+      [
+        "g15",
+        "g02"
+      ],
+      [
+        "g03",
+        "g06"
+      ],
+      [
+        "g03",
+        "g07"
+      ],
+      [
+        "g08",
+        "g04"
+      ],
+      [
+        "g16",
+        "g04"
+      ],
+      [
+        "g08",
+        "g05"
+      ],
+      [
+        "g11",
+        "g06"
+      ],
+      [
+        "g15",
+        "g06"
+      ],
+      [
+        "g07",
+        "g14"
+      ],
+      [
+        "g10",
+        "g08"
+      ],
+      [
+        "g13",
+        "g08"
+      ],
+      [
+        "g12",
+        "g09"
+      ],
+      [
+        "g13",
+        "g10"
+      ],
+      [
+        "g16",
+        "g10"
+      ],
+      [
+        "g15",
+        "g11"
+      ]
+    ],
+    "countdownUnlocks": [],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [
+      "g14"
+    ],
+    "minimumHeadTailClearance": 0.681,
+    "completeSolution": [
+      {
+        "arrowId": "g02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g01",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g12",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g13",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g14",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "g07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g03",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g15",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g16",
+        "outcome": "exit",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-combined-countdown-hole-001",
+    "title": "Unlock the Void",
+    "group": "Combined Mechanics",
+    "grid": [
+      10,
+      10
+    ],
+    "arrows": 12,
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 6
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "routeLengthUnits": 64,
+    "routeLengthDistribution": {
+      "short": 3,
+      "medium": 3,
+      "long": 6
+    },
+    "initialLegalMoves": 4,
+    "reachableStates": 231,
+    "successfulTransitions": 746,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 625.74,
+    "closeArrowPairs": 22,
+    "blockerLinks": 14,
+    "blockerEdges": [
+      [
+        "g01",
+        "g03"
+      ],
+      [
+        "g04",
+        "g01"
+      ],
+      [
+        "g04",
+        "g02"
+      ],
+      [
+        "g06",
+        "g02"
+      ],
+      [
+        "g10",
+        "g02"
+      ],
+      [
+        "g04",
+        "g03"
+      ],
+      [
+        "g06",
+        "g03"
+      ],
+      [
+        "g07",
+        "g03"
+      ],
+      [
+        "g10",
+        "g03"
+      ],
+      [
+        "g05",
+        "g04"
+      ],
+      [
+        "g05",
+        "g08"
+      ],
+      [
+        "g10",
+        "g06"
+      ],
+      [
+        "g11",
+        "g09"
+      ],
+      [
+        "g11",
+        "g10"
+      ]
+    ],
+    "countdownUnlocks": [
+      {
+        "id": "count-3",
+        "initial": 3,
+        "afterSuccessfulRemovals": 3
+      }
+    ],
+    "portalWitnesses": [],
+    "absorptionWitnesses": [
+      "g12"
+    ],
+    "minimumHeadTailClearance": 0.681,
+    "completeSolution": [
+      {
+        "arrowId": "g02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g03",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g01",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g12",
+        "outcome": "absorbed",
+        "portals": []
+      }
+    ]
+  },
+  {
+    "id": "lab-combined-all-001",
+    "title": "Beyond the Block",
+    "group": "Combined Mechanics",
+    "grid": [
+      12,
+      12
+    ],
+    "arrows": 16,
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 6,
+          "y": 10
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 7,
+          "y": 10
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 9,
+          "y": 10
+        },
+        "partner": "P"
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 11,
+          "y": 10
+        }
+      },
+      {
+        "id": "void-side",
+        "kind": "hole",
+        "at": {
+          "x": 12,
+          "y": 0
+        }
+      }
+    ],
+    "routeLengthUnits": 73,
+    "routeLengthDistribution": {
+      "short": 6,
+      "medium": 4,
+      "long": 6
+    },
+    "initialLegalMoves": 6,
+    "reachableStates": 1272,
+    "successfulTransitions": 5415,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "exact": true,
+    "auditMs": 872.87,
+    "closeArrowPairs": 26,
+    "blockerLinks": 20,
+    "blockerEdges": [
+      [
+        "g01",
+        "g03"
+      ],
+      [
+        "g04",
+        "g01"
+      ],
+      [
+        "g04",
+        "g02"
+      ],
+      [
+        "g06",
+        "g02"
+      ],
+      [
+        "g10",
+        "g02"
+      ],
+      [
+        "g14",
+        "g02"
+      ],
+      [
+        "g04",
+        "g03"
+      ],
+      [
+        "g06",
+        "g03"
+      ],
+      [
+        "g07",
+        "g03"
+      ],
+      [
+        "g10",
+        "g03"
+      ],
+      [
+        "g13",
+        "g03"
+      ],
+      [
+        "g05",
+        "g04"
+      ],
+      [
+        "g05",
+        "g08"
+      ],
+      [
+        "g14",
+        "g05"
+      ],
+      [
+        "g10",
+        "g06"
+      ],
+      [
+        "g13",
+        "g07"
+      ],
+      [
+        "g11",
+        "g09"
+      ],
+      [
+        "g13",
+        "g09"
+      ],
+      [
+        "g11",
+        "g10"
+      ],
+      [
+        "g14",
+        "g10"
+      ]
+    ],
+    "countdownUnlocks": [
+      {
+        "id": "count-3",
+        "initial": 3,
+        "afterSuccessfulRemovals": 3
+      }
+    ],
+    "portalWitnesses": [
+      {
+        "arrowId": "portal-seeker",
+        "portals": [
+          "P"
+        ],
+        "direction": "east"
+      }
+    ],
+    "absorptionWitnesses": [
+      "g01",
+      "g03",
+      "g04",
+      "hole-relay",
+      "portal-seeker"
+    ],
+    "minimumHeadTailClearance": 0.681,
+    "completeSolution": [
+      {
+        "arrowId": "g02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g03",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "g01",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "g04",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "g06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g12",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g13",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "g14",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "portal-seeker",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "hole-relay",
+        "outcome": "absorbed",
+        "portals": []
+      }
+    ]
+  }
+]

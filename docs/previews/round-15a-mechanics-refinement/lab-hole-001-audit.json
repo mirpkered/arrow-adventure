@@ -1,0 +1,64 @@
+{
+  "id": "lab-hole-001",
+  "title": "Into the Void",
+  "group": "Black Holes",
+  "grid": [
+    6,
+    6
+  ],
+  "arrows": 3,
+  "devices": [
+    {
+      "id": "void",
+      "kind": "hole",
+      "at": {
+        "x": 5,
+        "y": 2
+      }
+    }
+  ],
+  "routeLengthUnits": 7,
+  "routeLengthDistribution": {
+    "short": 2,
+    "medium": 1,
+    "long": 0
+  },
+  "initialLegalMoves": 2,
+  "reachableStates": 6,
+  "successfulTransitions": 7,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 8.44,
+  "closeArrowPairs": 0,
+  "blockerLinks": 1,
+  "blockerEdges": [
+    [
+      "a",
+      "b"
+    ]
+  ],
+  "countdownUnlocks": [],
+  "portalWitnesses": [],
+  "absorptionWitnesses": [
+    "a"
+  ],
+  "minimumHeadTailClearance": 1.969,
+  "completeSolution": [
+    {
+      "arrowId": "b",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "a",
+      "outcome": "absorbed",
+      "portals": []
+    },
+    {
+      "arrowId": "c",
+      "outcome": "exit",
+      "portals": []
+    }
+  ]
+}

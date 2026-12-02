@@ -1,4 +1,4 @@
-export type SoundEffect = 'blocked' | 'clear' | 'level' | 'absorb' | 'portal' | 'switch';
+export type SoundEffect = 'blocked' | 'clear' | 'level' | 'absorb' | 'portal';
 
 /** Optional original Web Audio tones. Nothing starts until the player opts in and interacts. */
 export class GameAudio {
@@ -66,7 +66,7 @@ export class GameAudio {
     if (!this.effectsEnabled) return;
     const context = this.getContext();
     if (!context || context.state === 'suspended') return;
-    const tones: Record<SoundEffect, number[]> = { blocked: [260, 196], clear: [523.25, 659.25], level: [392, 523.25, 659.25], absorb: [330, 165, 110], portal: [440, 880, 440], switch: [740, 554] };
+    const tones: Record<SoundEffect, number[]> = { blocked: [260, 196], clear: [523.25, 659.25], level: [392, 523.25, 659.25], absorb: [330, 165, 110], portal: [440, 880, 440] };
     const frequencies = tones[effect];
     const now = context.currentTime;
     frequencies.forEach((frequency, index) => {

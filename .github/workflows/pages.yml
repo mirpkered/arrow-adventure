@@ -62,6 +62,17 @@ jobs:
       - name: Confirm prelaunch production includes Level Select
         run: node scripts/verify-prelaunch-level-select.mjs dist enabled
 
+      - name: Build the prelaunch selector without Mechanics Lab
+        env:
+          VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
+          VITE_ENABLE_MECHANICS_LAB: 'false'
+        run: npm run build -- --base=/arrow-adventure/ --outDir dist-selector-without-lab
+
+      - name: Confirm Mechanics Lab can be disabled independently
+        run: |
+          node scripts/verify-prelaunch-level-select.mjs dist-selector-without-lab enabled
+          node scripts/verify-mechanics-lab-build.mjs dist-selector-without-lab disabled
+
       - name: Verify production artifact and exclude QA tools
         run: |
           node scripts/verify-production-build.mjs dist

@@ -1,0 +1,176 @@
+{
+  "id": "lab-combined-countdown-hole-001",
+  "title": "Unlock the Void",
+  "group": "Combined Mechanics",
+  "grid": [
+    10,
+    10
+  ],
+  "arrows": 12,
+  "devices": [
+    {
+      "id": "count-3",
+      "kind": "countdown",
+      "at": {
+        "x": 0,
+        "y": 6
+      },
+      "initialCount": 3
+    },
+    {
+      "id": "void",
+      "kind": "hole",
+      "at": {
+        "x": 8,
+        "y": 8
+      }
+    }
+  ],
+  "routeLengthUnits": 64,
+  "routeLengthDistribution": {
+    "short": 3,
+    "medium": 3,
+    "long": 6
+  },
+  "initialLegalMoves": 4,
+  "reachableStates": 231,
+  "successfulTransitions": 746,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 625.74,
+  "closeArrowPairs": 22,
+  "blockerLinks": 14,
+  "blockerEdges": [
+    [
+      "g01",
+      "g03"
+    ],
+    [
+      "g04",
+      "g01"
+    ],
+    [
+      "g04",
+      "g02"
+    ],
+    [
+      "g06",
+      "g02"
+    ],
+    [
+      "g10",
+      "g02"
+    ],
+    [
+      "g04",
+      "g03"
+    ],
+    [
+      "g06",
+      "g03"
+    ],
+    [
+      "g07",
+      "g03"
+    ],
+    [
+      "g10",
+      "g03"
+    ],
+    [
+      "g05",
+      "g04"
+    ],
+    [
+      "g05",
+      "g08"
+    ],
+    [
+      "g10",
+      "g06"
+    ],
+    [
+      "g11",
+      "g09"
+    ],
+    [
+      "g11",
+      "g10"
+    ]
+  ],
+  "countdownUnlocks": [
+    {
+      "id": "count-3",
+      "initial": 3,
+      "afterSuccessfulRemovals": 3
+    }
+  ],
+  "portalWitnesses": [],
+  "absorptionWitnesses": [
+    "g12"
+  ],
+  "minimumHeadTailClearance": 0.681,
+  "completeSolution": [
+    {
+      "arrowId": "g02",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g03",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g01",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g04",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g06",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g07",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g08",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g05",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g09",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g10",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g11",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g12",
+      "outcome": "absorbed",
+      "portals": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "lab-countdown-002",
+  "title": "Double Block",
+  "group": "Countdown Blockers",
+  "grid": [
+    8,
+    8
+  ],
+  "arrows": 8,
+  "devices": [
+    {
+      "id": "count-3",
+      "kind": "countdown",
+      "at": {
+        "x": 6,
+        "y": 2
+      },
+      "initialCount": 3
+    },
+    {
+      "id": "count-6",
+      "kind": "countdown",
+      "at": {
+        "x": 5,
+        "y": 7
+      },
+      "initialCount": 6
+    }
+  ],
+  "routeLengthUnits": 9,
+  "routeLengthDistribution": {
+    "short": 8,
+    "medium": 0,
+    "long": 0
+  },
+  "initialLegalMoves": 6,
+  "reachableStates": 114,
+  "successfulTransitions": 345,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 159.88,
+  "closeArrowPairs": 0,
+  "blockerLinks": 0,
+  "blockerEdges": [],
+  "countdownUnlocks": [
+    {
+      "id": "count-3",
+      "initial": 3,
+      "afterSuccessfulRemovals": 3
+    },
+    {
+      "id": "count-6",
+      "initial": 6,
+      "afterSuccessfulRemovals": 6
+    }
+  ],
+  "portalWitnesses": [],
+  "absorptionWitnesses": [],
+  "minimumHeadTailClearance": 0.969,
+  "completeSolution": [
+    {
+      "arrowId": "a",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "b",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "c",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "lock-three",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "d",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "e",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "lock-six",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "f",
+      "outcome": "exit",
+      "portals": []
+    }
+  ]
+}

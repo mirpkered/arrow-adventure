@@ -1,5 +1,7 @@
 # Round 15: Mechanics Lab
 
+> **Historical implementation record.** Its original permanent-blocker, gate, switch, and twelve-experiment design was superseded by the developer's Round 15A review. The active prelaunch lab is documented in [Round 15A — Mechanics Refinement](ROUND_15A_MECHANICS_REFINEMENT.md); this file remains to preserve the original implementation decisions and validation history.
+
 ## Baseline and recovery
 
 Starting main and live source: `178ab720c609acc191ad06ef17c6926542dc6508`. Branch: `round-15/mechanics-lab`. Checkpoint: `checkpoint/round-15-before-mechanics`. Production-only releases remain active; QA is paused and ENABLE_TEMPORARY_PRODUCTION_SYNC is false. Adventure Mode remains eleven unchanged frozen puzzles. Schema v5 and the settings key are unchanged.

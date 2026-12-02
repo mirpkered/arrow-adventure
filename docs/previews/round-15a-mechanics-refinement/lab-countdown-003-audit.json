@@ -1,0 +1,232 @@
+{
+  "id": "lab-countdown-003",
+  "title": "Locked Weave",
+  "group": "Countdown Blockers",
+  "grid": [
+    10,
+    10
+  ],
+  "arrows": 16,
+  "devices": [
+    {
+      "id": "count-3",
+      "kind": "countdown",
+      "at": {
+        "x": 0,
+        "y": 8
+      },
+      "initialCount": 3
+    },
+    {
+      "id": "count-7",
+      "kind": "countdown",
+      "at": {
+        "x": 8,
+        "y": 10
+      },
+      "initialCount": 7
+    }
+  ],
+  "routeLengthUnits": 84,
+  "routeLengthDistribution": {
+    "short": 4,
+    "medium": 4,
+    "long": 8
+  },
+  "initialLegalMoves": 4,
+  "reachableStates": 584,
+  "successfulTransitions": 2011,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 1510.56,
+  "closeArrowPairs": 32,
+  "blockerLinks": 22,
+  "blockerEdges": [
+    [
+      "g01",
+      "g03"
+    ],
+    [
+      "g04",
+      "g01"
+    ],
+    [
+      "g04",
+      "g02"
+    ],
+    [
+      "g06",
+      "g02"
+    ],
+    [
+      "g10",
+      "g02"
+    ],
+    [
+      "g14",
+      "g02"
+    ],
+    [
+      "g04",
+      "g03"
+    ],
+    [
+      "g06",
+      "g03"
+    ],
+    [
+      "g07",
+      "g03"
+    ],
+    [
+      "g10",
+      "g03"
+    ],
+    [
+      "g13",
+      "g03"
+    ],
+    [
+      "g05",
+      "g04"
+    ],
+    [
+      "g05",
+      "g08"
+    ],
+    [
+      "g14",
+      "g05"
+    ],
+    [
+      "g10",
+      "g06"
+    ],
+    [
+      "g13",
+      "g07"
+    ],
+    [
+      "g08",
+      "g15"
+    ],
+    [
+      "g11",
+      "g09"
+    ],
+    [
+      "g13",
+      "g09"
+    ],
+    [
+      "g11",
+      "g10"
+    ],
+    [
+      "g14",
+      "g10"
+    ],
+    [
+      "g12",
+      "g16"
+    ]
+  ],
+  "countdownUnlocks": [
+    {
+      "id": "count-3",
+      "initial": 3,
+      "afterSuccessfulRemovals": 3
+    },
+    {
+      "id": "count-7",
+      "initial": 7,
+      "afterSuccessfulRemovals": 7
+    }
+  ],
+  "portalWitnesses": [],
+  "absorptionWitnesses": [],
+  "minimumHeadTailClearance": 0.681,
+  "completeSolution": [
+    {
+      "arrowId": "g02",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g03",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g01",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g04",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g06",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g07",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g09",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g10",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g11",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g13",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g15",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g08",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g05",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g14",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g16",
+      "outcome": "exit",
+      "portals": []
+    },
+    {
+      "arrowId": "g12",
+      "outcome": "exit",
+      "portals": []
+    }
+  ]
+}

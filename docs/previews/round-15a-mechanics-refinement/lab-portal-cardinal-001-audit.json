@@ -1,0 +1,109 @@
+{
+  "id": "lab-portal-cardinal-001",
+  "title": "Cardinal Portal",
+  "group": "Portals",
+  "grid": [
+    9,
+    9
+  ],
+  "arrows": 4,
+  "devices": [
+    {
+      "id": "P",
+      "kind": "portal",
+      "at": {
+        "x": 4,
+        "y": 4
+      },
+      "partner": "Q"
+    },
+    {
+      "id": "Q",
+      "kind": "portal",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "partner": "P"
+    }
+  ],
+  "routeLengthUnits": 4,
+  "routeLengthDistribution": {
+    "short": 4,
+    "medium": 0,
+    "long": 0
+  },
+  "initialLegalMoves": 4,
+  "reachableStates": 16,
+  "successfulTransitions": 32,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 44.85,
+  "closeArrowPairs": 0,
+  "blockerLinks": 0,
+  "blockerEdges": [],
+  "countdownUnlocks": [],
+  "portalWitnesses": [
+    {
+      "arrowId": "east",
+      "portals": [
+        "P"
+      ],
+      "direction": "east"
+    },
+    {
+      "arrowId": "north",
+      "portals": [
+        "P"
+      ],
+      "direction": "north"
+    },
+    {
+      "arrowId": "south",
+      "portals": [
+        "P"
+      ],
+      "direction": "south"
+    },
+    {
+      "arrowId": "west",
+      "portals": [
+        "P"
+      ],
+      "direction": "west"
+    }
+  ],
+  "absorptionWitnesses": [],
+  "minimumHeadTailClearance": 0.969,
+  "completeSolution": [
+    {
+      "arrowId": "east",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "west",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "north",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "south",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    }
+  ]
+}

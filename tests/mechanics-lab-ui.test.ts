@@ -4,32 +4,40 @@ import {mountMechanicsLab} from '../src/game/mechanicsLab/ui';
 vi.mock('../src/app/launchSplash',()=>({showLaunchSplash:()=>{}}));
 vi.mock('../src/app/audio',()=>({GameAudio:class {setPreferences(){} play(){} activate(){} }}));
 afterEach(()=>{vi.useRealTimers();vi.unstubAllEnvs();});
-it('starts, pauses, restarts, cancels stale activation, and never writes campaign storage',async()=>{
- vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';
- const host=document.querySelector<HTMLElement>('#lab')!;localStorage.setItem('arrow-adventure.production.game.v5','keep');const sound=vi.fn();const dispose=mountMechanicsLab(host,vi.fn(),sound,resume=>resume());
- const click=(action:string)=>host.querySelector<HTMLButtonElement>(`[data-lab="${action}"]`)!.click();
- for(const card of host.querySelectorAll('[data-lab-id]')){expect(card.children).toHaveLength(3);expect(card.children[1].classList.contains('level-select-copy')).toBe(true);}
- host.querySelector<HTMLButtonElement>('[data-lab-id="lab-gate-002"]')!.click();
- const tap=()=>host.querySelector('[data-lab-arrow="a"]')!.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));
- tap();click('restart');await vi.advanceTimersByTimeAsync(1200);expect(host.innerHTML).not.toContain('OPEN');expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(3);
- tap();await vi.advanceTimersByTimeAsync(1200);expect(host.innerHTML).toContain('OPEN');expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(3);
- click('pause');expect(host.querySelector('[role="dialog"]')).not.toBeNull();click('resume');expect(host.innerHTML).toContain('OPEN');click('restart');expect(host.innerHTML).not.toContain('OPEN');click('pause');click('menu');expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(12);expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('keep');dispose();
+
+function click(host:HTMLElement,selector:string){const element=host.querySelector<HTMLButtonElement>(selector);if(!element)throw new Error(`Missing button ${selector}`);element.click();}
+function tap(host:HTMLElement,id:string){const arrow=host.querySelector<HTMLElement>(`[data-lab-arrow="${id}"]`);if(!arrow)throw new Error(`Missing arrow ${id}`);arrow.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));}
+
+it('opens four isolated mechanic groups and no gate/switch catalog',()=>{
+ document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),resume=>resume());
+ expect(host.textContent).toContain('Countdown Blockers');expect(host.textContent).toContain('Portals');expect(host.textContent).toContain('Black Holes');expect(host.textContent).toContain('Combined Mechanics');expect(host.textContent).not.toContain('Gates & Switches');
+ expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(10);expect(host.querySelectorAll('.level-select-list [data-lab-id]')).toHaveLength(10);expect(host.querySelectorAll('.level-select-screen > .level-select-item')).toHaveLength(0);
+ for(const card of host.querySelectorAll('[data-lab-id]'))expect(card.textContent).toMatch(/COUNTDOWN|PORTAL|BLACK HOLE/);dispose();
 });
-it('opens the lab through enabled Level Select and resumes settings in the same lab session',async()=>{
- vi.resetModules();vi.stubEnv('VITE_ENABLE_PRELAUNCH_LEVEL_SELECT','true');vi.stubEnv('VITE_ENABLE_MECHANICS_LAB','true');
+
+it('counts down only after complete successful arrow removal, preserves failures, and restarts original values',async()=>{
+ vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;localStorage.setItem('arrow-adventure.production.game.v5','keep');const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),resume=>resume());
+ click(host,'[data-lab-id="lab-countdown-001"]');tap(host,'locked');await vi.advanceTimersByTimeAsync(1000);expect(host.textContent).toContain('countdown blocker count-5: 5');expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('2 of 3 hearts remaining');expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).toContain('var(--danger)');
+ for(const id of ['top-a','top-b','low-a']){tap(host,id);await vi.advanceTimersByTimeAsync(1000);}expect(host.textContent).toContain('countdown blocker count-5: 2');
+ click(host,'[data-lab="restart"]');expect(host.textContent).toContain('countdown blocker count-5: 5');expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).not.toContain('var(--danger)');
+ tap(host,'top-a');await vi.advanceTimersByTimeAsync(1000);tap(host,'top-b');await vi.advanceTimersByTimeAsync(1000);tap(host,'low-a');await vi.advanceTimersByTimeAsync(1000);tap(host,'low-b');await vi.advanceTimersByTimeAsync(1000);tap(host,'bottom');await vi.advanceTimersByTimeAsync(1000);
+ expect(host.textContent).not.toContain('countdown blocker count-5: 0');expect(host.querySelector('[data-device="count-5"]')).toBeNull();expect(host.textContent).toContain('Blocker count-5 opened.');expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('keep');dispose();
+});
+
+it('keeps lab session in memory through pause and Settings and returns without campaign writes',async()=>{
+ vi.useFakeTimers();vi.resetModules();vi.stubEnv('VITE_ENABLE_PRELAUNCH_LEVEL_SELECT','true');vi.stubEnv('VITE_ENABLE_MECHANICS_LAB','true');
  Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});localStorage.clear();document.body.innerHTML='<div id="app"></div>';
- await import('../src/main');const host=document.querySelector<HTMLElement>('#app')!;host.querySelector<HTMLButtonElement>('[data-action="level-select"]')!.click();host.querySelector<HTMLButtonElement>('[data-action="mechanics-lab"]')!.click();
- await vi.waitFor(()=>expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(12));host.querySelector<HTMLButtonElement>('[data-lab-id="lab-portal-001"]')!.click();host.querySelector<HTMLButtonElement>('[data-lab="pause"]')!.click();host.querySelector<HTMLButtonElement>('[data-lab="settings"]')!.click();expect(host.textContent).toContain('Appearance');host.querySelector<HTMLButtonElement>('[data-action="back"]')!.click();expect(host.querySelector('.lab-board')).not.toBeNull();expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(3);expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBeNull();host.querySelector<HTMLButtonElement>('[data-lab="exit"]')!.click();expect(host.textContent).toContain('Adventure Mode');
+ await import('../src/main');const host=document.querySelector<HTMLElement>('#app')!;click(host,'[data-action="level-select"]');click(host,'[data-action="mechanics-lab"]');await vi.waitFor(()=>expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(10));
+ click(host,'[data-lab-id="lab-countdown-002"]');tap(host,'a');await vi.advanceTimersByTimeAsync(1000);expect(host.textContent).toContain('countdown blocker count-3: 2');click(host,'[data-lab="pause"]');click(host,'[data-lab="settings"]');expect(host.textContent).toContain('Appearance');click(host,'[data-action="back"]');expect(host.querySelector('.lab-board')).not.toBeNull();expect(host.textContent).toContain('countdown blocker count-3: 2');
+ expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBeNull();click(host,'[data-lab="exit"]');expect(host.textContent).toContain('Adventure Mode');
 });
-it('counts blocked attempts once, preserves red feedback, and cancels portal movement on restart',async()=>{
- vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),r=>r());
- host.querySelector<HTMLButtonElement>('[data-lab-id="lab-portal-001"]')!.click();
- const tap=(id:string)=>host.querySelector(`[data-lab-arrow="${id}"]`)!.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));
- tap('a');tap('a');await vi.advanceTimersByTimeAsync(1000);expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('2 of 3 hearts remaining');expect(host.querySelector('[data-lab-arrow="a"]')?.innerHTML).toContain('var(--danger)');
- tap('b');await vi.advanceTimersByTimeAsync(1000);tap('a');await vi.advanceTimersByTimeAsync(50);host.querySelector<HTMLButtonElement>('[data-lab="restart"]')!.click();await vi.advanceTimersByTimeAsync(1000);expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(3);expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');expect(host.querySelector('[data-lab-arrow="a"]')?.innerHTML).not.toContain('var(--danger)');dispose();
+
+it('cancels stale portal motion on restart without duplicating arrows',async()=>{
+ vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),resume=>resume());click(host,'[data-lab-id="lab-portal-cardinal-001"]');
+ tap(host,'north');await vi.advanceTimersByTimeAsync(40);click(host,'[data-lab="restart"]');await vi.advanceTimersByTimeAsync(1000);expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(4);expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');dispose();
 });
-it('absorbs a whole arrow and completes a lab without granting campaign credit',async()=>{
- vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;const before=localStorage.getItem('arrow-adventure.production.game.v5');const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),r=>r());host.querySelector<HTMLButtonElement>('[data-lab-id="lab-hole-001"]')!.click();
- for(const id of ['b','a','c']){host.querySelector(`[data-lab-arrow="${id}"]`)!.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));await vi.advanceTimersByTimeAsync(1000);}
- expect(host.textContent).toContain('Experiment complete');expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(0);expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe(before);dispose();
+
+it('absorbs the entire arrow and completion never grants Adventure Mode credit',async()=>{
+ vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';const host=document.querySelector<HTMLElement>('#lab')!;const before=localStorage.getItem('arrow-adventure.production.game.v5');const dispose=mountMechanicsLab(host,vi.fn(),vi.fn(),resume=>resume());click(host,'[data-lab-id="lab-hole-001"]');
+ for(const id of ['b','a','c']){tap(host,id);await vi.advanceTimersByTimeAsync(1000);}expect(host.textContent).toContain('Experiment complete');expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(0);expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe(before);dispose();
 });

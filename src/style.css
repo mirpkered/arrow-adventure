@@ -63,3 +63,8 @@
 .lab-game .prompt-row{height:auto;min-height:48px;padding:5px 12px;line-height:1.35}
 .lab-game .menu-sheet{max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom) - 28px);overflow:auto;overscroll-behavior:contain}
 .lab-devices text{font-family:system-ui,sans-serif}
+.countdown-changed{transform-box:fill-box;transform-origin:center;animation:countdown-tick 220ms ease-out}
+.countdown-vanishing{transform-box:fill-box;transform-origin:center;animation:countdown-vanish 280ms ease-in forwards}
+@keyframes countdown-tick{0%{transform:scale(.82)}65%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes countdown-vanish{to{opacity:0;transform:scale(.55)}}
+@media(prefers-reduced-motion:reduce){.countdown-changed,.countdown-vanishing{animation:none}}

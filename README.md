@@ -20,11 +20,11 @@ The full-screen title scene uses an original static portrait landscape at `publi
 
 ## Mechanics Lab (prelaunch)
 
-Open **Select Level / Mechanics Lab** for twelve separate experiments: fixed obstacles, black holes, paired portals, directional gates, latching switches, and combinations. Lab runs use three hearts, restart, pause, settings, zoom, pan and reset view. They never write campaign progress. Reload returns safely to the title screen. Devices are activated by moving arrows, not direct taps.
+Open **Select Level → Mechanics Lab** for ten isolated experiments in four groups: countdown blockers, linked portals, black holes, and combinations. Countdown blockers disappear after the configured number of successful arrow removals; blocked attempts do not advance them. A puzzle supports at most one linked portal pair, which preserves all eight incoming compass directions. Black holes absorb an arrow only when its head reaches the hole. Lab runs have three hearts and restart, pause, settings, zoom, pan, and reset-view controls. They never write campaign progress. Reload returns safely to the title screen.
 
-Both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_MECHANICS_LAB=true` are required. The production workflow enables both during prelaunch. Set the lab flag to `false` to disable it independently; set both to `false` for public launch. Disabled artifacts exclude the lab catalog and navigation. QA remains paused.
+Both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_MECHANICS_LAB=true` are required. The current prelaunch production build enables both. Setting the lab flag to `false` removes the lab independently; setting both flags to `false` builds the public-launch variant. Artifact checks verify the active lab catalog is absent from that disabled build. QA remains paused.
 
-See [Round 15 implementation and limits](docs/ROUND_15_MECHANICS_LAB.md) and [static previews and exact audits](docs/previews/round-15-mechanics-lab/README.md). These are small behavior experiments; they do not extend the eleven-level campaign.
+See [Round 15A mechanics refinement](docs/ROUND_15A_MECHANICS_REFINEMENT.md), the [historical Round 15 implementation record](docs/ROUND_15_MECHANICS_LAB.md), and [Round 15A previews and exact audits](docs/previews/round-15a-mechanics-refinement/README.md). Lab experiments do not extend the eleven-level Adventure Mode campaign.
 
 ## Local development and validation
 
@@ -49,7 +49,7 @@ npm run build
 
 To preview the prelaunch level selector locally, set `$env:VITE_ENABLE_PRELAUNCH_LEVEL_SELECT='true'` before running Vite or building. The production workflow sets this flag explicitly for the current prelaunch game and also builds a disabled public-launch variant to verify that the selector and test-session navigation are removed.
 
-Developer diagnostics and QA Prototype Review are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. The temporary prelaunch Level Select is separate from those diagnostics and launches only active Adventure catalog entries. Historical prototype definitions and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
+Developer diagnostics and QA Prototype Review are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. The temporary prelaunch Select Level is separate from those diagnostics: it lists active Adventure levels and, when its separate flag is enabled, opens the isolated Mechanics Lab. Historical prototypes and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
 
 ## Deployment
 
@@ -85,4 +85,4 @@ The [Round 11 compactness report](docs/ROUND_11_COMPACTNESS.md) documents the fi
 - The developer has physically approved all Round 13A iPhone checks, including the Level 7 visual corrections and Level 9 fit, touch selection, movement, progression, and saving.
 - Round 13A rejects arrows whose rendered head approaches their own tail within 0.5 board cells during movement; Level 7 g23/g29 were corrected and g24 was reversed to preserve an acyclic blocker graph. Level 9 — The Vast Weave uses 16×16 cells and 50 arrows. See [Round 13A visual-clearance and Level 9 report](docs/ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
 - Round 14 adds Level 10 — The Great Tangle (18×18, 62 arrows) and Level 11 — The Labyrinth (20×20, 75 arrows). Levels 7–11 use the static blocker-DAG certificate for the current removal-only rules; Level 11’s full contact sheet and diagnostics are in [the Round 14 preview index](docs/previews/round-14-large-grid/README.md). The static previews are renderer output, not Safari captures; physical iPhone review of Levels 10 and 11 remains outstanding.
-- Free Play, tutorials, black holes, switches, gates, portals, and additional chapters are future work.
+- Mechanics Lab's countdown blockers, portals, and black holes remain experimental and are not in Adventure Mode. Free Play, campaign integration of special mechanics, and additional chapters remain future work.

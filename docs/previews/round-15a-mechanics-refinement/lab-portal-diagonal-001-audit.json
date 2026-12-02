@@ -1,0 +1,109 @@
+{
+  "id": "lab-portal-diagonal-001",
+  "title": "Diagonal Portal",
+  "group": "Portals",
+  "grid": [
+    10,
+    10
+  ],
+  "arrows": 4,
+  "devices": [
+    {
+      "id": "P",
+      "kind": "portal",
+      "at": {
+        "x": 4,
+        "y": 4
+      },
+      "partner": "Q"
+    },
+    {
+      "id": "Q",
+      "kind": "portal",
+      "at": {
+        "x": 7,
+        "y": 6
+      },
+      "partner": "P"
+    }
+  ],
+  "routeLengthUnits": 5.66,
+  "routeLengthDistribution": {
+    "short": 4,
+    "medium": 0,
+    "long": 0
+  },
+  "initialLegalMoves": 4,
+  "reachableStates": 16,
+  "successfulTransitions": 32,
+  "terminalStates": 1,
+  "deadlocks": 0,
+  "exact": true,
+  "auditMs": 44.69,
+  "closeArrowPairs": 0,
+  "blockerLinks": 0,
+  "blockerEdges": [],
+  "countdownUnlocks": [],
+  "portalWitnesses": [
+    {
+      "arrowId": "northeast",
+      "portals": [
+        "P"
+      ],
+      "direction": "northeast"
+    },
+    {
+      "arrowId": "northwest",
+      "portals": [
+        "P"
+      ],
+      "direction": "northwest"
+    },
+    {
+      "arrowId": "southeast",
+      "portals": [
+        "P"
+      ],
+      "direction": "southeast"
+    },
+    {
+      "arrowId": "southwest",
+      "portals": [
+        "P"
+      ],
+      "direction": "southwest"
+    }
+  ],
+  "absorptionWitnesses": [],
+  "minimumHeadTailClearance": 1.383,
+  "completeSolution": [
+    {
+      "arrowId": "northeast",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "northwest",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "southeast",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    },
+    {
+      "arrowId": "southwest",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ]
+    }
+  ]
+}
