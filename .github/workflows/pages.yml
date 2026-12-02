@@ -45,21 +45,27 @@ jobs:
       - name: Build and verify the disabled public-launch variant
         env:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'
+          VITE_ENABLE_MECHANICS_LAB: 'false'
         run: npm run build -- --base=/arrow-adventure/ --outDir dist-prelaunch-disabled
 
       - name: Confirm public-launch variant has no Level Select flow
-        run: node scripts/verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled
+        run: |
+          node scripts/verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled
+          node scripts/verify-mechanics-lab-build.mjs dist-prelaunch-disabled disabled
 
       - name: Build the prelaunch production Pages path
         env:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
+          VITE_ENABLE_MECHANICS_LAB: 'true'
         run: npm run build -- --base=/arrow-adventure/
 
       - name: Confirm prelaunch production includes Level Select
         run: node scripts/verify-prelaunch-level-select.mjs dist enabled
 
       - name: Verify production artifact and exclude QA tools
-        run: node scripts/verify-production-build.mjs dist
+        run: |
+          node scripts/verify-production-build.mjs dist
+          node scripts/verify-mechanics-lab-build.mjs dist enabled
 
       - name: Stamp production source revision
         env:

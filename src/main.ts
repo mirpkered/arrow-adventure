@@ -18,6 +18,8 @@ import './style.css';
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const QA_MODE = import.meta.env.DEV || import.meta.env.VITE_QA_MODE === 'true';
 const PRELAUNCH_LEVEL_SELECT = import.meta.env.VITE_ENABLE_PRELAUNCH_LEVEL_SELECT === 'true';
+const MECHANICS_LAB = PRELAUNCH_LEVEL_SELECT && import.meta.env.VITE_ENABLE_MECHANICS_LAB === 'true';
+let labSettingsResume: (() => void) | undefined;
 const BASE = import.meta.env.BASE_URL;
 const storageKeys = storageKeysFor(import.meta.env.VITE_QA_MODE === 'true' ? 'qa' : 'production');
 const actionGate = createActionGate(220);
@@ -535,7 +537,7 @@ function renderTitle(): void {
     </header>
     <nav class="title-actions" aria-label="Main menu">
       <button class="primary-button title-play" data-action="play"><span class="title-play-icon" aria-hidden="true">➜</span>PLAY</button>
-      ${adventureDone ? '<p>ADVENTURE COMPLETE � Play to replay</p>' : ''}
+      ${adventureDone ? '<p>ADVENTURE COMPLETE - Play to replay</p>' : ''}
       ${hasSave ? `<button class="secondary-button title-continue" data-action="continue"><span>CONTINUE</span><small>LEVEL ${continueLevel} <b aria-hidden="true">→</b></small></button>` : ''}
       ${PRELAUNCH_LEVEL_SELECT ? '<button class="secondary-button title-level-select" data-action="level-select">SELECT LEVEL</button>' : ''}
       <div class="title-secondary-actions">
@@ -551,6 +553,7 @@ function renderLevelSelection(): void {
   const markup = renderLevelSelect(CURATED_LEVELS, completedIds, PRELAUNCH_LEVEL_SELECT);
   if (!markup) { screen = 'title'; renderTitle(); return; }
   app.innerHTML = markup;
+  if (MECHANICS_LAB) app.querySelector('.level-select-list')?.insertAdjacentHTML('beforebegin', '<button class="secondary-button" data-action="mechanics-lab">MECHANICS LAB - EXPERIMENTS</button><h2>Adventure Mode</h2>');
 }
 
 function renderSettings(): void {
@@ -655,6 +658,7 @@ function openSettings(): void {
 }
 
 function returnFromSettings(): void {
+  if (labSettingsResume) { const resume = labSettingsResume; labSettingsResume = undefined; screen = 'level-select'; resume(); return; }
   screen = settingsReturn;
   render();
 }
@@ -686,6 +690,13 @@ app.addEventListener('click', (event) => {
   }
   const action = element.dataset.action;
   if (leavePending && action !== 'keep-playing' && action !== 'leave-level') return;
+  if (action === 'mechanics-lab' && MECHANICS_LAB && screen === 'level-select') {
+    void import('./game/mechanicsLab/ui').then(({ mountMechanicsLab }) => {
+      if (screen !== 'level-select' || !app.querySelector('[data-action="mechanics-lab"]')) return;
+      mountMechanicsLab(app, renderLevelSelection, effect => audio.play(effect), resume => { labSettingsResume = resume; openSettings(); });
+    });
+    return;
+  }
   if (action === 'play') startNewGame();
   if (action === 'continue') continueGame();
   if (action === 'level-select' && PRELAUNCH_LEVEL_SELECT && !activePrototype && !busy) { screen = 'level-select'; render(); return; }

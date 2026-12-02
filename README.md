@@ -18,6 +18,14 @@ The board fits the available viewport, supports pinch zoom and panning, and has 
 
 The full-screen title scene uses an original static portrait landscape at `public/branding/arrow-adventure-title-scene.svg`; the approved square logo remains unchanged for icons and credits. During prelaunch development, it presents Play, Continue, Select Level, Settings, and Credits. Select Level opens a mobile-friendly list generated from the active catalog. A selected test run is temporary and isolated: it never writes campaign completion, position, arrows, or hearts, and a refresh ends the test run. The pause menu can restart, select another level, or return to the title. The selector is controlled by the production build's `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` flag; change its value from `true` to `false` in `.github/workflows/pages.yml` for the public-launch build. The disabled variant is built and checked in the same release workflow. The in-game menu offers resume, restart, settings, and return to title. Settings save Light/Dark/Automatic appearance, optional background music, and independently optional sound effects. Background music is a quiet synthesized original loop; it is off by default. The game does not pause or replace music from Apple Music, Spotify, or other services.
 
+## Mechanics Lab (prelaunch)
+
+Open **Select Level / Mechanics Lab** for twelve separate experiments: fixed obstacles, black holes, paired portals, directional gates, latching switches, and combinations. Lab runs use three hearts, restart, pause, settings, zoom, pan and reset view. They never write campaign progress. Reload returns safely to the title screen. Devices are activated by moving arrows, not direct taps.
+
+Both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_MECHANICS_LAB=true` are required. The production workflow enables both during prelaunch. Set the lab flag to `false` to disable it independently; set both to `false` for public launch. Disabled artifacts exclude the lab catalog and navigation. QA remains paused.
+
+See [Round 15 implementation and limits](docs/ROUND_15_MECHANICS_LAB.md) and [static previews and exact audits](docs/previews/round-15-mechanics-lab/README.md). These are small behavior experiments; they do not extend the eleven-level campaign.
+
 ## Local development and validation
 
 Requires Node.js 22 or later and npm.

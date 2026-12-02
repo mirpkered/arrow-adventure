@@ -1,6 +1,7 @@
 /// <reference types="vite/client" />
 
 interface ImportMetaEnv {
+  readonly VITE_ENABLE_MECHANICS_LAB?: string;
   readonly VITE_QA_MODE?: string;
   readonly VITE_CANDIDATE_SHA?: string;
   readonly VITE_ENABLE_PRELAUNCH_LEVEL_SELECT?: string;

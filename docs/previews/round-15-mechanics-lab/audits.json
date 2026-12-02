@@ -1,0 +1,628 @@
+[
+  {
+    "id": "lab-blocker-001",
+    "title": "First Obstacle",
+    "grid": [
+      6,
+      6
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "stone",
+        "kind": "blocker",
+        "at": {
+          "x": 3,
+          "y": 3
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 80.4,
+    "initialMoveChecksMs": 14.66,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-blocker-002",
+    "title": "The Narrow Passage",
+    "grid": [
+      8,
+      8
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "stone1",
+        "kind": "blocker",
+        "at": {
+          "x": 2,
+          "y": 2
+        }
+      },
+      {
+        "id": "stone2",
+        "kind": "blocker",
+        "at": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "id": "stone3",
+        "kind": "blocker",
+        "at": {
+          "x": 6,
+          "y": 5
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 91.36,
+    "initialMoveChecksMs": 40.72,
+    "minimumAuthoredHeadTailClearance": 2.115845579595325,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-hole-001",
+    "title": "Into the Void",
+    "grid": [
+      6,
+      6
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 5,
+          "y": 2
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: absorbed",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 34.06,
+    "initialMoveChecksMs": 10.6,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-hole-002",
+    "title": "The Hungry Path",
+    "grid": [
+      8,
+      8
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "id": "stone",
+        "kind": "blocker",
+        "at": {
+          "x": 3,
+          "y": 3
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: absorbed",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 44.76,
+    "initialMoveChecksMs": 17.28,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-hole-003",
+    "title": "Two Destinations",
+    "grid": [
+      8,
+      9
+    ],
+    "arrows": 4,
+    "devices": [
+      {
+        "id": "void1",
+        "kind": "hole",
+        "at": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "id": "void2",
+        "kind": "hole",
+        "at": {
+          "x": 3,
+          "y": 7
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 12,
+      "transitions": 20,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 3,
+      "witness": [
+        "b: exit",
+        "a: absorbed",
+        "c: exit",
+        "d: absorbed"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 165.44,
+    "initialMoveChecksMs": 37.01,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-portal-001",
+    "title": "Through the Looking Glass",
+    "grid": [
+      7,
+      7
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 5
+        },
+        "partner": "P"
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit via P",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 42.24,
+    "initialMoveChecksMs": 14.82,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-portal-002",
+    "title": "The Other Side",
+    "grid": [
+      9,
+      9
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 6
+        },
+        "partner": "P"
+      },
+      {
+        "id": "stone",
+        "kind": "blocker",
+        "at": {
+          "x": 5,
+          "y": 7
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit via P",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 46.58,
+    "initialMoveChecksMs": 13.93,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-portal-003",
+    "title": "Double Passage",
+    "grid": [
+      9,
+      10
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 1,
+          "y": 5
+        },
+        "partner": "P"
+      },
+      {
+        "id": "R",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 5
+        },
+        "partner": "S"
+      },
+      {
+        "id": "S",
+        "kind": "portal",
+        "at": {
+          "x": 5,
+          "y": 8
+        },
+        "partner": "R"
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit via P,R",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 42.78,
+    "initialMoveChecksMs": 21.55,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-gate-001",
+    "title": "One Way",
+    "grid": [
+      7,
+      7
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "gate",
+        "kind": "gate",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "open": false
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 6,
+      "transitions": 7,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "b: exit",
+        "a: exit",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 42.12,
+    "initialMoveChecksMs": 19.52,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-gate-002",
+    "title": "Change the Way",
+    "grid": [
+      8,
+      8
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "switch",
+        "kind": "switch",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "gate": "gate"
+      },
+      {
+        "id": "gate",
+        "kind": "gate",
+        "at": {
+          "x": 5,
+          "y": 2
+        },
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "open": false
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 10,
+      "transitions": 15,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 3,
+      "witness": [
+        "a: activated switch",
+        "b: exit",
+        "a: exit",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 57.74,
+    "initialMoveChecksMs": 13.85,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-combined-001",
+    "title": "Chain Reaction",
+    "grid": [
+      9,
+      9
+    ],
+    "arrows": 3,
+    "devices": [
+      {
+        "id": "switch",
+        "kind": "switch",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "gate": "gate"
+      },
+      {
+        "id": "gate",
+        "kind": "gate",
+        "at": {
+          "x": 5,
+          "y": 2
+        },
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "open": false
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 7,
+          "y": 2
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 10,
+      "transitions": 15,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 3,
+      "witness": [
+        "a: activated switch",
+        "b: exit",
+        "a: absorbed",
+        "c: exit"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 60.4,
+    "initialMoveChecksMs": 11.92,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  },
+  {
+    "id": "lab-combined-002",
+    "title": "Mechanical Maze",
+    "grid": [
+      10,
+      10
+    ],
+    "arrows": 4,
+    "devices": [
+      {
+        "id": "switch",
+        "kind": "switch",
+        "at": {
+          "x": 3,
+          "y": 2
+        },
+        "gate": "gate"
+      },
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 2
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 2,
+          "y": 6
+        },
+        "partner": "P"
+      },
+      {
+        "id": "gate",
+        "kind": "gate",
+        "at": {
+          "x": 4,
+          "y": 6
+        },
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "open": false
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 6
+        }
+      },
+      {
+        "id": "stone",
+        "kind": "blocker",
+        "at": {
+          "x": 5,
+          "y": 7
+        }
+      }
+    ],
+    "audit": {
+      "exact": true,
+      "states": 9,
+      "transitions": 11,
+      "wins": 1,
+      "deadlocks": [],
+      "initialActions": 2,
+      "witness": [
+        "a: activated switch",
+        "c: exit",
+        "d: exit",
+        "b: exit",
+        "a: absorbed via P"
+      ],
+      "cycles": 0
+    },
+    "auditMs": 113.9,
+    "initialMoveChecksMs": 15.37,
+    "minimumAuthoredHeadTailClearance": 1.9689999999999988,
+    "minimumDeviceRouteCenterlineClearance": 1
+  }
+]

@@ -1,5 +1,9 @@
 # Arrow Adventure Roadmap
 
+## Round 15: Mechanics Lab
+
+Twelve small isolated experiments cover obstacles, absorption, portals, directional gates, latching switches and combinations. A separate exact state search certifies all reachable successful-action states. Both prelaunch flags are required. The eleven campaign levels and v5 saves remain unchanged. Physical iPhone review is pending. See [Round 15](ROUND_15_MECHANICS_LAB.md).
+
 ## Round 14A: fresh unfinished levels
 
 Completion persists; unfinished board state does not. Continue opens a fresh current unfinished level. Schema v5 migrates explicit completion credit from v3/v4 while preserving independent settings. Pause and Settings retain the live board in memory. Level Select stays isolated. See [Persistence](PERSISTENCE.md).
