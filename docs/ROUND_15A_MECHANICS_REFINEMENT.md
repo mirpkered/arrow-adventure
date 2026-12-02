@@ -70,4 +70,10 @@ A local Vite browser session was checked at 320×568, 390×844, 430×932, and 12
 
 The enabled lab production build must include the active catalog markers. Builds with the lab disabled must omit those markers, including when the prelaunch selector itself remains enabled. The public-launch build disables both flags. Production continues to build from `/arrow-adventure/`; this change does not touch QA.
 
-Validation commands and outcomes, final branch/main commits, production workflow run, live deployment metadata, required-asset checks, and production URL verification are recorded after the release gate completes.
+## Production release
+
+The first validated Round 15A release was promoted from `round-15a/mechanics-refinement` to `main` as source `62b597c160873876d50d63727002659109c0ae55`. [Production workflow run 46936399742](https://github.com/mirpkered/arrow-adventure/actions/runs/46936399742) completed successfully: the full test suite, TypeScript validation, enabled prelaunch build, selector-only build, public-launch build, production artifact checks, Pages deploy, and post-deploy verifier all passed.
+
+The live site at [arrow-adventure](https://mirpkered.github.io/arrow-adventure/) returned HTTP 200. Its `deployment.json` reported source `62b597c160873876d50d63727002659109c0ae55` and the workflow URL above. The production verifier checked the page, project-path manifest, referenced icons, and both branding assets (9 assets total). The JavaScript and CSS assets returned HTTP 200. The production build contains the ten Mechanics Lab experiments behind the two prelaunch flags, while the workflow separately verified builds with the lab disabled and with all prelaunch controls disabled.
+
+`ENABLE_TEMPORARY_PRODUCTION_SYNC` remains `false`. QA remains paused and was not modified. Physical iPhone review of countdown readability, diagonal portal emergence, absorption pacing, and pinch interaction is still outstanding.
