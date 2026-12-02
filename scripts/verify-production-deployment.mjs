@@ -20,12 +20,38 @@ const fetchWithRetry = async (url, options = {}) => {
 };
 const readJson = async (url) => (await fetchWithRetry(url)).json();
 
-const record = await readJson(new URL('deployment.json', base));
-if (record.environment !== 'production' || record.sourceRepository !== 'mirpkered/arrow-adventure'
-  || record.sourceCommit !== expectedSha || record.productionWorkflowRun !== expectedWorkflowRun
-  || 'qaWorkflowRun' in record) {
-  throw new Error(`Production metadata does not identify the expected QA-independent source ${expectedSha}.`);
+const matchesExpectedRecord = (record) => record.environment === 'production'
+  && record.sourceRepository === 'mirpkered/arrow-adventure'
+  && record.sourceCommit === expectedSha
+  && record.productionWorkflowRun === expectedWorkflowRun
+  && !('qaWorkflowRun' in record);
+
+// Pages may serve a cached deployment.json briefly after deploying the new
+// artifact. Poll for the expected run identity instead of failing on that
+// transient stale response. The unique query and no-store directive avoid
+// reusing a cached metadata response between attempts.
+let record;
+let lastMetadata = 'no response';
+for (let attempt = 0; attempt < 20; attempt += 1) {
+  try {
+    const metadataUrl = new URL('deployment.json', base);
+    metadataUrl.searchParams.set('verifyAttempt', `${Date.now()}-${attempt}`);
+    const response = await fetch(metadataUrl, { cache: 'no-store', signal: AbortSignal.timeout(15000) });
+    if (!response.ok) lastMetadata = `HTTP ${response.status}`;
+    else {
+      const candidate = await response.json();
+      if (matchesExpectedRecord(candidate)) {
+        record = candidate;
+        break;
+      }
+      lastMetadata = JSON.stringify({ sourceCommit: candidate.sourceCommit, productionWorkflowRun: candidate.productionWorkflowRun });
+    }
+  } catch (error) {
+    lastMetadata = String(error);
+  }
+  if (attempt < 19) await pause(5000);
 }
+if (!record) throw new Error(`Production metadata did not converge to ${expectedSha} / ${expectedWorkflowRun}; last response: ${lastMetadata}`);
 
 const page = await fetchWithRetry(base);
 const html = await page.text();

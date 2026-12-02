@@ -44,8 +44,11 @@ describe('production-only release pipeline', () => {
     expect(productionStamp).toContain('sourceCommit');
     expect(productionStamp).toContain('productionWorkflowRun');
     expect(productionStamp).not.toContain('qaWorkflowRun');
-    expect(productionDeployVerifier).toContain('record.sourceCommit !== expectedSha');
-    expect(productionDeployVerifier).toContain("'qaWorkflowRun' in record");
+    expect(productionDeployVerifier).toContain('matchesExpectedRecord(candidate)');
+    expect(productionDeployVerifier).toContain("!('qaWorkflowRun' in record)");
+    expect(productionDeployVerifier).toContain("metadataUrl.searchParams.set('verifyAttempt'");
+    expect(productionDeployVerifier).toContain("cache: 'no-store'");
+    expect(productionDeployVerifier).toContain('attempt < 20');
     expect(productionDeployVerifier).toContain('site.webmanifest');
   });
 
