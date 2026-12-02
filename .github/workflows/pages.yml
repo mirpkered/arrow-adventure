@@ -52,6 +52,7 @@ jobs:
         run: |
           node scripts/verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled
           node scripts/verify-mechanics-lab-build.mjs dist-prelaunch-disabled disabled
+          node scripts/verify-campaign-mechanics-build.mjs dist-prelaunch-disabled
 
       - name: Build the prelaunch production Pages path
         env:
@@ -60,7 +61,9 @@ jobs:
         run: npm run build -- --base=/arrow-adventure/
 
       - name: Confirm prelaunch production includes Level Select
-        run: node scripts/verify-prelaunch-level-select.mjs dist enabled
+        run: |
+          node scripts/verify-prelaunch-level-select.mjs dist enabled
+          node scripts/verify-campaign-mechanics-build.mjs dist
 
       - name: Build the prelaunch selector without Mechanics Lab
         env:
@@ -72,6 +75,7 @@ jobs:
         run: |
           node scripts/verify-prelaunch-level-select.mjs dist-selector-without-lab enabled
           node scripts/verify-mechanics-lab-build.mjs dist-selector-without-lab disabled
+          node scripts/verify-campaign-mechanics-build.mjs dist-selector-without-lab
 
       - name: Verify production artifact and exclude QA tools
         run: |

@@ -11,6 +11,9 @@ import { arrowCompositionBounds, BoardViewport } from './app/viewport';
 import { boardGridMarkup } from './app/boardGrid';
 import { renderLevelSelect, selectableLevel } from './app/levelSelect';
 import type { Arrow, Level, Point } from './game/types';
+import { labFrame, simulateLabMove, transitionLab } from './game/mechanicsLab/engine';
+import { countdownValue, initialLabState, type LabLevel, type LabMove, type LabState } from './game/mechanicsLab/types';
+import { labArrowSvg, labDevicesSvg } from './game/mechanicsLab/render';
 import { legalMoves } from './game/stateAudit';
 import type { DiagnosticFlags, QABoardSnapshot } from './qa/qaPanel';
 import './style.css';
@@ -45,6 +48,8 @@ type QAPrototypeReturnState = {
   arrows: Arrow[];
   hearts: number;
   redArrowIds: string[];
+  mechanicLevel: LabLevel | null;
+  mechanicState: LabState;
   notice: string;
   temporaryQARun: boolean;
   testSession: boolean;
@@ -56,6 +61,11 @@ let prototypeReturnState: QAPrototypeReturnState | null = null;
 let session: PrototypeSession = { levelNumber: 1 };
 let catalogEntry = getCuratedLevel(1)!;
 let level: Level = catalogEntry.puzzle;
+let campaignMechanicLevel: LabLevel | null = null;
+let campaignMechanicState: LabState = { remaining: [] };
+let changingMechanicDevices = new Set<string>();
+let vanishingMechanicDevices = new Set<string>();
+let mechanicVanishTimer = 0;
 let arrows: Arrow[] = [];
 let completedIds = new Set<string>(savedGame?.completedLevelIds ?? []);
 let hearts = 3;
@@ -96,6 +106,14 @@ function applyStrokeWidth(): void {
 
 function getLevel(number: number) { return getCuratedLevel(number); }
 
+function mechanicLevelForEntry(entry: typeof catalogEntry): LabLevel | null {
+  if (!entry.devices?.length) return null;
+  const kinds = new Set(entry.devices.map(({ kind }) => kind));
+  const group: LabLevel['group'] = kinds.size > 1 ? 'Combined Mechanics'
+    : kinds.has('portal') ? 'Portals' : kinds.has('hole') ? 'Black Holes' : 'Countdown Blockers';
+  return { id: entry.id, title: entry.title, group, purpose: entry.mechanicIntroduction ?? entry.designNote, puzzle: entry.puzzle, devices: entry.devices };
+}
+
 /** Animation frames are never persisted; only campaign identity and completion credits are saved. */
 function persistProgress(completed = false): void {
   const kind = activePrototype ? 'prototype-review' : testSession ? 'prelaunch-level-select' : 'adventure';
@@ -119,6 +137,11 @@ function startLevel(number: number, temporaryQA = false, isTestSession = false):
   session = { levelNumber: entry.number };
   catalogEntry = entry;
   level = entry.puzzle;
+  campaignMechanicLevel = mechanicLevelForEntry(entry);
+  campaignMechanicState = campaignMechanicLevel ? initialLabState(campaignMechanicLevel) : { remaining: [] };
+  changingMechanicDevices.clear();
+  vanishingMechanicDevices.clear();
+  clearTimeout(mechanicVanishTimer);
   const run = createRun(level);
   arrows = run.arrows;
   hearts = run.hearts;
@@ -170,6 +193,8 @@ function capturePrototypeReturnState(): QAPrototypeReturnState {
     arrows: copyArrows(arrows),
     hearts,
     redArrowIds: [...redArrowIds],
+    mechanicLevel: campaignMechanicLevel,
+    mechanicState: { remaining: [...campaignMechanicState.remaining] },
     notice,
     temporaryQARun,
     testSession,
@@ -197,6 +222,8 @@ function startPrototypeReview(id: string): void {
   animationToken += 1;
   actionGate.reset();
   activePrototype = selection.prototype;
+  campaignMechanicLevel = null;
+  campaignMechanicState = { remaining: [] };
   level = selection.prototype.puzzle;
   arrows = selection.run.arrows;
   hearts = selection.run.hearts;
@@ -233,6 +260,8 @@ function leavePrototypeReview(): void {
   activePrototype = null;
   prototypeReturnState = null;
   level = saved.level;
+  campaignMechanicLevel = saved.mechanicLevel;
+  campaignMechanicState = { remaining: [...saved.mechanicState.remaining] };
   arrows = copyArrows(saved.arrows);
   hearts = saved.hearts;
   redArrowIds = new Set(saved.redArrowIds);
@@ -284,7 +313,7 @@ function arrowMarkup(arrow: Arrow): string {
 function boardMarkup(): string {
   const box = viewport.viewBox;
   return `<div class="board-wrap"><svg class="board" width="100%" height="100%" viewBox="${box.x} ${box.y} ${box.width} ${box.height}" role="group" aria-label="Puzzle board, ${arrows.length} arrows remaining" aria-roledescription="zoomable puzzle board">
-    ${boardGridMarkup(level.width, level.height, diagnostics.geometry, level.grid)}${arrows.map(arrowMarkup).join('')}
+    ${boardGridMarkup(level.width, level.height, diagnostics.geometry, level.grid)}${arrows.map(arrowMarkup).join('')}${campaignMechanicLevel ? labDevicesSvg(campaignMechanicLevel, campaignMechanicState, vanishingMechanicDevices, changingMechanicDevices) : ''}
   </svg></div>`;
 }
 
@@ -294,7 +323,18 @@ function fitBoardToComposition(preserveZoom = false): void {
   if (!boardWrap || !board) return;
   const rect = boardWrap.getBoundingClientRect();
   if (rect.width < 1 || rect.height < 1) return;
-  viewport.fitToContent(arrowCompositionBounds(level.arrows, activePathOffset()), rect.width, rect.height, 0.12, preserveZoom);
+  let bounds = arrowCompositionBounds(level.arrows, activePathOffset());
+  if (bounds && campaignMechanicLevel) {
+    const devices = campaignMechanicLevel.devices;
+    for (const device of devices) {
+      const radius = device.kind === 'countdown' ? .43 : .5;
+      bounds = {
+        minX: Math.min(bounds.minX, device.at.x - radius), minY: Math.min(bounds.minY, device.at.y - radius),
+        maxX: Math.max(bounds.maxX, device.at.x + radius), maxY: Math.max(bounds.maxY, device.at.y + radius),
+      };
+    }
+  }
+  viewport.fitToContent(bounds, rect.width, rect.height, 0.12, preserveZoom);
   const box = viewport.viewBox;
   board.setAttribute('viewBox', `${box.x} ${box.y} ${box.width} ${box.height}`);
 }
@@ -318,6 +358,22 @@ function updateAnimatedArrow(group: SVGGElement, arrow: Arrow, path: Point[]): v
   tailDot.setAttribute('cy', `${tail.y}`);
   const [tip, wingA, wingB] = arrowHeadForActiveGrid(path);
   head.setAttribute('d', `M ${tip.x} ${tip.y} L ${wingA.x} ${wingA.y} L ${wingB.x} ${wingB.y} Z`);
+}
+
+function animateMechanicDistance(arrow: Arrow, group: SVGGElement, move: LabMove, startDistance: number, endDistance: number, speed: number, token: number, done: () => void): void {
+  const startedAt = performance.now();
+  const duration = movementDuration(Math.abs(endDistance - startDistance), speed, reducedMotion);
+  const tick = (now: number) => {
+    if (token !== animationToken) return;
+    const progress = Math.min(1, (now - startedAt) / duration);
+    const traveled = startDistance + (endDistance - startDistance) * progress;
+    const parts = labFrame(move, traveled);
+    const hideHead = move.kind === 'absorbed' && traveled >= move.routeLength - move.bodyLength;
+    group.innerHTML = labArrowSvg(parts, redArrowIds.has(arrow.id), hideHead);
+    if (progress < 1) requestAnimationFrame(tick);
+    else done();
+  };
+  requestAnimationFrame(tick);
 }
 
 function animateDistance(arrow: Arrow, group: SVGGElement, startDistance: number, endDistance: number, speed: number, token: number, done: () => void): void {
@@ -349,9 +405,10 @@ function attemptMove(id: string): void {
   if (busy || screen !== 'game') return;
   const arrow = arrows.find((item) => item.id === id);
   if (!arrow || !actionGate.accept(performance.now())) return;
-  const result = simulateMove(arrow, arrows.filter((item) => item.id !== id), level.width, level.height, level.grid);
   const group = [...app.querySelectorAll<SVGGElement>('[data-arrow]')].find((item) => item.dataset.arrow === id);
   if (!group) return;
+  if (campaignMechanicLevel) { attemptMechanicMove(arrow, group); return; }
+  const result = simulateMove(arrow, arrows.filter((item) => item.id !== id), level.width, level.height, level.grid);
   const original = arrow.path.map((point) => ({ ...point }));
   busy = true;
   animatingId = id;
@@ -401,6 +458,83 @@ function attemptMove(id: string): void {
       }
     }
     render();
+  });
+}
+
+function attemptMechanicMove(arrow: Arrow, group: SVGGElement): void {
+  const mechanicLevel = campaignMechanicLevel;
+  if (!mechanicLevel) return;
+  const move = simulateLabMove(mechanicLevel, campaignMechanicState, arrow.id);
+  busy = true;
+  animatingId = arrow.id;
+  group.classList.add('moving');
+  const token = ++animationToken;
+  if (move.kind === 'blocked') {
+    hearts = loseHeart(hearts);
+    notice = `Blocked by ${move.blockedBy ?? 'an obstacle'}. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
+    updateHearts();
+    const noticeNode = app.querySelector<HTMLElement>('.prompt-row');
+    if (noticeNode) noticeNode.textContent = notice;
+    animateMechanicDistance(arrow, group, move, 0, move.distance, NORMAL_MOVE_SPEED * speedMultiplier, token, () => {
+      if (token !== animationToken) return;
+      redArrowIds.add(arrow.id);
+      group.classList.add('is-red', 'at-impact');
+      window.setTimeout(() => group.classList.remove('at-impact'), 120);
+      audio.play('blocked');
+      animateMechanicDistance(arrow, group, move, move.distance, 0, RETURN_MOVE_SPEED * speedMultiplier, token, () => {
+        if (token !== animationToken) return;
+        arrow.path = level.arrows.find(({ id }) => id === arrow.id)?.path ?? arrow.path;
+        finishStableAction();
+      });
+    });
+    return;
+  }
+
+  const before = campaignMechanicState;
+  notice = '';
+  const noticeNode = app.querySelector<HTMLElement>('.prompt-row');
+  if (noticeNode) noticeNode.textContent = '';
+  animateMechanicDistance(arrow, group, move, 0, move.distance, NORMAL_MOVE_SPEED * speedMultiplier, token, () => {
+    if (token !== animationToken) return;
+    const next = transitionLab(campaignMechanicState, arrow.id, move);
+    changingMechanicDevices.clear();
+    vanishingMechanicDevices.clear();
+    for (const device of mechanicLevel.devices) if (device.kind === 'countdown') {
+      const previous = countdownValue(mechanicLevel, before, device);
+      const current = countdownValue(mechanicLevel, next, device);
+      if (previous !== current) changingMechanicDevices.add(device.id);
+      if (previous > 0 && current === 0) vanishingMechanicDevices.add(device.id);
+    }
+    campaignMechanicState = next;
+    arrows = arrows.filter((item) => item.id !== arrow.id);
+    redArrowIds.delete(arrow.id);
+    animatingId = null;
+    busy = false;
+    actionGate.reset();
+    audio.play(move.kind === 'absorbed' ? 'absorb' : move.portals.length ? 'portal' : 'clear');
+    const opened = [...vanishingMechanicDevices];
+    notice = opened.length ? `Countdown blocker${opened.length > 1 ? 's' : ''} ${opened.join(', ')} opened.`
+      : move.kind === 'absorbed' ? 'The arrow was absorbed. The black hole remains.'
+        : move.portals.length ? 'Through the portal and clear.' : '';
+    if (completeLevel(arrows)) {
+      screen = 'complete';
+      audio.play('level');
+      if (!activePrototype && !testSession) {
+        completedIds.add(catalogEntry.id);
+        const nextSession = advanceSession(session, CURATED_LEVELS.length);
+        if (nextSession) session = nextSession;
+        persistProgress(true);
+      }
+    }
+    render();
+    if (changingMechanicDevices.size || vanishingMechanicDevices.size) {
+      clearTimeout(mechanicVanishTimer);
+      mechanicVanishTimer = window.setTimeout(() => {
+        changingMechanicDevices.clear();
+        vanishingMechanicDevices.clear();
+        if (screen === 'game') render();
+      }, 300);
+    }
   });
 }
 
@@ -597,11 +731,11 @@ function renderGame(): void {
       <button class="icon-button view-button" data-action="zoom-reset" aria-label="Reset puzzle zoom" type="button">⌖</button>
       <button class="icon-button menu-button" data-action="pause" aria-label="Pause and menu" type="button">Ⅱ</button>
     </header>
-    <div class="prompt-row" aria-live="polite">${escapeHtml(notice || 'Find an arrow with a clear path out.')}</div>
+    <div class="prompt-row" aria-live="polite">${escapeHtml(notice || campaignMechanicLevel?.purpose || 'Find an arrow with a clear path out.')}</div>
     ${boardMarkup()}
     <footer class="game-bottom"><span>${activePrototype ? `Prototype ${prototypeLetter} - ` : ''}${arrows.length} ${arrows.length === 1 ? 'arrow' : 'arrows'} remaining</span><span class="level-progress">${activePrototype ? `PROTOTYPE ${prototypeLetter} / ${prototypeReviewModule?.PROTOTYPE_REVIEWS.length ?? 3}` : `${catalogEntry.number} / ${CURATED_LEVELS.length}`}</span></footer>
     ${leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true"><h2>Leave level?</h2><p>Your current puzzle will restart when you return.</p><button class="primary-button" data-action="keep-playing">KEEP PLAYING</button><button class="secondary-button" data-action="leave-level">LEAVE LEVEL</button></section></div>` : ''}
-    ${isPaused && !leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : testSession ? 'PRELAUNCH TEST' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2><button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
+    ${isPaused && !leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="pause-title"><button class="sheet-close" data-action="resume" aria-label="Resume">×</button><span class="eyebrow">${activePrototype ? 'PROTOTYPE REVIEW' : testSession ? 'PRELAUNCH TEST' : 'PUZZLE PAUSED'}</span><h2 id="pause-title">Take your time.</h2>${campaignMechanicLevel ? `<p class="mechanic-help-copy">${escapeHtml(campaignMechanicLevel.purpose)}</p>` : ''}<button class="primary-button" data-action="resume">RESUME</button><button class="secondary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="settings">SETTINGS</button><button class="quiet-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
     ${isOut && !leavePending ? `<div class="overlay-scrim"><section class="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="out-title"><span class="eyebrow">THREE HEARTS USED</span><h2 id="out-title">Try another route.</h2><button class="primary-button" data-action="restart">RESTART PUZZLE</button><button class="secondary-button" data-action="${returnAction}">${returnLabel}</button>${testSession ? '<button class="quiet-button" data-action="title">RETURN TO TITLE</button>' : ''}</section></div>` : ''}
   </main>`;
   bindQATrigger();

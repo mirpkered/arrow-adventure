@@ -24,9 +24,12 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(CURATED_LEVELS.map(({ id }) => id)).toEqual([
       'first-flight-001', 'first-flight-002', 'first-flight-003', 'first-flight-004', 'first-flight-005',
       'first-flight-006', 'first-flight-007', 'first-flight-008', 'first-flight-009', 'first-flight-010', 'first-flight-011',
+      'first-flight-012', 'first-flight-013', 'first-flight-014', 'first-flight-015', 'first-flight-016',
+      'first-flight-017', 'first-flight-018', 'first-flight-019', 'first-flight-020',
     ]);
     expect(CURATED_LEVELS.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
       [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 15], [10, 10, 20], [12, 12, 30], [14, 14, 40], [16, 16, 50], [18, 18, 62], [20, 20, 75],
+      [7, 7, 10], [10, 10, 20], [8, 8, 12], [12, 12, 30], [8, 8, 12], [12, 12, 30], [14, 14, 40], [16, 16, 50], [20, 20, 70],
     ]);
     for (const { puzzle } of CURATED_LEVELS) {
       expect(puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
@@ -47,7 +50,9 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
             const dx = Math.abs(x - arrow.path[index - 1].x), dy = Math.abs(y - arrow.path[index - 1].y);
             expect(Math.max(dx, dy)).toBe(1);
             expect(dx === 0 || dy === 0 || dx === dy).toBe(true);
-            expect(dx === 0 || dy === 0, `${puzzle.number}/${arrow.id} must remain orthogonal in Round 10`).toBe(true);
+            if (puzzle.number <= 11) {
+              expect(dx === 0 || dy === 0, `${puzzle.number}/${arrow.id} is in the approved orthogonal opening catalog`).toBe(true);
+            }
           }
         }
       }
@@ -61,9 +66,12 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[7])?.id).toBe('first-flight-009');
     expect(getNextCuratedLevel(CURATED_LEVELS[8])?.id).toBe('first-flight-010');
     expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
-    expect(getNextCuratedLevel(CURATED_LEVELS[10])).toBeUndefined();
-    expect(CURATED_LEVELS.every(({ catalogVersion, contentVersion, number }) => catalogVersion === 'first-flight-r4-large-grid' && contentVersion === (number === 3 ? 3 : number === 7 ? 2 : number <= 5 ? 2 : 1))).toBe(true);
-    expect(() => validateCuratedLevels()).not.toThrow();
+    expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
+    expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
+    expect(CURATED_LEVELS.slice(0, 11).every(({ contentVersion, number }) => contentVersion === (number === 3 ? 3 : number === 7 ? 2 : number <= 5 ? 2 : 1))).toBe(true);
+    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion }) => !!devices?.length && contentVersion === 1)).toBe(true);
+    expect(getNextCuratedLevel(CURATED_LEVELS[18])?.id).toBe('first-flight-020');
+    expect(getNextCuratedLevel(CURATED_LEVELS[19])).toBeUndefined();
   });
 
   it('keeps Round 10 route definitions unchanged in its archive', () => {

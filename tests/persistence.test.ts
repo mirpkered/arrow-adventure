@@ -68,9 +68,10 @@ describe('permanent progression persistence', () => {
     const save={version:5 as const,currentLevelId:CURATED_LEVELS[9].id,completedLevelIds:CURATED_LEVELS.slice(0,10).map(x=>x.id)};
     expect(campaignTarget(save,CURATED_LEVELS)?.number).toBe(11);
     save.completedLevelIds.push(CURATED_LEVELS[10].id);
-    expect(campaignTarget(save,CURATED_LEVELS)).toBeUndefined();
-    const future={...CURATED_LEVELS[10],id:'first-flight-012',number:12};
-    expect(campaignTarget(save,[...CURATED_LEVELS,future])?.number).toBe(12);
+    expect(campaignTarget(save,CURATED_LEVELS)?.number).toBe(12);
+    save.completedLevelIds.push(CURATED_LEVELS[11].id);
+    const future={...CURATED_LEVELS[11],id:'first-flight-013',number:13};
+    expect(campaignTarget(save,[...CURATED_LEVELS,future])?.number).toBe(13);
   });
   it('ignores malformed records, filters retired identities, and isolates settings and QA',()=>{
     const prefs=JSON.stringify({version:1,appearance:'dark',backgroundMusic:true,soundEffects:false});

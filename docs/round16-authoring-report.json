@@ -1,0 +1,2374 @@
+[
+  {
+    "seed": 16012,
+    "reserveRoutes": [
+      "g02"
+    ],
+    "initialLegalMoves": [
+      "r12-02",
+      "r12-03"
+    ],
+    "witness": [
+      {
+        "arrowId": "r12-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r12-03",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r12-01",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r12-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r12-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r12-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r12-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r12-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r12-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r12-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [
+      "r12-01",
+      "r12-03"
+    ],
+    "totalRouteUnits": 49,
+    "pathLengthBands": {
+      "short": 3,
+      "medium": 7,
+      "long": 0
+    },
+    "interleavedPairs": 7,
+    "closeSegmentContacts": 129,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 5,
+      "south": 1,
+      "east": 2,
+      "west": 2
+    },
+    "id": "first-flight-012",
+    "title": "Into the Void",
+    "width": 7,
+    "height": 7,
+    "arrowCount": 10,
+    "devices": [
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 3,
+          "y": 0
+        }
+      }
+    ]
+  },
+  {
+    "seed": 16013,
+    "reserveRoutes": [
+      "g01",
+      "g02",
+      "g06"
+    ],
+    "initialLegalMoves": [
+      "r13-03",
+      "r13-04",
+      "r13-06",
+      "r13-12",
+      "r13-16",
+      "r13-17",
+      "r13-18"
+    ],
+    "witness": [
+      {
+        "arrowId": "r13-04",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r13-06",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r13-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r13-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r13-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r13-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r13-20",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r13-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r13-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r13-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r13-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r13-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r13-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r13-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r13-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r13-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r13-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r13-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r13-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r13-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [
+      "r13-04",
+      "r13-06",
+      "r13-20"
+    ],
+    "totalRouteUnits": 86,
+    "pathLengthBands": {
+      "short": 11,
+      "medium": 9,
+      "long": 0
+    },
+    "interleavedPairs": 12,
+    "closeSegmentContacts": 260,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 4,
+      "south": 6,
+      "east": 10,
+      "west": 0
+    },
+    "id": "first-flight-013",
+    "title": "The Hungry Weave",
+    "width": 10,
+    "height": 10,
+    "arrowCount": 20,
+    "devices": [
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 4
+        }
+      },
+      {
+        "id": "void-2",
+        "kind": "hole",
+        "at": {
+          "x": 10,
+          "y": 1
+        }
+      }
+    ]
+  },
+  {
+    "seed": 16111,
+    "reserveRoutes": [
+      "g01"
+    ],
+    "initialLegalMoves": [
+      "r14-10",
+      "r14-11",
+      "r14-12"
+    ],
+    "witness": [
+      {
+        "arrowId": "r14-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r14-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r14-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r14-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r14-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r14-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r14-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r14-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r14-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r14-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r14-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r14-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [],
+    "totalRouteUnits": 61,
+    "pathLengthBands": {
+      "short": 3,
+      "medium": 9,
+      "long": 0
+    },
+    "interleavedPairs": 7,
+    "closeSegmentContacts": 178,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 2,
+      "south": 6,
+      "east": 1,
+      "west": 3
+    },
+    "id": "first-flight-014",
+    "title": "Against the Count",
+    "width": 8,
+    "height": 8,
+    "arrowCount": 12,
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 1,
+          "y": 2
+        },
+        "initialCount": 3
+      }
+    ]
+  },
+  {
+    "seed": 16112,
+    "reserveRoutes": [
+      "g01",
+      "g04"
+    ],
+    "initialLegalMoves": [
+      "r15-01",
+      "r15-06",
+      "r15-25",
+      "r15-27"
+    ],
+    "witness": [
+      {
+        "arrowId": "r15-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r15-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r15-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r15-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r15-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r15-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r15-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r15-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r15-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r15-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r15-23",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r15-25",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r15-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r15-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r15-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r15-21",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r15-27",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r15-28",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r15-22",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r15-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      },
+      {
+        "arrowId": "r15-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 21
+      },
+      {
+        "arrowId": "r15-26",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 22
+      },
+      {
+        "arrowId": "r15-24",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 23
+      },
+      {
+        "arrowId": "r15-29",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 24
+      },
+      {
+        "arrowId": "r15-30",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 25
+      },
+      {
+        "arrowId": "r15-20",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 26
+      },
+      {
+        "arrowId": "r15-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 27
+      },
+      {
+        "arrowId": "r15-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 28
+      },
+      {
+        "arrowId": "r15-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 29
+      },
+      {
+        "arrowId": "r15-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 30
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [],
+    "totalRouteUnits": 130,
+    "pathLengthBands": {
+      "short": 15,
+      "medium": 15,
+      "long": 0
+    },
+    "interleavedPairs": 20,
+    "closeSegmentContacts": 413,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 12,
+      "south": 8,
+      "east": 5,
+      "west": 5
+    },
+    "id": "first-flight-015",
+    "title": "Locked Paths",
+    "width": 12,
+    "height": 12,
+    "arrowCount": 30,
+    "devices": [
+      {
+        "id": "count-5",
+        "kind": "countdown",
+        "at": {
+          "x": 12,
+          "y": 0
+        },
+        "initialCount": 5
+      },
+      {
+        "id": "count-12",
+        "kind": "countdown",
+        "at": {
+          "x": 11,
+          "y": 1
+        },
+        "initialCount": 12
+      }
+    ]
+  },
+  {
+    "seed": 16113,
+    "reserveRoutes": [
+      "g01",
+      "g02",
+      "g05"
+    ],
+    "initialLegalMoves": [
+      "r16-01",
+      "r16-02",
+      "r16-09",
+      "r16-10"
+    ],
+    "witness": [
+      {
+        "arrowId": "r16-02",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r16-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r16-05",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r16-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r16-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r16-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r16-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r16-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r16-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r16-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r16-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r16-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      }
+    ],
+    "portalInteractions": [
+      {
+        "arrowId": "r16-02",
+        "portals": [
+          "P"
+        ],
+        "direction": "north"
+      },
+      {
+        "arrowId": "r16-05",
+        "portals": [
+          "Q"
+        ],
+        "direction": "west"
+      }
+    ],
+    "absorptionArrows": [],
+    "totalRouteUnits": 57,
+    "pathLengthBands": {
+      "short": 5,
+      "medium": 7,
+      "long": 0
+    },
+    "interleavedPairs": 7,
+    "closeSegmentContacts": 142,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 1,
+      "south": 4,
+      "east": 2,
+      "west": 5
+    },
+    "id": "first-flight-016",
+    "title": "The Other Side",
+    "width": 8,
+    "height": 8,
+    "arrowCount": 12,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 5,
+          "y": 0
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 3
+        },
+        "partner": "P"
+      }
+    ]
+  },
+  {
+    "seed": 16308,
+    "reserveRoutes": [
+      "g01",
+      "g15",
+      "g18",
+      "g32"
+    ],
+    "initialLegalMoves": [
+      "r17-03",
+      "r17-10",
+      "r17-22",
+      "r17-26",
+      "r17-29",
+      "r17-30"
+    ],
+    "witness": [
+      {
+        "arrowId": "r17-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r17-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r17-22",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r17-26",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r17-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r17-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r17-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r17-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r17-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r17-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r17-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r17-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r17-12",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r17-29",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r17-21",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r17-27",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r17-24",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r17-28",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r17-30",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r17-25",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      },
+      {
+        "arrowId": "r17-23",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 21
+      },
+      {
+        "arrowId": "r17-20",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 22
+      },
+      {
+        "arrowId": "r17-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 23
+      },
+      {
+        "arrowId": "r17-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 24
+      },
+      {
+        "arrowId": "r17-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 25
+      },
+      {
+        "arrowId": "r17-02",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ],
+        "removalsAfter": 26
+      },
+      {
+        "arrowId": "r17-01",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 27
+      },
+      {
+        "arrowId": "r17-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 28
+      },
+      {
+        "arrowId": "r17-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 29
+      },
+      {
+        "arrowId": "r17-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 30
+      }
+    ],
+    "portalInteractions": [
+      {
+        "arrowId": "r17-01",
+        "portals": [
+          "P"
+        ],
+        "direction": "southwest"
+      },
+      {
+        "arrowId": "r17-02",
+        "portals": [
+          "Q"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r17-12",
+        "portals": [
+          "Q"
+        ],
+        "direction": "east"
+      }
+    ],
+    "absorptionArrows": [],
+    "totalRouteUnits": 122.41421356237309,
+    "pathLengthBands": {
+      "short": 15,
+      "medium": 15,
+      "long": 0
+    },
+    "interleavedPairs": 14,
+    "closeSegmentContacts": 339,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 0,
+      "south": 11,
+      "east": 14,
+      "west": 4
+    },
+    "id": "first-flight-017",
+    "title": "Crossroads",
+    "width": 12,
+    "height": 12,
+    "arrowCount": 30,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 2,
+          "y": 6
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 6,
+          "y": 5
+        },
+        "partner": "P"
+      }
+    ]
+  },
+  {
+    "seed": 16018,
+    "reserveRoutes": [
+      "g17",
+      "g23",
+      "g34",
+      "g40"
+    ],
+    "initialLegalMoves": [
+      "r18-02",
+      "r18-03",
+      "r18-08",
+      "r18-24",
+      "r18-31",
+      "r18-34",
+      "r18-37",
+      "r18-38",
+      "r18-39"
+    ],
+    "witness": [
+      {
+        "arrowId": "r18-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r18-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r18-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r18-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r18-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r18-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r18-20",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r18-24",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r18-31",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r18-34",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r18-37",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r18-38",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r18-32",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r18-25",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r18-35",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r18-28",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r18-39",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r18-40",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r18-30",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r18-36",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      },
+      {
+        "arrowId": "r18-04",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 21
+      },
+      {
+        "arrowId": "r18-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 22
+      },
+      {
+        "arrowId": "r18-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 23
+      },
+      {
+        "arrowId": "r18-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 24
+      },
+      {
+        "arrowId": "r18-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 25
+      },
+      {
+        "arrowId": "r18-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 26
+      },
+      {
+        "arrowId": "r18-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 27
+      },
+      {
+        "arrowId": "r18-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 28
+      },
+      {
+        "arrowId": "r18-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 29
+      },
+      {
+        "arrowId": "r18-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 30
+      },
+      {
+        "arrowId": "r18-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 31
+      },
+      {
+        "arrowId": "r18-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 32
+      },
+      {
+        "arrowId": "r18-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 33
+      },
+      {
+        "arrowId": "r18-23",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 34
+      },
+      {
+        "arrowId": "r18-29",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 35
+      },
+      {
+        "arrowId": "r18-26",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 36
+      },
+      {
+        "arrowId": "r18-21",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 37
+      },
+      {
+        "arrowId": "r18-22",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 38
+      },
+      {
+        "arrowId": "r18-27",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 39
+      },
+      {
+        "arrowId": "r18-33",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 40
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [
+      "r18-04",
+      "r18-22",
+      "r18-24"
+    ],
+    "totalRouteUnits": 161,
+    "pathLengthBands": {
+      "short": 23,
+      "medium": 17,
+      "long": 0
+    },
+    "interleavedPairs": 26,
+    "closeSegmentContacts": 502,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 12,
+      "south": 12,
+      "east": 3,
+      "west": 13
+    },
+    "id": "first-flight-018",
+    "title": "The Gathering",
+    "width": 14,
+    "height": 14,
+    "arrowCount": 40,
+    "devices": [
+      {
+        "id": "count-5",
+        "kind": "countdown",
+        "at": {
+          "x": 2,
+          "y": 4
+        },
+        "initialCount": 5
+      },
+      {
+        "id": "count-20",
+        "kind": "countdown",
+        "at": {
+          "x": 2,
+          "y": 5
+        },
+        "initialCount": 20
+      },
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 2,
+          "y": 6
+        }
+      },
+      {
+        "id": "void-2",
+        "kind": "hole",
+        "at": {
+          "x": 2,
+          "y": 7
+        }
+      }
+    ]
+  },
+  {
+    "seed": 16504,
+    "reserveRoutes": [
+      "g11",
+      "g29",
+      "g43",
+      "g53"
+    ],
+    "initialLegalMoves": [
+      "r19-01",
+      "r19-04",
+      "r19-05",
+      "r19-24",
+      "r19-34",
+      "r19-44",
+      "r19-45",
+      "r19-47",
+      "r19-48"
+    ],
+    "witness": [
+      {
+        "arrowId": "r19-34",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r19-23",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r19-16",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r19-13",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r19-09",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r19-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r19-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r19-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r19-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r19-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r19-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r19-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r19-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r19-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r19-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r19-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r19-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r19-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r19-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r19-20",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      },
+      {
+        "arrowId": "r19-24",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 21
+      },
+      {
+        "arrowId": "r19-26",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 22
+      },
+      {
+        "arrowId": "r19-29",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 23
+      },
+      {
+        "arrowId": "r19-30",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 24
+      },
+      {
+        "arrowId": "r19-38",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 25
+      },
+      {
+        "arrowId": "r19-37",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 26
+      },
+      {
+        "arrowId": "r19-42",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 27
+      },
+      {
+        "arrowId": "r19-44",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 28
+      },
+      {
+        "arrowId": "r19-45",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 29
+      },
+      {
+        "arrowId": "r19-47",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 30
+      },
+      {
+        "arrowId": "r19-35",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 31
+      },
+      {
+        "arrowId": "r19-48",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 32
+      },
+      {
+        "arrowId": "r19-46",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 33
+      },
+      {
+        "arrowId": "r19-21",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 34
+      },
+      {
+        "arrowId": "r19-22",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 35
+      },
+      {
+        "arrowId": "r19-49",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 36
+      },
+      {
+        "arrowId": "r19-43",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 37
+      },
+      {
+        "arrowId": "r19-40",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 38
+      },
+      {
+        "arrowId": "r19-50",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 39
+      },
+      {
+        "arrowId": "r19-41",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 40
+      },
+      {
+        "arrowId": "r19-39",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ],
+        "removalsAfter": 41
+      },
+      {
+        "arrowId": "r19-28",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 42
+      },
+      {
+        "arrowId": "r19-25",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 43
+      },
+      {
+        "arrowId": "r19-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 44
+      },
+      {
+        "arrowId": "r19-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 45
+      },
+      {
+        "arrowId": "r19-31",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 46
+      },
+      {
+        "arrowId": "r19-33",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 47
+      },
+      {
+        "arrowId": "r19-27",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 48
+      },
+      {
+        "arrowId": "r19-36",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 49
+      },
+      {
+        "arrowId": "r19-32",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 50
+      }
+    ],
+    "portalInteractions": [
+      {
+        "arrowId": "r19-09",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r19-13",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r19-16",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r19-23",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r19-34",
+        "portals": [
+          "P"
+        ],
+        "direction": "south"
+      },
+      {
+        "arrowId": "r19-39",
+        "portals": [
+          "Q"
+        ],
+        "direction": "east"
+      }
+    ],
+    "absorptionArrows": [
+      "r19-09",
+      "r19-13",
+      "r19-16",
+      "r19-23",
+      "r19-34",
+      "r19-44"
+    ],
+    "totalRouteUnits": 219,
+    "pathLengthBands": {
+      "short": 23,
+      "medium": 27,
+      "long": 0
+    },
+    "interleavedPairs": 37,
+    "closeSegmentContacts": 725,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 14,
+      "south": 15,
+      "east": 7,
+      "west": 14
+    },
+    "id": "first-flight-019",
+    "title": "Through the Void",
+    "width": 16,
+    "height": 16,
+    "arrowCount": 50,
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 16,
+          "y": 12
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 16,
+          "y": 13
+        },
+        "partner": "P"
+      },
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 16,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "seed": 16020,
+    "reserveRoutes": [
+      "g02",
+      "g05",
+      "g17",
+      "g18",
+      "g43",
+      "g60"
+    ],
+    "initialLegalMoves": [
+      "r20-14",
+      "r20-41",
+      "r20-44",
+      "r20-51",
+      "r20-57",
+      "r20-61",
+      "r20-66",
+      "r20-70"
+    ],
+    "witness": [
+      {
+        "arrowId": "r20-14",
+        "outcome": "absorbed",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r20-41",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r20-40",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "r20-44",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "r20-43",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r20-42",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r20-51",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r20-50",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r20-49",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r20-48",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r20-47",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r20-57",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r20-56",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r20-55",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r20-61",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r20-60",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r20-59",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r20-58",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      },
+      {
+        "arrowId": "r20-66",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 19
+      },
+      {
+        "arrowId": "r20-46",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 20
+      },
+      {
+        "arrowId": "r20-45",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 21
+      },
+      {
+        "arrowId": "r20-65",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 22
+      },
+      {
+        "arrowId": "r20-64",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 23
+      },
+      {
+        "arrowId": "r20-63",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 24
+      },
+      {
+        "arrowId": "r20-62",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 25
+      },
+      {
+        "arrowId": "r20-70",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 26
+      },
+      {
+        "arrowId": "r20-39",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 27
+      },
+      {
+        "arrowId": "r20-54",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 28
+      },
+      {
+        "arrowId": "r20-53",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 29
+      },
+      {
+        "arrowId": "r20-52",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 30
+      },
+      {
+        "arrowId": "r20-38",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 31
+      },
+      {
+        "arrowId": "r20-37",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 32
+      },
+      {
+        "arrowId": "r20-36",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 33
+      },
+      {
+        "arrowId": "r20-35",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 34
+      },
+      {
+        "arrowId": "r20-34",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 35
+      },
+      {
+        "arrowId": "r20-33",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 36
+      },
+      {
+        "arrowId": "r20-32",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 37
+      },
+      {
+        "arrowId": "r20-31",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 38
+      },
+      {
+        "arrowId": "r20-30",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 39
+      },
+      {
+        "arrowId": "r20-69",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 40
+      },
+      {
+        "arrowId": "r20-29",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 41
+      },
+      {
+        "arrowId": "r20-28",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 42
+      },
+      {
+        "arrowId": "r20-27",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 43
+      },
+      {
+        "arrowId": "r20-26",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 44
+      },
+      {
+        "arrowId": "r20-25",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 45
+      },
+      {
+        "arrowId": "r20-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 46
+      },
+      {
+        "arrowId": "r20-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 47
+      },
+      {
+        "arrowId": "r20-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 48
+      },
+      {
+        "arrowId": "r20-24",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 49
+      },
+      {
+        "arrowId": "r20-23",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 50
+      },
+      {
+        "arrowId": "r20-01",
+        "outcome": "absorbed",
+        "portals": [
+          "P"
+        ],
+        "removalsAfter": 51
+      },
+      {
+        "arrowId": "r20-22",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 52
+      },
+      {
+        "arrowId": "r20-21",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 53
+      },
+      {
+        "arrowId": "r20-20",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 54
+      },
+      {
+        "arrowId": "r20-19",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 55
+      },
+      {
+        "arrowId": "r20-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 56
+      },
+      {
+        "arrowId": "r20-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 57
+      },
+      {
+        "arrowId": "r20-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 58
+      },
+      {
+        "arrowId": "r20-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 59
+      },
+      {
+        "arrowId": "r20-68",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 60
+      },
+      {
+        "arrowId": "r20-67",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 61
+      },
+      {
+        "arrowId": "r20-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 62
+      },
+      {
+        "arrowId": "r20-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 63
+      },
+      {
+        "arrowId": "r20-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 64
+      },
+      {
+        "arrowId": "r20-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 65
+      },
+      {
+        "arrowId": "r20-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 66
+      },
+      {
+        "arrowId": "r20-03",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ],
+        "removalsAfter": 67
+      },
+      {
+        "arrowId": "r20-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 68
+      },
+      {
+        "arrowId": "r20-05",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 69
+      },
+      {
+        "arrowId": "r20-04",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 70
+      }
+    ],
+    "portalInteractions": [
+      {
+        "arrowId": "r20-01",
+        "portals": [
+          "P"
+        ],
+        "direction": "west"
+      },
+      {
+        "arrowId": "r20-03",
+        "portals": [
+          "Q"
+        ],
+        "direction": "south"
+      }
+    ],
+    "absorptionArrows": [
+      "r20-01",
+      "r20-14"
+    ],
+    "totalRouteUnits": 340,
+    "pathLengthBands": {
+      "short": 30,
+      "medium": 37,
+      "long": 3
+    },
+    "interleavedPairs": 66,
+    "closeSegmentContacts": 1205,
+    "minimumSpacing": 1,
+    "medianSpacing": 1,
+    "directionCounts": {
+      "north": 12,
+      "south": 16,
+      "east": 17,
+      "west": 25
+    },
+    "id": "first-flight-020",
+    "title": "The Grand Escape",
+    "width": 20,
+    "height": 20,
+    "arrowCount": 70,
+    "devices": [
+      {
+        "id": "count-10",
+        "kind": "countdown",
+        "at": {
+          "x": 14,
+          "y": 6
+        },
+        "initialCount": 10
+      },
+      {
+        "id": "count-25",
+        "kind": "countdown",
+        "at": {
+          "x": 13,
+          "y": 6
+        },
+        "initialCount": 25
+      },
+      {
+        "id": "count-50",
+        "kind": "countdown",
+        "at": {
+          "x": 12,
+          "y": 6
+        },
+        "initialCount": 50
+      },
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 11,
+          "y": 6
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 10,
+          "y": 6
+        },
+        "partner": "P"
+      },
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 6
+        }
+      }
+    ]
+  }
+]

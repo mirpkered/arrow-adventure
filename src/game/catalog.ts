@@ -4,10 +4,13 @@ import { isBoardGridIntersection, segmentDistance, toBoardPoint } from './geomet
 import { analyzeLevel, solveLevel, validateLevel } from './rules';
 import { auditBlockerGraph, auditReachableStates, MAX_EXACT_AUDIT_ARROWS } from './stateAudit';
 import type { CuratedLevel } from './types';
+import { assertLabSolvable, certifyMonotonicMechanics, validateLab } from './mechanicsLab/engine';
+import type { LabLevel } from './mechanicsLab/types';
 
 export const CATALOG_VERSION = adventureCatalog.catalogVersion;
 export const FIRST_FLIGHT_CHAPTER = adventureCatalog.chapter;
 export const CURATED_LEVELS = adventureCatalog.levels as readonly CuratedLevel[];
+export const MAX_EXACT_MECHANICS_CAMPAIGN_ARROWS = 16;
 
 const levelByNumber = new Map(CURATED_LEVELS.map((entry) => [entry.number, entry]));
 const levelById = new Map(CURATED_LEVELS.map((entry) => [entry.id, entry]));
@@ -19,6 +22,17 @@ export function getNextCuratedLevel(level: CuratedLevel): CuratedLevel | undefin
 /** Full authoring gate. It validates exact frozen content, footprint quality, geometry, and all reachable states. */
 export function validateCuratedLevels(entries: readonly CuratedLevel[] = CURATED_LEVELS): void {
   if (entries.length === 0) throw new Error('Adventure catalog must contain at least one curated level');
+  // Reject structural catalog errors before the expensive geometry and
+  // reachable-state audits. This keeps malformed authoring candidates fast to
+  // diagnose even as the campaign grows.
+  const structuralIds = new Set<string>();
+  for (const entry of entries) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.id) || structuralIds.has(entry.id)) throw new Error('Invalid or duplicate level ID: ' + entry.id);
+    structuralIds.add(entry.id);
+  }
+  const ordered = [...entries].sort((left, right) => left.number - right.number);
+  ordered.forEach((entry, index) => { if (entry.number !== index + 1) throw new Error('Adventure levels must be numbered contiguously from Level 1'); });
+  if (FIRST_FLIGHT_CHAPTER.levelIds.join('|') !== ordered.map(({ id }) => id).join('|')) throw new Error('Chapter level references do not match progression order');
   const ids = new Set<string>();
   const numbers = new Set<number>();
   for (const entry of entries) {
@@ -63,10 +77,24 @@ export function validateCuratedLevels(entries: readonly CuratedLevel[] = CURATED
       .filter(([id, contacts]) => contacts === 0 && metrics.blockersByArrow[id] === 0);
     const isolatedLimit = entry.difficulty === 'intro' || entry.difficulty === 'easy' || entry.difficulty === 'easy-medium' ? 2 : 1;
     if (isolatedArrows.length > isolatedLimit) throw new Error(`${entry.id} has ${isolatedArrows.length} arrows disconnected from the shared weave`);
-    if (metrics.dependencyDepth < 2 || metrics.initiallyRemovable === 0
-      || metrics.initiallyRemovable > Math.ceil(entry.puzzle.arrows.length * 0.6)) throw new Error(entry.id + ' has weak escape dependencies');
+    if (!entry.devices?.length && (metrics.dependencyDepth < 2 || metrics.initiallyRemovable === 0
+      || metrics.initiallyRemovable > Math.ceil(entry.puzzle.arrows.length * 0.6))) throw new Error(entry.id + ' has weak escape dependencies');
     if (Math.max(...metrics.pathLengths) - Math.min(...metrics.pathLengths) < 2
       || Math.max(...metrics.turnCounts) - Math.min(...metrics.turnCounts) < 1) throw new Error(entry.id + ' lacks path length and turn variety');
+    if (entry.devices?.length) {
+      const mechanicLevel: LabLevel = {
+        id: entry.id, title: entry.title, group: 'Combined Mechanics',
+        purpose: entry.mechanicIntroduction ?? entry.designNote, puzzle: entry.puzzle, devices: entry.devices,
+      };
+      validateLab(mechanicLevel);
+      if (entry.puzzle.arrows.length <= MAX_EXACT_MECHANICS_CAMPAIGN_ARROWS) {
+        const audit = assertLabSolvable(mechanicLevel);
+        if (audit.deadlocks.length || audit.terminalStates !== 1) throw new Error(`${entry.id} failed its exact state-aware solvability audit`);
+      } else {
+        if (!entry.mechanicWitness) throw new Error(`${entry.id} is missing its frozen mechanic proof witness`);
+        certifyMonotonicMechanics(mechanicLevel, entry.mechanicWitness);
+      }
+    } else {
     const graphAudit = auditBlockerGraph(entry.puzzle);
     if (!graphAudit.completeGuarantee) {
       const witness = graphAudit.deadlockWitness;
@@ -83,10 +111,8 @@ export function validateCuratedLevels(entries: readonly CuratedLevel[] = CURATED
       if (audit.dependencyCycles.length) throw new Error(`${entry.id} has dependency cycle [${audit.dependencyCycles[0].join(' → ')}]`);
       if (audit.terminalStates !== 1) throw new Error(`${entry.id} does not reach exactly one completed board state`);
     }
+    }
   }
-  const ordered = [...entries].sort((left, right) => left.number - right.number);
-  ordered.forEach((entry, index) => { if (entry.number !== index + 1) throw new Error('Adventure levels must be numbered contiguously from Level 1'); });
-  if (FIRST_FLIGHT_CHAPTER.levelIds.join('|') !== ordered.map(({ id }) => id).join('|')) throw new Error('Chapter level references do not match progression order');
 }
 
 function validateFootprint(entry: CuratedLevel): void {
@@ -118,5 +144,5 @@ function validateFootprint(entry: CuratedLevel): void {
 }
 
 export function catalogContentSignature(entry: CuratedLevel): string {
-  return JSON.stringify({ id: entry.id, catalogVersion: entry.catalogVersion, contentVersion: entry.contentVersion, puzzle: entry.puzzle });
+  return JSON.stringify({ id: entry.id, catalogVersion: entry.catalogVersion, contentVersion: entry.contentVersion, puzzle: entry.puzzle, devices: entry.devices, mechanicIntroduction: entry.mechanicIntroduction });
 }

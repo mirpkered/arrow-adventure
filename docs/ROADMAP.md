@@ -1,5 +1,9 @@
 # Arrow Adventure Roadmap
 
+## Round 16: permanent campaign mechanics and Levels 12–20
+
+The approved countdown blockers, reciprocal multidirectional portals, and black holes are now supported in permanent Adventure Mode levels 12–20. The original eleven levels remain frozen. Permanent mechanics are independent of the temporary Level Select and Mechanics Lab feature flags; the lab remains isolated and can still be disabled without removing campaign simulation. The nine new puzzles range from 7×7/10 arrows to 20×20/70 arrows. Levels 12, 14, and 16 use exact state-aware enumeration (457 reachable states and 1,353 transitions combined). Levels 13, 15, and 17–20 use the complete monotonic-mechanics certificate, replaying a frozen witness through the shared simulator; see [the Round 16 report](ROUND_16_ADVENTURE_MECHANICS.md) and [proof assumptions](MECHANICS_SOLVABILITY.md). The new rendered SVGs are static previews; physical iPhone review remains required.
+
 ## Round 15A: Mechanics Lab refinement
 
 The active prelaunch lab contains ten isolated experiments across countdown blockers, one linked portal pair per puzzle, black holes, and combinations. Countdown values advance once after each successful exit or absorption; portal traversal alone does not count. The exact lab state search certifies every reachable successful-action state. The rejected permanent blockers, gates, and gate switches are not in the active lab. Both prelaunch flags are required. All eleven campaign puzzles and schema v5 saves are unchanged. Automated browser viewport and pointer checks passed at 320×568 and 390×844; 430×932 and 1280×800 layout bounds were also checked. Physical iPhone review of this refinement remains outstanding. See [Round 15A](ROUND_15A_MECHANICS_REFINEMENT.md).
@@ -12,7 +16,7 @@ Completion persists; unfinished board state does not. Continue opens a fresh cur
 
 Round 14 adds a temporary production **Select Level** menu so each active campaign level can be tested without replaying earlier boards. Selected levels run in memory and do not overwrite normal Continue progress or completed-level credit. `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` is enabled for current production and has an explicit disabled build check for public launch. The production-only workflow and paused QA environment remain unchanged.
 
-The campaign now contains eleven levels through Level 11 — The Labyrinth (20×20, 75 arrows). Levels 10 and 11 are frozen, appended content; Levels 1–9 retain their approved definitions. Level 11 passed geometry, blocker-graph certification, replay, viewport, interaction, and progression tests before release.
+At the Round 14 foundation, the campaign contained eleven levels through Level 11 — The Labyrinth (20×20, 75 arrows). Round 16 appends nine mechanic-enabled levels without changing those eleven definitions.
 
 ## Current foundation — Round 13A
 
@@ -24,9 +28,9 @@ First Flight keeps the five physically approved Round 11A levels and adds Level 
 
 Level 7 is 12×12 with 30 arrows, 169/169 intersections occupied, 24 interleaved pairs, 62 blocker links, and dependency depth 7. Round 13A corrected visually confusing g23/g29 head-to-tail movement and reversed g24 to preserve a DAG; Level 7 is content version 2, so completion credit remains and a stale in-progress board restarts. Level 8 is 14×14 with 40 arrows, 225/225 intersections occupied, 36 interleaved pairs, 95 blocker links, and depth 11. Level 9 is 16×16 with 50 arrows, 289/289 intersections occupied, 42 interleaved pairs, 104 blocker links, and depth 16. It has 239 route units, 99.16% adjacent-grid path coverage, and zero sampled large-gap area. All three use complete graph certificates and simulator-replayed removal orders. The new Level 9 is a static-renderer and automated-test candidate; it still needs physical iPhone review.
 
-The campaign's exact reachable-state enumerator remains capped at 20 arrows; larger static removal-only campaign boards use the separately proven blocker-DAG certificate. Mechanics Lab has a separate exact reachable-state audit that models countdown blockers, portals, and absorption. Do not apply the campaign DAG proof to stateful lab mechanics.
+The campaign's exact reachable-state enumerator remains capped at 20 arrows. Large arrow-only boards use the static blocker-DAG certificate. Large mechanic-enabled boards use the separately documented monotonic-mechanics witness certificate, restricted to fixed routes, fixed black holes, one reciprocal portal pair, disappearing countdown obstacles, and whole-arrow removals. Do not extend it to gates, switches, mutable routes, or obstacle-creating mechanics.
 
-The 16×16 milestone is now implemented as frozen catalog content. Larger grids remain a future experiment. Do not enlarge boards just to hit a target arrow count; composition, geometry, and proof remain release conditions. Level 8's short route `g05` has no multi-segment interleaving or blocker edge but does have close path contacts; Level 9's 50 arrows each have close contacts with other paths.
+Levels 12–20 are frozen catalog content. Further campaign mechanics and levels remain future work. Do not enlarge boards just to hit a target arrow count; composition, geometry, and proof remain release conditions.
 
 ## Release gates
 
@@ -39,8 +43,8 @@ For each production promotion:
 5. Fast-forward or safely merge; never force-push.
 6. Confirm the production Pages workflow and live `deployment.json`, page, and assets report the intended source revision.
 
-Production is the current playtest environment, not permission to bypass validation. The developer physically approved the Round 11A five-level foundation and Round 9H movement/grid behavior. New levels still require physical iPhone review after the validated production deployment.
+Production is the current playtest environment, not permission to bypass validation. The developer physically approved the Round 11A foundation, Round 9H movement/grid behavior, and the ten isolated Round 15A mechanic experiments. The Round 16 campaign levels still require physical iPhone review after the validated production deployment.
 
 ## Historical and deferred direction
 
-Round 10 established the true-grid foundation; Round 11 refined compactness and corrected Level 3 c05. Earlier six-level, provisional ten-level, and prototype catalogs remain preserved in history and archives. Round 12's heart remains isolated from Adventure Mode. Mechanics Lab experiments are prelaunch-only. Silhouette authoring, image uploads, Free Play, campaign integration of special mechanics, monetization, and advertising remain deferred.
+Round 10 established the true-grid foundation; Round 11 refined compactness and corrected Level 3 c05. Earlier catalogs and prototypes remain preserved in history and archives. Round 12's heart remains isolated from Adventure Mode. Mechanics Lab is still prelaunch-only; its three approved mechanics are now also implemented in permanent campaign content. Gates and switches remain retired. Silhouette authoring, image uploads, Free Play, monetization, and advertising remain deferred.

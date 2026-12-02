@@ -18,6 +18,12 @@ export type Arrow = {
   path: Point[];
 };
 
+/** Permanent campaign devices share the already-playtested Mechanics Lab rules. */
+export type PuzzleDevice =
+  | { id: string; kind: 'countdown'; at: Point; initialCount: number }
+  | { id: string; kind: 'hole'; at: Point }
+  | { id: string; kind: 'portal'; at: Point; partner: string };
+
 export type Level = {
   number: number;
   width: number;
@@ -41,6 +47,12 @@ export type CuratedLevel = {
   /** Optional deterministic offline candidate seed; runtime uses only frozen paths. */
   authoringSeed?: number;
   puzzle: Level;
+  /** Optional campaign mechanics; absent on the frozen arrow-only Levels 1–11. */
+  devices?: PuzzleDevice[];
+  /** Short mechanic explanation shown in the gameplay prompt and pause sheet. */
+  mechanicIntroduction?: string;
+  /** Offline-authored complete simulator witness used by the monotonic proof. */
+  mechanicWitness?: string[];
 };
 
 export type MoveResult =

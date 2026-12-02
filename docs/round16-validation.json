@@ -1,0 +1,7045 @@
+{
+  "catalogVersion": "first-flight-r4-large-grid",
+  "catalogCount": 20,
+  "originalPrefixCount": 11,
+  "elapsedMs": 94073,
+  "levels": [
+    {
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "method": "exact-reachable-state-audit",
+      "completeGuarantee": true,
+      "exactStates": 68,
+      "exactTransitions": 161,
+      "initialLegalMoves": 2,
+      "initialLegalArrowIds": 2,
+      "witness": [
+        "r12-02: exit",
+        "r12-03: absorbed",
+        "r12-01: absorbed",
+        "r12-04: exit",
+        "r12-05: exit",
+        "r12-07: exit",
+        "r12-08: exit",
+        "r12-09: exit",
+        "r12-06: exit",
+        "r12-10: exit"
+      ],
+      "portalInteractions": [],
+      "absorptionArrows": [
+        "r12-01",
+        "r12-03"
+      ],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r12-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 2,
+          "arrowId": "r12-03",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "west",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 3,
+          "arrowId": "r12-01",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "west",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 4,
+          "arrowId": "r12-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 5,
+          "arrowId": "r12-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 6,
+          "arrowId": "r12-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 7,
+          "arrowId": "r12-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 8,
+          "arrowId": "r12-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 9,
+          "arrowId": "r12-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 10,
+          "arrowId": "r12-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [],
+        "entries": [],
+        "directions": [],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [
+        {
+          "id": "void-1",
+          "arrowIds": [
+            "r12-03",
+            "r12-01"
+          ]
+        }
+      ],
+      "countdownUnlockMilestones": [],
+      "routeUnits": 49,
+      "pathLengthBands": {
+        "short": 3,
+        "medium": 7,
+        "long": 0
+      },
+      "occupiedIntersections": 59,
+      "interleavedPairs": 7,
+      "closeSegmentContacts": 129,
+      "blockerLinksArrowOnlyBaseline": 14,
+      "arrowOnlyDependencyDepth": 6,
+      "adjacentPathRatio": 0.9387755102040817,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 49
+      },
+      "directionCounts": {
+        "north": 5,
+        "south": 1,
+        "east": 2,
+        "west": 2,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "01336aaf061fc20b010bb2c64fe36020f18fcf09cdb6be0013fd4af55f26eac5"
+    },
+    {
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 20,
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 4
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 1
+          }
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 7,
+      "initialLegalArrowIds": [
+        "r13-03",
+        "r13-04",
+        "r13-06",
+        "r13-12",
+        "r13-16",
+        "r13-17",
+        "r13-18"
+      ],
+      "witness": [
+        "r13-04: absorbed",
+        "r13-06: absorbed",
+        "r13-03: exit",
+        "r13-12: exit",
+        "r13-09: exit",
+        "r13-16: exit",
+        "r13-20: absorbed",
+        "r13-10: exit",
+        "r13-15: exit",
+        "r13-08: exit",
+        "r13-05: exit",
+        "r13-14: exit",
+        "r13-11: exit",
+        "r13-07: exit",
+        "r13-17: exit",
+        "r13-18: exit",
+        "r13-19: exit",
+        "r13-02: exit",
+        "r13-13: exit",
+        "r13-01: exit"
+      ],
+      "portalInteractions": [],
+      "absorptionArrows": [
+        "r13-04",
+        "r13-06",
+        "r13-20"
+      ],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r13-04",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "east",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 2,
+          "arrowId": "r13-06",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "north",
+          "absorbedAt": "void-2",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 3,
+          "arrowId": "r13-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 4,
+          "arrowId": "r13-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 5,
+          "arrowId": "r13-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 6,
+          "arrowId": "r13-16",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 7,
+          "arrowId": "r13-20",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "north",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 8,
+          "arrowId": "r13-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 9,
+          "arrowId": "r13-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 10,
+          "arrowId": "r13-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 11,
+          "arrowId": "r13-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 12,
+          "arrowId": "r13-14",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 13,
+          "arrowId": "r13-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 14,
+          "arrowId": "r13-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 15,
+          "arrowId": "r13-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 16,
+          "arrowId": "r13-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 17,
+          "arrowId": "r13-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 18,
+          "arrowId": "r13-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 19,
+          "arrowId": "r13-13",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 20,
+          "arrowId": "r13-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [],
+        "entries": [],
+        "directions": [],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [
+        {
+          "id": "void-1",
+          "arrowIds": [
+            "r13-04",
+            "r13-20"
+          ]
+        },
+        {
+          "id": "void-2",
+          "arrowIds": [
+            "r13-06"
+          ]
+        }
+      ],
+      "countdownUnlockMilestones": [],
+      "routeUnits": 86,
+      "pathLengthBands": {
+        "short": 11,
+        "medium": 9,
+        "long": 0
+      },
+      "occupiedIntersections": 106,
+      "interleavedPairs": 12,
+      "closeSegmentContacts": 260,
+      "blockerLinksArrowOnlyBaseline": 39,
+      "arrowOnlyDependencyDepth": 7,
+      "adjacentPathRatio": 0.9302325581395349,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 86
+      },
+      "directionCounts": {
+        "north": 4,
+        "south": 6,
+        "east": 10,
+        "west": 0,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e"
+    },
+    {
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "devices": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "method": "exact-reachable-state-audit",
+      "completeGuarantee": true,
+      "exactStates": 103,
+      "exactTransitions": 241,
+      "initialLegalMoves": 3,
+      "initialLegalArrowIds": 3,
+      "witness": [
+        "r14-10: exit",
+        "r14-09: exit",
+        "r14-05: exit",
+        "r14-01: exit",
+        "r14-02: exit",
+        "r14-04: exit",
+        "r14-08: exit",
+        "r14-11: exit",
+        "r14-06: exit",
+        "r14-03: exit",
+        "r14-07: exit",
+        "r14-12: exit"
+      ],
+      "portalInteractions": [],
+      "absorptionArrows": [],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r14-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 3
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "arrowId": "r14-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 2
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "arrowId": "r14-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 1
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "arrowId": "r14-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "arrowId": "r14-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "arrowId": "r14-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "arrowId": "r14-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "arrowId": "r14-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "arrowId": "r14-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "arrowId": "r14-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "arrowId": "r14-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "arrowId": "r14-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-3",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [],
+        "entries": [],
+        "directions": [],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [],
+      "countdownUnlockMilestones": [
+        {
+          "id": "count-3",
+          "afterSuccessfulRemovals": 3
+        }
+      ],
+      "routeUnits": 61,
+      "pathLengthBands": {
+        "short": 3,
+        "medium": 9,
+        "long": 0
+      },
+      "occupiedIntersections": 73,
+      "interleavedPairs": 7,
+      "closeSegmentContacts": 178,
+      "blockerLinksArrowOnlyBaseline": 12,
+      "arrowOnlyDependencyDepth": 5,
+      "adjacentPathRatio": 0.9836065573770492,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 61
+      },
+      "directionCounts": {
+        "north": 2,
+        "south": 6,
+        "east": 1,
+        "west": 3,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3"
+    },
+    {
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 4,
+      "initialLegalArrowIds": [
+        "r15-01",
+        "r15-06",
+        "r15-25",
+        "r15-27"
+      ],
+      "witness": [
+        "r15-01: exit",
+        "r15-02: exit",
+        "r15-03: exit",
+        "r15-04: exit",
+        "r15-05: exit",
+        "r15-06: exit",
+        "r15-07: exit",
+        "r15-09: exit",
+        "r15-14: exit",
+        "r15-16: exit",
+        "r15-23: exit",
+        "r15-25: exit",
+        "r15-11: exit",
+        "r15-13: exit",
+        "r15-10: exit",
+        "r15-21: exit",
+        "r15-27: exit",
+        "r15-28: exit",
+        "r15-22: exit",
+        "r15-18: exit",
+        "r15-17: exit",
+        "r15-26: exit",
+        "r15-24: exit",
+        "r15-29: exit",
+        "r15-30: exit",
+        "r15-20: exit",
+        "r15-12: exit",
+        "r15-08: exit",
+        "r15-15: exit",
+        "r15-19: exit"
+      ],
+      "portalInteractions": [],
+      "absorptionArrows": [],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r15-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 5
+            },
+            {
+              "id": "count-12",
+              "value": 12
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 4
+            },
+            {
+              "id": "count-12",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "arrowId": "r15-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 4
+            },
+            {
+              "id": "count-12",
+              "value": 11
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 3
+            },
+            {
+              "id": "count-12",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "arrowId": "r15-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 3
+            },
+            {
+              "id": "count-12",
+              "value": 10
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 2
+            },
+            {
+              "id": "count-12",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "arrowId": "r15-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 2
+            },
+            {
+              "id": "count-12",
+              "value": 9
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 1
+            },
+            {
+              "id": "count-12",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "arrowId": "r15-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 1
+            },
+            {
+              "id": "count-12",
+              "value": 8
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "arrowId": "r15-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 7
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "arrowId": "r15-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 6
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "arrowId": "r15-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 5
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "arrowId": "r15-14",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 4
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "arrowId": "r15-16",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 3
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "arrowId": "r15-23",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 2
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "arrowId": "r15-25",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 1
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 13,
+          "arrowId": "r15-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "arrowId": "r15-13",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "arrowId": "r15-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "arrowId": "r15-21",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "arrowId": "r15-27",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "arrowId": "r15-28",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "arrowId": "r15-22",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "arrowId": "r15-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "arrowId": "r15-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "arrowId": "r15-26",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "arrowId": "r15-24",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "arrowId": "r15-29",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "arrowId": "r15-30",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "arrowId": "r15-20",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "arrowId": "r15-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 28,
+          "arrowId": "r15-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 29,
+          "arrowId": "r15-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 30,
+          "arrowId": "r15-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-12",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [],
+        "entries": [],
+        "directions": [],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [],
+      "countdownUnlockMilestones": [
+        {
+          "id": "count-5",
+          "afterSuccessfulRemovals": 5
+        },
+        {
+          "id": "count-12",
+          "afterSuccessfulRemovals": 12
+        }
+      ],
+      "routeUnits": 130,
+      "pathLengthBands": {
+        "short": 15,
+        "medium": 15,
+        "long": 0
+      },
+      "occupiedIntersections": 160,
+      "interleavedPairs": 20,
+      "closeSegmentContacts": 413,
+      "blockerLinksArrowOnlyBaseline": 65,
+      "arrowOnlyDependencyDepth": 12,
+      "adjacentPathRatio": 0.9846153846153847,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 130
+      },
+      "directionCounts": {
+        "north": 12,
+        "south": 8,
+        "east": 5,
+        "west": 5,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba"
+    },
+    {
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "method": "exact-reachable-state-audit",
+      "completeGuarantee": true,
+      "exactStates": 286,
+      "exactTransitions": 951,
+      "initialLegalMoves": 4,
+      "initialLegalArrowIds": 4,
+      "witness": [
+        "r16-01: exit",
+        "r16-02: exit via P",
+        "r16-05: exit via Q",
+        "r16-09: exit",
+        "r16-06: exit",
+        "r16-10: exit",
+        "r16-03: exit",
+        "r16-11: exit",
+        "r16-12: exit",
+        "r16-04: exit",
+        "r16-07: exit",
+        "r16-08: exit"
+      ],
+      "portalInteractions": [
+        {
+          "arrowId": "r16-02",
+          "portals": [
+            "P"
+          ],
+          "direction": "north"
+        },
+        {
+          "arrowId": "r16-05",
+          "portals": [
+            "Q"
+          ],
+          "direction": "west"
+        }
+      ],
+      "absorptionArrows": [],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r16-02",
+          "outcome": "exit",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 2,
+          "arrowId": "r16-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 3,
+          "arrowId": "r16-05",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "portalEntry": "Q",
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 4,
+          "arrowId": "r16-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 5,
+          "arrowId": "r16-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 6,
+          "arrowId": "r16-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 7,
+          "arrowId": "r16-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 8,
+          "arrowId": "r16-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 9,
+          "arrowId": "r16-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 10,
+          "arrowId": "r16-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 11,
+          "arrowId": "r16-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 12,
+          "arrowId": "r16-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [
+          "r16-02",
+          "r16-05"
+        ],
+        "entries": [
+          "P",
+          "Q"
+        ],
+        "directions": [
+          "north",
+          "west"
+        ],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [],
+      "countdownUnlockMilestones": [],
+      "routeUnits": 57,
+      "pathLengthBands": {
+        "short": 5,
+        "medium": 7,
+        "long": 0
+      },
+      "occupiedIntersections": 69,
+      "interleavedPairs": 7,
+      "closeSegmentContacts": 142,
+      "blockerLinksArrowOnlyBaseline": 12,
+      "arrowOnlyDependencyDepth": 5,
+      "adjacentPathRatio": 0.9298245614035088,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 57
+      },
+      "directionCounts": {
+        "north": 1,
+        "south": 4,
+        "east": 2,
+        "west": 5,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745"
+    },
+    {
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 5
+          },
+          "partner": "P"
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 6,
+      "initialLegalArrowIds": [
+        "r17-03",
+        "r17-10",
+        "r17-22",
+        "r17-26",
+        "r17-29",
+        "r17-30"
+      ],
+      "witness": [
+        "r17-03: exit",
+        "r17-10: exit",
+        "r17-22: exit",
+        "r17-26: exit",
+        "r17-19: exit",
+        "r17-14: exit",
+        "r17-15: exit",
+        "r17-17: exit",
+        "r17-18: exit",
+        "r17-09: exit",
+        "r17-08: exit",
+        "r17-16: exit",
+        "r17-12: exit via Q",
+        "r17-29: exit",
+        "r17-21: exit",
+        "r17-27: exit",
+        "r17-24: exit",
+        "r17-28: exit",
+        "r17-30: exit",
+        "r17-25: exit",
+        "r17-23: exit",
+        "r17-20: exit",
+        "r17-13: exit",
+        "r17-05: exit",
+        "r17-11: exit",
+        "r17-02: exit via Q",
+        "r17-01: exit via P",
+        "r17-04: exit",
+        "r17-07: exit",
+        "r17-06: exit"
+      ],
+      "portalInteractions": [
+        {
+          "arrowId": "r17-01",
+          "portals": [
+            "P"
+          ],
+          "direction": "southwest"
+        },
+        {
+          "arrowId": "r17-02",
+          "portals": [
+            "Q"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r17-12",
+          "portals": [
+            "Q"
+          ],
+          "direction": "east"
+        }
+      ],
+      "absorptionArrows": [],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r17-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 2,
+          "arrowId": "r17-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 3,
+          "arrowId": "r17-22",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 4,
+          "arrowId": "r17-26",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 5,
+          "arrowId": "r17-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 6,
+          "arrowId": "r17-14",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 7,
+          "arrowId": "r17-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 8,
+          "arrowId": "r17-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 9,
+          "arrowId": "r17-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 10,
+          "arrowId": "r17-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 11,
+          "arrowId": "r17-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 12,
+          "arrowId": "r17-16",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 13,
+          "arrowId": "r17-12",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "portalEntry": "Q",
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 14,
+          "arrowId": "r17-29",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 15,
+          "arrowId": "r17-21",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 16,
+          "arrowId": "r17-27",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 17,
+          "arrowId": "r17-24",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 18,
+          "arrowId": "r17-28",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 19,
+          "arrowId": "r17-30",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 20,
+          "arrowId": "r17-25",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 21,
+          "arrowId": "r17-23",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 22,
+          "arrowId": "r17-20",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 23,
+          "arrowId": "r17-13",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 24,
+          "arrowId": "r17-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 25,
+          "arrowId": "r17-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 26,
+          "arrowId": "r17-02",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "portalEntry": "Q",
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 27,
+          "arrowId": "r17-01",
+          "outcome": "exit",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "southwest",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 28,
+          "arrowId": "r17-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 29,
+          "arrowId": "r17-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 30,
+          "arrowId": "r17-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [
+          "r17-12",
+          "r17-02",
+          "r17-01"
+        ],
+        "entries": [
+          "Q",
+          "P"
+        ],
+        "directions": [
+          "east",
+          "south",
+          "southwest"
+        ],
+        "diagonalApproaches": [
+          {
+            "arrowId": "r17-01",
+            "portalEntry": "P",
+            "direction": "southwest"
+          }
+        ]
+      },
+      "absorptionByHole": [],
+      "countdownUnlockMilestones": [],
+      "routeUnits": 122.41421356237309,
+      "pathLengthBands": {
+        "short": 15,
+        "medium": 15,
+        "long": 0
+      },
+      "occupiedIntersections": 152,
+      "interleavedPairs": 14,
+      "closeSegmentContacts": 339,
+      "blockerLinksArrowOnlyBaseline": 65,
+      "arrowOnlyDependencyDepth": 10,
+      "adjacentPathRatio": 0.9183101397379418,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 122
+      },
+      "directionCounts": {
+        "north": 0,
+        "south": 11,
+        "east": 14,
+        "west": 4,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 1
+      },
+      "fingerprint": "71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510"
+    },
+    {
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 40,
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 7
+          }
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 9,
+      "initialLegalArrowIds": [
+        "r18-02",
+        "r18-03",
+        "r18-08",
+        "r18-24",
+        "r18-31",
+        "r18-34",
+        "r18-37",
+        "r18-38",
+        "r18-39"
+      ],
+      "witness": [
+        "r18-02: exit",
+        "r18-03: exit",
+        "r18-08: exit",
+        "r18-10: exit",
+        "r18-16: exit",
+        "r18-15: exit",
+        "r18-20: exit",
+        "r18-24: absorbed",
+        "r18-31: exit",
+        "r18-34: exit",
+        "r18-37: exit",
+        "r18-38: exit",
+        "r18-32: exit",
+        "r18-25: exit",
+        "r18-35: exit",
+        "r18-28: exit",
+        "r18-39: exit",
+        "r18-40: exit",
+        "r18-30: exit",
+        "r18-36: exit",
+        "r18-04: absorbed",
+        "r18-05: exit",
+        "r18-01: exit",
+        "r18-06: exit",
+        "r18-07: exit",
+        "r18-11: exit",
+        "r18-09: exit",
+        "r18-12: exit",
+        "r18-13: exit",
+        "r18-14: exit",
+        "r18-17: exit",
+        "r18-18: exit",
+        "r18-19: exit",
+        "r18-23: exit",
+        "r18-29: exit",
+        "r18-26: exit",
+        "r18-21: exit",
+        "r18-22: absorbed",
+        "r18-27: exit",
+        "r18-33: exit"
+      ],
+      "portalInteractions": [],
+      "absorptionArrows": [
+        "r18-04",
+        "r18-22",
+        "r18-24"
+      ],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r18-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 5
+            },
+            {
+              "id": "count-20",
+              "value": 20
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 4
+            },
+            {
+              "id": "count-20",
+              "value": 19
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "arrowId": "r18-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 4
+            },
+            {
+              "id": "count-20",
+              "value": 19
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 3
+            },
+            {
+              "id": "count-20",
+              "value": 18
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "arrowId": "r18-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 3
+            },
+            {
+              "id": "count-20",
+              "value": 18
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 2
+            },
+            {
+              "id": "count-20",
+              "value": 17
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "arrowId": "r18-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 2
+            },
+            {
+              "id": "count-20",
+              "value": 17
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 1
+            },
+            {
+              "id": "count-20",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "arrowId": "r18-16",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 1
+            },
+            {
+              "id": "count-20",
+              "value": 16
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "arrowId": "r18-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 15
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "arrowId": "r18-20",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 14
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 13
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "arrowId": "r18-24",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "west",
+          "absorbedAt": "void-2",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 13
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "arrowId": "r18-31",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 12
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "arrowId": "r18-34",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 11
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "arrowId": "r18-37",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 10
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "arrowId": "r18-38",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 9
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "step": 13,
+          "arrowId": "r18-32",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 8
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "arrowId": "r18-25",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 7
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "arrowId": "r18-35",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 6
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "arrowId": "r18-28",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 5
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "arrowId": "r18-39",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 4
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "arrowId": "r18-40",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 3
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "arrowId": "r18-30",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 2
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "arrowId": "r18-36",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 1
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "arrowId": "r18-04",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "arrowId": "r18-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "arrowId": "r18-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "arrowId": "r18-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "arrowId": "r18-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "arrowId": "r18-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "arrowId": "r18-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 28,
+          "arrowId": "r18-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 29,
+          "arrowId": "r18-13",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 30,
+          "arrowId": "r18-14",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 31,
+          "arrowId": "r18-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 32,
+          "arrowId": "r18-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 33,
+          "arrowId": "r18-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 34,
+          "arrowId": "r18-23",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 35,
+          "arrowId": "r18-29",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 36,
+          "arrowId": "r18-26",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 37,
+          "arrowId": "r18-21",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 38,
+          "arrowId": "r18-22",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "west",
+          "absorbedAt": "void-2",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 39,
+          "arrowId": "r18-27",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 40,
+          "arrowId": "r18-33",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-5",
+              "value": 0
+            },
+            {
+              "id": "count-20",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [],
+        "entries": [],
+        "directions": [],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [
+        {
+          "id": "void-2",
+          "arrowIds": [
+            "r18-24",
+            "r18-22"
+          ]
+        },
+        {
+          "id": "void-1",
+          "arrowIds": [
+            "r18-04"
+          ]
+        }
+      ],
+      "countdownUnlockMilestones": [
+        {
+          "id": "count-5",
+          "afterSuccessfulRemovals": 5
+        },
+        {
+          "id": "count-20",
+          "afterSuccessfulRemovals": 20
+        }
+      ],
+      "routeUnits": 161,
+      "pathLengthBands": {
+        "short": 23,
+        "medium": 17,
+        "long": 0
+      },
+      "occupiedIntersections": 201,
+      "interleavedPairs": 26,
+      "closeSegmentContacts": 502,
+      "blockerLinksArrowOnlyBaseline": 84,
+      "arrowOnlyDependencyDepth": 11,
+      "adjacentPathRatio": 0.9875776397515528,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 161
+      },
+      "directionCounts": {
+        "north": 12,
+        "south": 12,
+        "east": 3,
+        "west": 13,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1"
+    },
+    {
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 50,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 12
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "P"
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 16,
+            "y": 14
+          }
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 9,
+      "initialLegalArrowIds": [
+        "r19-01",
+        "r19-04",
+        "r19-05",
+        "r19-24",
+        "r19-34",
+        "r19-44",
+        "r19-45",
+        "r19-47",
+        "r19-48"
+      ],
+      "witness": [
+        "r19-34: absorbed via P",
+        "r19-23: absorbed via P",
+        "r19-16: absorbed via P",
+        "r19-13: absorbed via P",
+        "r19-09: absorbed via P",
+        "r19-01: exit",
+        "r19-04: exit",
+        "r19-05: exit",
+        "r19-02: exit",
+        "r19-07: exit",
+        "r19-10: exit",
+        "r19-06: exit",
+        "r19-03: exit",
+        "r19-08: exit",
+        "r19-12: exit",
+        "r19-15: exit",
+        "r19-18: exit",
+        "r19-19: exit",
+        "r19-14: exit",
+        "r19-20: exit",
+        "r19-24: exit",
+        "r19-26: exit",
+        "r19-29: exit",
+        "r19-30: exit",
+        "r19-38: exit",
+        "r19-37: exit",
+        "r19-42: exit",
+        "r19-44: absorbed",
+        "r19-45: exit",
+        "r19-47: exit",
+        "r19-35: exit",
+        "r19-48: exit",
+        "r19-46: exit",
+        "r19-21: exit",
+        "r19-22: exit",
+        "r19-49: exit",
+        "r19-43: exit",
+        "r19-40: exit",
+        "r19-50: exit",
+        "r19-41: exit",
+        "r19-39: exit via Q",
+        "r19-28: exit",
+        "r19-25: exit",
+        "r19-17: exit",
+        "r19-11: exit",
+        "r19-31: exit",
+        "r19-33: exit",
+        "r19-27: exit",
+        "r19-36: exit",
+        "r19-32: exit"
+      ],
+      "portalInteractions": [
+        {
+          "arrowId": "r19-09",
+          "portals": [
+            "P"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r19-13",
+          "portals": [
+            "P"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r19-16",
+          "portals": [
+            "P"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r19-23",
+          "portals": [
+            "P"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r19-34",
+          "portals": [
+            "P"
+          ],
+          "direction": "south"
+        },
+        {
+          "arrowId": "r19-39",
+          "portals": [
+            "Q"
+          ],
+          "direction": "east"
+        }
+      ],
+      "absorptionArrows": [
+        "r19-09",
+        "r19-13",
+        "r19-16",
+        "r19-23",
+        "r19-34",
+        "r19-44"
+      ],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r19-34",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 2,
+          "arrowId": "r19-23",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 3,
+          "arrowId": "r19-16",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 4,
+          "arrowId": "r19-13",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 5,
+          "arrowId": "r19-09",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 6,
+          "arrowId": "r19-01",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 7,
+          "arrowId": "r19-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 8,
+          "arrowId": "r19-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 9,
+          "arrowId": "r19-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 10,
+          "arrowId": "r19-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 11,
+          "arrowId": "r19-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 12,
+          "arrowId": "r19-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 13,
+          "arrowId": "r19-03",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 14,
+          "arrowId": "r19-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 15,
+          "arrowId": "r19-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 16,
+          "arrowId": "r19-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 17,
+          "arrowId": "r19-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 18,
+          "arrowId": "r19-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 19,
+          "arrowId": "r19-14",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 20,
+          "arrowId": "r19-20",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 21,
+          "arrowId": "r19-24",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 22,
+          "arrowId": "r19-26",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 23,
+          "arrowId": "r19-29",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 24,
+          "arrowId": "r19-30",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 25,
+          "arrowId": "r19-38",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 26,
+          "arrowId": "r19-37",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 27,
+          "arrowId": "r19-42",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 28,
+          "arrowId": "r19-44",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "east",
+          "absorbedAt": "void-1",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 29,
+          "arrowId": "r19-45",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 30,
+          "arrowId": "r19-47",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 31,
+          "arrowId": "r19-35",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 32,
+          "arrowId": "r19-48",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 33,
+          "arrowId": "r19-46",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 34,
+          "arrowId": "r19-21",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 35,
+          "arrowId": "r19-22",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 36,
+          "arrowId": "r19-49",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 37,
+          "arrowId": "r19-43",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 38,
+          "arrowId": "r19-40",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 39,
+          "arrowId": "r19-50",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 40,
+          "arrowId": "r19-41",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 41,
+          "arrowId": "r19-39",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "portalEntry": "Q",
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 42,
+          "arrowId": "r19-28",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 43,
+          "arrowId": "r19-25",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 44,
+          "arrowId": "r19-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 45,
+          "arrowId": "r19-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 46,
+          "arrowId": "r19-31",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 47,
+          "arrowId": "r19-33",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 48,
+          "arrowId": "r19-27",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 49,
+          "arrowId": "r19-36",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [],
+          "countdownAfter": []
+        },
+        {
+          "step": 50,
+          "arrowId": "r19-32",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [],
+          "countdownAfter": []
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [
+          "r19-34",
+          "r19-23",
+          "r19-16",
+          "r19-13",
+          "r19-09",
+          "r19-39"
+        ],
+        "entries": [
+          "P",
+          "Q"
+        ],
+        "directions": [
+          "south",
+          "east"
+        ],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [
+        {
+          "id": "void-1",
+          "arrowIds": [
+            "r19-34",
+            "r19-23",
+            "r19-16",
+            "r19-13",
+            "r19-09",
+            "r19-44"
+          ]
+        }
+      ],
+      "countdownUnlockMilestones": [],
+      "routeUnits": 219,
+      "pathLengthBands": {
+        "short": 23,
+        "medium": 27,
+        "long": 0
+      },
+      "occupiedIntersections": 269,
+      "interleavedPairs": 37,
+      "closeSegmentContacts": 725,
+      "blockerLinksArrowOnlyBaseline": 125,
+      "arrowOnlyDependencyDepth": 12,
+      "adjacentPathRatio": 0.9863013698630136,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 219
+      },
+      "directionCounts": {
+        "north": 14,
+        "south": 15,
+        "east": 7,
+        "west": 14,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f"
+    },
+    {
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "grid": [
+        20,
+        20
+      ],
+      "arrowCount": 70,
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 11,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 6
+          },
+          "partner": "P"
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 6
+          }
+        }
+      ],
+      "method": "monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "initialLegalMoves": 8,
+      "initialLegalArrowIds": [
+        "r20-14",
+        "r20-41",
+        "r20-44",
+        "r20-51",
+        "r20-57",
+        "r20-61",
+        "r20-66",
+        "r20-70"
+      ],
+      "witness": [
+        "r20-14: absorbed",
+        "r20-41: exit",
+        "r20-40: exit",
+        "r20-44: exit",
+        "r20-43: exit",
+        "r20-42: exit",
+        "r20-51: exit",
+        "r20-50: exit",
+        "r20-49: exit",
+        "r20-48: exit",
+        "r20-47: exit",
+        "r20-57: exit",
+        "r20-56: exit",
+        "r20-55: exit",
+        "r20-61: exit",
+        "r20-60: exit",
+        "r20-59: exit",
+        "r20-58: exit",
+        "r20-66: exit",
+        "r20-46: exit",
+        "r20-45: exit",
+        "r20-65: exit",
+        "r20-64: exit",
+        "r20-63: exit",
+        "r20-62: exit",
+        "r20-70: exit",
+        "r20-39: exit",
+        "r20-54: exit",
+        "r20-53: exit",
+        "r20-52: exit",
+        "r20-38: exit",
+        "r20-37: exit",
+        "r20-36: exit",
+        "r20-35: exit",
+        "r20-34: exit",
+        "r20-33: exit",
+        "r20-32: exit",
+        "r20-31: exit",
+        "r20-30: exit",
+        "r20-69: exit",
+        "r20-29: exit",
+        "r20-28: exit",
+        "r20-27: exit",
+        "r20-26: exit",
+        "r20-25: exit",
+        "r20-13: exit",
+        "r20-12: exit",
+        "r20-11: exit",
+        "r20-24: exit",
+        "r20-23: exit",
+        "r20-01: absorbed via P",
+        "r20-22: exit",
+        "r20-21: exit",
+        "r20-20: exit",
+        "r20-19: exit",
+        "r20-18: exit",
+        "r20-17: exit",
+        "r20-16: exit",
+        "r20-15: exit",
+        "r20-68: exit",
+        "r20-67: exit",
+        "r20-10: exit",
+        "r20-09: exit",
+        "r20-08: exit",
+        "r20-07: exit",
+        "r20-06: exit",
+        "r20-03: exit via Q",
+        "r20-02: exit",
+        "r20-05: exit",
+        "r20-04: exit"
+      ],
+      "portalInteractions": [
+        {
+          "arrowId": "r20-01",
+          "portals": [
+            "P"
+          ],
+          "direction": "west"
+        },
+        {
+          "arrowId": "r20-03",
+          "portals": [
+            "Q"
+          ],
+          "direction": "south"
+        }
+      ],
+      "absorptionArrows": [
+        "r20-01",
+        "r20-14"
+      ],
+      "frozenGameplayWitness": [
+        {
+          "step": 1,
+          "arrowId": "r20-14",
+          "outcome": "absorbed",
+          "portals": [],
+          "direction": "south",
+          "absorbedAt": "void-1",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 10
+            },
+            {
+              "id": "count-25",
+              "value": 25
+            },
+            {
+              "id": "count-50",
+              "value": 50
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 9
+            },
+            {
+              "id": "count-25",
+              "value": 24
+            },
+            {
+              "id": "count-50",
+              "value": 49
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "arrowId": "r20-41",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 9
+            },
+            {
+              "id": "count-25",
+              "value": 24
+            },
+            {
+              "id": "count-50",
+              "value": 49
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 8
+            },
+            {
+              "id": "count-25",
+              "value": 23
+            },
+            {
+              "id": "count-50",
+              "value": 48
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "arrowId": "r20-40",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 8
+            },
+            {
+              "id": "count-25",
+              "value": 23
+            },
+            {
+              "id": "count-50",
+              "value": 48
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 7
+            },
+            {
+              "id": "count-25",
+              "value": 22
+            },
+            {
+              "id": "count-50",
+              "value": 47
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "arrowId": "r20-44",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 7
+            },
+            {
+              "id": "count-25",
+              "value": 22
+            },
+            {
+              "id": "count-50",
+              "value": 47
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 6
+            },
+            {
+              "id": "count-25",
+              "value": 21
+            },
+            {
+              "id": "count-50",
+              "value": 46
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "arrowId": "r20-43",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 6
+            },
+            {
+              "id": "count-25",
+              "value": 21
+            },
+            {
+              "id": "count-50",
+              "value": 46
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 5
+            },
+            {
+              "id": "count-25",
+              "value": 20
+            },
+            {
+              "id": "count-50",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "arrowId": "r20-42",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 5
+            },
+            {
+              "id": "count-25",
+              "value": 20
+            },
+            {
+              "id": "count-50",
+              "value": 45
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 4
+            },
+            {
+              "id": "count-25",
+              "value": 19
+            },
+            {
+              "id": "count-50",
+              "value": 44
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "arrowId": "r20-51",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 4
+            },
+            {
+              "id": "count-25",
+              "value": 19
+            },
+            {
+              "id": "count-50",
+              "value": 44
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 3
+            },
+            {
+              "id": "count-25",
+              "value": 18
+            },
+            {
+              "id": "count-50",
+              "value": 43
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "arrowId": "r20-50",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 3
+            },
+            {
+              "id": "count-25",
+              "value": 18
+            },
+            {
+              "id": "count-50",
+              "value": 43
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 2
+            },
+            {
+              "id": "count-25",
+              "value": 17
+            },
+            {
+              "id": "count-50",
+              "value": 42
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "arrowId": "r20-49",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 2
+            },
+            {
+              "id": "count-25",
+              "value": 17
+            },
+            {
+              "id": "count-50",
+              "value": 42
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 1
+            },
+            {
+              "id": "count-25",
+              "value": 16
+            },
+            {
+              "id": "count-50",
+              "value": 41
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "arrowId": "r20-48",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 1
+            },
+            {
+              "id": "count-25",
+              "value": 16
+            },
+            {
+              "id": "count-50",
+              "value": 41
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 15
+            },
+            {
+              "id": "count-50",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "arrowId": "r20-47",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 15
+            },
+            {
+              "id": "count-50",
+              "value": 40
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 14
+            },
+            {
+              "id": "count-50",
+              "value": 39
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "arrowId": "r20-57",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 14
+            },
+            {
+              "id": "count-50",
+              "value": 39
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 13
+            },
+            {
+              "id": "count-50",
+              "value": 38
+            }
+          ]
+        },
+        {
+          "step": 13,
+          "arrowId": "r20-56",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 13
+            },
+            {
+              "id": "count-50",
+              "value": 38
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 12
+            },
+            {
+              "id": "count-50",
+              "value": 37
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "arrowId": "r20-55",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 12
+            },
+            {
+              "id": "count-50",
+              "value": 37
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 11
+            },
+            {
+              "id": "count-50",
+              "value": 36
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "arrowId": "r20-61",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 11
+            },
+            {
+              "id": "count-50",
+              "value": 36
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 10
+            },
+            {
+              "id": "count-50",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "arrowId": "r20-60",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 10
+            },
+            {
+              "id": "count-50",
+              "value": 35
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 9
+            },
+            {
+              "id": "count-50",
+              "value": 34
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "arrowId": "r20-59",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 9
+            },
+            {
+              "id": "count-50",
+              "value": 34
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 8
+            },
+            {
+              "id": "count-50",
+              "value": 33
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "arrowId": "r20-58",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 8
+            },
+            {
+              "id": "count-50",
+              "value": 33
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 7
+            },
+            {
+              "id": "count-50",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "arrowId": "r20-66",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 7
+            },
+            {
+              "id": "count-50",
+              "value": 32
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 6
+            },
+            {
+              "id": "count-50",
+              "value": 31
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "arrowId": "r20-46",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 6
+            },
+            {
+              "id": "count-50",
+              "value": 31
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 5
+            },
+            {
+              "id": "count-50",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "arrowId": "r20-45",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 5
+            },
+            {
+              "id": "count-50",
+              "value": 30
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 4
+            },
+            {
+              "id": "count-50",
+              "value": 29
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "arrowId": "r20-65",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 4
+            },
+            {
+              "id": "count-50",
+              "value": 29
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 3
+            },
+            {
+              "id": "count-50",
+              "value": 28
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "arrowId": "r20-64",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 3
+            },
+            {
+              "id": "count-50",
+              "value": 28
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 2
+            },
+            {
+              "id": "count-50",
+              "value": 27
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "arrowId": "r20-63",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 2
+            },
+            {
+              "id": "count-50",
+              "value": 27
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 1
+            },
+            {
+              "id": "count-50",
+              "value": 26
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "arrowId": "r20-62",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 1
+            },
+            {
+              "id": "count-50",
+              "value": 26
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "arrowId": "r20-70",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 25
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "arrowId": "r20-39",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 24
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 23
+            }
+          ]
+        },
+        {
+          "step": 28,
+          "arrowId": "r20-54",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 23
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 22
+            }
+          ]
+        },
+        {
+          "step": 29,
+          "arrowId": "r20-53",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 22
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 21
+            }
+          ]
+        },
+        {
+          "step": 30,
+          "arrowId": "r20-52",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 21
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "step": 31,
+          "arrowId": "r20-38",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 20
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 19
+            }
+          ]
+        },
+        {
+          "step": 32,
+          "arrowId": "r20-37",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 19
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 18
+            }
+          ]
+        },
+        {
+          "step": 33,
+          "arrowId": "r20-36",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 18
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 17
+            }
+          ]
+        },
+        {
+          "step": 34,
+          "arrowId": "r20-35",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 17
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "step": 35,
+          "arrowId": "r20-34",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 16
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "step": 36,
+          "arrowId": "r20-33",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 15
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "step": 37,
+          "arrowId": "r20-32",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 14
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 13
+            }
+          ]
+        },
+        {
+          "step": 38,
+          "arrowId": "r20-31",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 13
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "step": 39,
+          "arrowId": "r20-30",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 12
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "step": 40,
+          "arrowId": "r20-69",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 11
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "step": 41,
+          "arrowId": "r20-29",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 10
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "step": 42,
+          "arrowId": "r20-28",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 9
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "step": 43,
+          "arrowId": "r20-27",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 8
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "step": 44,
+          "arrowId": "r20-26",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 7
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "step": 45,
+          "arrowId": "r20-25",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 6
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "step": 46,
+          "arrowId": "r20-13",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 5
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "step": 47,
+          "arrowId": "r20-12",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 4
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "step": 48,
+          "arrowId": "r20-11",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 3
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "step": 49,
+          "arrowId": "r20-24",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 2
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "step": 50,
+          "arrowId": "r20-23",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 1
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 51,
+          "arrowId": "r20-01",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "portalEntry": "P",
+          "direction": "west",
+          "absorbedAt": "void-1",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 52,
+          "arrowId": "r20-22",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 53,
+          "arrowId": "r20-21",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 54,
+          "arrowId": "r20-20",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 55,
+          "arrowId": "r20-19",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 56,
+          "arrowId": "r20-18",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 57,
+          "arrowId": "r20-17",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 58,
+          "arrowId": "r20-16",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 59,
+          "arrowId": "r20-15",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 60,
+          "arrowId": "r20-68",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 61,
+          "arrowId": "r20-67",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 62,
+          "arrowId": "r20-10",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 63,
+          "arrowId": "r20-09",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 64,
+          "arrowId": "r20-08",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 65,
+          "arrowId": "r20-07",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "north",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 66,
+          "arrowId": "r20-06",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "east",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 67,
+          "arrowId": "r20-03",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "portalEntry": "Q",
+          "direction": "south",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 68,
+          "arrowId": "r20-02",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 69,
+          "arrowId": "r20-05",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "step": 70,
+          "arrowId": "r20-04",
+          "outcome": "exit",
+          "portals": [],
+          "direction": "west",
+          "countdownBefore": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ],
+          "countdownAfter": [
+            {
+              "id": "count-10",
+              "value": 0
+            },
+            {
+              "id": "count-25",
+              "value": 0
+            },
+            {
+              "id": "count-50",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "portalCoverage": {
+        "arrows": [
+          "r20-01",
+          "r20-03"
+        ],
+        "entries": [
+          "P",
+          "Q"
+        ],
+        "directions": [
+          "west",
+          "south"
+        ],
+        "diagonalApproaches": []
+      },
+      "absorptionByHole": [
+        {
+          "id": "void-1",
+          "arrowIds": [
+            "r20-14",
+            "r20-01"
+          ]
+        }
+      ],
+      "countdownUnlockMilestones": [
+        {
+          "id": "count-10",
+          "afterSuccessfulRemovals": 10
+        },
+        {
+          "id": "count-25",
+          "afterSuccessfulRemovals": 25
+        },
+        {
+          "id": "count-50",
+          "afterSuccessfulRemovals": 50
+        }
+      ],
+      "routeUnits": 340,
+      "pathLengthBands": {
+        "short": 30,
+        "medium": 37,
+        "long": 3
+      },
+      "occupiedIntersections": 410,
+      "interleavedPairs": 66,
+      "closeSegmentContacts": 1205,
+      "blockerLinksArrowOnlyBaseline": 280,
+      "arrowOnlyDependencyDepth": 40,
+      "adjacentPathRatio": 0.9852941176470589,
+      "spacing": {
+        "minimum": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1,
+        "samples": 340
+      },
+      "directionCounts": {
+        "north": 12,
+        "south": 16,
+        "east": 17,
+        "west": 25,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0,
+        "southwest": 0
+      },
+      "fingerprint": "0d248f6b8329845292f10a5a87e3448110e5eb53a85ac4d14325bc27a3998cfd"
+    }
+  ]
+}

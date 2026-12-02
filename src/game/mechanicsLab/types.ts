@@ -1,9 +1,6 @@
-import type { Level, Point } from '../types';
+import type { Level, Point, PuzzleDevice } from '../types';
 
-export type Device =
-  | { id: string; kind: 'countdown'; at: Point; initialCount: number }
-  | { id: string; kind: 'hole'; at: Point }
-  | { id: string; kind: 'portal'; at: Point; partner: string };
+export type Device = PuzzleDevice;
 
 export type LabLevel = {
   id: string;

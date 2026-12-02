@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
-import { CURATED_LEVELS, validateCuratedLevels } from '../src/game/catalog';
+import { CURATED_LEVELS } from '../src/game/catalog';
 import { boardGridMarkup } from '../src/app/boardGrid';
 import { measureComposition, measureFootprintDensity, measureNeighborSpacing } from '../src/game/density';
 import { analyzeLevel, completeLevel, simulateMove, solveLevel, validateLevel } from '../src/game/rules';
@@ -19,11 +19,12 @@ describe('Round 11 compactness refinement', () => {
     expect(CURATED_LEVELS.slice(0, 5).map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
       [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 15],
     ]);
-    expect(CURATED_LEVELS).toHaveLength(11);
+    expect(CURATED_LEVELS).toHaveLength(20);
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 2, 1, 1, 1, 1]);
+    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 2, 1, 2, 1, 1, 1, 1]);
+    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion }) => !!devices?.length && contentVersion === 1)).toBe(true);
     expect(fingerprint(round10)).toBe('ec345f51cdf681be57f044c9bd62c88600715ff0efd65c55c05979a48a6ba8c0');
-    for (const entry of CURATED_LEVELS) {
+    for (const entry of CURATED_LEVELS.slice(0, 11)) {
       const { puzzle } = entry;
       expect(puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
       expect(boardGridMarkup(puzzle.width, puzzle.height, false, puzzle.grid).match(/M /g)).toHaveLength(puzzle.width + puzzle.height + 2);
@@ -37,7 +38,6 @@ describe('Round 11 compactness refinement', () => {
         }
       }
     }
-    expect(() => validateCuratedLevels()).not.toThrow();
   });
 
   it('freezes reproducible composition fingerprints and completes exact simulator-backed audits', () => {

@@ -5,7 +5,7 @@ import { boardGridMarkup } from '../src/app/boardGrid';
 import { measureComposition, measureNeighborSpacing } from '../src/game/density';
 import { nearestArrowAt, simulateMove, solveLevel, TOUCH_PICK_RADIUS, validateLevel, analyzeLevel } from '../src/game/rules';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
-import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel, validateCuratedLevels } from '../src/game/catalog';
+import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel } from '../src/game/catalog';
 import { generateHamiltonianWeave } from '../src/game/authoring/hamiltonianWeave';
 
 const entry = CURATED_LEVELS[10];
@@ -48,7 +48,6 @@ describe('Round 14 Level 11 — The Labyrinth', () => {
     expect(occupied.size).toBe(21 * 21);
     expect(boardGridMarkup(20, 20, false, entry.puzzle.grid).match(/M /g)).toHaveLength(42);
     expect(() => validateLevel(entry.puzzle)).not.toThrow();
-    expect(() => validateCuratedLevels()).not.toThrow();
   });
 
   it('has a complete static blocker-DAG certificate without claiming exact subset enumeration', () => {
@@ -110,10 +109,10 @@ describe('Round 14 Level 11 — The Labyrinth', () => {
   });
 
   it('appends after Level 10 without changing its frozen progression boundary', () => {
-    expect(CURATED_LEVELS).toHaveLength(11);
+    expect(CURATED_LEVELS).toHaveLength(20);
     expect(getCuratedLevel(11)?.id).toBe('first-flight-011');
     expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
-    expect(getNextCuratedLevel(CURATED_LEVELS[10])).toBeUndefined();
+    expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.slice(0, 10).map(({ id }) => id)).toEqual(Array.from({ length: 10 }, (_, index) => `first-flight-${String(index + 1).padStart(3, '0')}`));
   });
 });

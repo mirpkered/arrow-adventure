@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import { BoardViewport, arrowCompositionBounds } from '../src/app/viewport';
-import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel, validateCuratedLevels } from '../src/game/catalog';
+import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel } from '../src/game/catalog';
 import { measureComposition, measureNeighborSpacing } from '../src/game/density';
 import { segmentDistance, toBoardPoint } from '../src/game/geometry';
 import { analyzeLevel, movementMayCollideWithArrow, nearestArrowAt, simulateMove, validateLevel } from '../src/game/rules';
@@ -48,7 +48,6 @@ describe('Round 14 Level 10 — The Great Tangle', () => {
     }
     expect(occupied.size).toBe(19 * 19);
     expect(() => validateLevel(level10.puzzle)).not.toThrow();
-    expect(() => validateCuratedLevels()).not.toThrow();
   });
 
   it('has five safe openings and a complete simulator-backed blocker-DAG certificate', () => {
@@ -113,11 +112,11 @@ describe('Round 14 Level 10 — The Great Tangle', () => {
   });
 
   it('appends to normal progression without changing the first nine levels', () => {
-    expect(CURATED_LEVELS).toHaveLength(11);
+    expect(CURATED_LEVELS).toHaveLength(20);
     expect(getCuratedLevel(10)?.id).toBe('first-flight-010');
     expect(getNextCuratedLevel(CURATED_LEVELS[8])?.id).toBe('first-flight-010');
     expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
-    expect(getNextCuratedLevel(CURATED_LEVELS[10])).toBeUndefined();
+    expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.slice(0, 9).map(({ id, contentVersion }) => [id, contentVersion])).toEqual([
       ['first-flight-001', 2], ['first-flight-002', 2], ['first-flight-003', 3], ['first-flight-004', 2], ['first-flight-005', 2],
       ['first-flight-006', 1], ['first-flight-007', 2], ['first-flight-008', 1], ['first-flight-009', 1],

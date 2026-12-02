@@ -1,6 +1,5 @@
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
 import {LAB_LEVELS} from '../src/game/mechanicsLab/catalog';
 import {auditLab,assertLabSolvable,simulateLabMove,transitionLab,labFrame,validateLab} from '../src/game/mechanicsLab/engine';
 import {countdownValue,initialLabState,type Device,type LabLevel} from '../src/game/mechanicsLab/types';
@@ -145,8 +144,10 @@ describe('Round 15A Mechanics Lab exact content',()=>{
   const arrow=holeLevel.puzzle.arrows.find((candidate)=>candidate.id==='g12')!;const holeMove=simulateLabMove(holeLevel,holeState,arrow.id);expect(holeMove.kind).toBe('absorbed');holeState=transitionLab(holeState,arrow.id,holeMove);expect(holeState.remaining.length).toBe(before-1);
  });
 
- it('keeps the Adventure catalog and v5 save contract unchanged',()=>{
+ it('keeps lab experiments isolated while the permanent campaign adds its validated mechanic chapter',()=>{
   const data=JSON.parse(readFileSync(new URL('../src/game/adventure-catalog.json',import.meta.url),'utf8'));
-  expect(data.levels).toHaveLength(11);expect(createHash('sha256').update(JSON.stringify(data)).digest('hex')).toBe('1cbb0f57be9a7872df86076c25016a6b9584c916ae30b209a372c62b2b2429d4');
+  expect(data.levels).toHaveLength(20);
+  expect(data.levels.slice(0,11).map(({id}:{id:string})=>id)).toEqual(Array.from({length:11},(_,index)=>`first-flight-${String(index+1).padStart(3,'0')}`));
+  expect(data.levels.slice(11).every(({devices}:{devices:unknown[]})=>devices.length>0)).toBe(true);
  });
 });

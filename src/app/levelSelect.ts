@@ -21,7 +21,7 @@ export function renderLevelSelect(
     <div class="level-select-list" aria-label="Available Adventure levels">
       ${entries.map((entry) => `<button class="level-select-item" data-action="select-level" data-level-number="${entry.number}" aria-label="Level ${entry.number}, ${escapeHtml(entry.title)}, ${entry.puzzle.width} by ${entry.puzzle.height} grid${completedLevelIds.has(entry.id) ? ', completed' : ''}">
         <span class="level-select-number">${String(entry.number).padStart(2, '0')}</span>
-        <span class="level-select-copy"><strong>${escapeHtml(entry.title)}</strong><small>${entry.puzzle.width} × ${entry.puzzle.height} grid</small></span>
+        <span class="level-select-copy"><strong>${escapeHtml(entry.title)}</strong><small>${entry.puzzle.width} × ${entry.puzzle.height} grid${entry.devices?.length ? ` · ${[...new Set(entry.devices.map(({ kind }) => kind === 'hole' ? 'Black Hole' : kind === 'portal' ? 'Portal' : 'Countdown Blocker'))].join(' + ')}` : ''}</small></span>
         ${completedLevelIds.has(entry.id) ? '<span class="level-select-completed" aria-label="Completed">✓</span>' : '<span class="level-select-chevron" aria-hidden="true">›</span>'}
       </button>`).join('')}
     </div>

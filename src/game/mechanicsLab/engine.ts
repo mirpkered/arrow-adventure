@@ -6,6 +6,8 @@ import { DEVICE_RADIUS, SAMPLE_STEP, type LabLevel, type LabState, type LabMove,
 const length = (a: Point, b: Point) => Math.hypot(b.x - a.x, b.y - a.y);
 const plus = (a: Point, d: Point, n: number) => ({ x: a.x + d.x * n, y: a.y + d.y * n });
 const same = (a: Point, b: Point) => length(a, b) < 1e-7;
+const validatedLevelKeys = new Set<string>();
+const monotonicCertificateCache = new Map<string, MonotonicMechanicsCertificate>();
 function add(segments: RouteSegment[], a: Point, b: Point): void {
   const start = segments.at(-1)?.end ?? 0;
   if (length(a, b) > 1e-9) segments.push({ a, b, start, end: start + length(a, b) });
@@ -104,6 +106,8 @@ export function transitionLab(state: LabState, id: string, move: LabMove): LabSt
 }
 
 export function validateLab(level: LabLevel): void {
+  const validationKey = JSON.stringify([level.puzzle, level.devices]);
+  if (validatedLevelKeys.has(validationKey)) return;
   validateLevel(level.puzzle);
   if (level.puzzle.grid?.spacing!==1 || level.puzzle.grid.pathOffset!==0 || level.puzzle.grid.origin.x!==0 || level.puzzle.grid.origin.y!==0) throw new Error('Lab requires the true visible grid');
   for (const arrow of level.puzzle.arrows) for (let i=1;i<arrow.path.length;i++) {
@@ -138,6 +142,8 @@ export function validateLab(level: LabLevel): void {
       if(route.blockedBy?.startsWith('portal-loop:'))throw new Error(`Nonterminating portal route for arrow ${arrow.id}: ${route.blockedBy}`);
     }
   }
+  if (validatedLevelKeys.size >= 64) validatedLevelKeys.clear();
+  validatedLevelKeys.add(validationKey);
 }
 
 export type LabAudit = {
@@ -224,6 +230,87 @@ export function assertLabSolvable(level:LabLevel,limit=MAX_EXACT_LAB_STATES):Lab
   }
   if(result.terminalStates!==1||result.witness.length!==level.puzzle.arrows.length)throw new Error(`Lab ${level.id} has no complete removal certificate`);
   return result;
+}
+
+export type MonotonicMechanicsCertificate = {
+  method: 'monotonic-mechanics-certificate';
+  completeGuarantee: true;
+  arrowCount: number;
+  initialLegalMoves: string[];
+  witness: Array<{ arrowId: string; outcome: 'exit' | 'absorbed'; portals: string[]; removalsAfter: number }>;
+  countdownUnlocks: Array<{ id: string; initial: number; afterSuccessfulRemovals: number }>;
+  portalInteractions: Array<{ arrowId: string; portals: string[]; direction: string }>;
+  absorptionArrows: string[];
+  assumptions: readonly string[];
+};
+
+/**
+ * Complete-state guarantee for the approved removal-only mechanics (holes,
+ * one reciprocal portal pair, and countdown blockers). It constructs and
+ * replays a full witness with the runtime simulator, then proves monotonicity:
+ * every successful action removes one arrow; arrow removal only deletes swept
+ * obstacles; countdowns only expire; and device routes/terminal outcomes are
+ * static. Thus, for any reachable nonempty state, its earliest still-present
+ * witness arrow has no more blockers and no less countdown progress than when
+ * that arrow succeeded in the witness. Repeating yields completion. This is a
+ * proof, not an exhaustive state enumeration, and must not be used for mutable
+ * routes, switches, gates, or mechanics that add obstacles.
+ */
+export function certifyMonotonicMechanics(level: LabLevel, proposedWitness?: readonly string[]): MonotonicMechanicsCertificate {
+  validateLab(level);
+  const cacheKey = JSON.stringify([level.puzzle, level.devices, proposedWitness ?? null]);
+  const cached = monotonicCertificateCache.get(cacheKey);
+  if (cached) return { ...cached, initialLegalMoves: [...cached.initialLegalMoves], witness: cached.witness.map((entry) => ({ ...entry, portals: [...entry.portals] })), countdownUnlocks: cached.countdownUnlocks.map((entry) => ({ ...entry })), portalInteractions: cached.portalInteractions.map((entry) => ({ ...entry, portals: [...entry.portals] })), absorptionArrows: [...cached.absorptionArrows], assumptions: [...cached.assumptions] };
+  const ids = level.puzzle.arrows.map(({ id }) => id);
+  const initial: LabState = { remaining: [...ids] };
+  if (proposedWitness && (proposedWitness.length !== ids.length || new Set(proposedWitness).size !== ids.length || ids.some((id) => !proposedWitness.includes(id)))) {
+    throw new Error('Monotonic certificate witness must contain every arrow exactly once');
+  }
+  let state: LabState = initial;
+  const witness: MonotonicMechanicsCertificate['witness'] = [];
+  const initialLegalMoves: string[] = [];
+  for (const id of ids) if (simulateLabMove(level, initial, id).kind !== 'blocked') initialLegalMoves.push(id);
+  const portalInteractions = new Map<string, MonotonicMechanicsCertificate['portalInteractions'][number]>();
+  const absorptionArrows = new Set<string>();
+  while (state.remaining.length) {
+    const prescribedId = proposedWitness?.[witness.length];
+    const candidateIds = prescribedId ? [prescribedId] : [...state.remaining].sort();
+    let selected: { id: string; move: LabMove } | undefined;
+    for (const id of candidateIds) {
+      if (!state.remaining.includes(id)) throw new Error(`Monotonic witness repeats a removed arrow: ${id}`);
+      const move = simulateLabMove(level, state, id);
+      if (move.kind !== 'blocked') { selected = { id, move }; break; }
+      if (prescribedId) throw new Error(`Monotonic witness arrow ${id} is blocked by ${move.blockedBy ?? 'an obstacle'}`);
+    }
+    if (!selected) throw new Error(`Monotonic certificate found no legal continuation; remaining: ${state.remaining.join(', ')}`);
+    const next = transitionLab(state, selected.id, selected.move);
+    if (next.remaining.length !== state.remaining.length - 1 || next.remaining.includes(selected.id)) throw new Error(`Invalid removal transition for ${selected.id}`);
+    if (selected.move.portals.length) portalInteractions.set(selected.id, { arrowId: selected.id, portals: [...selected.move.portals], direction: directionName(exitDirection(level.puzzle.arrows.find(({ id }) => id === selected.id)!)) });
+    if (selected.move.kind === 'absorbed') absorptionArrows.add(selected.id);
+    witness.push({ arrowId: selected.id, outcome: selected.move.kind === 'absorbed' ? 'absorbed' : 'exit', portals: [...selected.move.portals], removalsAfter: ids.length - next.remaining.length });
+    state = next;
+  }
+  if (!initialLegalMoves.length || witness.length !== ids.length) throw new Error('Monotonic certificate did not produce a full completion witness');
+  const countdownUnlocks = level.devices.flatMap((device) => device.kind === 'countdown'
+    ? [{ id: device.id, initial: device.initialCount, afterSuccessfulRemovals: device.initialCount }]
+    : []);
+  const result: MonotonicMechanicsCertificate = {
+    method: 'monotonic-mechanics-certificate', completeGuarantee: true, arrowCount: ids.length,
+    initialLegalMoves, witness, countdownUnlocks,
+    portalInteractions: [...portalInteractions.values()].sort((a, b) => a.arrowId.localeCompare(b.arrowId)),
+    absorptionArrows: [...absorptionArrows].sort(),
+    assumptions: [
+      'Each successful action removes exactly one complete arrow.',
+      'Remaining arrows and active countdown blockers are the only removable solid obstacles.',
+      'Arrow routes, holes, and reciprocal portal endpoints are static and deterministic.',
+      'Removing arrows cannot redirect travel or introduce an obstacle; countdown values only decrease.',
+      'Every witness step was replayed through simulateLabMove and transitionLab.',
+      'The simulator constructs each arrow route from frozen puzzle geometry and static device definitions before checking removable obstacles.',
+    ],
+  };
+  if (monotonicCertificateCache.size >= 32) monotonicCertificateCache.clear();
+  monotonicCertificateCache.set(cacheKey, result);
+  return { ...result, initialLegalMoves: [...result.initialLegalMoves], witness: result.witness.map((entry) => ({ ...entry, portals: [...entry.portals] })), countdownUnlocks: result.countdownUnlocks.map((entry) => ({ ...entry })), portalInteractions: result.portalInteractions.map((entry) => ({ ...entry, portals: [...entry.portals] })), absorptionArrows: [...result.absorptionArrows], assumptions: [...result.assumptions] };
 }
 
 function directionName(direction:Point):string {

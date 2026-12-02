@@ -1,6 +1,6 @@
 # Shared-Board Game Design
 
-> **Round 13A baseline:** Production's active catalog is `first-flight-r4-large-grid`: the five approved Round 11A First Flight levels plus frozen 10×10 Level 6, 12×12 Level 7, 14×14 Level 8, and 16×16 Level 9. Level 3 is content version 3 after the c05 correction; Level 7 is content version 2 after the g23/g29 visual-clearance fix; remaining level contents are version 1 or 2 as frozen. QA Pages and temporary synchronization are paused; production releases use the independent validation workflow. See [Roadmap](ROADMAP.md), [Round 11 Compactness](ROUND_11_COMPACTNESS.md), [Round 11A c05 correction](ROUND_11A_C05.md), [Round 13 Large-Grid Expansion](ROUND_13_LARGE_GRID_EXPANSION.md), and [Round 13A Visual Clearance and 16×16](ROUND_13A_VISUAL_CLEARANCE_AND_16X16.md).
+> **Round 16 baseline:** The active `first-flight-r4-large-grid` catalog contains twenty levels. Levels 1–11 retain their approved frozen puzzles; Levels 12–20 use countdown blockers, one reciprocal portal pair where present, and black holes. Permanent mechanics run in public-launch builds regardless of the prelaunch Level Select or Mechanics Lab flags. QA Pages and temporary synchronization remain paused. See [Round 16](ROUND_16_ADVENTURE_MECHANICS.md), [mechanic proof assumptions](MECHANICS_SOLVABILITY.md), and [Roadmap](ROADMAP.md).
 
 ## Active prototype rules
 
@@ -56,7 +56,7 @@ The title screen provides Play, Continue, Settings and Credits. Continue opens t
 
 Production uses `arrow-adventure.production.*` keys. QA uses `arrow-adventure.qa.*` keys because GitHub Pages project URLs share the `github.io` origin; path separation alone would not isolate `localStorage`. Appearance and audio settings have the same environment separation. Light is the default only when no valid preference is saved; explicit Light, Dark, and Automatic preferences remain respected. Automatic follows the system appearance, and theme changes rerender the current screen without restarting the board. Optional synthesized music is off by default; original sound effects can be toggled separately. Audio settings do not pause or interrupt other apps' music.
 
-Three hearts, restart, and numbered progression remain the Adventure Mode rules. Adventure Mode loads eleven frozen true-grid levels. The separate prelaunch Mechanics Lab tests countdown blockers, one linked portal pair, and black holes; none are active in the campaign. There is no Free Play, runtime Adventure generator, switches, undo, timer, or monetization. Future silhouette support should keep a regular logical grid and clip its rendering to an authored footprint; it is not implemented.
+Three hearts, restart, and numbered progression remain the Adventure Mode rules. Adventure Mode loads twenty frozen true-grid levels. Levels 12–20 introduce countdown blockers, one reciprocal portal pair per portal-enabled puzzle, and head-first black-hole absorption. The separate prelaunch Mechanics Lab remains isolated and tests the same approved mechanics; it never affects campaign progress. There is no Free Play, runtime Adventure generator, gates, switches, undo, timer, or monetization. Future silhouette support should keep a regular logical grid and clip its rendering to an authored footprint; it is not implemented.
 
 ## Launch splash
 
