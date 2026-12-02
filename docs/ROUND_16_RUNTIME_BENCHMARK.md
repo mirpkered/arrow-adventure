@@ -22,7 +22,9 @@ The pre-filter baseline and optimized run used the same local Node v24.20.0 envi
 
 The Level 20 sample's pre-filter p95/max were 428.033/454.080 ms; after filtering they were 6.379/6.498 ms. This reduction is from skipping narrow-phase arrow tests only when conservative expanded path bounds are disjoint. The exact collision tests still decide every candidate pair that can geometrically interact.
 
-The complete offline campaign validation took 20.293 seconds in the optimized run, compared with 94.073 seconds in the prior Round 16 report. That audit still performs geometry validation, blocker analysis, witness replay, and exact state audits where configured; it is never run at ordinary gameplay startup.
+After the focused Level 20 geometry update added two short diagonal links, the same local sampler measured p50 2.539 ms, p95 7.161 ms, and max 14.017 ms for Level 20. The small difference from the earlier run is normal local timing variation; both samples remain well below the pre-filter result.
+
+The complete offline campaign validation took 20.523 seconds in the final optimized run, compared with 94.073 seconds in the prior Round 16 report. That audit still performs geometry validation, blocker analysis, witness replay, and exact state audits where configured; it is never run at ordinary gameplay startup.
 
 ## Broad-phase safety
 

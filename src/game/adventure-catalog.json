@@ -15971,12 +15971,12 @@
       "id": "first-flight-020",
       "number": 20,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 1,
+      "contentVersion": 2,
       "chapterId": "first-flight",
       "title": "The Grand Escape",
       "difficulty": "hard",
       "composition": "abstract",
-      "designNote": "20×20 true-grid weave with countdown, countdown, countdown, portal, hole integrated into the interlocking routes; frozen from deterministic authoring seed 16020.",
+      "designNote": "20×20 true-grid weave with two short diagonal links in separate routes; countdowns, one portal pair, and a black hole are integrated into the interlocking composition.",
       "mechanicIntroduction": "Plan the order: three countdown stages open as arrows clear, the portal transports in both directions, and the black hole absorbs head-first entries.",
       "authoringSeed": 16020,
       "footprint": [
@@ -16019,10 +16019,6 @@
               {
                 "x": 11,
                 "y": 7
-              },
-              {
-                "x": 11,
-                "y": 8
               },
               {
                 "x": 12,
@@ -16083,10 +16079,6 @@
               },
               {
                 "x": 15,
-                "y": 5
-              },
-              {
-                "x": 16,
                 "y": 5
               },
               {

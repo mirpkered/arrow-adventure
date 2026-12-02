@@ -69,7 +69,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
     expect(CURATED_LEVELS.slice(0, 11).every(({ contentVersion, number }) => contentVersion === (number === 3 ? 3 : number === 7 ? 2 : number <= 5 ? 2 : 1))).toBe(true);
-    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion }) => !!devices?.length && contentVersion === 1)).toBe(true);
+    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 20 ? 2 : 1))).toBe(true);
     expect(getNextCuratedLevel(CURATED_LEVELS[18])?.id).toBe('first-flight-020');
     expect(getNextCuratedLevel(CURATED_LEVELS[19])).toBeUndefined();
   });

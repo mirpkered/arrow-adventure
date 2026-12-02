@@ -43,7 +43,7 @@ const mechanicContentFingerprints = [
   '71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510',
   '80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1',
   '2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f',
-  '0d248f6b8329845292f10a5a87e3448110e5eb53a85ac4d14325bc27a3998cfd',
+  '67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109',
 ];
 const contentFingerprint = (entry: (typeof CURATED_LEVELS)[number]) => createHash('sha256').update(catalogContentSignature(entry)).digest('hex');
 
@@ -176,6 +176,15 @@ describe('Round 16 permanent campaign mechanics', () => {
     expect(level20.entry.puzzle.arrows).toHaveLength(70);
     expect(level20.entry.devices?.filter((device) => device.kind === 'countdown').map((device) => device.initialCount).sort((a,b) => a-b)).toEqual([10, 25, 50]);
     expect(level20.events.some(({ kind, portals }) => kind === 'absorbed' && portals.length > 0)).toBe(true);
+    const level20DiagonalSegments = level20.entry.puzzle.arrows.flatMap(({ path }) => path.slice(1).map((point, index) => {
+      const previous = path[index];
+      return Math.abs(point.x - previous.x) === 1 && Math.abs(point.y - previous.y) === 1;
+    }));
+    expect(level20DiagonalSegments.filter(Boolean)).toHaveLength(2);
+    const level20PortalMoves = level20.events.filter(({ portals }) => portals.length > 0);
+    expect(new Set(level20PortalMoves.map(({ arrowId }) => arrowId))).toEqual(new Set(['r20-01', 'r20-03']));
+    expect(new Set(level20PortalMoves.map(({ portals }) => portals[0]))).toEqual(new Set(['P', 'Q']));
+    expect(level20PortalMoves.some(({ arrowId, kind }) => arrowId === 'r20-01' && kind === 'absorbed')).toBe(true);
     for (const device of level20.entry.devices!.filter((candidate) => candidate.kind === 'countdown')) {
       let state = initialLabState(level20.lab);
       for (let removed = 0; removed < device.initialCount; removed += 1) {

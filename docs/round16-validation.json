@@ -2,7 +2,7 @@
   "catalogVersion": "first-flight-r4-large-grid",
   "catalogCount": 20,
   "originalPrefixCount": 11,
-  "elapsedMs": 20293,
+  "elapsedMs": 20523,
   "levels": [
     {
       "id": "first-flight-012",
@@ -7010,24 +7010,24 @@
           "afterSuccessfulRemovals": 50
         }
       ],
-      "routeUnits": 340,
+      "routeUnits": 338.8284271247462,
       "pathLengthBands": {
         "short": 30,
         "medium": 37,
         "long": 3
       },
-      "occupiedIntersections": 410,
+      "occupiedIntersections": 408,
       "interleavedPairs": 66,
-      "closeSegmentContacts": 1205,
+      "closeSegmentContacts": 1198,
       "blockerLinksArrowOnlyBaseline": 280,
       "arrowOnlyDependencyDepth": 40,
-      "adjacentPathRatio": 0.9852941176470589,
+      "adjacentPathRatio": 0.9881946150919405,
       "spacing": {
         "minimum": 1,
         "p10": 1,
         "median": 1,
         "p90": 1,
-        "samples": 340
+        "samples": 338
       },
       "directionCounts": {
         "north": 12,
@@ -7039,7 +7039,7 @@
         "southeast": 0,
         "southwest": 0
       },
-      "fingerprint": "0d248f6b8329845292f10a5a87e3448110e5eb53a85ac4d14325bc27a3998cfd"
+      "fingerprint": "67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109"
     }
   ]
 }
