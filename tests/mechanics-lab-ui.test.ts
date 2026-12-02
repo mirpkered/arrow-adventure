@@ -8,6 +8,7 @@ it('starts, pauses, restarts, cancels stale activation, and never writes campaig
  vi.useFakeTimers();Object.defineProperty(window,'matchMedia',{configurable:true,value:()=>({matches:true,addEventListener:vi.fn()})});document.body.innerHTML='<div id="lab"></div>';
  const host=document.querySelector<HTMLElement>('#lab')!;localStorage.setItem('arrow-adventure.production.game.v5','keep');const sound=vi.fn();const dispose=mountMechanicsLab(host,vi.fn(),sound,resume=>resume());
  const click=(action:string)=>host.querySelector<HTMLButtonElement>(`[data-lab="${action}"]`)!.click();
+ for(const card of host.querySelectorAll('[data-lab-id]')){expect(card.children).toHaveLength(3);expect(card.children[1].classList.contains('level-select-copy')).toBe(true);}
  host.querySelector<HTMLButtonElement>('[data-lab-id="lab-gate-002"]')!.click();
  const tap=()=>host.querySelector('[data-lab-arrow="a"]')!.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));
  tap();click('restart');await vi.advanceTimersByTimeAsync(1200);expect(host.innerHTML).not.toContain('OPEN');expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(3);
