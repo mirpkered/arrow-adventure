@@ -1,4 +1,4 @@
-import { arrowHeadTriangle, arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, pointToPolylineDistance, segmentDistance } from '../geometry';
+import { arrowHeadTriangle, arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, pathBounds, pathBoundsMayCollide, pointToPolylineDistance, segmentDistance } from '../geometry';
 import { exitDirection, validateLevel } from '../rules';
 import type { Arrow, Point } from '../types';
 import { DEVICE_RADIUS, SAMPLE_STEP, type LabLevel, type LabState, type LabMove, type RouteSegment } from './types';
@@ -78,11 +78,13 @@ export function simulateLabMove(level: LabLevel, state: LabState, id: string, re
   }
   const routeLength = segments.at(-1)!.end; const move: LabMove = { kind, distance: routeLength, routeLength, bodyLength, segments, portals,blockedBy:plannedBlockedBy };
   const others = level.puzzle.arrows.filter((entry) => state.remaining.includes(entry.id) && entry.id !== id);
+  const otherBounds = new Map(others.map((other) => [other.id, pathBounds(other.path)]));
   for (let travel=0;travel<=move.distance+SAMPLE_STEP;travel+=SAMPLE_STEP) {
     const t=Math.min(travel,move.distance); const parts=labFrame(move,t); let blockedBy: string|undefined;
     for (let i=0;i<parts.length;i++) {
       const points=parts[i]; const moving:Arrow={id,path:points};
-      blockedBy=others.find((other)=>arrowsCollide(moving,other,SAMPLE_STEP,0))?.id;
+      const movingBounds = pathBounds(points);
+      blockedBy=others.find((other)=>pathBoundsMayCollide(movingBounds,otherBounds.get(other.id)!,SAMPLE_STEP)&&arrowsCollide(moving,other,SAMPLE_STEP,0))?.id;
       if (blockedBy) break;
       if (findSelfBodyClearanceIssue(points,SAMPLE_STEP,0) || findSelfHeadClearanceIssue(points,SAMPLE_STEP,0)) throw new Error('Moving self-contact: '+id);
       for (let j=0;j<i;j++) if (arrowsCollide(moving,{id:'self-part',path:parts[j]},SAMPLE_STEP,0)) throw new Error('Portal body self-contact: '+id);

@@ -30,6 +30,8 @@ The final catalog audit completed in 94.1 seconds locally. Exact enumeration cov
 
 The regression suite cross-checks the certificate against exact enumeration on small fixtures. It also checks all new level geometry and devices, portal entry coverage and direction, ordinary and portal-assisted absorption, countdown stages, progression, persistence, and the unchanged first eleven puzzle fingerprints. The complete suite passed **203 tests across 28 files**. TypeScript validation passed.
 
+Runtime follow-up: the gameplay simulator now uses a conservative expanded-bounds broad phase before its unchanged exact collision checks. The full catalog audit fell from 94.1s to 20.3s locally. The 70-arrow Level 20 sampled move p95 fell from 428ms to 6.4ms in the same local Node environment. The 206-test follow-up suite and all three feature-flag builds passed. See [Round 16 runtime benchmarks](ROUND_16_RUNTIME_BENCHMARK.md) for methodology and limitations.
+
 ## Artifact and interface checks
 
 All three production-base build variants passed local verification:

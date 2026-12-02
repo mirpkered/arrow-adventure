@@ -106,6 +106,31 @@ export function segmentDistance(left: Segment, right: Segment): number {
   );
 }
 
+export type PathBounds = { minX: number; minY: number; maxX: number; maxY: number };
+
+/** Axis-aligned bounds for a centerline. Both rendered head geometry and stroke are accounted for by the collision envelope below. */
+export function pathBounds(path: Point[]): PathBounds {
+  if (!path.length) throw new Error('Cannot bound an empty path');
+  return path.reduce((bounds, point) => ({
+    minX: Math.min(bounds.minX, point.x), minY: Math.min(bounds.minY, point.y),
+    maxX: Math.max(bounds.maxX, point.x), maxY: Math.max(bounds.maxY, point.y),
+  }), { minX: path[0].x, minY: path[0].y, maxX: path[0].x, maxY: path[0].y });
+}
+
+/**
+ * Conservative broad phase for arrow-vs-arrow collision checks. The head tip
+ * extends at most 0.432 board units from its centerline endpoint at the widest
+ * rendered preset; .45 includes its outline. This envelope is deliberately
+ * wider than the body, head, tail, and swept-sample collision tolerances.
+ */
+export function pathBoundsMayCollide(left: PathBounds, right: PathBounds, extraClearance = 0): boolean {
+  const envelope = .45 + Math.max(0, extraClearance) / 2 + GEOMETRY_EPSILON;
+  return !(left.maxX + envelope < right.minX - envelope
+    || right.maxX + envelope < left.minX - envelope
+    || left.maxY + envelope < right.minY - envelope
+    || right.maxY + envelope < left.minY - envelope);
+}
+
 export function pointToPolylineDistance(point: Point, path: Point[], pathOffset = PATH_POINT_OFFSET): number {
   const centerline = cellCenters(path, pathOffset);
   return Math.min(...segments(centerline).map((segment) => pointSegmentDistance(point, segment)));
