@@ -1,0 +1,359 @@
+{
+  "schema": "round16b-design-lab-benchmark-v1",
+  "environment": {
+    "node": "v24.20.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "note": "Single-process desktop Node measurements. These are authoring/runtime microbenchmarks, not physical iPhone measurements.",
+  "levels": [
+    {
+      "id": "design-nested-tangle-001",
+      "grid": "8x8",
+      "arrows": 9,
+      "devices": 0,
+      "validationMethod": "exact-reachable-state-enumeration",
+      "geometryValidationMs": 25.46,
+      "completeValidationAndWitnessMs": 346.63,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0.001,
+        "p95Ms": 0.003,
+        "maxMs": 0.054
+      },
+      "deterministicMoveSamples": {
+        "samples": 102,
+        "medianMs": 1.286,
+        "p95Ms": 19.96,
+        "maxMs": 35.329
+      },
+      "blockedMoveSamples": {
+        "samples": 33,
+        "medianMs": 0.606,
+        "p95Ms": 1.965,
+        "maxMs": 2.246
+      },
+      "portalTraversalSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "absorptionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "stateTransitionSamples": {
+        "samples": 9,
+        "medianMs": 0.026,
+        "p95Ms": 0.206,
+        "maxMs": 0.206
+      },
+      "countdownTransitionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "sampledLegalChoiceCounts": [
+        3,
+        2,
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "design-interlocking-maze-001",
+      "grid": "10x10",
+      "arrows": 15,
+      "devices": 0,
+      "validationMethod": "exact-reachable-state-enumeration",
+      "geometryValidationMs": 27.23,
+      "completeValidationAndWitnessMs": 790.69,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0.001,
+        "p95Ms": 0.001,
+        "maxMs": 0.014
+      },
+      "deterministicMoveSamples": {
+        "samples": 165,
+        "medianMs": 0.942,
+        "p95Ms": 16.015,
+        "maxMs": 19.298
+      },
+      "blockedMoveSamples": {
+        "samples": 72,
+        "medianMs": 0.532,
+        "p95Ms": 2.709,
+        "maxMs": 3.625
+      },
+      "portalTraversalSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "absorptionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "stateTransitionSamples": {
+        "samples": 15,
+        "medianMs": 0.006,
+        "p95Ms": 0.052,
+        "maxMs": 0.052
+      },
+      "countdownTransitionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "sampledLegalChoiceCounts": [
+        4,
+        4,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "design-branching-tangle-001",
+      "grid": "12x12",
+      "arrows": 20,
+      "devices": 0,
+      "validationMethod": "static-blocker-dag",
+      "geometryValidationMs": 33.86,
+      "completeValidationAndWitnessMs": 368.84,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0.004
+      },
+      "deterministicMoveSamples": {
+        "samples": 213,
+        "medianMs": 2.273,
+        "p95Ms": 20.655,
+        "maxMs": 39.226
+      },
+      "blockedMoveSamples": {
+        "samples": 114,
+        "medianMs": 1.318,
+        "p95Ms": 4.843,
+        "maxMs": 18.464
+      },
+      "portalTraversalSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "absorptionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "stateTransitionSamples": {
+        "samples": 20,
+        "medianMs": 0.006,
+        "p95Ms": 0.008,
+        "maxMs": 0.009
+      },
+      "countdownTransitionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "sampledLegalChoiceCounts": [
+        5,
+        2,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "design-locked-tangle-001",
+      "grid": "12x12",
+      "arrows": 20,
+      "devices": 2,
+      "validationMethod": "monotonic-mechanics-certificate",
+      "geometryValidationMs": 50.68,
+      "completeValidationAndWitnessMs": 325.94,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0.001,
+        "p95Ms": 0.001,
+        "maxMs": 0.003
+      },
+      "deterministicMoveSamples": {
+        "samples": 213,
+        "medianMs": 0.993,
+        "p95Ms": 17.04,
+        "maxMs": 32.256
+      },
+      "blockedMoveSamples": {
+        "samples": 105,
+        "medianMs": 0.658,
+        "p95Ms": 5.919,
+        "maxMs": 9.15
+      },
+      "portalTraversalSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "absorptionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "stateTransitionSamples": {
+        "samples": 20,
+        "medianMs": 0.007,
+        "p95Ms": 0.009,
+        "maxMs": 0.011
+      },
+      "countdownTransitionSamples": {
+        "samples": 20,
+        "medianMs": 0.009,
+        "p95Ms": 0.036,
+        "maxMs": 0.106
+      },
+      "sampledLegalChoiceCounts": [
+        7,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "design-portal-tangle-001",
+      "grid": "14x14",
+      "arrows": 19,
+      "devices": 2,
+      "validationMethod": "monotonic-mechanics-certificate",
+      "geometryValidationMs": 77.05,
+      "completeValidationAndWitnessMs": 616.98,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0.001,
+        "p95Ms": 0.001,
+        "maxMs": 0.006
+      },
+      "deterministicMoveSamples": {
+        "samples": 207,
+        "medianMs": 3.379,
+        "p95Ms": 36.095,
+        "maxMs": 153.955
+      },
+      "blockedMoveSamples": {
+        "samples": 102,
+        "medianMs": 1.803,
+        "p95Ms": 20.404,
+        "maxMs": 26.767
+      },
+      "portalTraversalSamples": {
+        "samples": 9,
+        "medianMs": 22.225,
+        "p95Ms": 36.263,
+        "maxMs": 36.263
+      },
+      "absorptionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "stateTransitionSamples": {
+        "samples": 19,
+        "medianMs": 0.007,
+        "p95Ms": 0.01,
+        "maxMs": 0.01
+      },
+      "countdownTransitionSamples": {
+        "samples": 0,
+        "medianMs": 0,
+        "p95Ms": 0,
+        "maxMs": 0
+      },
+      "sampledLegalChoiceCounts": [
+        6,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "design-ultimate-knot-001",
+      "grid": "16x16",
+      "arrows": 22,
+      "devices": 5,
+      "validationMethod": "monotonic-mechanics-certificate",
+      "geometryValidationMs": 210.19,
+      "completeValidationAndWitnessMs": 877.14,
+      "initialization100": {
+        "samples": 100,
+        "medianMs": 0.001,
+        "p95Ms": 0.001,
+        "maxMs": 0.048
+      },
+      "deterministicMoveSamples": {
+        "samples": 237,
+        "medianMs": 2.588,
+        "p95Ms": 51.788,
+        "maxMs": 129.262
+      },
+      "blockedMoveSamples": {
+        "samples": 111,
+        "medianMs": 1.865,
+        "p95Ms": 8.068,
+        "maxMs": 31.352
+      },
+      "portalTraversalSamples": {
+        "samples": 6,
+        "medianMs": 2.61,
+        "p95Ms": 39.947,
+        "maxMs": 39.947
+      },
+      "absorptionSamples": {
+        "samples": 3,
+        "medianMs": 2.018,
+        "p95Ms": 2.61,
+        "maxMs": 2.61
+      },
+      "stateTransitionSamples": {
+        "samples": 22,
+        "medianMs": 0.006,
+        "p95Ms": 0.007,
+        "maxMs": 0.009
+      },
+      "countdownTransitionSamples": {
+        "samples": 22,
+        "medianMs": 0.005,
+        "p95Ms": 0.007,
+        "maxMs": 0.017
+      },
+      "sampledLegalChoiceCounts": [
+        8,
+        7,
+        2,
+        2,
+        1
+      ]
+    }
+  ]
+}
