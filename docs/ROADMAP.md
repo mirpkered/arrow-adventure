@@ -1,5 +1,9 @@
 # Arrow Adventure Roadmap
 
+## Round 17: approved route style and blocker feedback
+
+Countdown-blocker contact now stops and reverses an arrow without heart loss or a new red mark; ordinary arrow-to-arrow collision retains its one-heart penalty. The shared mechanic controller applies this in Adventure Mode, Mechanics Lab, and Design Lab. Levels 5–9 were reconstructed with independently wound routes, informed by the six Round 16B experiments the developer physically rated Better. Their previous definitions and comparative quality records are archived. The revisions reduce arrow counts on Levels 7–9 and leave more negative space; this intentionally favors route shape and visual readability, and does not claim a density gain. Levels 1–4 and 10–20 remain frozen. Current campaign revisions still require physical iPhone review. QA remains paused. See [Round 17](ROUND_17_CAMPAIGN_RECONSTRUCTION.md), [the quality audits](round17-baseline-quality.json), and [the preview index](previews/round-17-campaign-reconstruction/preview-index.json).
+
 ## Round 16B: independent-route Design Lab
 
 Six temporary Design Lab experiments now demonstrate independently shaped route composition, from Nested Tangle (8×8/9 arrows) to The Ultimate Knot (16×16/22 arrows). The boards use deterministic candidate construction and local refinements; mechanic positions are planned with the route field. Every experiment has complete validation and a replayed witness. This is playable design research, not new permanent campaign content. The 20 campaign levels, ten Mechanics Lab experiments, schema v5, and completion credit remain unchanged. The Design Lab is controlled by `VITE_ENABLE_DESIGN_LAB` and requires the temporary Level Select flag. The final 20×20/55–75-arrow capstone target remains future work; the completed combined prototype is 16×16/22. See [Round 16B](ROUND_16B_DESIGN_LAB.md), [authoring method](INDEPENDENT_ROUTE_AUTHORING.md), and [quality records](round16b-final-quality.json).
@@ -8,9 +12,9 @@ Six temporary Design Lab experiments now demonstrate independently shaped route 
 
 The approved countdown blockers, reciprocal multidirectional portals, and black holes are now supported in permanent Adventure Mode levels 12–20. The original eleven levels remain frozen. Permanent mechanics are independent of the temporary Level Select and Mechanics Lab feature flags; the lab remains isolated and can still be disabled without removing campaign simulation. The nine new puzzles range from 7×7/10 arrows to 20×20/70 arrows. Levels 12, 14, and 16 use exact state-aware enumeration (457 reachable states and 1,353 transitions combined). Levels 13, 15, and 17–20 use the complete monotonic-mechanics certificate, replaying a frozen witness through the shared simulator; see [the Round 16 report](ROUND_16_ADVENTURE_MECHANICS.md) and [proof assumptions](MECHANICS_SOLVABILITY.md). The new rendered SVGs are static previews; physical iPhone review remains required.
 
-## Round 16A: puzzle-quality investigation
+## Round 16A: puzzle-quality investigation (historical)
 
-Round 16A adds offline diagnostics for route composition, spatial dependency links, device concentration and involvement, and deterministic sampled removal orders. It also explores variable route profiles, independently packed routes, alternate orientations, and device placements. The candidates tested so far did not establish an overall improvement, so no campaign geometry was changed and production remains on the verified 20-level baseline. Candidate metrics are warnings and comparison signals, not acceptance scores; complete proof and visual review remain separate gates. See [the Round 16A report](ROUND_16A_DEEP_TANGLE_OVERHAUL.md), [quality standard](PUZZLE_QUALITY_STANDARD.md), [baseline audit](round16a-baseline-quality.json), and [final fingerprint comparison](round16a-final-quality.json).
+Round 16A's diagnostics for route composition, spatial dependencies, device concentration, and sampled removal orders are reused by Round 17. Its original conclusion—that its own candidates were not stronger—remains a historical record; the developer later physically approved six Round 16B experiments, which establish the independent-route style used in Round 17.
 
 ## Round 15A: Mechanics Lab refinement
 

@@ -1,0 +1,130 @@
+{
+  "schema": "round17-candidate-decisions-v1",
+  "decisions": [
+    {
+      "level": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowsBefore": 15,
+      "arrowsAfter": 14,
+      "contentVersionBefore": 2,
+      "contentVersionAfter": 3,
+      "previousPuzzleFingerprint": "0889f74c4ebe063b8d864607e518ea6141fd3ca6227c32cb494e1b8f61e87381",
+      "replacementPuzzleFingerprint": "feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d",
+      "previousContentFingerprint": "9c52cd944eb7e6fc3407edf7b14b59de22d968dc46aa7d1077a053ca151c12aa",
+      "replacementContentFingerprint": "d12bb33569c90801561e4df10db93a62cb42e8abd3fb0db9a8ab221bc7907f14",
+      "candidateSource": "docs/archive/round-17/candidates/level-05.json",
+      "rationale": "Independent-route composition: long irregular diagonal winding routes, localized hooks, and shorter paths fitted into recesses; sampled removal orders varied across regions. Classified medium after the revised board's five openings and depth-five dependency structure.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-exact-reachable-state-audit-and-static-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17/level-05-before.json"
+    },
+    {
+      "level": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowsBefore": 20,
+      "arrowsAfter": 18,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousPuzzleFingerprint": "45c271cfd0f4ee3e06861df354beae8268563ea74985da621231a5428761447e",
+      "replacementPuzzleFingerprint": "2af56fb9031f790407ea8998e3a5ec398103aa0ec1826b0308fe679b7eceeb0a",
+      "previousContentFingerprint": "05d3a54eb833d768c5d88ee1109daaaaf9ab9c03566b3c7d60e6114103503844",
+      "replacementContentFingerprint": "e1184d1c203a46b923bb97310fd261758d36250270ae605052b35916dc0df4ab",
+      "candidateSource": "docs/archive/round-17/candidates/level-06.json",
+      "rationale": "Independent-route hybrid: separate long winding paths set the composition, with medium and short hooks fitted around them; three locally refined routes raise density. Preserves medium-hard campaign intent while expanding multi-arrow unlocks across regions.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-exact-reachable-state-audit-and-static-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17/level-06-before.json"
+    },
+    {
+      "level": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowsBefore": 30,
+      "arrowsAfter": 20,
+      "contentVersionBefore": 2,
+      "contentVersionAfter": 3,
+      "previousPuzzleFingerprint": "9f200a0053c18a3c5a623bf2ed89f91597465dff3028495b3b8b29ee5298c5da",
+      "replacementPuzzleFingerprint": "13f699441330bb080dcff0223acfdd65ad4165c55bd19c0e22d03e137d7c6608",
+      "previousContentFingerprint": "78ac845e7b9a843c2d80e0d91a915013d9ecfc9f32cb002b28805b2834e5d1e2",
+      "replacementContentFingerprint": "a9007471477082a289eeee688551c557729b3e31fe316f82244da2825366ed87",
+      "candidateSource": "docs/archive/round-17/candidates/level-07.json",
+      "rationale": "Independent-route hybrid: separately shaped winding backbones were packed first, then four irregular hooks were fitted into shared recesses. The 20-arrow candidate retains four openings and cross-region dependencies, with intentionally more negative space than the 30-arrow predecessor.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-exact-reachable-state-audit-and-static-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17/level-07-before.json"
+    },
+    {
+      "level": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowsBefore": 40,
+      "arrowsAfter": 25,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousPuzzleFingerprint": "1dd5053b4150f4a3737c28ca3532af84c0072e97394f072f0f1b75a0cf6970d8",
+      "replacementPuzzleFingerprint": "03404d344cb8b287cd0ef1265acd849b4b0b571f7e2b585e081fe58c91311fbf",
+      "previousContentFingerprint": "a221d475d1270259a4b001ace2fe6fac5ab68ea383eae2b6cd96bab277523124",
+      "replacementContentFingerprint": "910b651777b20079e60eb136cda70687aea87942b60ec9e305a14ae2ad12bada",
+      "candidateSource": "docs/archive/round-17/candidates/level-08.json",
+      "rationale": "Independent winding-route composition with five witness-preserving local additions; reduces repetition while retaining a substantial 14×14 challenge and broad regional openings.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17/level-08-before.json"
+    },
+    {
+      "level": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowsBefore": 50,
+      "arrowsAfter": 30,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousPuzzleFingerprint": "3dcaabc3e960b6f81a48f4c279daed071e1c862656b83245f1753fa9e78a655c",
+      "replacementPuzzleFingerprint": "2331241fec22f84987e3bf0213f3b0bc1f355e3aa77362791bcbbd9fb7230ffd",
+      "previousContentFingerprint": "bf16ccdb72ccea84ae79f74cf1b29c6a9c69cc9fa92364c23623779148c4452e",
+      "replacementContentFingerprint": "32274e8bcbf6a55247f0024340395d331cc9a5d92e1b94ac55907d113a680b38",
+      "candidateSource": "docs/archive/round-17/candidates/level-09.json",
+      "rationale": "Accepted after full and 390×844 static comparison: independently winding route silhouettes replace regular sliced rows and remain legible at phone scale. Arrow count drops by 20 and coverage falls; preserve as a documented tradeoff because developer-approved style and visual structure take priority over count.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17/level-09-before.json"
+    }
+  ]
+}

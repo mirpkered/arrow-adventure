@@ -46,9 +46,9 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   activate('level-select');
   expect(app.querySelectorAll('[data-action="select-level"]')).toHaveLength(CURATED_LEVELS.length);
   app.querySelector<HTMLButtonElement>('[data-level-number="9"]')!.click();
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('50 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('30 arrows remaining');
   activate('restart');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('50 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('30 arrows remaining');
   activate('pause');
   activate('level-select');
   app.querySelector<HTMLButtonElement>('[data-level-number="1"]')!.click();
@@ -58,11 +58,11 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   expect(window.localStorage.getItem(storageKeysFor('production').game)).toBe(campaignSaveJson);
   expect(app.querySelector('[data-action="continue"]')?.textContent).toContain('LEVEL 6');
   activate('continue');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('20 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('18 arrows remaining');
   activate('pause');
   activate('title');
   activate('continue');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('20 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('18 arrows remaining');
   activate('pause');
   activate('title');
   activate('play');
@@ -71,7 +71,7 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   activate('title');
   expect(app.querySelector('[data-action="continue"]')?.textContent).toContain('LEVEL 6');
   activate('continue');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('20 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('18 arrows remaining');
   vi.runOnlyPendingTimers();
   vi.useRealTimers();
 });

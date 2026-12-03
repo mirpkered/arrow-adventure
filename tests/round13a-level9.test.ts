@@ -6,15 +6,20 @@ import { measureComposition, measureFootprintDensity, measureNeighborSpacing } f
 import { analyzeLevel, nearestArrowAt, simulateMove, solveLevel, TOUCH_PICK_RADIUS, validateArrow, validateLevel } from '../src/game/rules';
 import { catalogContentSignature, CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel } from '../src/game/catalog';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
+import archivedLevel from '../docs/archive/round-17/level-09-before.json';
+import type { CuratedLevel } from '../src/game/types';
 
-const entry = CURATED_LEVELS[8];
+// Round 13A's 50-arrow Level 9 remains frozen as a historical regression
+// fixture. The active campaign definition is independently checked by the
+// Round 17 reconstruction tests.
+const entry = archivedLevel as CuratedLevel;
 const routeLengths = [
   2, 5, 4, 3, 7, 7, 7, 6, 6, 4, 3, 4, 7, 5, 7, 5, 6, 4, 3, 7, 5, 5, 3, 6, 4,
   3, 6, 5, 3, 3, 4, 1, 7, 7, 7, 7, 4, 7, 3, 5, 3, 6, 7, 7, 3, 7, 6, 1, 1, 1,
 ];
 
 describe('Round 13A Level 9 — The Vast Weave', () => {
-  it('freezes the 16×16 true-grid puzzle and preserves the opening progression', () => {
+  it('preserves the original 16×16 true-grid puzzle as an archived reference', () => {
     expect(CURATED_LEVELS).toHaveLength(20);
     expect(entry).toMatchObject({
       id: 'first-flight-009', number: 9, title: 'The Vast Weave',

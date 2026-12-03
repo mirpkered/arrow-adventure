@@ -26,6 +26,19 @@ describe('Round 16A puzzle-quality diagnostics', () => {
     expect(graph.perArrow).toHaveProperty(level.puzzle.arrows[0].id);
   });
 
+  it('uses the Adventure simulator for ordinary campaign dependency and sampled-move diagnostics', () => {
+    for (const level of [CURATED_LEVELS[6], CURATED_LEVELS[8]]) {
+      const lab = asQualityLab(level);
+      const qualityGraph = analyzeDependencies(lab);
+      const gameplayGraph = auditBlockerGraph(level.puzzle);
+      expect(qualityGraph.edgeCount, level.id).toBe(gameplayGraph.blockerEdges);
+
+      const trace = sampleRemovalTrace(lab, 'seeded-random', 1701);
+      expect(trace.sequence, level.id).toHaveLength(level.puzzle.arrows.length);
+      expect(new Set(trace.sequence).size, level.id).toBe(level.puzzle.arrows.length);
+    }
+  });
+
   it('replays deterministic legal-play samples and records choices instead of treating the witness as exhaustive', () => {
     const level = CURATED_LEVELS[11];
     const lab = asQualityLab(level);

@@ -1,0 +1,56 @@
+{
+  "baselineSha": "cdb47f0ac1928eb174b7766b6df63f6e6acfa4bc",
+  "campaignLevels": 20,
+  "revisedLevels": [
+    {
+      "number": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "contentVersion": 3,
+      "arrows": 14
+    },
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "contentVersion": 2,
+      "arrows": 18
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "contentVersion": 3,
+      "arrows": 20
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "contentVersion": 2,
+      "arrows": 25
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "contentVersion": 2,
+      "arrows": 30
+    }
+  ],
+  "staticPreviews": [
+    "docs/previews/round-17-campaign-reconstruction/campaign-before-contact-sheet.svg",
+    "docs/previews/round-17-campaign-reconstruction/campaign-current-contact-sheet.svg",
+    "docs/previews/round-17-campaign-reconstruction/revised-levels-contact-sheet.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-05-current-full.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-05-current-phone-390x844.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-06-current-full.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-06-current-phone-390x844.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-07-current-full.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-07-current-phone-390x844.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-08-current-full.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-08-current-phone-390x844.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-09-current-full.svg",
+    "docs/previews/round-17-campaign-reconstruction/level-09-current-phone-390x844.svg"
+  ]
+}

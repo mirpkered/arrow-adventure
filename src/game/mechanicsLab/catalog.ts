@@ -1,4 +1,4 @@
-import { CURATED_LEVELS } from '../catalog';
+import frozenCampaignRoutes from './frozen-campaign-routes.json';
 import type { Arrow, Point } from '../types';
 import type { Device, LabLevel } from './types';
 
@@ -9,9 +9,9 @@ function make(id:string,title:string,group:LabLevel['group'],width:number,height
   return {id,title,group,purpose,devices,portalDemonstrations,puzzle:{number:1,width,height,grid,arrows}};
 }
 function campaignArrows(levelNumber:number,count:number):Arrow[] {
-  const source=CURATED_LEVELS.find((entry)=>entry.number===levelNumber);
-  if(!source)throw new Error('Missing frozen campaign source level '+levelNumber);
-  return source.puzzle.arrows.slice(0,count).map((arrow)=>({id:arrow.id,path:arrow.path.map(({x,y})=>({x,y}))}));
+  const source=frozenCampaignRoutes[String(levelNumber) as keyof typeof frozenCampaignRoutes];
+  if(!source||source.length<count)throw new Error('Missing frozen Mechanics Lab source routes for campaign level '+levelNumber);
+  return source.slice(0,count).map((arrow)=>({id:arrow.id,path:arrow.path.map(({x,y})=>({x,y}))}));
 }
 const countFive=[
   path('locked',[[0,3],[1,3],[2,3]]),

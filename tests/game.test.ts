@@ -27,11 +27,11 @@ describe('Round 11 curated catalog', () => {
     expect(CURATED_LEVELS.map(({number}) => number)).toEqual(Array.from({length:20}, (_, index) => index + 1));
     expect(CURATED_LEVELS.slice(0, 11).map(({id}) => id)).toEqual(Array.from({length:11}, (_, index) => `first-flight-${String(index + 1).padStart(3, '0')}`));
     expect(CURATED_LEVELS.slice(0, 5).map(({title}) => title)).toEqual(['First Steps', 'Close Quarters', 'Winding Paths', 'The Weave', 'First Challenge']);
-    expect(CURATED_LEVELS.slice(0, 5).map(({difficulty}) => difficulty)).toEqual(['intro', 'easy', 'easy-medium', 'medium', 'medium-hard']);
+    expect(CURATED_LEVELS.slice(0, 5).map(({difficulty}) => difficulty)).toEqual(['intro', 'easy', 'easy-medium', 'medium', 'medium']);
     expect(CURATED_LEVELS.every(({composition}) => composition === 'abstract')).toBe(true);
     for (const entry of CURATED_LEVELS) {
       expect(entry.catalogVersion).toBe('first-flight-r4-large-grid');
-      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 7 || entry.number === 20 ? 2 : entry.number <= 5 ? 2 : 1);
+      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : [5, 7].includes(entry.number) ? 3 : [6, 8, 9].includes(entry.number) ? 2 : entry.number <= 5 ? 2 : 1);
       expect(entry.puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
       expect(entry.puzzle.width).toBeGreaterThan(0);
       expect(entry.puzzle.height).toBeGreaterThan(0);
@@ -56,7 +56,7 @@ describe('Round 11 curated catalog', () => {
     let auditedArrows = 0;
     for (const entry of CURATED_LEVELS) {
       expect(entry.catalogVersion).toBe('first-flight-r4-large-grid');
-      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 7 || entry.number === 20 ? 2 : entry.number <= 5 ? 2 : 1);
+      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : [5, 7].includes(entry.number) ? 3 : [6, 8, 9].includes(entry.number) ? 2 : entry.number <= 5 ? 2 : 1);
       expect(() => validateLevel(entry.puzzle), entry.id).not.toThrow();
       if (entry.devices?.length) { auditedArrows += entry.puzzle.arrows.length; continue; }
       const solution = solveLevel(entry.puzzle);
@@ -111,7 +111,7 @@ describe('Round 11 curated catalog', () => {
       '9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e',
       'fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1',
       '80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d',
-      '0889f74c4ebe063b8d864607e518ea6141fd3ca6227c32cb494e1b8f61e87381',
+      'feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d',
     ]);
   });
   it('rejects duplicate IDs, numbering gaps and mismatched puzzle metadata', () => {

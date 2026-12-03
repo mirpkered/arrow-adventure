@@ -28,7 +28,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
       'first-flight-017', 'first-flight-018', 'first-flight-019', 'first-flight-020',
     ]);
     expect(CURATED_LEVELS.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
-      [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 15], [10, 10, 20], [12, 12, 30], [14, 14, 40], [16, 16, 50], [18, 18, 62], [20, 20, 75],
+      [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 14], [10, 10, 18], [12, 12, 20], [14, 14, 25], [16, 16, 30], [18, 18, 62], [20, 20, 75],
       [7, 7, 10], [10, 10, 20], [8, 8, 12], [12, 12, 30], [8, 8, 12], [12, 12, 30], [14, 14, 40], [16, 16, 50], [20, 20, 70],
     ]);
     for (const { puzzle } of CURATED_LEVELS) {
@@ -38,7 +38,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
       expect(commands).toHaveLength(puzzle.width + puzzle.height + 2);
       expect(markup).toContain(`M ${puzzle.width} 0 V ${puzzle.height}`);
       expect(markup).toContain(`M 0 ${puzzle.height} H ${puzzle.width}`);
-      expect(measureNeighborSpacing(puzzle).minimum).toBe(1);
+      expect(measureNeighborSpacing(puzzle).minimum).toBeGreaterThanOrEqual([5, 6, 7, 8, 9].includes(puzzle.number) ? Math.SQRT1_2 - 1e-8 : 1);
       expect(() => validateLevel(puzzle)).not.toThrow();
       for (const arrow of puzzle.arrows) {
         for (let index = 0; index < arrow.path.length; index += 1) {
@@ -50,8 +50,8 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
             const dx = Math.abs(x - arrow.path[index - 1].x), dy = Math.abs(y - arrow.path[index - 1].y);
             expect(Math.max(dx, dy)).toBe(1);
             expect(dx === 0 || dy === 0 || dx === dy).toBe(true);
-            if (puzzle.number <= 11) {
-              expect(dx === 0 || dy === 0, `${puzzle.number}/${arrow.id} is in the approved orthogonal opening catalog`).toBe(true);
+            if (puzzle.number <= 11 && ![5, 6, 7, 8, 9].includes(puzzle.number)) {
+              expect(dx === 0 || dy === 0, `${puzzle.number}/${arrow.id} retains its frozen orthogonal geometry`).toBe(true);
             }
           }
         }
@@ -68,7 +68,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.slice(0, 11).every(({ contentVersion, number }) => contentVersion === (number === 3 ? 3 : number === 7 ? 2 : number <= 5 ? 2 : 1))).toBe(true);
+    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 2, 3, 2, 2, 1, 1]);
     expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 20 ? 2 : 1))).toBe(true);
     expect(getNextCuratedLevel(CURATED_LEVELS[18])?.id).toBe('first-flight-020');
     expect(getNextCuratedLevel(CURATED_LEVELS[19])).toBeUndefined();
@@ -93,8 +93,8 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
   });
 
   it('completes exact reachable-state and gameplay-simulator audits for every arrow', () => {
-    const expectedStates = [8, 21, 84, 56, 66];
-    const expectedTransitions = [9, 35, 212, 124, 137];
+    const expectedStates = [8, 21, 84, 56, 84];
+    const expectedTransitions = [9, 35, 212, 124, 199];
     for (const [index, entry] of CURATED_LEVELS.slice(0, 5).entries()) {
       const puzzle = entry.puzzle;
       const solution = solveLevel(puzzle);

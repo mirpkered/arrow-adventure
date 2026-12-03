@@ -1,6 +1,6 @@
 # Independent Route Authoring
 
-This document describes the Round 16B offline method for constructing Design Lab experiments. It supplements, rather than replaces, the true-grid, collision, visual-clearance, and complete-solvability requirements in [Level Authoring](LEVEL_AUTHORING.md).
+This document records the independent winding-route method physically approved on all six Round 16B Design Lab experiments and adopted as Arrow Adventure's preferred campaign authoring direction in Round 17. It supplements, rather than replaces, the true-grid, collision, visual-clearance, and complete-solvability requirements in [Level Authoring](LEVEL_AUTHORING.md).
 
 ## Composition workflow
 
@@ -12,9 +12,11 @@ This document describes the Round 16B offline method for constructing Design Lab
 6. Refine promising regions locally; reject any edit that fails geometry, visual clearance, or the complete applicable proof.
 7. Replay the final witness, analyze sampled legal policies, render the frozen board, inspect it, and freeze the exact definition.
 
+Begin with several individual arrow identities and shapes. Do not start from one board-filling route and partition it. Distinct longer routes establish bends and recesses; medium and shorter routes are then authored into useful spaces between them. Use local extension to improve promising areas instead of imposing uniform occupancy. Density remains secondary to the winding, interlocking style that the developer approved physically.
+
 Round 16B uses deterministic offline candidate and refinement tools in `scripts/authoring/round16b-*.mjs`. `round16b-design-candidates.mjs` builds independent route sets, `round16b-extend-composition.mjs` tests local additions against an existing board, and the device-placement scripts search valid countdown, portal, and combined-mechanic arrangements. `freeze-round16b-design-lab.mjs` writes the selected definitions to `src/game/designLab/content.json`. `render-round16b-design-lab.mjs` creates static views and audit records; `summarize-round16b-design-lab.mjs` extracts frozen final metrics.
 
-The accepted boards use a generated-and-curated hybrid. Nested Tangle and Interlocking Maze were selected from seeded independent-route candidates. Branching Tangle adds locally refined routes to a seeded base. Locked Tangle reserved two separated countdown positions, then refined the route field. Portal Tangle combines a seeded route field, a separated reciprocal pair, and local additions. The Ultimate Knot reserves the combined devices while extending a 16×16 route field. No runtime generation is used.
+The six approved boards use a generated-and-curated hybrid. Nested Tangle and Interlocking Maze were selected from seeded independent-route candidates. Branching Tangle adds locally refined routes to a seeded base. Locked Tangle reserved two separated countdown positions, then refined the route field. Portal Tangle combines a seeded route field, a separated reciprocal pair, and local additions. The Ultimate Knot reserves the combined devices while extending a 16×16 route field. Round 17 applied hybrid independent-route composition to campaign Levels 5–9. Its longer Level 10 candidate search exceeded a practical local authoring run and was not accepted. No runtime generation is used.
 
 ## Design review dimensions
 

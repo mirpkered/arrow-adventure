@@ -1,0 +1,988 @@
+{
+  "schema": "round16b-local-refinement-v1",
+  "source": "docs/round17-level05-extended.json",
+  "seed": 170600,
+  "requestedLengths": [
+    2,
+    2,
+    1
+  ],
+  "added": [
+    {
+      "id": "r1-13",
+      "requestedEdges": 2,
+      "score": 5.93,
+      "path": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "id": "r1-14",
+      "requestedEdges": 2,
+      "score": 9.49,
+      "path": [
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 2
+        }
+      ]
+    }
+  ],
+  "level": {
+    "number": 1,
+    "width": 8,
+    "height": 8,
+    "grid": {
+      "spacing": 1,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "pathOffset": 0,
+      "includeOuterBoundary": true
+    },
+    "arrows": [
+      {
+        "id": "r1-01",
+        "path": [
+          {
+            "x": 8,
+            "y": 2
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 4
+          },
+          {
+            "x": 8,
+            "y": 5
+          },
+          {
+            "x": 7,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 4,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-02",
+        "path": [
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "r1-03",
+        "path": [
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 7
+          },
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 3,
+            "y": 6
+          },
+          {
+            "x": 2,
+            "y": 5
+          },
+          {
+            "x": 2,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "r1-04",
+        "path": [
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 4
+          },
+          {
+            "x": 6,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-05",
+        "path": [
+          {
+            "x": 4,
+            "y": 8
+          },
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 3,
+            "y": 8
+          },
+          {
+            "x": 3,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "r1-06",
+        "path": [
+          {
+            "x": 7,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 7
+          },
+          {
+            "x": 7,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "r1-07",
+        "path": [
+          {
+            "x": 0,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 1,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "r1-08",
+        "path": [
+          {
+            "x": 1,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 1,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-09",
+        "path": [
+          {
+            "x": 8,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "refine-1",
+        "path": [
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "refine-2",
+        "path": [
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 2,
+            "y": 1
+          },
+          {
+            "x": 2,
+            "y": 2
+          },
+          {
+            "x": 3,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "refine-3",
+        "path": [
+          {
+            "x": 1,
+            "y": 8
+          },
+          {
+            "x": 0,
+            "y": 7
+          },
+          {
+            "x": 1,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "r1-13",
+        "path": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "r1-14",
+        "path": [
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 2
+          }
+        ]
+      }
+    ]
+  },
+  "witness": [
+    "r1-02",
+    "r1-03",
+    "refine-1",
+    "refine-2",
+    "r1-13",
+    "r1-01",
+    "r1-04",
+    "r1-14",
+    "r1-05",
+    "r1-06",
+    "r1-07",
+    "r1-08",
+    "refine-3",
+    "r1-09"
+  ],
+  "certificate": {
+    "method": "static-blocker-dag",
+    "stateEnumeration": false,
+    "completeGuarantee": true,
+    "arrowCount": 14,
+    "blockerEdges": 29,
+    "initialLegalMoves": [
+      "r1-02",
+      "r1-03",
+      "refine-1",
+      "refine-2",
+      "r1-13"
+    ],
+    "removalSequence": [
+      "r1-02",
+      "r1-03",
+      "refine-1",
+      "refine-2",
+      "r1-13",
+      "r1-01",
+      "r1-04",
+      "r1-14",
+      "r1-05",
+      "r1-06",
+      "r1-07",
+      "r1-08",
+      "refine-3",
+      "r1-09"
+    ],
+    "dependencyCycles": []
+  },
+  "replay": [
+    {
+      "id": "r1-02",
+      "legal": true
+    },
+    {
+      "id": "r1-03",
+      "legal": true
+    },
+    {
+      "id": "refine-1",
+      "legal": true
+    },
+    {
+      "id": "refine-2",
+      "legal": true
+    },
+    {
+      "id": "r1-13",
+      "legal": true
+    },
+    {
+      "id": "r1-01",
+      "legal": true
+    },
+    {
+      "id": "r1-04",
+      "legal": true
+    },
+    {
+      "id": "r1-14",
+      "legal": true
+    },
+    {
+      "id": "r1-05",
+      "legal": true
+    },
+    {
+      "id": "r1-06",
+      "legal": true
+    },
+    {
+      "id": "r1-07",
+      "legal": true
+    },
+    {
+      "id": "r1-08",
+      "legal": true
+    },
+    {
+      "id": "refine-3",
+      "legal": true
+    },
+    {
+      "id": "r1-09",
+      "legal": true
+    }
+  ],
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 26,
+    "edges": [
+      {
+        "blockedArrow": "r1-01",
+        "blockingArrow": "refine-1"
+      },
+      {
+        "blockedArrow": "r1-01",
+        "blockingArrow": "refine-2"
+      },
+      {
+        "blockedArrow": "r1-01",
+        "blockingArrow": "r1-13"
+      },
+      {
+        "blockedArrow": "r1-04",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-04",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-05",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-05",
+        "blockingArrow": "refine-1"
+      },
+      {
+        "blockedArrow": "r1-05",
+        "blockingArrow": "refine-2"
+      },
+      {
+        "blockedArrow": "r1-05",
+        "blockingArrow": "r1-14"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "r1-04"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "refine-1"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "refine-2"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "r1-14"
+      },
+      {
+        "blockedArrow": "r1-07",
+        "blockingArrow": "r1-05"
+      },
+      {
+        "blockedArrow": "r1-08",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-08",
+        "blockingArrow": "r1-05"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-04"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "refine-1"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "refine-3"
+      },
+      {
+        "blockedArrow": "refine-3",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "refine-3",
+        "blockingArrow": "r1-05"
+      },
+      {
+        "blockedArrow": "refine-3",
+        "blockingArrow": "r1-06"
+      },
+      {
+        "blockedArrow": "r1-14",
+        "blockingArrow": "r1-02"
+      }
+    ],
+    "fanIn": {
+      "0": 5,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 2
+    },
+    "fanOut": {
+      "0": 3,
+      "1": 3,
+      "2": 4,
+      "3": 2,
+      "4": 1,
+      "5": 1
+    },
+    "arrowsWithMultipleBlockers": 7,
+    "arrowsUnlockingMultiple": 8,
+    "dependencyDepth": 5,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 14,
+    "dependencyDepthFraction": 0.357,
+    "crossRegionDependencyLinks": 24,
+    "components": [
+      14
+    ],
+    "componentCount": 1,
+    "perArrow": {
+      "r1-01": {
+        "blockers": [
+          "refine-1",
+          "refine-2",
+          "r1-13"
+        ],
+        "unlocks": [
+          "r1-04",
+          "r1-06"
+        ],
+        "depth": 4
+      },
+      "r1-02": {
+        "blockers": [],
+        "unlocks": [
+          "r1-09",
+          "r1-14"
+        ],
+        "depth": 4
+      },
+      "r1-03": {
+        "blockers": [],
+        "unlocks": [
+          "r1-04",
+          "r1-05",
+          "r1-08",
+          "r1-09",
+          "refine-3"
+        ],
+        "depth": 4
+      },
+      "r1-04": {
+        "blockers": [
+          "r1-01",
+          "r1-03"
+        ],
+        "unlocks": [
+          "r1-06",
+          "r1-09"
+        ],
+        "depth": 3
+      },
+      "r1-05": {
+        "blockers": [
+          "r1-03",
+          "refine-1",
+          "refine-2",
+          "r1-14"
+        ],
+        "unlocks": [
+          "r1-07",
+          "r1-08",
+          "refine-3"
+        ],
+        "depth": 2
+      },
+      "r1-06": {
+        "blockers": [
+          "r1-01",
+          "r1-04",
+          "refine-1",
+          "refine-2",
+          "r1-14"
+        ],
+        "unlocks": [
+          "refine-3"
+        ],
+        "depth": 2
+      },
+      "r1-07": {
+        "blockers": [
+          "r1-05"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-08": {
+        "blockers": [
+          "r1-03",
+          "r1-05"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-09": {
+        "blockers": [
+          "r1-02",
+          "r1-03",
+          "r1-04",
+          "refine-1",
+          "refine-3"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "refine-1": {
+        "blockers": [],
+        "unlocks": [
+          "r1-01",
+          "r1-05",
+          "r1-06",
+          "r1-09"
+        ],
+        "depth": 5
+      },
+      "refine-2": {
+        "blockers": [],
+        "unlocks": [
+          "r1-01",
+          "r1-05",
+          "r1-06"
+        ],
+        "depth": 5
+      },
+      "refine-3": {
+        "blockers": [
+          "r1-03",
+          "r1-05",
+          "r1-06"
+        ],
+        "unlocks": [
+          "r1-09"
+        ],
+        "depth": 1
+      },
+      "r1-13": {
+        "blockers": [],
+        "unlocks": [
+          "r1-01"
+        ],
+        "depth": 5
+      },
+      "r1-14": {
+        "blockers": [
+          "r1-02"
+        ],
+        "unlocks": [
+          "r1-05",
+          "r1-06"
+        ],
+        "depth": 3
+      }
+    }
+  },
+  "geometry": {
+    "board": [
+      8,
+      8
+    ],
+    "arrowCount": 14,
+    "totalRouteLength": 56.941,
+    "routeLengths": [
+      1.414,
+      2.414,
+      2.414,
+      2.414,
+      2.414,
+      2.828,
+      3.414,
+      3.414,
+      3.828,
+      4.414,
+      5.243,
+      6.243,
+      7.243,
+      9.243
+    ],
+    "routeLengthBands": {
+      "short": 9,
+      "medium": 5,
+      "long": 0
+    },
+    "averageRouteLength": 4.067,
+    "medianRouteLength": 3.414,
+    "shortestRoute": 1.4142135623730951,
+    "longestRoute": 9.242640687119286,
+    "turns": {
+      "total": 32,
+      "average": 2.286,
+      "distribution": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        5,
+        7
+      ]
+    },
+    "segmentCount": 47,
+    "segmentDirections": {
+      "E": 7,
+      "SE": 3,
+      "S": 8,
+      "SW": 5,
+      "W": 4,
+      "NW": 8,
+      "N": 4,
+      "NE": 8
+    },
+    "exitDirections": {
+      "NW": 2,
+      "NE": 5,
+      "S": 2,
+      "N": 1,
+      "SE": 2,
+      "SW": 1,
+      "E": 1
+    },
+    "segmentDirectionEntropy": 2.916,
+    "segmentDirectionUniformity": 0.972,
+    "tailRegions": {
+      "0:0": 2,
+      "0:1": 1,
+      "0:2": 2,
+      "1:0": 1,
+      "1:1": 3,
+      "1:2": 1,
+      "2:0": 2,
+      "2:2": 2
+    },
+    "headRegions": {
+      "0:0": 1,
+      "0:1": 1,
+      "0:2": 3,
+      "1:0": 3,
+      "1:1": 1,
+      "1:2": 1,
+      "2:0": 2,
+      "2:1": 1,
+      "2:2": 1
+    },
+    "occupiedIntersections": 61,
+    "intersectionCoverage": 0.7531,
+    "sampledOccupiedCells": 55,
+    "cellCoverage": 0.8594,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "r1-01": 5,
+      "r1-02": 4,
+      "r1-03": 4,
+      "r1-04": 2,
+      "r1-05": 1,
+      "r1-06": 1,
+      "r1-07": 2,
+      "r1-08": 1,
+      "r1-09": 1,
+      "refine-1": 4,
+      "refine-2": 2,
+      "refine-3": 1,
+      "r1-13": 1,
+      "r1-14": 2
+    },
+    "interleavedPairs": 6,
+    "interleavedPairsPerArrow": 0.429,
+    "distinctNeighborPairs": 31,
+    "meanDistinctNeighborsPerArrow": 4.429,
+    "closeSegmentContacts": 153,
+    "parallelContacts": 43,
+    "bendAssociatedContacts": 138,
+    "neighborIdsByArrow": {
+      "r1-01": [
+        "r1-02",
+        "r1-03",
+        "r1-04",
+        "r1-05",
+        "r1-06",
+        "r1-09",
+        "refine-1"
+      ],
+      "r1-02": [
+        "r1-01",
+        "r1-04",
+        "r1-09",
+        "r1-14",
+        "refine-1",
+        "refine-2"
+      ],
+      "r1-03": [
+        "r1-01",
+        "r1-04",
+        "r1-05",
+        "r1-06",
+        "r1-07",
+        "r1-08",
+        "refine-1",
+        "refine-3"
+      ],
+      "r1-04": [
+        "r1-01",
+        "r1-02",
+        "r1-03",
+        "r1-06",
+        "r1-14",
+        "refine-1"
+      ],
+      "r1-05": [
+        "r1-01",
+        "r1-03"
+      ],
+      "r1-06": [
+        "r1-01",
+        "r1-03",
+        "r1-04"
+      ],
+      "r1-07": [
+        "r1-03",
+        "r1-08",
+        "refine-3"
+      ],
+      "r1-08": [
+        "r1-03",
+        "r1-07",
+        "r1-13",
+        "refine-1",
+        "refine-2"
+      ],
+      "r1-09": [
+        "r1-01",
+        "r1-02"
+      ],
+      "refine-1": [
+        "r1-01",
+        "r1-02",
+        "r1-03",
+        "r1-04",
+        "r1-08",
+        "r1-14",
+        "refine-2"
+      ],
+      "refine-2": [
+        "r1-02",
+        "r1-08",
+        "r1-13",
+        "r1-14",
+        "refine-1"
+      ],
+      "refine-3": [
+        "r1-03",
+        "r1-07"
+      ],
+      "r1-13": [
+        "r1-08",
+        "refine-2"
+      ],
+      "r1-14": [
+        "r1-02",
+        "r1-04",
+        "refine-1",
+        "refine-2"
+      ]
+    },
+    "existingMetricBlockerLinks": 29,
+    "existingMetricDependencyDepth": 6,
+    "occupancyRatio": 0.8897,
+    "adjacentGridPathRatio": 0.6826
+  },
+  "rejected": "incomplete local extension or certificate failure"
+}

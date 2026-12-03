@@ -1,7 +1,7 @@
 import { segmentDistance } from '../geometry';
-import { analyzeLevel, exitDirection } from '../rules';
+import { analyzeLevel, buildExitBlockers, exitDirection, simulateMove } from '../rules';
 import { measureComposition } from '../density';
-import { simulateLabMove, transitionLab } from '../mechanicsLab/engine';
+import { simulateLabMove } from '../mechanicsLab/engine';
 import { initialLabState, type LabLevel, type LabState } from '../mechanicsLab/types';
 import type { Arrow, CuratedLevel, Level, Point } from '../types';
 
@@ -168,7 +168,10 @@ export function analyzeDevices(level: CuratedLevel, lab: LabLevel) {
 export function analyzeDependencies(lab: LabLevel) {
   const arrows = lab.puzzle.arrows; const edges: Array<{ blockedArrow: string; blockingArrow: string }> = [];
   const noCountdown = { ...lab, devices: lab.devices.filter((device) => device.kind !== 'countdown') };
-  for (const arrow of arrows) for (const other of arrows) {
+  if (lab.devices.length === 0) {
+    const blockers = buildExitBlockers(lab.puzzle);
+    for (const [blockedArrow, blockingArrows] of blockers) for (const blockingArrow of blockingArrows) edges.push({ blockedArrow, blockingArrow });
+  } else for (const arrow of arrows) for (const other of arrows) {
     if (arrow.id === other.id) continue;
     const result = simulateLabMove(noCountdown, { remaining: [arrow.id, other.id] }, arrow.id, arrows.length);
     if (result.kind === 'blocked' && result.blockedBy === other.id) edges.push({ blockedArrow: arrow.id, blockingArrow: other.id });
@@ -236,8 +239,13 @@ export function sampleRemovalTrace(lab: LabLevel, policy: RemovalPolicy, seed = 
   const dependencies = dependencyMap ?? analyzeDependencies(lab).perArrow;
   while (state.remaining.length) {
     const legal = state.remaining.flatMap((id) => {
+      if (lab.devices.length === 0) {
+        const arrow = lab.puzzle.arrows.find((candidate) => candidate.id === id)!;
+        const move = simulateMove(arrow, lab.puzzle.arrows.filter((candidate) => state.remaining.includes(candidate.id) && candidate.id !== id), lab.puzzle.width, lab.puzzle.height, lab.puzzle.grid);
+        return move.ok ? [{ id }] : [];
+      }
       const move = simulateLabMove(lab, state, id);
-      return move.kind === 'blocked' ? [] : [{ id, move }];
+      return move.kind === 'blocked' ? [] : [{ id }];
     });
     if (!legal.length) throw new Error(`${lab.id} has no legal move in a sampled trajectory (${policy})`);
     choiceCounts.push(legal.length);
@@ -250,13 +258,13 @@ export function sampleRemovalTrace(lab: LabLevel, policy: RemovalPolicy, seed = 
     const item = lab.puzzle.arrows.find(({ id }) => id === selected.id)!; const region = regionOf(midpoint(item), lab.puzzle.width, lab.puzzle.height);
     if (previousRegion && region !== previousRegion) regionChanges += 1;
     previousRegion = region; previousId = item.id; priorLegal = legalIds;
-    sequence.push(selected.id); state = transitionLab(state, selected.id, selected.move);
+    sequence.push(selected.id); state = { remaining: state.remaining.filter((id) => id !== selected.id) };
   }
   const sorted = [...choiceCounts].sort((a, b) => a - b); const meanChoices = choiceCounts.reduce((a, b) => a + b, 0) / Math.max(1, choiceCounts.length);
   return { policy, seed: policy === 'seeded-random' ? seed : undefined, sequence, choiceCounts, newlyLegalByStep, newlyLegalArrowIdsByStep, newlyLegalRegionsByStep, regionChanges, forcedMoves, forcedMoveRate: +(forcedMoves / Math.max(1, choiceCounts.length)).toFixed(4), longestForcedRun: longestForcedRun, meanChoices: +meanChoices.toFixed(3), medianChoices: sorted[Math.floor((sorted.length - 1) / 2)] ?? 0 };
 }
 
-function chooseMove(lab: LabLevel, legal: Array<{ id: string; move: ReturnType<typeof simulateLabMove> }>, policy: RemovalPolicy, random: () => number, previous: string | undefined, state: LabState, dependencies: ReturnType<typeof analyzeDependencies>['perArrow']) {
+function chooseMove(lab: LabLevel, legal: Array<{ id: string }>, policy: RemovalPolicy, random: () => number, previous: string | undefined, state: LabState, dependencies: ReturnType<typeof analyzeDependencies>['perArrow']) {
   const arrowById = new Map(lab.puzzle.arrows.map((arrow) => [arrow.id, arrow]));
   const sort = (score: (a: Arrow, b: Arrow) => number) => [...legal].sort((a, b) => score(arrowById.get(a.id)!, arrowById.get(b.id)!) || a.id.localeCompare(b.id))[0];
   if (policy === 'uppermost') return sort((a, b) => Math.min(...a.path.map(({ y }) => y)) - Math.min(...b.path.map(({ y }) => y)) || Math.min(...a.path.map(({ x }) => x)) - Math.min(...b.path.map(({ x }) => x)));

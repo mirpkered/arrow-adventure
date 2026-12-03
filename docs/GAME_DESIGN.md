@@ -1,6 +1,6 @@
 # Shared-Board Game Design
 
-> **Round 16 baseline:** The active `first-flight-r4-large-grid` catalog contains twenty levels. Levels 1–11 retain their approved frozen puzzles; Levels 12–20 use countdown blockers, one reciprocal portal pair where present, and black holes. Permanent mechanics run in public-launch builds regardless of the prelaunch Level Select or Mechanics Lab flags. QA Pages and temporary synchronization remain paused. See [Round 16](ROUND_16_ADVENTURE_MECHANICS.md), [mechanic proof assumptions](MECHANICS_SOLVABILITY.md), and [Roadmap](ROADMAP.md).
+> **Round 17 status:** The active `first-flight-r4-large-grid` catalog contains twenty levels. Levels 5–9 use revised independent winding-route compositions; all other levels remain frozen. Stable level identities, schema v5, and completion credit are preserved. Countdown blockers stop movement without heart loss or adding a new red mark; ordinary arrow collisions still cost one heart. Permanent mechanics run in public-launch builds regardless of prelaunch lab flags. QA Pages and temporary synchronization remain paused. See [Round 17](ROUND_17_CAMPAIGN_RECONSTRUCTION.md), [mechanic proof assumptions](MECHANICS_SOLVABILITY.md), and [Roadmap](ROADMAP.md).
 
 ## Active prototype rules
 

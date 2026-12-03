@@ -15,11 +15,11 @@ const firstElevenPuzzleFingerprints = [
   '9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e',
   'fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1',
   '80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d',
-  '0889f74c4ebe063b8d864607e518ea6141fd3ca6227c32cb494e1b8f61e87381',
-  '45c271cfd0f4ee3e06861df354beae8268563ea74985da621231a5428761447e',
-  '9f200a0053c18a3c5a623bf2ed89f91597465dff3028495b3b8b29ee5298c5da',
-  '1dd5053b4150f4a3737c28ca3532af84c0072e97394f072f0f1b75a0cf6970d8',
-  '3dcaabc3e960b6f81a48f4c279daed071e1c862656b83245f1753fa9e78a655c',
+  'feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d',
+  '2af56fb9031f790407ea8998e3a5ec398103aa0ec1826b0308fe679b7eceeb0a',
+  '13f699441330bb080dcff0223acfdd65ad4165c55bd19c0e22d03e137d7c6608',
+  '03404d344cb8b287cd0ef1265acd849b4b0b571f7e2b585e081fe58c91311fbf',
+  '2331241fec22f84987e3bf0213f3b0bc1f355e3aa77362791bcbbd9fb7230ffd',
   '0b31cb5f29598642c179e96635d053c85c3cf1833a5b84f33cebe122c4912cf8',
   'c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036',
 ];
@@ -47,6 +47,25 @@ const mechanicContentFingerprints = [
 ];
 const contentFingerprint = (entry: (typeof CURATED_LEVELS)[number]) => createHash('sha256').update(catalogContentSignature(entry)).digest('hex');
 
+const crossMechanicFixture: LabLevel = {
+  id: 'round17-countdown-hole-cross-validation',
+  title: 'Countdown into the Void',
+  group: 'Combined Mechanics',
+  purpose: 'A counted exit blocks one arrow while another is absorbed, then removal unlocks the exit.',
+  puzzle: {
+    number: 99, width: 4, height: 4,
+    grid: { spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true },
+    arrows: [
+      { id: 'blocked-exit', path: [{ x: 1, y: 1 }, { x: 2, y: 1 }] },
+      { id: 'hole-entry', path: [{ x: 4, y: 4 }, { x: 3, y: 4 }] },
+    ],
+  },
+  devices: [
+    { id: 'count-1', kind: 'countdown', at: { x: 3, y: 1 }, initialCount: 1 },
+    { id: 'void', kind: 'hole', at: { x: 0, y: 4 } },
+  ],
+};
+
 function asLab(entry: (typeof CURATED_LEVELS)[number]): LabLevel {
   const kinds = new Set(entry.devices?.map(({ kind }) => kind) ?? []);
   const group: LabLevel['group'] = kinds.size > 1 ? 'Combined Mechanics' : kinds.has('portal') ? 'Portals' : kinds.has('hole') ? 'Black Holes' : 'Countdown Blockers';
@@ -54,7 +73,7 @@ function asLab(entry: (typeof CURATED_LEVELS)[number]): LabLevel {
 }
 
 describe('Round 16 permanent campaign mechanics', () => {
-  it('preserves the eleven approved puzzle fingerprints and appends nine contiguous frozen levels', () => {
+  it('preserves eleven campaign identities, records the Round 17 geometry revisions, and appends nine contiguous levels', () => {
     expect(CURATED_LEVELS).toHaveLength(20);
     expect(CURATED_LEVELS.slice(0, 11).map(({ puzzle }) => sha(puzzle))).toEqual(firstElevenPuzzleFingerprints);
     expect(CURATED_LEVELS.slice(11).map(({ id, title, puzzle }) => [id, title, puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual(level12to20);
@@ -196,9 +215,12 @@ describe('Round 16 permanent campaign mechanics', () => {
   }, 120000);
 
   it('cross-validates the monotonic proof against complete exact lab enumeration on small mechanic fixtures', () => {
-    const fixtures = ['lab-countdown-001', 'lab-portal-cardinal-001', 'lab-portal-diagonal-001', 'lab-hole-001', 'lab-combined-countdown-hole-001'];
-    for (const id of fixtures) {
-      const level = LAB_LEVELS.find((item) => item.id === id)!;
+    const fixtures = [
+      ...['lab-countdown-001', 'lab-portal-cardinal-001', 'lab-portal-diagonal-001', 'lab-hole-001']
+        .map((id) => LAB_LEVELS.find((item) => item.id === id)!),
+      crossMechanicFixture,
+    ];
+    for (const level of fixtures) {
       const exact = assertLabSolvable(level); const certificate = certifyMonotonicMechanics(level);
       expect(exact.deadlocks).toEqual([]);
       expect(certificate.initialLegalMoves).toHaveLength(exact.initialActions);

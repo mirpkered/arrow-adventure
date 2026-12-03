@@ -6,8 +6,11 @@ const seed = Number(process.argv[3] ?? 1);
 const lengths = (process.argv[4] ?? '6,5,4,3').split(',').map(Number);
 const output = process.argv[5] ?? 'docs/round16b-extended-candidate.json';
 if (!input) throw new Error('Usage: node scripts/authoring/round16b-extend-composition.mjs <candidate-report.json> <seed> <comma-separated-edge-counts> [output.json]');
-const record = JSON.parse(readFileSync(input, 'utf8')).records.find((item) => item.puzzle);
-if (!record) throw new Error(`No route composition in ${input}`);
+const inputData = JSON.parse(readFileSync(input, 'utf8'));
+const record = inputData.records?.find((item) => item.puzzle)
+  ?? (inputData.level?.arrows ? { puzzle: inputData.level, witness: inputData.witness } : undefined)
+  ?? (inputData.puzzle?.arrows ? { puzzle: inputData.puzzle, witness: inputData.witness } : undefined);
+if (!record?.puzzle) throw new Error(`No route composition in ${input}`);
 const server = await createServer({ configFile: './vite.config.ts', server: { middlewareMode: true }, optimizeDeps: { noDiscovery: true, include: [] }, appType: 'custom', logLevel: 'silent' });
 try {
   const [rules, geometry, audit, quality] = await Promise.all([
@@ -16,18 +19,19 @@ try {
     server.ssrLoadModule('/src/game/stateAudit.ts'),
     server.ssrLoadModule('/src/game/authoring/puzzleQuality.ts'),
   ]);
-  const grid = { spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true };
+  const grid = record.puzzle.grid ?? { spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true };
   let level = { ...record.puzzle, grid, arrows: record.puzzle.arrows.map((arrow) => ({ ...arrow, path: arrow.path.map((point) => ({ ...point })) })) };
-  let witness = [...record.witness];
+  let witness = [...(record.witness ?? audit.auditBlockerGraph(level).removalSequence)];
   const random = seededRandom(seed);
   const directions = [{x:1,y:0},{x:-1,y:0},{x:0,y:1},{x:0,y:-1},{x:1,y:1},{x:1,y:-1},{x:-1,y:1},{x:-1,y:-1}];
   const added = [];
+  const idPrefix = level.arrows[0]?.id?.replace(/-\d+$/, '') ?? `r${level.number}`;
   for (let index = 0; index < lengths.length; index++) {
     const ranked = [];
     for (let attempt = 0; attempt < 600; attempt++) {
       const path = route(level.width, level.height, lengths[index], random, directions);
       if (!path) continue;
-      const arrow = { id: `refine-${index + 1}`, path };
+      const arrow = { id: `${idPrefix}-${String(level.arrows.length + 1).padStart(2, '0')}`, path };
       try { rules.validateArrow(arrow, level.width, level.height, level.number, grid); } catch { continue; }
       if (level.arrows.some((other) => geometry.arrowsCollide(arrow, other, 0, 0))) continue;
       if (!rules.simulateMove(arrow, [], level.width, level.height, grid).ok) continue;

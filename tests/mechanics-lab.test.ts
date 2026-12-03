@@ -1,4 +1,5 @@
 import {describe,it,expect} from 'vitest';
+import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {LAB_LEVELS} from '../src/game/mechanicsLab/catalog';
 import {auditLab,assertLabSolvable,simulateLabMove,transitionLab,labFrame,validateLab} from '../src/game/mechanicsLab/engine';
@@ -19,6 +20,7 @@ describe('Round 15A Mechanics Lab exact content',()=>{
   expect(LAB_LEVELS).toHaveLength(10);expect(new Set(LAB_LEVELS.map((level)=>level.id)).size).toBe(10);
   expect(new Set(LAB_LEVELS.map((level)=>level.group))).toEqual(new Set(['Countdown Blockers','Portals','Black Holes','Combined Mechanics']));
   expect(JSON.stringify(LAB_LEVELS)).not.toMatch(/"kind":"(?:gate|switch)"/);
+  expect(createHash('sha256').update(JSON.stringify(LAB_LEVELS)).digest('hex')).toBe('76dcc9fb05625b4def731f0821854b6c37f5f4fe1ddbdd95acd4431f10c59a01');
   for(const level of LAB_LEVELS)expect(level.puzzle.arrows.length).toBeGreaterThan(0);
  });
 

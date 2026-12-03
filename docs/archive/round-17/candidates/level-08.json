@@ -1,0 +1,1827 @@
+{
+  "schema": "round16b-local-refinement-v1",
+  "source": "docs/round17-level08-candidates-20.json",
+  "sourceSeed": 180901,
+  "seed": 180804,
+  "requestedLengths": [
+    6,
+    5,
+    4,
+    3,
+    3
+  ],
+  "added": [
+    {
+      "id": "r1-21",
+      "requestedEdges": 6,
+      "score": 10.28,
+      "path": [
+        {
+          "x": 2,
+          "y": 12
+        },
+        {
+          "x": 3,
+          "y": 13
+        },
+        {
+          "x": 3,
+          "y": 14
+        },
+        {
+          "x": 4,
+          "y": 13
+        },
+        {
+          "x": 3,
+          "y": 12
+        },
+        {
+          "x": 3,
+          "y": 11
+        },
+        {
+          "x": 4,
+          "y": 12
+        }
+      ]
+    },
+    {
+      "id": "r1-22",
+      "requestedEdges": 5,
+      "score": 11.28,
+      "path": [
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 10
+        },
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 6,
+          "y": 11
+        },
+        {
+          "x": 5,
+          "y": 10
+        },
+        {
+          "x": 4,
+          "y": 11
+        }
+      ]
+    },
+    {
+      "id": "r1-23",
+      "requestedEdges": 4,
+      "score": 7.79,
+      "path": [
+        {
+          "x": 12,
+          "y": 5
+        },
+        {
+          "x": 13,
+          "y": 4
+        },
+        {
+          "x": 14,
+          "y": 5
+        },
+        {
+          "x": 14,
+          "y": 4
+        },
+        {
+          "x": 13,
+          "y": 3
+        }
+      ]
+    },
+    {
+      "id": "r1-24",
+      "requestedEdges": 3,
+      "score": 8.79,
+      "path": [
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 12,
+          "y": 1
+        },
+        {
+          "x": 13,
+          "y": 2
+        }
+      ]
+    },
+    {
+      "id": "r1-25",
+      "requestedEdges": 3,
+      "score": 8.15,
+      "path": [
+        {
+          "x": 8,
+          "y": 11
+        },
+        {
+          "x": 7,
+          "y": 12
+        },
+        {
+          "x": 6,
+          "y": 12
+        },
+        {
+          "x": 7,
+          "y": 13
+        }
+      ]
+    }
+  ],
+  "level": {
+    "number": 1,
+    "width": 14,
+    "height": 14,
+    "grid": {
+      "spacing": 1,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "pathOffset": 0,
+      "includeOuterBoundary": true
+    },
+    "arrows": [
+      {
+        "id": "r1-01",
+        "path": [
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 2,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "r1-02",
+        "path": [
+          {
+            "x": 8,
+            "y": 8
+          },
+          {
+            "x": 7,
+            "y": 7
+          },
+          {
+            "x": 7,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 6
+          },
+          {
+            "x": 7,
+            "y": 5
+          },
+          {
+            "x": 8,
+            "y": 4
+          },
+          {
+            "x": 9,
+            "y": 5
+          },
+          {
+            "x": 10,
+            "y": 4
+          },
+          {
+            "x": 11,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "r1-03",
+        "path": [
+          {
+            "x": 9,
+            "y": 10
+          },
+          {
+            "x": 9,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 7,
+            "y": 9
+          },
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 9
+          },
+          {
+            "x": 4,
+            "y": 10
+          }
+        ]
+      },
+      {
+        "id": "r1-04",
+        "path": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 10
+          },
+          {
+            "x": 11,
+            "y": 11
+          },
+          {
+            "x": 10,
+            "y": 11
+          },
+          {
+            "x": 11,
+            "y": 12
+          },
+          {
+            "x": 10,
+            "y": 13
+          }
+        ]
+      },
+      {
+        "id": "r1-05",
+        "path": [
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          },
+          {
+            "x": 2,
+            "y": 0
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 3,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "r1-06",
+        "path": [
+          {
+            "x": 9,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 2
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 4
+          },
+          {
+            "x": 10,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "r1-07",
+        "path": [
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "r1-08",
+        "path": [
+          {
+            "x": 5,
+            "y": 7
+          },
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 3,
+            "y": 8
+          },
+          {
+            "x": 2,
+            "y": 8
+          },
+          {
+            "x": 1,
+            "y": 8
+          },
+          {
+            "x": 2,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "r1-09",
+        "path": [
+          {
+            "x": 12,
+            "y": 9
+          },
+          {
+            "x": 11,
+            "y": 8
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 10,
+            "y": 7
+          },
+          {
+            "x": 9,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "r1-10",
+        "path": [
+          {
+            "x": 14,
+            "y": 10
+          },
+          {
+            "x": 14,
+            "y": 9
+          },
+          {
+            "x": 13,
+            "y": 10
+          },
+          {
+            "x": 13,
+            "y": 9
+          },
+          {
+            "x": 12,
+            "y": 10
+          }
+        ]
+      },
+      {
+        "id": "r1-11",
+        "path": [
+          {
+            "x": 13,
+            "y": 5
+          },
+          {
+            "x": 14,
+            "y": 6
+          },
+          {
+            "x": 13,
+            "y": 7
+          },
+          {
+            "x": 12,
+            "y": 7
+          },
+          {
+            "x": 12,
+            "y": 8
+          }
+        ]
+      },
+      {
+        "id": "r1-12",
+        "path": [
+          {
+            "x": 1,
+            "y": 12
+          },
+          {
+            "x": 2,
+            "y": 11
+          },
+          {
+            "x": 2,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "r1-13",
+        "path": [
+          {
+            "x": 0,
+            "y": 11
+          },
+          {
+            "x": 0,
+            "y": 10
+          },
+          {
+            "x": 1,
+            "y": 9
+          },
+          {
+            "x": 1,
+            "y": 10
+          }
+        ]
+      },
+      {
+        "id": "r1-14",
+        "path": [
+          {
+            "x": 11,
+            "y": 7
+          },
+          {
+            "x": 11,
+            "y": 6
+          },
+          {
+            "x": 10,
+            "y": 5
+          },
+          {
+            "x": 11,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-15",
+        "path": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 5,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "r1-16",
+        "path": [
+          {
+            "x": 2,
+            "y": 6
+          },
+          {
+            "x": 1,
+            "y": 6
+          },
+          {
+            "x": 2,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-17",
+        "path": [
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 9,
+            "y": 12
+          },
+          {
+            "x": 9,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "r1-18",
+        "path": [
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 1,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "r1-19",
+        "path": [
+          {
+            "x": 3,
+            "y": 10
+          },
+          {
+            "x": 4,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "r1-20",
+        "path": [
+          {
+            "x": 12,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": "r1-21",
+        "path": [
+          {
+            "x": 2,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 13
+          },
+          {
+            "x": 3,
+            "y": 14
+          },
+          {
+            "x": 4,
+            "y": 13
+          },
+          {
+            "x": 3,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 11
+          },
+          {
+            "x": 4,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "id": "r1-22",
+        "path": [
+          {
+            "x": 6,
+            "y": 9
+          },
+          {
+            "x": 7,
+            "y": 10
+          },
+          {
+            "x": 7,
+            "y": 11
+          },
+          {
+            "x": 6,
+            "y": 11
+          },
+          {
+            "x": 5,
+            "y": 10
+          },
+          {
+            "x": 4,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "r1-23",
+        "path": [
+          {
+            "x": 12,
+            "y": 5
+          },
+          {
+            "x": 13,
+            "y": 4
+          },
+          {
+            "x": 14,
+            "y": 5
+          },
+          {
+            "x": 14,
+            "y": 4
+          },
+          {
+            "x": 13,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "r1-24",
+        "path": [
+          {
+            "x": 10,
+            "y": 2
+          },
+          {
+            "x": 11,
+            "y": 2
+          },
+          {
+            "x": 12,
+            "y": 1
+          },
+          {
+            "x": 13,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "r1-25",
+        "path": [
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 7,
+            "y": 12
+          },
+          {
+            "x": 6,
+            "y": 12
+          },
+          {
+            "x": 7,
+            "y": 13
+          }
+        ]
+      }
+    ]
+  },
+  "witness": [
+    "r1-01",
+    "r1-04",
+    "r1-05",
+    "r1-10",
+    "r1-21",
+    "r1-03",
+    "r1-22",
+    "r1-24",
+    "r1-02",
+    "r1-06",
+    "r1-07",
+    "r1-08",
+    "r1-09",
+    "r1-11",
+    "r1-12",
+    "r1-13",
+    "r1-15",
+    "r1-16",
+    "r1-17",
+    "r1-19",
+    "r1-23",
+    "r1-14",
+    "r1-18",
+    "r1-20",
+    "r1-25"
+  ],
+  "certificate": {
+    "method": "static-blocker-dag",
+    "stateEnumeration": false,
+    "completeGuarantee": true,
+    "arrowCount": 25,
+    "blockerEdges": 52,
+    "initialLegalMoves": [
+      "r1-01",
+      "r1-04",
+      "r1-05",
+      "r1-21",
+      "r1-24",
+      "r1-25"
+    ],
+    "removalSequence": [
+      "r1-01",
+      "r1-04",
+      "r1-05",
+      "r1-10",
+      "r1-21",
+      "r1-03",
+      "r1-22",
+      "r1-24",
+      "r1-02",
+      "r1-06",
+      "r1-07",
+      "r1-08",
+      "r1-09",
+      "r1-11",
+      "r1-12",
+      "r1-13",
+      "r1-15",
+      "r1-16",
+      "r1-17",
+      "r1-19",
+      "r1-23",
+      "r1-14",
+      "r1-18",
+      "r1-20",
+      "r1-25"
+    ],
+    "dependencyCycles": []
+  },
+  "replay": [
+    {
+      "id": "r1-01",
+      "legal": true
+    },
+    {
+      "id": "r1-04",
+      "legal": true
+    },
+    {
+      "id": "r1-05",
+      "legal": true
+    },
+    {
+      "id": "r1-10",
+      "legal": true
+    },
+    {
+      "id": "r1-21",
+      "legal": true
+    },
+    {
+      "id": "r1-03",
+      "legal": true
+    },
+    {
+      "id": "r1-22",
+      "legal": true
+    },
+    {
+      "id": "r1-24",
+      "legal": true
+    },
+    {
+      "id": "r1-02",
+      "legal": true
+    },
+    {
+      "id": "r1-06",
+      "legal": true
+    },
+    {
+      "id": "r1-07",
+      "legal": true
+    },
+    {
+      "id": "r1-08",
+      "legal": true
+    },
+    {
+      "id": "r1-09",
+      "legal": true
+    },
+    {
+      "id": "r1-11",
+      "legal": true
+    },
+    {
+      "id": "r1-12",
+      "legal": true
+    },
+    {
+      "id": "r1-13",
+      "legal": true
+    },
+    {
+      "id": "r1-15",
+      "legal": true
+    },
+    {
+      "id": "r1-16",
+      "legal": true
+    },
+    {
+      "id": "r1-17",
+      "legal": true
+    },
+    {
+      "id": "r1-19",
+      "legal": true
+    },
+    {
+      "id": "r1-23",
+      "legal": true
+    },
+    {
+      "id": "r1-14",
+      "legal": true
+    },
+    {
+      "id": "r1-18",
+      "legal": true
+    },
+    {
+      "id": "r1-20",
+      "legal": true
+    },
+    {
+      "id": "r1-25",
+      "legal": true
+    }
+  ],
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 52,
+    "edges": [
+      {
+        "blockedArrow": "r1-02",
+        "blockingArrow": "r1-24"
+      },
+      {
+        "blockedArrow": "r1-03",
+        "blockingArrow": "r1-21"
+      },
+      {
+        "blockedArrow": "r1-06",
+        "blockingArrow": "r1-24"
+      },
+      {
+        "blockedArrow": "r1-07",
+        "blockingArrow": "r1-06"
+      },
+      {
+        "blockedArrow": "r1-07",
+        "blockingArrow": "r1-24"
+      },
+      {
+        "blockedArrow": "r1-08",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-08",
+        "blockingArrow": "r1-07"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-05"
+      },
+      {
+        "blockedArrow": "r1-09",
+        "blockingArrow": "r1-07"
+      },
+      {
+        "blockedArrow": "r1-10",
+        "blockingArrow": "r1-04"
+      },
+      {
+        "blockedArrow": "r1-11",
+        "blockingArrow": "r1-09"
+      },
+      {
+        "blockedArrow": "r1-11",
+        "blockingArrow": "r1-10"
+      },
+      {
+        "blockedArrow": "r1-12",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-12",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-12",
+        "blockingArrow": "r1-06"
+      },
+      {
+        "blockedArrow": "r1-12",
+        "blockingArrow": "r1-08"
+      },
+      {
+        "blockedArrow": "r1-12",
+        "blockingArrow": "r1-24"
+      },
+      {
+        "blockedArrow": "r1-13",
+        "blockingArrow": "r1-12"
+      },
+      {
+        "blockedArrow": "r1-14",
+        "blockingArrow": "r1-11"
+      },
+      {
+        "blockedArrow": "r1-14",
+        "blockingArrow": "r1-23"
+      },
+      {
+        "blockedArrow": "r1-15",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-15",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-15",
+        "blockingArrow": "r1-07"
+      },
+      {
+        "blockedArrow": "r1-15",
+        "blockingArrow": "r1-08"
+      },
+      {
+        "blockedArrow": "r1-15",
+        "blockingArrow": "r1-22"
+      },
+      {
+        "blockedArrow": "r1-16",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-16",
+        "blockingArrow": "r1-07"
+      },
+      {
+        "blockedArrow": "r1-16",
+        "blockingArrow": "r1-15"
+      },
+      {
+        "blockedArrow": "r1-17",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-17",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-17",
+        "blockingArrow": "r1-06"
+      },
+      {
+        "blockedArrow": "r1-17",
+        "blockingArrow": "r1-09"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-11"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-14"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-16"
+      },
+      {
+        "blockedArrow": "r1-18",
+        "blockingArrow": "r1-23"
+      },
+      {
+        "blockedArrow": "r1-19",
+        "blockingArrow": "r1-01"
+      },
+      {
+        "blockedArrow": "r1-19",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-19",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-19",
+        "blockingArrow": "r1-06"
+      },
+      {
+        "blockedArrow": "r1-19",
+        "blockingArrow": "r1-24"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-02"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-03"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-09"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-14"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-21"
+      },
+      {
+        "blockedArrow": "r1-20",
+        "blockingArrow": "r1-22"
+      },
+      {
+        "blockedArrow": "r1-22",
+        "blockingArrow": "r1-21"
+      },
+      {
+        "blockedArrow": "r1-23",
+        "blockingArrow": "r1-24"
+      }
+    ],
+    "fanIn": {
+      "0": 6,
+      "1": 7,
+      "2": 4,
+      "3": 2,
+      "4": 1,
+      "5": 3,
+      "6": 2
+    },
+    "fanOut": {
+      "0": 6,
+      "1": 6,
+      "2": 5,
+      "3": 2,
+      "4": 3,
+      "6": 3
+    },
+    "arrowsWithMultipleBlockers": 12,
+    "arrowsUnlockingMultiple": 13,
+    "dependencyDepth": 6,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 25,
+    "dependencyDepthFraction": 0.24,
+    "crossRegionDependencyLinks": 44,
+    "components": [
+      24,
+      1
+    ],
+    "componentCount": 2,
+    "perArrow": {
+      "r1-01": {
+        "blockers": [],
+        "unlocks": [
+          "r1-08",
+          "r1-12",
+          "r1-15",
+          "r1-16",
+          "r1-18",
+          "r1-19"
+        ],
+        "depth": 4
+      },
+      "r1-02": {
+        "blockers": [
+          "r1-24"
+        ],
+        "unlocks": [
+          "r1-09",
+          "r1-12",
+          "r1-17",
+          "r1-18",
+          "r1-19",
+          "r1-20"
+        ],
+        "depth": 4
+      },
+      "r1-03": {
+        "blockers": [
+          "r1-21"
+        ],
+        "unlocks": [
+          "r1-15",
+          "r1-17",
+          "r1-19",
+          "r1-20"
+        ],
+        "depth": 3
+      },
+      "r1-04": {
+        "blockers": [],
+        "unlocks": [
+          "r1-10"
+        ],
+        "depth": 4
+      },
+      "r1-05": {
+        "blockers": [],
+        "unlocks": [
+          "r1-09"
+        ],
+        "depth": 4
+      },
+      "r1-06": {
+        "blockers": [
+          "r1-24"
+        ],
+        "unlocks": [
+          "r1-07",
+          "r1-12",
+          "r1-17",
+          "r1-19"
+        ],
+        "depth": 5
+      },
+      "r1-07": {
+        "blockers": [
+          "r1-06",
+          "r1-24"
+        ],
+        "unlocks": [
+          "r1-08",
+          "r1-09",
+          "r1-15",
+          "r1-16"
+        ],
+        "depth": 4
+      },
+      "r1-08": {
+        "blockers": [
+          "r1-01",
+          "r1-07"
+        ],
+        "unlocks": [
+          "r1-12",
+          "r1-15"
+        ],
+        "depth": 3
+      },
+      "r1-09": {
+        "blockers": [
+          "r1-02",
+          "r1-05",
+          "r1-07"
+        ],
+        "unlocks": [
+          "r1-11",
+          "r1-17",
+          "r1-20"
+        ],
+        "depth": 3
+      },
+      "r1-10": {
+        "blockers": [
+          "r1-04"
+        ],
+        "unlocks": [
+          "r1-11"
+        ],
+        "depth": 3
+      },
+      "r1-11": {
+        "blockers": [
+          "r1-09",
+          "r1-10"
+        ],
+        "unlocks": [
+          "r1-14",
+          "r1-18"
+        ],
+        "depth": 2
+      },
+      "r1-12": {
+        "blockers": [
+          "r1-01",
+          "r1-02",
+          "r1-06",
+          "r1-08",
+          "r1-24"
+        ],
+        "unlocks": [
+          "r1-13"
+        ],
+        "depth": 1
+      },
+      "r1-13": {
+        "blockers": [
+          "r1-12"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-14": {
+        "blockers": [
+          "r1-11",
+          "r1-23"
+        ],
+        "unlocks": [
+          "r1-18",
+          "r1-20"
+        ],
+        "depth": 1
+      },
+      "r1-15": {
+        "blockers": [
+          "r1-01",
+          "r1-03",
+          "r1-07",
+          "r1-08",
+          "r1-22"
+        ],
+        "unlocks": [
+          "r1-16"
+        ],
+        "depth": 2
+      },
+      "r1-16": {
+        "blockers": [
+          "r1-01",
+          "r1-07",
+          "r1-15"
+        ],
+        "unlocks": [
+          "r1-18"
+        ],
+        "depth": 1
+      },
+      "r1-17": {
+        "blockers": [
+          "r1-02",
+          "r1-03",
+          "r1-06",
+          "r1-09"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-18": {
+        "blockers": [
+          "r1-01",
+          "r1-02",
+          "r1-11",
+          "r1-14",
+          "r1-16",
+          "r1-23"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-19": {
+        "blockers": [
+          "r1-01",
+          "r1-02",
+          "r1-03",
+          "r1-06",
+          "r1-24"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-20": {
+        "blockers": [
+          "r1-02",
+          "r1-03",
+          "r1-09",
+          "r1-14",
+          "r1-21",
+          "r1-22"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "r1-21": {
+        "blockers": [],
+        "unlocks": [
+          "r1-03",
+          "r1-20",
+          "r1-22"
+        ],
+        "depth": 4
+      },
+      "r1-22": {
+        "blockers": [
+          "r1-21"
+        ],
+        "unlocks": [
+          "r1-15",
+          "r1-20"
+        ],
+        "depth": 3
+      },
+      "r1-23": {
+        "blockers": [
+          "r1-24"
+        ],
+        "unlocks": [
+          "r1-14",
+          "r1-18"
+        ],
+        "depth": 2
+      },
+      "r1-24": {
+        "blockers": [],
+        "unlocks": [
+          "r1-02",
+          "r1-06",
+          "r1-07",
+          "r1-12",
+          "r1-19",
+          "r1-23"
+        ],
+        "depth": 6
+      },
+      "r1-25": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      }
+    }
+  },
+  "geometry": {
+    "board": [
+      14,
+      14
+    ],
+    "arrowCount": 25,
+    "totalRouteLength": 125.539,
+    "routeLengths": [
+      1.414,
+      1.414,
+      2,
+      2,
+      2.414,
+      2.414,
+      3.414,
+      3.414,
+      3.828,
+      3.828,
+      3.828,
+      4.828,
+      4.828,
+      4.828,
+      5.243,
+      5.414,
+      5.828,
+      5.828,
+      6.243,
+      6.414,
+      7.243,
+      7.657,
+      8.657,
+      10.485,
+      12.071
+    ],
+    "routeLengthBands": {
+      "short": 11,
+      "medium": 14,
+      "long": 0
+    },
+    "averageRouteLength": 5.022,
+    "medianRouteLength": 4.828,
+    "shortestRoute": 1.4142135623730951,
+    "longestRoute": 12.071067811865476,
+    "turns": {
+      "total": 76,
+      "average": 3.04,
+      "distribution": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        9
+      ]
+    },
+    "segmentCount": 104,
+    "segmentDirections": {
+      "E": 10,
+      "SE": 11,
+      "S": 13,
+      "SW": 12,
+      "W": 15,
+      "NW": 13,
+      "N": 14,
+      "NE": 16
+    },
+    "exitDirections": {
+      "W": 2,
+      "NE": 6,
+      "SW": 5,
+      "E": 3,
+      "NW": 2,
+      "S": 3,
+      "N": 1,
+      "SE": 3
+    },
+    "segmentDirectionEntropy": 2.985,
+    "segmentDirectionUniformity": 0.995,
+    "tailRegions": {
+      "0:0": 2,
+      "0:1": 1,
+      "0:2": 4,
+      "1:0": 3,
+      "1:1": 4,
+      "1:2": 3,
+      "2:0": 2,
+      "2:1": 5,
+      "2:2": 1
+    },
+    "headRegions": {
+      "0:0": 2,
+      "0:1": 5,
+      "0:2": 4,
+      "1:0": 2,
+      "1:1": 1,
+      "1:2": 2,
+      "2:0": 5,
+      "2:1": 2,
+      "2:2": 2
+    },
+    "occupiedIntersections": 129,
+    "intersectionCoverage": 0.5733,
+    "sampledOccupiedCells": 135,
+    "cellCoverage": 0.6888,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "r1-01": 4,
+      "r1-02": 4,
+      "r1-03": 3,
+      "r1-04": 2,
+      "r1-05": 1,
+      "r1-06": 2,
+      "r1-07": 1,
+      "r1-08": 2,
+      "r1-09": 2,
+      "r1-10": 2,
+      "r1-11": 1,
+      "r1-12": 2,
+      "r1-13": 2,
+      "r1-14": 1,
+      "r1-15": 1,
+      "r1-16": 1,
+      "r1-17": 1,
+      "r1-18": 2,
+      "r1-19": 2,
+      "r1-20": 1,
+      "r1-21": 1,
+      "r1-22": 3,
+      "r1-23": 2,
+      "r1-24": 1,
+      "r1-25": 1
+    },
+    "interleavedPairs": 7,
+    "interleavedPairsPerArrow": 0.28,
+    "distinctNeighborPairs": 58,
+    "meanDistinctNeighborsPerArrow": 4.64,
+    "closeSegmentContacts": 268,
+    "parallelContacts": 68,
+    "bendAssociatedContacts": 243,
+    "neighborIdsByArrow": {
+      "r1-01": [
+        "r1-02",
+        "r1-03",
+        "r1-05",
+        "r1-07",
+        "r1-08",
+        "r1-16",
+        "r1-18"
+      ],
+      "r1-02": [
+        "r1-01",
+        "r1-03",
+        "r1-06",
+        "r1-09",
+        "r1-14",
+        "r1-20",
+        "r1-24"
+      ],
+      "r1-03": [
+        "r1-01",
+        "r1-02",
+        "r1-04",
+        "r1-08",
+        "r1-09",
+        "r1-12",
+        "r1-17",
+        "r1-19",
+        "r1-21",
+        "r1-22",
+        "r1-25"
+      ],
+      "r1-04": [
+        "r1-03",
+        "r1-09",
+        "r1-10",
+        "r1-11",
+        "r1-17"
+      ],
+      "r1-05": [
+        "r1-01",
+        "r1-07",
+        "r1-15"
+      ],
+      "r1-06": [
+        "r1-02",
+        "r1-07",
+        "r1-14",
+        "r1-20",
+        "r1-24"
+      ],
+      "r1-07": [
+        "r1-01",
+        "r1-05",
+        "r1-06",
+        "r1-15"
+      ],
+      "r1-08": [
+        "r1-01",
+        "r1-03",
+        "r1-12",
+        "r1-13",
+        "r1-16",
+        "r1-19"
+      ],
+      "r1-09": [
+        "r1-02",
+        "r1-03",
+        "r1-04",
+        "r1-10",
+        "r1-11",
+        "r1-14"
+      ],
+      "r1-10": [
+        "r1-04",
+        "r1-09",
+        "r1-11"
+      ],
+      "r1-11": [
+        "r1-04",
+        "r1-09",
+        "r1-10",
+        "r1-14",
+        "r1-23"
+      ],
+      "r1-12": [
+        "r1-03",
+        "r1-08",
+        "r1-13",
+        "r1-19",
+        "r1-21"
+      ],
+      "r1-13": [
+        "r1-08",
+        "r1-12"
+      ],
+      "r1-14": [
+        "r1-02",
+        "r1-06",
+        "r1-09",
+        "r1-11",
+        "r1-20",
+        "r1-23"
+      ],
+      "r1-15": [
+        "r1-05",
+        "r1-07"
+      ],
+      "r1-16": [
+        "r1-01",
+        "r1-08",
+        "r1-18"
+      ],
+      "r1-17": [
+        "r1-03",
+        "r1-04",
+        "r1-22",
+        "r1-25"
+      ],
+      "r1-18": [
+        "r1-01",
+        "r1-16"
+      ],
+      "r1-19": [
+        "r1-03",
+        "r1-08",
+        "r1-12",
+        "r1-21",
+        "r1-22"
+      ],
+      "r1-20": [
+        "r1-02",
+        "r1-06",
+        "r1-14",
+        "r1-23",
+        "r1-24"
+      ],
+      "r1-21": [
+        "r1-03",
+        "r1-12",
+        "r1-19",
+        "r1-22"
+      ],
+      "r1-22": [
+        "r1-03",
+        "r1-17",
+        "r1-19",
+        "r1-21",
+        "r1-25"
+      ],
+      "r1-23": [
+        "r1-11",
+        "r1-14",
+        "r1-20",
+        "r1-24"
+      ],
+      "r1-24": [
+        "r1-02",
+        "r1-06",
+        "r1-20",
+        "r1-23"
+      ],
+      "r1-25": [
+        "r1-03",
+        "r1-17",
+        "r1-22"
+      ]
+    },
+    "existingMetricBlockerLinks": 52,
+    "existingMetricDependencyDepth": 7,
+    "occupancyRatio": 0.6405,
+    "adjacentGridPathRatio": 0.411
+  }
+}

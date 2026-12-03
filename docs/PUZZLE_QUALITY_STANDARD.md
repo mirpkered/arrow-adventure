@@ -8,6 +8,8 @@ This document adds design diagnostics alongside the existing geometry and comple
 
 **Logical tangling** describes how removals change opportunities: arrows blocked by more than one other arrow, one removal freeing several routes, dependencies connecting spatial regions, and multiple legal choices whose effects appear in different parts of the board. A deep dependency chain alone is not a quality target.
 
+The developer physically reviewed all six Round 16B Design Lab experiments and rated each Better than its campaign comparison. Round 17 therefore adopts independent winding routes as the preferred composition direction. This is a design standard, not a numeric score: it favors individually shaped long routes, hooks, and shorter paths fitted around them while still requiring collision safety, complete solvability, and human review. A lower arrow count or route coverage may be an acceptable tradeoff, but it must be reported openly.
+
 ## Offline audit measures
 
 `src/game/authoring/puzzleQuality.ts` reports route dimensions, route-length bands, turn and segment-direction distributions, sampled cell and intersection coverage, regions covered, arrow-head/tail positions by region, close segment contacts, interleaved pairs, unique neighboring arrows, and direction concentration.
@@ -54,3 +56,5 @@ Round 16A adds optional route-scale profiles, an independent-route packing exper
 * Static SVGs help compare geometry and fit; they are not Safari screenshots or physical-device evidence.
 
 Keep baseline and final reports with their source fingerprints and commit provenance. If no candidate clearly improves the complete puzzle, retain the frozen version.
+
+Round 17 adds a reproducible twenty-level before/after quality audit in `round17-baseline-quality.json` and `round17-final-quality.json`. It revises Levels 5–9 and retains the other fifteen entries. This is a partial campaign reconstruction, not a claim that all twenty levels have been rebuilt. The candidate report records an unsuccessful longer-board search; no candidate is accepted solely for being denser or larger.
