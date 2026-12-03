@@ -1,8 +1,12 @@
 # Arrow Adventure Roadmap
 
-## Round 17: approved route style and blocker feedback
+## Round 17A: condensed tangle refinement
 
-Countdown-blocker contact now stops and reverses an arrow without heart loss or a new red mark; ordinary arrow-to-arrow collision retains its one-heart penalty. The shared mechanic controller applies this in Adventure Mode, Mechanics Lab, and Design Lab. Levels 5–9 were reconstructed with independently wound routes, informed by the six Round 16B experiments the developer physically rated Better. Their previous definitions and comparative quality records are archived. The revisions reduce arrow counts on Levels 7–9 and leave more negative space; this intentionally favors route shape and visual readability, and does not claim a density gain. Levels 1–4 and 10–20 remain frozen. Current campaign revisions still require physical iPhone review. QA remains paused. See [Round 17](ROUND_17_CAMPAIGN_RECONSTRUCTION.md), [the quality audits](round17-baseline-quality.json), and [the preview index](previews/round-17-campaign-reconstruction/preview-index.json).
+The countdown collision feedback now matches the approved policy: an arrow turns red on an active numbered block but loses no heart; ordinary arrow collisions still turn red and cost one heart. Levels 6–9 received locally packed additions, and Level 10 was rebuilt from independently composed backbones and local hooks. Level 5 and Levels 1–4 and 11–20 remain unchanged. This is partial campaign reconstruction; the new Level 6–10 geometry still needs physical iPhone review. The approved baseline and candidate inputs are archived, and each active change has a fresh geometry/proof audit. See [Round 17A](ROUND_17A_CONDENSED_TANGLES.md), [baseline density](round17a-baseline-density.json), [final quality audit](round17a-final-density.json), and [previews](previews/round-17a-condensed-tangles/final/preview-index.json).
+
+## Round 17 baseline: approved route style and initial blocker feedback (historical)
+
+Round 17 first changed countdown-blocker contact to stop and reverse without heart loss; its original behavior did not mark the arrow red and is superseded by Round 17A. Levels 5–9 were reconstructed with independently wound routes, informed by the six Round 16B experiments the developer physically rated Better. Their previous definitions and comparative quality records are archived. The original Round 17 level revisions were then physically reviewed; Round 17A preserves Level 5, condenses Levels 6–9, and rebuilds Level 10. Levels 1–4 and 11–20 remain unchanged in the current milestone. See [Round 17](ROUND_17_CAMPAIGN_RECONSTRUCTION.md), [Round 17A](ROUND_17A_CONDENSED_TANGLES.md), and the [historical Round 17 previews](previews/round-17-campaign-reconstruction/preview-index.json).
 
 ## Round 16B: independent-route Design Lab
 

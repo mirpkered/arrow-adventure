@@ -2,8 +2,8 @@ import { createServer } from 'vite';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 
-const [levelNumberText, candidatePath, outputDirectory = 'docs/previews/round-17-campaign-reconstruction'] = process.argv.slice(2);
-if (!levelNumberText || !candidatePath) throw new Error('Usage: node scripts/authoring/round17-compare-candidate.mjs <level-number> <candidate.json> [output-directory]');
+const [levelNumberText, candidatePath, outputDirectory = 'docs/previews/round-17-campaign-reconstruction', baselinePath] = process.argv.slice(2);
+if (!levelNumberText || !candidatePath) throw new Error('Usage: node scripts/authoring/round17-compare-candidate.mjs <level-number> <candidate.json> [output-directory] [baseline-level.json]');
 const levelNumber = Number(levelNumberText);
 const source = JSON.parse(readFileSync(candidatePath, 'utf8'));
 const selectedRecord = source.records?.find((record) => record.puzzle);
@@ -20,7 +20,9 @@ try {
     server.ssrLoadModule('/src/game/mechanicsLab/types.ts'),
   ]);
   const archivedBaseline = `docs/archive/round-17/level-${String(levelNumber).padStart(2, '0')}-before.json`;
-  const original = existsSync(archivedBaseline)
+  const original = baselinePath
+    ? JSON.parse(readFileSync(baselinePath, 'utf8'))
+    : existsSync(archivedBaseline)
     ? JSON.parse(readFileSync(archivedBaseline, 'utf8'))
     : catalog.getCuratedLevel(levelNumber);
   if (!original) throw new Error(`Campaign level ${levelNumber} does not exist`);
@@ -72,7 +74,9 @@ try {
   writeFileSync(phonePath, `<svg xmlns="http://www.w3.org/2000/svg" width="820" height="900" viewBox="0 0 820 900">${style}<rect class="page" width="100%" height="100%"/><text class="title" x="20" y="28">ROUND 17 · LEVEL ${levelNumber} · PHONE SCALE COMPARISON</text>${panel(original, 12, 42, 392, 840, false, true)}${panel(candidate, 416, 42, 392, 840, false, true)}</svg>`);
   writeFileSync(idsPath, `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820">${style}<rect class="page" width="100%" height="100%"/><text class="title" x="24" y="32">LEVEL ${levelNumber} · CANDIDATE ARROW IDS · STATIC RENDER</text>${panel(candidate, 20, 46, 860, 754, true)}</svg>`);
   const report = { schema: 'round17-candidate-comparison-v1', level: levelNumber, source: candidatePath, original: oldMetrics, candidate: newMetrics, previews: { full: fullPath, phone: phonePath, arrowIds: idsPath } };
-  const reportPath = `docs/round17-level-${String(levelNumber).padStart(2, '0')}-comparison.json`;
+  const reportPath = baselinePath
+    ? `${outputDirectory}/level-${String(levelNumber).padStart(2, '0')}-quality.json`
+    : `docs/round17-level-${String(levelNumber).padStart(2, '0')}-comparison.json`;
   writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`);
   console.log(JSON.stringify({ report: reportPath, previews: report.previews, original: summarize(oldMetrics), candidate: summarize(newMetrics) }, null, 2));
 } finally { await server.close(); }

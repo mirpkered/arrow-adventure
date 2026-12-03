@@ -1,0 +1,130 @@
+{
+  "schema": "round17-candidate-decisions-v1",
+  "decisions": [
+    {
+      "level": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowsBefore": 18,
+      "arrowsAfter": 19,
+      "contentVersionBefore": 2,
+      "contentVersionAfter": 3,
+      "previousPuzzleFingerprint": "2af56fb9031f790407ea8998e3a5ec398103aa0ec1826b0308fe679b7eceeb0a",
+      "replacementPuzzleFingerprint": "3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6",
+      "previousContentFingerprint": "e1184d1c203a46b923bb97310fd261758d36250270ae605052b35916dc0df4ab",
+      "replacementContentFingerprint": "2cec8bb89c2e15c1e1b4cb8bf6ed83339da7d36e5a520a98b5fbf787fbd766d8",
+      "candidateSource": "docs/archive/round-17a-candidates/level-06-seed-1716.json",
+      "rationale": "Condensed by adding one short, locally interlocking hook to the physically approved independent-route layout. Cell coverage rises 0.78→0.81 with the same four openings and dependency depth; exact state audit and static DAG both remain complete.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-exact-reachable-state-audit-and-static-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17a-approved-baseline/pre-condensed-levels/level-06-before-round17a.json"
+    },
+    {
+      "level": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowsBefore": 20,
+      "arrowsAfter": 23,
+      "contentVersionBefore": 3,
+      "contentVersionAfter": 4,
+      "previousPuzzleFingerprint": "13f699441330bb080dcff0223acfdd65ad4165c55bd19c0e22d03e137d7c6608",
+      "replacementPuzzleFingerprint": "44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07",
+      "previousContentFingerprint": "a9007471477082a289eeee688551c557729b3e31fe316f82244da2825366ed87",
+      "replacementContentFingerprint": "7e07c53ccb48d8f0e53e941ba01a012fe9c4218dfc2807a5fa3f3a4b029cc750",
+      "candidateSource": "docs/archive/round-17a-candidates/level-07-seed-1711.json",
+      "rationale": "Condensed independent-route refinement: three medium winding hooks occupy useful gaps in the approved composition. Cell coverage rises 0.6667→0.7708 (+3 arrows, 20→23); openings stay four and depth stays ten; sampled forced rate rises slightly while longest forced run stays five. Keep as a documented packing and interaction tradeoff.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17a-approved-baseline/pre-condensed-levels/level-07-before-round17a.json"
+    },
+    {
+      "level": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowsBefore": 25,
+      "arrowsAfter": 26,
+      "contentVersionBefore": 2,
+      "contentVersionAfter": 3,
+      "previousPuzzleFingerprint": "03404d344cb8b287cd0ef1265acd849b4b0b571f7e2b585e081fe58c91311fbf",
+      "replacementPuzzleFingerprint": "f1447daf749d4d3c64872d3ac4959004aa9a9718c9ce0c55261fb479f212a7a2",
+      "previousContentFingerprint": "910b651777b20079e60eb136cda70687aea87942b60ec9e305a14ae2ad12bada",
+      "replacementContentFingerprint": "fe0e28b0fafb37d12067eecb61ec2443c9bbc37958d4370ed1d9a18c6253e15a",
+      "candidateSource": "docs/archive/round-17a-candidates/level-08-seed-1718.json",
+      "rationale": "Condensed the approved board with one nine-edge winding route fitted into the lower-right recess. Route length increases 8.2%, occupied intersections rise 129→139, and openings/depth remain unchanged; sampled forced-move rate rises modestly.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17a-approved-baseline/pre-condensed-levels/level-08-before-round17a.json"
+    },
+    {
+      "level": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowsBefore": 30,
+      "arrowsAfter": 33,
+      "contentVersionBefore": 2,
+      "contentVersionAfter": 3,
+      "previousPuzzleFingerprint": "2331241fec22f84987e3bf0213f3b0bc1f355e3aa77362791bcbbd9fb7230ffd",
+      "replacementPuzzleFingerprint": "89e5ecdcc6b6d9d294800fe98f60ed7cb8b502bded96904929385831a461b48e",
+      "previousContentFingerprint": "32274e8bcbf6a55247f0024340395d331cc9a5d92e1b94ac55907d113a680b38",
+      "replacementContentFingerprint": "81ce099d96372cb19daf547437aec145ac3398f1d3713b2cbcc8547924754c85",
+      "candidateSource": "docs/archive/round-17a-candidates/level-09-seed-1721.json",
+      "rationale": "Added three winding local routes to the approved layout. Route length rises 18.8%, cell coverage 0.5938→0.6641, and openings decrease 7→5. Sampled forced rate and run length rise slightly (0.110→0.126; 2→4), so this is a deliberate density-versus-choice tradeoff for physical review.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17a-approved-baseline/pre-condensed-levels/level-09-before-round17a.json"
+    },
+    {
+      "level": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "grid": [
+        18,
+        18
+      ],
+      "arrowsBefore": 62,
+      "arrowsAfter": 33,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousPuzzleFingerprint": "0b31cb5f29598642c179e96635d053c85c3cf1833a5b84f33cebe122c4912cf8",
+      "replacementPuzzleFingerprint": "e51355adc0ed9c229a46583e6b0423c70ef35c3b83cd223c11c94bc26f3df4f8",
+      "previousContentFingerprint": "3c69c4c195a788b275a36bf4234202f6f54d571189162f3a643c4d1a53f5ce9d",
+      "replacementContentFingerprint": "f1ed50f87223ad808fd960905c222033d767e3907f403331a22fc719b713e9f3",
+      "candidateSource": "docs/archive/round-17a-candidates/level-10-seed-173014.json",
+      "rationale": "Reconstructed from fifteen independently composed winding backbones plus eighteen locally added hooks. It replaces a fully occupied 62-arrow sliced-lane board with 33 irregular routes, raises openings 5→7, reduces dependency depth 43→16, and raises sampled order disagreement 0.0449→0.1227. Intentional lower occupancy; complete blocker-DAG proof and simulator replay passed.",
+      "validation": {
+        "complete": true,
+        "method": "catalog-gates-with-static-blocker-dag",
+        "catalogEntries": 20
+      },
+      "archive": "docs/archive/round-17a-approved-baseline/pre-condensed-levels/level-10-before-round17a.json"
+    }
+  ]
+}

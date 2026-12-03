@@ -7,8 +7,11 @@ import { segmentDistance, toBoardPoint } from '../src/game/geometry';
 import { analyzeLevel, movementMayCollideWithArrow, nearestArrowAt, simulateMove, validateLevel } from '../src/game/rules';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
 import { generateHamiltonianWeave } from '../src/game/authoring/hamiltonianWeave';
+import approvedRound17aBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 
-const level10 = CURATED_LEVELS[9];
+// Round 14's 62-arrow construction remains an archived historical regression;
+// the active Level 10 has a Round 17A independent-route composition.
+const level10 = approvedRound17aBaseline.levels[9];
 
 describe('Round 14 Level 10 — The Great Tangle', () => {
   it('freezes a reproducible 18×18 true-grid composition with exactly 62 arrows', () => {
@@ -119,7 +122,7 @@ describe('Round 14 Level 10 — The Great Tangle', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.slice(0, 9).map(({ id, contentVersion }) => [id, contentVersion])).toEqual([
       ['first-flight-001', 2], ['first-flight-002', 2], ['first-flight-003', 3], ['first-flight-004', 2], ['first-flight-005', 3],
-      ['first-flight-006', 2], ['first-flight-007', 3], ['first-flight-008', 2], ['first-flight-009', 2],
+      ['first-flight-006', 3], ['first-flight-007', 4], ['first-flight-008', 3], ['first-flight-009', 3],
     ]);
   });
 });

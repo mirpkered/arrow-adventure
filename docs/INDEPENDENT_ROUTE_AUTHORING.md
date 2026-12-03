@@ -1,6 +1,6 @@
 # Independent Route Authoring
 
-This document records the independent winding-route method physically approved on all six Round 16B Design Lab experiments and adopted as Arrow Adventure's preferred campaign authoring direction in Round 17. It supplements, rather than replaces, the true-grid, collision, visual-clearance, and complete-solvability requirements in [Level Authoring](LEVEL_AUTHORING.md).
+This document records the independent winding-route method physically approved on all six Round 16B Design Lab experiments and adopted as Arrow Adventure's preferred campaign authoring direction in Round 17. Round 17A adds a further goal: pack useful routes more closely while preserving the approved irregular silhouettes and mobile readability. It supplements, rather than replaces, the true-grid, collision, visual-clearance, and complete-solvability requirements in [Level Authoring](LEVEL_AUTHORING.md).
 
 ## Composition workflow
 
@@ -16,7 +16,7 @@ Begin with several individual arrow identities and shapes. Do not start from one
 
 Round 16B uses deterministic offline candidate and refinement tools in `scripts/authoring/round16b-*.mjs`. `round16b-design-candidates.mjs` builds independent route sets, `round16b-extend-composition.mjs` tests local additions against an existing board, and the device-placement scripts search valid countdown, portal, and combined-mechanic arrangements. `freeze-round16b-design-lab.mjs` writes the selected definitions to `src/game/designLab/content.json`. `render-round16b-design-lab.mjs` creates static views and audit records; `summarize-round16b-design-lab.mjs` extracts frozen final metrics.
 
-The six approved boards use a generated-and-curated hybrid. Nested Tangle and Interlocking Maze were selected from seeded independent-route candidates. Branching Tangle adds locally refined routes to a seeded base. Locked Tangle reserved two separated countdown positions, then refined the route field. Portal Tangle combines a seeded route field, a separated reciprocal pair, and local additions. The Ultimate Knot reserves the combined devices while extending a 16×16 route field. Round 17 applied hybrid independent-route composition to campaign Levels 5–9. Its longer Level 10 candidate search exceeded a practical local authoring run and was not accepted. No runtime generation is used.
+The six approved boards use a generated-and-curated hybrid. Nested Tangle and Interlocking Maze were selected from seeded independent-route candidates. Branching Tangle adds locally refined routes to a seeded base. Locked Tangle reserved two separated countdown positions, then refined the route field. Portal Tangle combines a seeded route field, a separated reciprocal pair, and local additions. The Ultimate Knot reserves the combined devices while extending a 16×16 route field. Round 17 applied hybrid independent-route composition to campaign Levels 5–9; Round 17A locally condensed Levels 6–9 and rebuilt Level 10 from independent winding backbones plus local hooks after the earlier large-board search failed. No runtime generation is used.
 
 ## Design review dimensions
 
@@ -35,3 +35,9 @@ The quality audit's contact, coverage, route-shape, dependency, device, and dete
 * **Black holes:** reserve head-first approach routes, ensure collision ordering, use holes as actual destinations, and confirm successful absorption advances active countdowns exactly once.
 
 For every final change, regenerate all analysis and previews from the frozen geometry. Do not reuse old geometry or solvability results after editing a path or device. New experiments use stable IDs and fingerprints and remain isolated from `CURATED_LEVELS` and campaign persistence.
+
+## Round 17A: condensed independent routes
+
+“Condense” means adding or refining authored paths in useful gaps. Do not change grid spacing, collision width, stroke width, board scale, or the hit-test radius to simulate density. First inspect local unused intersections and empty regions; then test a short hook, a route extension, or a medium winding route against the actual renderer and simulator. A route must contribute to visual cohesion or meaningful dependencies. Device approach and portal emergence clearances are reserved space, not failed packing.
+
+The approved Level 5 composition remains unchanged. Levels 6–9 received bounded local additions to their approved geometry; Level 10 was rebuilt with fifteen independent winding backbones and eighteen local hooks after a former long-route search failed. The final Level 10 has fewer arrows and less raw occupancy than the Hamiltonian-slice baseline, but more independent route families and sampled order disagreement. Levels 1–4 and 11–20 were retained in this milestone. Candidate outcomes and tradeoffs are in [Round 17A](ROUND_17A_CONDENSED_TANGLES.md) and [candidate decisions](round17a-candidate-decisions.json).

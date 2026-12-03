@@ -3,12 +3,16 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname } from 'node:path';
 
-const baselineSha = 'cdb47f0ac1928eb174b7766b6df63f6e6acfa4bc';
-const out = 'docs/previews/round-17-campaign-reconstruction';
+const baselineSha = process.env.ROUND17_BASELINE_SHA ?? 'cdb47f0ac1928eb174b7766b6df63f6e6acfa4bc';
+const out = process.env.ROUND17_RENDER_OUT ?? 'docs/previews/round-17-campaign-reconstruction';
+const baselineCatalogPath = process.env.ROUND17_BASELINE_CATALOG;
+const archivePath = process.env.ROUND17_ARCHIVE_PATH ?? 'docs/archive/round-17/campaign-before.json';
 mkdirSync(out, { recursive: true });
-const baselineText = execFileSync('git', ['show', `${baselineSha}:src/game/adventure-catalog.json`], { encoding: 'utf8' });
+const baselineText = baselineCatalogPath
+  ? readFileSync(baselineCatalogPath, 'utf8')
+  : execFileSync('git', ['show', `${baselineSha}:src/game/adventure-catalog.json`], { encoding: 'utf8' });
 const baseline = JSON.parse(baselineText);
-writeFileSync('docs/archive/round-17/campaign-before.json', `${JSON.stringify(baseline, null, 2)}\n`);
+writeFileSync(archivePath, `${JSON.stringify(baseline, null, 2)}\n`);
 const server = await createServer({ configFile: './vite.config.ts', server: { middlewareMode: true }, optimizeDeps: { noDiscovery: true, include: [] }, appType: 'custom', logLevel: 'silent' });
 try {
   const [catalog, viewport, grid, render, types] = await Promise.all([
@@ -18,7 +22,8 @@ try {
   ]);
   const current = catalog.CURATED_LEVELS;
   const before = baseline.levels;
-  const revised = [5, 6, 7, 8, 9].map((number) => current[number - 1]);
+  const revisedNumbers = (process.env.ROUND17_REVISED_LEVELS ?? '5,6,7,8,9').split(',').map(Number);
+  const revised = revisedNumbers.map((number) => current[number - 1]);
   const style = `<style>svg{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#252a31}.paper{fill:#f8f8f4}.card{fill:#fff;stroke:#dfe3df}.title{font-size:21px;font-weight:750;fill:#252a31}.meta{font-size:12px;fill:#687078}.grid-fine{fill:none;stroke:#d5d8d5;stroke-width:.012;opacity:.56}.grid-major{fill:none;stroke:#bbc1c1;stroke-width:.018;opacity:.7}.arrowid{font:700 .2px ui-monospace,monospace;fill:#b1424a;paint-order:stroke;stroke:#f8f8f4;stroke-width:.05;stroke-linejoin:round}.device-label{font:700 .2px ui-monospace,monospace;fill:#425d88;paint-order:stroke;stroke:#f8f8f4;stroke-width:.06}</style>`;
   const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
   const asLab = (entry) => ({ id: entry.id, title: entry.title, group: 'Campaign', purpose: entry.designNote, puzzle: entry.puzzle, devices: entry.devices ?? [] });

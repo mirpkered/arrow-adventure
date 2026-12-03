@@ -4,9 +4,13 @@ import { measureComposition, measureFootprintDensity, measureNeighborSpacing } f
 import { analyzeLevel, nearestArrowAt, simulateMove, solveLevel, TOUCH_PICK_RADIUS, validateLevel } from '../src/game/rules';
 import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel } from '../src/game/catalog';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
+import approvedRound17aBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 
 const largeLevels = CURATED_LEVELS.slice(5, 11);
-const levels6To8 = CURATED_LEVELS.slice(5, 8);
+// Keep the historical Round 13 authored-level regression against its frozen
+// Round 17-approved definition. Active Round 17A definitions are audited in
+// round17a-condensed-campaign.test.ts.
+const levels6To8 = approvedRound17aBaseline.levels.slice(5, 8) as typeof CURATED_LEVELS;
 const expectedRouteLengths = [
   [6, 5, 5, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 4, 3, 2],
   [8, 7, 6, 5, 5, 4, 4, 3, 3, 3, 2, 2, 2, 2, 2, 1, 5, 4, 3, 2],

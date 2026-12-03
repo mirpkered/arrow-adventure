@@ -1,0 +1,10977 @@
+{
+  "schema": "round17-candidate-comparison-v1",
+  "level": 10,
+  "source": "C:\\Users\\TheVi\\AppData\\Local\\Temp\\aa-round17a-level10-hybrid.json",
+  "original": {
+    "dimensions": [
+      18,
+      18
+    ],
+    "arrowCount": 62,
+    "devices": [],
+    "geometry": {
+      "board": [
+        18,
+        18
+      ],
+      "arrowCount": 62,
+      "totalRouteLength": 299,
+      "routeLengths": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        13,
+        16,
+        17
+      ],
+      "routeLengthBands": {
+        "short": 26,
+        "medium": 34,
+        "long": 2
+      },
+      "averageRouteLength": 4.823,
+      "medianRouteLength": 5,
+      "shortestRoute": 2,
+      "longestRoute": 17,
+      "turns": {
+        "total": 49,
+        "average": 0.79,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          9
+        ]
+      },
+      "segmentCount": 299,
+      "segmentDirections": {
+        "E": 69,
+        "SE": 0,
+        "S": 88,
+        "SW": 0,
+        "W": 60,
+        "NW": 0,
+        "N": 82,
+        "NE": 0
+      },
+      "exitDirections": {
+        "S": 20,
+        "W": 12,
+        "E": 15,
+        "N": 15
+      },
+      "segmentDirectionEntropy": 1.984,
+      "segmentDirectionUniformity": 0.661,
+      "tailRegions": {
+        "0:0": 6,
+        "0:1": 6,
+        "0:2": 5,
+        "1:0": 7,
+        "1:1": 6,
+        "1:2": 7,
+        "2:0": 8,
+        "2:1": 8,
+        "2:2": 9
+      },
+      "headRegions": {
+        "0:0": 7,
+        "0:1": 6,
+        "0:2": 5,
+        "1:0": 8,
+        "1:1": 5,
+        "1:2": 7,
+        "2:0": 6,
+        "2:1": 9,
+        "2:2": 9
+      },
+      "occupiedIntersections": 361,
+      "intersectionCoverage": 1,
+      "sampledOccupiedCells": 324,
+      "cellCoverage": 1,
+      "spatiallyCoveredRegions3x3": 9,
+      "emptyRegions4x4": 0,
+      "routesCrossingRegionCounts": {
+        "g01": 1,
+        "g02": 1,
+        "g03": 2,
+        "g04": 1,
+        "g05": 1,
+        "g06": 4,
+        "g07": 1,
+        "g08": 4,
+        "g09": 2,
+        "g10": 2,
+        "g11": 2,
+        "g12": 2,
+        "g13": 1,
+        "g14": 3,
+        "g15": 1,
+        "g16": 2,
+        "g17": 1,
+        "g18": 2,
+        "g19": 1,
+        "g20": 1,
+        "g21": 2,
+        "g22": 2,
+        "g23": 2,
+        "g24": 2,
+        "g25": 2,
+        "g26": 2,
+        "g27": 2,
+        "g28": 2,
+        "g29": 2,
+        "g30": 2,
+        "g31": 1,
+        "g32": 2,
+        "g33": 2,
+        "g34": 2,
+        "g35": 2,
+        "g36": 1,
+        "g37": 2,
+        "g38": 2,
+        "g39": 2,
+        "g40": 3,
+        "g41": 1,
+        "g42": 2,
+        "g43": 1,
+        "g44": 1,
+        "g45": 1,
+        "g46": 2,
+        "g47": 2,
+        "g48": 1,
+        "g49": 1,
+        "g50": 2,
+        "g51": 2,
+        "g52": 1,
+        "g53": 2,
+        "g54": 2,
+        "g55": 1,
+        "g56": 1,
+        "g57": 2,
+        "g58": 2,
+        "g59": 1,
+        "g60": 2,
+        "g61": 2,
+        "g62": 1
+      },
+      "interleavedPairs": 76,
+      "interleavedPairsPerArrow": 1.226,
+      "distinctNeighborPairs": 175,
+      "meanDistinctNeighborsPerArrow": 5.645,
+      "closeSegmentContacts": 1135,
+      "parallelContacts": 917,
+      "bendAssociatedContacts": 334,
+      "neighborIdsByArrow": {
+        "g01": [
+          "g02",
+          "g03",
+          "g06",
+          "g07",
+          "g10"
+        ],
+        "g02": [
+          "g01",
+          "g03",
+          "g04",
+          "g10"
+        ],
+        "g03": [
+          "g01",
+          "g02",
+          "g04",
+          "g05",
+          "g06"
+        ],
+        "g04": [
+          "g02",
+          "g03",
+          "g05",
+          "g06",
+          "g10",
+          "g11"
+        ],
+        "g05": [
+          "g03",
+          "g04",
+          "g06"
+        ],
+        "g06": [
+          "g01",
+          "g03",
+          "g04",
+          "g05",
+          "g07",
+          "g08",
+          "g11",
+          "g25",
+          "g26",
+          "g27",
+          "g28"
+        ],
+        "g07": [
+          "g01",
+          "g06",
+          "g08",
+          "g09",
+          "g10"
+        ],
+        "g08": [
+          "g06",
+          "g07",
+          "g09",
+          "g15",
+          "g16",
+          "g28",
+          "g29"
+        ],
+        "g09": [
+          "g07",
+          "g08",
+          "g10",
+          "g13",
+          "g14",
+          "g15",
+          "g16"
+        ],
+        "g10": [
+          "g01",
+          "g02",
+          "g04",
+          "g07",
+          "g09",
+          "g11",
+          "g12",
+          "g13",
+          "g14"
+        ],
+        "g11": [
+          "g04",
+          "g06",
+          "g10",
+          "g12",
+          "g20",
+          "g25"
+        ],
+        "g12": [
+          "g10",
+          "g11",
+          "g13",
+          "g19",
+          "g20"
+        ],
+        "g13": [
+          "g09",
+          "g10",
+          "g12",
+          "g14",
+          "g18",
+          "g19"
+        ],
+        "g14": [
+          "g09",
+          "g10",
+          "g13",
+          "g15",
+          "g17",
+          "g18"
+        ],
+        "g15": [
+          "g08",
+          "g09",
+          "g14",
+          "g16",
+          "g17"
+        ],
+        "g16": [
+          "g08",
+          "g09",
+          "g15",
+          "g17",
+          "g28",
+          "g29",
+          "g43",
+          "g44"
+        ],
+        "g17": [
+          "g14",
+          "g15",
+          "g16",
+          "g18",
+          "g44",
+          "g45"
+        ],
+        "g18": [
+          "g13",
+          "g14",
+          "g17",
+          "g19",
+          "g21",
+          "g22",
+          "g44",
+          "g45"
+        ],
+        "g19": [
+          "g12",
+          "g13",
+          "g18",
+          "g20",
+          "g21",
+          "g22"
+        ],
+        "g20": [
+          "g11",
+          "g12",
+          "g19",
+          "g21",
+          "g24",
+          "g25"
+        ],
+        "g21": [
+          "g18",
+          "g19",
+          "g20",
+          "g22",
+          "g23",
+          "g24"
+        ],
+        "g22": [
+          "g18",
+          "g19",
+          "g21",
+          "g23",
+          "g45",
+          "g46"
+        ],
+        "g23": [
+          "g21",
+          "g22",
+          "g24",
+          "g46",
+          "g47"
+        ],
+        "g24": [
+          "g20",
+          "g21",
+          "g23",
+          "g25",
+          "g38",
+          "g47",
+          "g48"
+        ],
+        "g25": [
+          "g06",
+          "g11",
+          "g20",
+          "g24",
+          "g26",
+          "g37",
+          "g38"
+        ],
+        "g26": [
+          "g06",
+          "g25",
+          "g27",
+          "g31",
+          "g36",
+          "g37"
+        ],
+        "g27": [
+          "g06",
+          "g26",
+          "g28",
+          "g30",
+          "g31"
+        ],
+        "g28": [
+          "g06",
+          "g08",
+          "g16",
+          "g27",
+          "g29",
+          "g30"
+        ],
+        "g29": [
+          "g08",
+          "g16",
+          "g28",
+          "g30",
+          "g33",
+          "g43"
+        ],
+        "g30": [
+          "g27",
+          "g28",
+          "g29",
+          "g31",
+          "g32",
+          "g33"
+        ],
+        "g31": [
+          "g26",
+          "g27",
+          "g30",
+          "g32",
+          "g35",
+          "g36"
+        ],
+        "g32": [
+          "g30",
+          "g31",
+          "g33",
+          "g34",
+          "g35",
+          "g36"
+        ],
+        "g33": [
+          "g29",
+          "g30",
+          "g32",
+          "g34",
+          "g42",
+          "g43"
+        ],
+        "g34": [
+          "g32",
+          "g33",
+          "g35",
+          "g41",
+          "g42"
+        ],
+        "g35": [
+          "g31",
+          "g32",
+          "g34",
+          "g36",
+          "g40",
+          "g41"
+        ],
+        "g36": [
+          "g26",
+          "g31",
+          "g32",
+          "g35",
+          "g37",
+          "g40"
+        ],
+        "g37": [
+          "g25",
+          "g26",
+          "g36",
+          "g38",
+          "g39",
+          "g40"
+        ],
+        "g38": [
+          "g24",
+          "g25",
+          "g37",
+          "g39",
+          "g48"
+        ],
+        "g39": [
+          "g37",
+          "g38",
+          "g40"
+        ],
+        "g40": [
+          "g35",
+          "g36",
+          "g37",
+          "g39",
+          "g41"
+        ],
+        "g41": [
+          "g34",
+          "g35",
+          "g40",
+          "g42"
+        ],
+        "g42": [
+          "g33",
+          "g34",
+          "g41",
+          "g43",
+          "g55"
+        ],
+        "g43": [
+          "g16",
+          "g29",
+          "g33",
+          "g42",
+          "g44",
+          "g54",
+          "g55"
+        ],
+        "g44": [
+          "g16",
+          "g17",
+          "g18",
+          "g43",
+          "g45",
+          "g53",
+          "g54"
+        ],
+        "g45": [
+          "g17",
+          "g18",
+          "g22",
+          "g44",
+          "g46",
+          "g51",
+          "g52",
+          "g53"
+        ],
+        "g46": [
+          "g22",
+          "g23",
+          "g45",
+          "g47",
+          "g51",
+          "g52"
+        ],
+        "g47": [
+          "g23",
+          "g24",
+          "g46",
+          "g48",
+          "g50",
+          "g51"
+        ],
+        "g48": [
+          "g24",
+          "g38",
+          "g47",
+          "g49",
+          "g50"
+        ],
+        "g49": [
+          "g48",
+          "g50",
+          "g62"
+        ],
+        "g50": [
+          "g47",
+          "g48",
+          "g49",
+          "g51",
+          "g61",
+          "g62"
+        ],
+        "g51": [
+          "g45",
+          "g46",
+          "g47",
+          "g50",
+          "g52",
+          "g60",
+          "g61"
+        ],
+        "g52": [
+          "g45",
+          "g46",
+          "g51",
+          "g53",
+          "g58",
+          "g59",
+          "g60"
+        ],
+        "g53": [
+          "g44",
+          "g45",
+          "g52",
+          "g54",
+          "g57",
+          "g58"
+        ],
+        "g54": [
+          "g43",
+          "g44",
+          "g53",
+          "g55",
+          "g56",
+          "g57"
+        ],
+        "g55": [
+          "g42",
+          "g43",
+          "g54",
+          "g56"
+        ],
+        "g56": [
+          "g54",
+          "g55",
+          "g57"
+        ],
+        "g57": [
+          "g53",
+          "g54",
+          "g56",
+          "g58"
+        ],
+        "g58": [
+          "g52",
+          "g53",
+          "g57",
+          "g59"
+        ],
+        "g59": [
+          "g52",
+          "g58",
+          "g60"
+        ],
+        "g60": [
+          "g51",
+          "g52",
+          "g59",
+          "g61"
+        ],
+        "g61": [
+          "g50",
+          "g51",
+          "g60",
+          "g62"
+        ],
+        "g62": [
+          "g49",
+          "g50",
+          "g61"
+        ]
+      },
+      "existingMetricBlockerLinks": 237,
+      "existingMetricDependencyDepth": 44,
+      "occupancyRatio": 0.9228,
+      "adjacentGridPathRatio": 0
+    },
+    "ruleMetrics": {
+      "interleavedPairs": 76,
+      "interleavedPairsByArrow": {
+        "g01": 3,
+        "g02": 2,
+        "g03": 1,
+        "g04": 2,
+        "g05": 2,
+        "g06": 9,
+        "g07": 2,
+        "g08": 3,
+        "g09": 4,
+        "g10": 1,
+        "g11": 2,
+        "g12": 0,
+        "g13": 2,
+        "g14": 2,
+        "g15": 2,
+        "g16": 0,
+        "g17": 2,
+        "g18": 2,
+        "g19": 2,
+        "g20": 2,
+        "g21": 4,
+        "g22": 3,
+        "g23": 4,
+        "g24": 4,
+        "g25": 4,
+        "g26": 2,
+        "g27": 3,
+        "g28": 4,
+        "g29": 3,
+        "g30": 3,
+        "g31": 3,
+        "g32": 3,
+        "g33": 3,
+        "g34": 3,
+        "g35": 3,
+        "g36": 2,
+        "g37": 3,
+        "g38": 2,
+        "g39": 1,
+        "g40": 3,
+        "g41": 2,
+        "g42": 2,
+        "g43": 3,
+        "g44": 3,
+        "g45": 3,
+        "g46": 2,
+        "g47": 3,
+        "g48": 2,
+        "g49": 0,
+        "g50": 4,
+        "g51": 3,
+        "g52": 3,
+        "g53": 3,
+        "g54": 3,
+        "g55": 2,
+        "g56": 1,
+        "g57": 1,
+        "g58": 1,
+        "g59": 1,
+        "g60": 2,
+        "g61": 2,
+        "g62": 1
+      },
+      "closeSegmentContacts": 1135,
+      "closeSegmentContactsByArrow": {
+        "g01": 61,
+        "g02": 30,
+        "g03": 29,
+        "g04": 30,
+        "g05": 36,
+        "g06": 148,
+        "g07": 34,
+        "g08": 37,
+        "g09": 39,
+        "g10": 44,
+        "g11": 37,
+        "g12": 18,
+        "g13": 26,
+        "g14": 26,
+        "g15": 27,
+        "g16": 24,
+        "g17": 34,
+        "g18": 45,
+        "g19": 26,
+        "g20": 35,
+        "g21": 41,
+        "g22": 48,
+        "g23": 42,
+        "g24": 54,
+        "g25": 43,
+        "g26": 49,
+        "g27": 48,
+        "g28": 33,
+        "g29": 41,
+        "g30": 45,
+        "g31": 35,
+        "g32": 52,
+        "g33": 45,
+        "g34": 26,
+        "g35": 45,
+        "g36": 50,
+        "g37": 45,
+        "g38": 38,
+        "g39": 18,
+        "g40": 65,
+        "g41": 14,
+        "g42": 23,
+        "g43": 32,
+        "g44": 43,
+        "g45": 45,
+        "g46": 36,
+        "g47": 26,
+        "g48": 43,
+        "g49": 15,
+        "g50": 41,
+        "g51": 42,
+        "g52": 42,
+        "g53": 44,
+        "g54": 25,
+        "g55": 23,
+        "g56": 15,
+        "g57": 13,
+        "g58": 23,
+        "g59": 14,
+        "g60": 22,
+        "g61": 22,
+        "g62": 18
+      },
+      "occupancyRatio": 0.9228395061728395,
+      "blockingDependencies": 237,
+      "blockersByArrow": {
+        "g01": 6,
+        "g02": 7,
+        "g03": 9,
+        "g04": 7,
+        "g05": 7,
+        "g06": 9,
+        "g07": 6,
+        "g08": 8,
+        "g09": 5,
+        "g10": 4,
+        "g11": 7,
+        "g12": 6,
+        "g13": 5,
+        "g14": 5,
+        "g15": 4,
+        "g16": 6,
+        "g17": 5,
+        "g18": 5,
+        "g19": 4,
+        "g20": 5,
+        "g21": 4,
+        "g22": 3,
+        "g23": 2,
+        "g24": 5,
+        "g25": 4,
+        "g26": 6,
+        "g27": 5,
+        "g28": 4,
+        "g29": 4,
+        "g30": 3,
+        "g31": 5,
+        "g32": 4,
+        "g33": 4,
+        "g34": 3,
+        "g35": 2,
+        "g36": 5,
+        "g37": 4,
+        "g38": 0,
+        "g39": 1,
+        "g40": 4,
+        "g41": 3,
+        "g42": 5,
+        "g43": 4,
+        "g44": 3,
+        "g45": 3,
+        "g46": 2,
+        "g47": 1,
+        "g48": 0,
+        "g49": 4,
+        "g50": 3,
+        "g51": 2,
+        "g52": 3,
+        "g53": 2,
+        "g54": 1,
+        "g55": 0,
+        "g56": 3,
+        "g57": 2,
+        "g58": 1,
+        "g59": 0,
+        "g60": 2,
+        "g61": 1,
+        "g62": 0
+      },
+      "initiallyRemovable": 5,
+      "newlyUnlockedByRemoval": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dependencyDepth": 44,
+      "pathLengths": [
+        13,
+        3,
+        3,
+        4,
+        5,
+        17,
+        4,
+        5,
+        5,
+        5,
+        4,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        6,
+        4,
+        5,
+        5,
+        3,
+        5,
+        5,
+        5,
+        6,
+        6,
+        3,
+        5,
+        5,
+        5,
+        5,
+        4,
+        16,
+        3,
+        5,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        2,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "turnCounts": [
+        9,
+        1,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "dependencies": {
+      "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+      "edgeCount": 237,
+      "edges": [
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g02"
+        },
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g04"
+        },
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g06"
+        },
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g37"
+        },
+        {
+          "blockedArrow": "g01",
+          "blockingArrow": "g39"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g03"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g06"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g27"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g30"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g32"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g35"
+        },
+        {
+          "blockedArrow": "g02",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g04"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g10"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g12"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g20"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g21"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g24"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g47"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g50"
+        },
+        {
+          "blockedArrow": "g03",
+          "blockingArrow": "g61"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g05"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g06"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g27"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g31"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g32"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g35"
+        },
+        {
+          "blockedArrow": "g04",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g06"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g11"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g20"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g24"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g50"
+        },
+        {
+          "blockedArrow": "g05",
+          "blockingArrow": "g62"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g07"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g10"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g13"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g23"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g46"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g51"
+        },
+        {
+          "blockedArrow": "g06",
+          "blockingArrow": "g61"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g08"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g28"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g33"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g34"
+        },
+        {
+          "blockedArrow": "g07",
+          "blockingArrow": "g42"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g09"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g14"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g23"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g46"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g51"
+        },
+        {
+          "blockedArrow": "g08",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g09",
+          "blockingArrow": "g10"
+        },
+        {
+          "blockedArrow": "g09",
+          "blockingArrow": "g11"
+        },
+        {
+          "blockedArrow": "g09",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g09",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g09",
+          "blockingArrow": "g39"
+        },
+        {
+          "blockedArrow": "g10",
+          "blockingArrow": "g11"
+        },
+        {
+          "blockedArrow": "g10",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g10",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g10",
+          "blockingArrow": "g39"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g12"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g13"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g14"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g53"
+        },
+        {
+          "blockedArrow": "g11",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g13"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g14"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g53"
+        },
+        {
+          "blockedArrow": "g12",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g13",
+          "blockingArrow": "g14"
+        },
+        {
+          "blockedArrow": "g13",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g13",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g13",
+          "blockingArrow": "g53"
+        },
+        {
+          "blockedArrow": "g13",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g14",
+          "blockingArrow": "g15"
+        },
+        {
+          "blockedArrow": "g14",
+          "blockingArrow": "g16"
+        },
+        {
+          "blockedArrow": "g14",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g14",
+          "blockingArrow": "g33"
+        },
+        {
+          "blockedArrow": "g14",
+          "blockingArrow": "g42"
+        },
+        {
+          "blockedArrow": "g15",
+          "blockingArrow": "g16"
+        },
+        {
+          "blockedArrow": "g15",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g15",
+          "blockingArrow": "g33"
+        },
+        {
+          "blockedArrow": "g15",
+          "blockingArrow": "g42"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g17"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g16",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g17",
+          "blockingArrow": "g18"
+        },
+        {
+          "blockedArrow": "g17",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g17",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g17",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g17",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g18",
+          "blockingArrow": "g19"
+        },
+        {
+          "blockedArrow": "g18",
+          "blockingArrow": "g20"
+        },
+        {
+          "blockedArrow": "g18",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g18",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g18",
+          "blockingArrow": "g39"
+        },
+        {
+          "blockedArrow": "g19",
+          "blockingArrow": "g20"
+        },
+        {
+          "blockedArrow": "g19",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g19",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g19",
+          "blockingArrow": "g39"
+        },
+        {
+          "blockedArrow": "g20",
+          "blockingArrow": "g21"
+        },
+        {
+          "blockedArrow": "g20",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g20",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g20",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g20",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g21",
+          "blockingArrow": "g22"
+        },
+        {
+          "blockedArrow": "g21",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g21",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g21",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g22",
+          "blockingArrow": "g23"
+        },
+        {
+          "blockedArrow": "g22",
+          "blockingArrow": "g24"
+        },
+        {
+          "blockedArrow": "g22",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g23",
+          "blockingArrow": "g24"
+        },
+        {
+          "blockedArrow": "g23",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g24",
+          "blockingArrow": "g25"
+        },
+        {
+          "blockedArrow": "g24",
+          "blockingArrow": "g26"
+        },
+        {
+          "blockedArrow": "g24",
+          "blockingArrow": "g31"
+        },
+        {
+          "blockedArrow": "g24",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g24",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g25",
+          "blockingArrow": "g26"
+        },
+        {
+          "blockedArrow": "g25",
+          "blockingArrow": "g31"
+        },
+        {
+          "blockedArrow": "g25",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g25",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g27"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g28"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g54"
+        },
+        {
+          "blockedArrow": "g26",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g27",
+          "blockingArrow": "g28"
+        },
+        {
+          "blockedArrow": "g27",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g27",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g27",
+          "blockingArrow": "g54"
+        },
+        {
+          "blockedArrow": "g27",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g28",
+          "blockingArrow": "g29"
+        },
+        {
+          "blockedArrow": "g28",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g28",
+          "blockingArrow": "g54"
+        },
+        {
+          "blockedArrow": "g28",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g29",
+          "blockingArrow": "g30"
+        },
+        {
+          "blockedArrow": "g29",
+          "blockingArrow": "g31"
+        },
+        {
+          "blockedArrow": "g29",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g29",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g30",
+          "blockingArrow": "g31"
+        },
+        {
+          "blockedArrow": "g30",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g30",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g31",
+          "blockingArrow": "g32"
+        },
+        {
+          "blockedArrow": "g31",
+          "blockingArrow": "g33"
+        },
+        {
+          "blockedArrow": "g31",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g31",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g31",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g32",
+          "blockingArrow": "g33"
+        },
+        {
+          "blockedArrow": "g32",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g32",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g32",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g33",
+          "blockingArrow": "g34"
+        },
+        {
+          "blockedArrow": "g33",
+          "blockingArrow": "g35"
+        },
+        {
+          "blockedArrow": "g33",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g33",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g34",
+          "blockingArrow": "g35"
+        },
+        {
+          "blockedArrow": "g34",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g34",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g35",
+          "blockingArrow": "g36"
+        },
+        {
+          "blockedArrow": "g35",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g36",
+          "blockingArrow": "g37"
+        },
+        {
+          "blockedArrow": "g36",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g36",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g36",
+          "blockingArrow": "g49"
+        },
+        {
+          "blockedArrow": "g36",
+          "blockingArrow": "g62"
+        },
+        {
+          "blockedArrow": "g37",
+          "blockingArrow": "g38"
+        },
+        {
+          "blockedArrow": "g37",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g37",
+          "blockingArrow": "g49"
+        },
+        {
+          "blockedArrow": "g37",
+          "blockingArrow": "g62"
+        },
+        {
+          "blockedArrow": "g39",
+          "blockingArrow": "g40"
+        },
+        {
+          "blockedArrow": "g40",
+          "blockingArrow": "g41"
+        },
+        {
+          "blockedArrow": "g40",
+          "blockingArrow": "g42"
+        },
+        {
+          "blockedArrow": "g40",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g40",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g41",
+          "blockingArrow": "g42"
+        },
+        {
+          "blockedArrow": "g41",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g41",
+          "blockingArrow": "g56"
+        },
+        {
+          "blockedArrow": "g42",
+          "blockingArrow": "g43"
+        },
+        {
+          "blockedArrow": "g42",
+          "blockingArrow": "g44"
+        },
+        {
+          "blockedArrow": "g42",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g42",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g42",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g43",
+          "blockingArrow": "g44"
+        },
+        {
+          "blockedArrow": "g43",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g43",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g43",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g44",
+          "blockingArrow": "g45"
+        },
+        {
+          "blockedArrow": "g44",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g44",
+          "blockingArrow": "g60"
+        },
+        {
+          "blockedArrow": "g45",
+          "blockingArrow": "g46"
+        },
+        {
+          "blockedArrow": "g45",
+          "blockingArrow": "g47"
+        },
+        {
+          "blockedArrow": "g45",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g46",
+          "blockingArrow": "g47"
+        },
+        {
+          "blockedArrow": "g46",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g47",
+          "blockingArrow": "g48"
+        },
+        {
+          "blockedArrow": "g49",
+          "blockingArrow": "g50"
+        },
+        {
+          "blockedArrow": "g49",
+          "blockingArrow": "g51"
+        },
+        {
+          "blockedArrow": "g49",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g49",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g50",
+          "blockingArrow": "g51"
+        },
+        {
+          "blockedArrow": "g50",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g50",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g51",
+          "blockingArrow": "g52"
+        },
+        {
+          "blockedArrow": "g51",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g52",
+          "blockingArrow": "g53"
+        },
+        {
+          "blockedArrow": "g52",
+          "blockingArrow": "g54"
+        },
+        {
+          "blockedArrow": "g52",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g53",
+          "blockingArrow": "g54"
+        },
+        {
+          "blockedArrow": "g53",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g54",
+          "blockingArrow": "g55"
+        },
+        {
+          "blockedArrow": "g56",
+          "blockingArrow": "g57"
+        },
+        {
+          "blockedArrow": "g56",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g56",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g57",
+          "blockingArrow": "g58"
+        },
+        {
+          "blockedArrow": "g57",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g58",
+          "blockingArrow": "g59"
+        },
+        {
+          "blockedArrow": "g60",
+          "blockingArrow": "g61"
+        },
+        {
+          "blockedArrow": "g60",
+          "blockingArrow": "g62"
+        },
+        {
+          "blockedArrow": "g61",
+          "blockingArrow": "g62"
+        }
+      ],
+      "fanIn": {
+        "0": 5,
+        "1": 5,
+        "2": 7,
+        "3": 9,
+        "4": 13,
+        "5": 11,
+        "6": 5,
+        "7": 4,
+        "8": 1,
+        "9": 2
+      },
+      "fanOut": {
+        "0": 1,
+        "1": 11,
+        "2": 10,
+        "3": 11,
+        "4": 7,
+        "5": 6,
+        "6": 7,
+        "7": 5,
+        "8": 1,
+        "10": 3
+      },
+      "arrowsWithMultipleBlockers": 52,
+      "arrowsUnlockingMultiple": 50,
+      "dependencyDepth": 43,
+      "hasCycle": false,
+      "topologicallyOrderedArrowCount": 62,
+      "dependencyDepthFraction": 0.694,
+      "crossRegionDependencyLinks": 217,
+      "components": [
+        62
+      ],
+      "componentCount": 1,
+      "perArrow": {
+        "g01": {
+          "blockers": [
+            "g02",
+            "g04",
+            "g06",
+            "g25",
+            "g37",
+            "g39"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "g02": {
+          "blockers": [
+            "g03",
+            "g06",
+            "g27",
+            "g30",
+            "g32",
+            "g35",
+            "g40"
+          ],
+          "unlocks": [
+            "g01"
+          ],
+          "depth": 1
+        },
+        "g03": {
+          "blockers": [
+            "g04",
+            "g10",
+            "g12",
+            "g20",
+            "g21",
+            "g24",
+            "g47",
+            "g50",
+            "g61"
+          ],
+          "unlocks": [
+            "g02"
+          ],
+          "depth": 2
+        },
+        "g04": {
+          "blockers": [
+            "g05",
+            "g06",
+            "g27",
+            "g31",
+            "g32",
+            "g35",
+            "g40"
+          ],
+          "unlocks": [
+            "g01",
+            "g03"
+          ],
+          "depth": 3
+        },
+        "g05": {
+          "blockers": [
+            "g06",
+            "g11",
+            "g20",
+            "g24",
+            "g48",
+            "g50",
+            "g62"
+          ],
+          "unlocks": [
+            "g04"
+          ],
+          "depth": 4
+        },
+        "g06": {
+          "blockers": [
+            "g07",
+            "g10",
+            "g13",
+            "g18",
+            "g22",
+            "g23",
+            "g46",
+            "g51",
+            "g61"
+          ],
+          "unlocks": [
+            "g01",
+            "g02",
+            "g04",
+            "g05"
+          ],
+          "depth": 5
+        },
+        "g07": {
+          "blockers": [
+            "g08",
+            "g28",
+            "g29",
+            "g33",
+            "g34",
+            "g42"
+          ],
+          "unlocks": [
+            "g06"
+          ],
+          "depth": 6
+        },
+        "g08": {
+          "blockers": [
+            "g09",
+            "g14",
+            "g18",
+            "g22",
+            "g23",
+            "g46",
+            "g51",
+            "g60"
+          ],
+          "unlocks": [
+            "g07"
+          ],
+          "depth": 7
+        },
+        "g09": {
+          "blockers": [
+            "g10",
+            "g11",
+            "g25",
+            "g38",
+            "g39"
+          ],
+          "unlocks": [
+            "g08"
+          ],
+          "depth": 8
+        },
+        "g10": {
+          "blockers": [
+            "g11",
+            "g25",
+            "g38",
+            "g39"
+          ],
+          "unlocks": [
+            "g03",
+            "g06",
+            "g09"
+          ],
+          "depth": 9
+        },
+        "g11": {
+          "blockers": [
+            "g12",
+            "g13",
+            "g14",
+            "g18",
+            "g45",
+            "g53",
+            "g58"
+          ],
+          "unlocks": [
+            "g05",
+            "g09",
+            "g10"
+          ],
+          "depth": 10
+        },
+        "g12": {
+          "blockers": [
+            "g13",
+            "g14",
+            "g18",
+            "g45",
+            "g53",
+            "g58"
+          ],
+          "unlocks": [
+            "g03",
+            "g11"
+          ],
+          "depth": 11
+        },
+        "g13": {
+          "blockers": [
+            "g14",
+            "g18",
+            "g45",
+            "g53",
+            "g58"
+          ],
+          "unlocks": [
+            "g06",
+            "g11",
+            "g12"
+          ],
+          "depth": 12
+        },
+        "g14": {
+          "blockers": [
+            "g15",
+            "g16",
+            "g29",
+            "g33",
+            "g42"
+          ],
+          "unlocks": [
+            "g08",
+            "g11",
+            "g12",
+            "g13"
+          ],
+          "depth": 13
+        },
+        "g15": {
+          "blockers": [
+            "g16",
+            "g29",
+            "g33",
+            "g42"
+          ],
+          "unlocks": [
+            "g14"
+          ],
+          "depth": 14
+        },
+        "g16": {
+          "blockers": [
+            "g17",
+            "g18",
+            "g22",
+            "g45",
+            "g52",
+            "g60"
+          ],
+          "unlocks": [
+            "g14",
+            "g15"
+          ],
+          "depth": 15
+        },
+        "g17": {
+          "blockers": [
+            "g18",
+            "g22",
+            "g45",
+            "g52",
+            "g60"
+          ],
+          "unlocks": [
+            "g16"
+          ],
+          "depth": 16
+        },
+        "g18": {
+          "blockers": [
+            "g19",
+            "g20",
+            "g25",
+            "g38",
+            "g39"
+          ],
+          "unlocks": [
+            "g06",
+            "g08",
+            "g11",
+            "g12",
+            "g13",
+            "g16",
+            "g17"
+          ],
+          "depth": 17
+        },
+        "g19": {
+          "blockers": [
+            "g20",
+            "g25",
+            "g38",
+            "g39"
+          ],
+          "unlocks": [
+            "g18"
+          ],
+          "depth": 18
+        },
+        "g20": {
+          "blockers": [
+            "g21",
+            "g22",
+            "g45",
+            "g52",
+            "g58"
+          ],
+          "unlocks": [
+            "g03",
+            "g05",
+            "g18",
+            "g19"
+          ],
+          "depth": 19
+        },
+        "g21": {
+          "blockers": [
+            "g22",
+            "g45",
+            "g52",
+            "g58"
+          ],
+          "unlocks": [
+            "g03",
+            "g20"
+          ],
+          "depth": 20
+        },
+        "g22": {
+          "blockers": [
+            "g23",
+            "g24",
+            "g38"
+          ],
+          "unlocks": [
+            "g06",
+            "g08",
+            "g16",
+            "g17",
+            "g20",
+            "g21"
+          ],
+          "depth": 21
+        },
+        "g23": {
+          "blockers": [
+            "g24",
+            "g38"
+          ],
+          "unlocks": [
+            "g06",
+            "g08",
+            "g22"
+          ],
+          "depth": 22
+        },
+        "g24": {
+          "blockers": [
+            "g25",
+            "g26",
+            "g31",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g03",
+            "g05",
+            "g22",
+            "g23"
+          ],
+          "depth": 23
+        },
+        "g25": {
+          "blockers": [
+            "g26",
+            "g31",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g01",
+            "g09",
+            "g10",
+            "g18",
+            "g19",
+            "g24"
+          ],
+          "depth": 24
+        },
+        "g26": {
+          "blockers": [
+            "g27",
+            "g28",
+            "g29",
+            "g43",
+            "g54",
+            "g56"
+          ],
+          "unlocks": [
+            "g24",
+            "g25"
+          ],
+          "depth": 25
+        },
+        "g27": {
+          "blockers": [
+            "g28",
+            "g29",
+            "g43",
+            "g54",
+            "g56"
+          ],
+          "unlocks": [
+            "g02",
+            "g04",
+            "g26"
+          ],
+          "depth": 26
+        },
+        "g28": {
+          "blockers": [
+            "g29",
+            "g43",
+            "g54",
+            "g56"
+          ],
+          "unlocks": [
+            "g07",
+            "g26",
+            "g27"
+          ],
+          "depth": 27
+        },
+        "g29": {
+          "blockers": [
+            "g30",
+            "g31",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g07",
+            "g14",
+            "g15",
+            "g26",
+            "g27",
+            "g28"
+          ],
+          "depth": 28
+        },
+        "g30": {
+          "blockers": [
+            "g31",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g02",
+            "g29"
+          ],
+          "depth": 29
+        },
+        "g31": {
+          "blockers": [
+            "g32",
+            "g33",
+            "g43",
+            "g55",
+            "g56"
+          ],
+          "unlocks": [
+            "g04",
+            "g24",
+            "g25",
+            "g29",
+            "g30"
+          ],
+          "depth": 30
+        },
+        "g32": {
+          "blockers": [
+            "g33",
+            "g43",
+            "g55",
+            "g56"
+          ],
+          "unlocks": [
+            "g02",
+            "g04",
+            "g31"
+          ],
+          "depth": 31
+        },
+        "g33": {
+          "blockers": [
+            "g34",
+            "g35",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g07",
+            "g14",
+            "g15",
+            "g31",
+            "g32"
+          ],
+          "depth": 32
+        },
+        "g34": {
+          "blockers": [
+            "g35",
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g07",
+            "g33"
+          ],
+          "depth": 33
+        },
+        "g35": {
+          "blockers": [
+            "g36",
+            "g40"
+          ],
+          "unlocks": [
+            "g02",
+            "g04",
+            "g33",
+            "g34"
+          ],
+          "depth": 34
+        },
+        "g36": {
+          "blockers": [
+            "g37",
+            "g38",
+            "g48",
+            "g49",
+            "g62"
+          ],
+          "unlocks": [
+            "g24",
+            "g25",
+            "g29",
+            "g30",
+            "g33",
+            "g34",
+            "g35"
+          ],
+          "depth": 35
+        },
+        "g37": {
+          "blockers": [
+            "g38",
+            "g48",
+            "g49",
+            "g62"
+          ],
+          "unlocks": [
+            "g01",
+            "g36"
+          ],
+          "depth": 36
+        },
+        "g38": {
+          "blockers": [],
+          "unlocks": [
+            "g09",
+            "g10",
+            "g18",
+            "g19",
+            "g22",
+            "g23",
+            "g36",
+            "g37"
+          ],
+          "depth": 37
+        },
+        "g39": {
+          "blockers": [
+            "g40"
+          ],
+          "unlocks": [
+            "g01",
+            "g09",
+            "g10",
+            "g18",
+            "g19"
+          ],
+          "depth": 19
+        },
+        "g40": {
+          "blockers": [
+            "g41",
+            "g42",
+            "g55",
+            "g56"
+          ],
+          "unlocks": [
+            "g02",
+            "g04",
+            "g24",
+            "g25",
+            "g29",
+            "g30",
+            "g33",
+            "g34",
+            "g35",
+            "g39"
+          ],
+          "depth": 35
+        },
+        "g41": {
+          "blockers": [
+            "g42",
+            "g55",
+            "g56"
+          ],
+          "unlocks": [
+            "g40"
+          ],
+          "depth": 36
+        },
+        "g42": {
+          "blockers": [
+            "g43",
+            "g44",
+            "g45",
+            "g52",
+            "g60"
+          ],
+          "unlocks": [
+            "g07",
+            "g14",
+            "g15",
+            "g40",
+            "g41"
+          ],
+          "depth": 37
+        },
+        "g43": {
+          "blockers": [
+            "g44",
+            "g45",
+            "g52",
+            "g60"
+          ],
+          "unlocks": [
+            "g26",
+            "g27",
+            "g28",
+            "g31",
+            "g32",
+            "g42"
+          ],
+          "depth": 38
+        },
+        "g44": {
+          "blockers": [
+            "g45",
+            "g52",
+            "g60"
+          ],
+          "unlocks": [
+            "g42",
+            "g43"
+          ],
+          "depth": 39
+        },
+        "g45": {
+          "blockers": [
+            "g46",
+            "g47",
+            "g48"
+          ],
+          "unlocks": [
+            "g11",
+            "g12",
+            "g13",
+            "g16",
+            "g17",
+            "g20",
+            "g21",
+            "g42",
+            "g43",
+            "g44"
+          ],
+          "depth": 40
+        },
+        "g46": {
+          "blockers": [
+            "g47",
+            "g48"
+          ],
+          "unlocks": [
+            "g06",
+            "g08",
+            "g45"
+          ],
+          "depth": 41
+        },
+        "g47": {
+          "blockers": [
+            "g48"
+          ],
+          "unlocks": [
+            "g03",
+            "g45",
+            "g46"
+          ],
+          "depth": 42
+        },
+        "g48": {
+          "blockers": [],
+          "unlocks": [
+            "g05",
+            "g36",
+            "g37",
+            "g45",
+            "g46",
+            "g47"
+          ],
+          "depth": 43
+        },
+        "g49": {
+          "blockers": [
+            "g50",
+            "g51",
+            "g52",
+            "g59"
+          ],
+          "unlocks": [
+            "g36",
+            "g37"
+          ],
+          "depth": 37
+        },
+        "g50": {
+          "blockers": [
+            "g51",
+            "g52",
+            "g59"
+          ],
+          "unlocks": [
+            "g03",
+            "g05",
+            "g49"
+          ],
+          "depth": 38
+        },
+        "g51": {
+          "blockers": [
+            "g52",
+            "g59"
+          ],
+          "unlocks": [
+            "g06",
+            "g08",
+            "g49",
+            "g50"
+          ],
+          "depth": 39
+        },
+        "g52": {
+          "blockers": [
+            "g53",
+            "g54",
+            "g55"
+          ],
+          "unlocks": [
+            "g16",
+            "g17",
+            "g20",
+            "g21",
+            "g42",
+            "g43",
+            "g44",
+            "g49",
+            "g50",
+            "g51"
+          ],
+          "depth": 40
+        },
+        "g53": {
+          "blockers": [
+            "g54",
+            "g55"
+          ],
+          "unlocks": [
+            "g11",
+            "g12",
+            "g13",
+            "g52"
+          ],
+          "depth": 41
+        },
+        "g54": {
+          "blockers": [
+            "g55"
+          ],
+          "unlocks": [
+            "g26",
+            "g27",
+            "g28",
+            "g52",
+            "g53"
+          ],
+          "depth": 42
+        },
+        "g55": {
+          "blockers": [],
+          "unlocks": [
+            "g31",
+            "g32",
+            "g40",
+            "g41",
+            "g52",
+            "g53",
+            "g54"
+          ],
+          "depth": 43
+        },
+        "g56": {
+          "blockers": [
+            "g57",
+            "g58",
+            "g59"
+          ],
+          "unlocks": [
+            "g26",
+            "g27",
+            "g28",
+            "g31",
+            "g32",
+            "g40",
+            "g41"
+          ],
+          "depth": 37
+        },
+        "g57": {
+          "blockers": [
+            "g58",
+            "g59"
+          ],
+          "unlocks": [
+            "g56"
+          ],
+          "depth": 38
+        },
+        "g58": {
+          "blockers": [
+            "g59"
+          ],
+          "unlocks": [
+            "g11",
+            "g12",
+            "g13",
+            "g20",
+            "g21",
+            "g56",
+            "g57"
+          ],
+          "depth": 39
+        },
+        "g59": {
+          "blockers": [],
+          "unlocks": [
+            "g49",
+            "g50",
+            "g51",
+            "g56",
+            "g57",
+            "g58"
+          ],
+          "depth": 40
+        },
+        "g60": {
+          "blockers": [
+            "g61",
+            "g62"
+          ],
+          "unlocks": [
+            "g08",
+            "g16",
+            "g17",
+            "g42",
+            "g43",
+            "g44"
+          ],
+          "depth": 40
+        },
+        "g61": {
+          "blockers": [
+            "g62"
+          ],
+          "unlocks": [
+            "g03",
+            "g06",
+            "g60"
+          ],
+          "depth": 41
+        },
+        "g62": {
+          "blockers": [],
+          "unlocks": [
+            "g05",
+            "g36",
+            "g37",
+            "g60",
+            "g61"
+          ],
+          "depth": 42
+        }
+      }
+    },
+    "trajectories": [
+      {
+        "policy": "uppermost",
+        "sequence": [
+          "g59",
+          "g58",
+          "g57",
+          "g56",
+          "g55",
+          "g54",
+          "g53",
+          "g52",
+          "g51",
+          "g50",
+          "g48",
+          "g47",
+          "g46",
+          "g45",
+          "g62",
+          "g61",
+          "g60",
+          "g44",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g49",
+          "g38",
+          "g37",
+          "g36",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g39",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g58"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g51"
+          ],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g47"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g45"
+          ],
+          [],
+          [
+            "g61"
+          ],
+          [
+            "g60"
+          ],
+          [
+            "g44"
+          ],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g39"
+          ],
+          [],
+          [
+            "g37"
+          ],
+          [
+            "g36"
+          ],
+          [
+            "g35"
+          ],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 44,
+        "forcedMoves": 20,
+        "forcedMoveRate": 0.3226,
+        "longestForcedRun": 20,
+        "meanChoices": 2.339,
+        "medianChoices": 2
+      },
+      {
+        "policy": "leftmost",
+        "sequence": [
+          "g55",
+          "g54",
+          "g53",
+          "g38",
+          "g52",
+          "g59",
+          "g58",
+          "g57",
+          "g56",
+          "g48",
+          "g47",
+          "g46",
+          "g45",
+          "g51",
+          "g50",
+          "g49",
+          "g62",
+          "g37",
+          "g36",
+          "g61",
+          "g60",
+          "g44",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g39",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [],
+          [],
+          [
+            "g51",
+            "g58"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [],
+          [
+            "g47"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g45"
+          ],
+          [],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [],
+          [
+            "g37",
+            "g61"
+          ],
+          [
+            "g36"
+          ],
+          [],
+          [
+            "g60"
+          ],
+          [
+            "g44"
+          ],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g35",
+            "g39"
+          ],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "1:0",
+            "2:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "1:2",
+            "2:1"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1",
+            "2:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 44,
+        "forcedMoves": 32,
+        "forcedMoveRate": 0.5161,
+        "longestForcedRun": 24,
+        "meanChoices": 1.887,
+        "medianChoices": 1
+      },
+      {
+        "policy": "nearest",
+        "sequence": [
+          "g38",
+          "g48",
+          "g62",
+          "g47",
+          "g61",
+          "g46",
+          "g60",
+          "g59",
+          "g45",
+          "g58",
+          "g57",
+          "g56",
+          "g55",
+          "g54",
+          "g53",
+          "g52",
+          "g51",
+          "g50",
+          "g49",
+          "g37",
+          "g36",
+          "g44",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g39",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [],
+          [
+            "g47"
+          ],
+          [
+            "g61"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g60"
+          ],
+          [
+            "g45"
+          ],
+          [],
+          [
+            "g58"
+          ],
+          [],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g44",
+            "g51"
+          ],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g37"
+          ],
+          [
+            "g36"
+          ],
+          [],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g35",
+            "g39"
+          ],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0",
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1",
+            "2:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 40,
+        "forcedMoves": 33,
+        "forcedMoveRate": 0.5323,
+        "longestForcedRun": 24,
+        "meanChoices": 1.742,
+        "medianChoices": 1
+      },
+      {
+        "policy": "exit-sweep",
+        "sequence": [
+          "g59",
+          "g58",
+          "g57",
+          "g56",
+          "g38",
+          "g48",
+          "g47",
+          "g46",
+          "g45",
+          "g62",
+          "g61",
+          "g60",
+          "g55",
+          "g54",
+          "g53",
+          "g52",
+          "g44",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g39",
+          "g51",
+          "g50",
+          "g49",
+          "g37",
+          "g36",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g58"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [],
+          [],
+          [
+            "g47"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g45"
+          ],
+          [],
+          [
+            "g61"
+          ],
+          [
+            "g60"
+          ],
+          [],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g44",
+            "g51"
+          ],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g39"
+          ],
+          [],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g37"
+          ],
+          [
+            "g36"
+          ],
+          [
+            "g35"
+          ],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0",
+            "2:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 46,
+        "forcedMoves": 44,
+        "forcedMoveRate": 0.7097,
+        "longestForcedRun": 40,
+        "meanChoices": 1.581,
+        "medianChoices": 1
+      },
+      {
+        "policy": "seeded-random",
+        "seed": 174104,
+        "sequence": [
+          "g59",
+          "g58",
+          "g57",
+          "g62",
+          "g38",
+          "g48",
+          "g61",
+          "g47",
+          "g60",
+          "g55",
+          "g54",
+          "g53",
+          "g52",
+          "g56",
+          "g46",
+          "g51",
+          "g50",
+          "g45",
+          "g49",
+          "g37",
+          "g44",
+          "g36",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g39",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g58"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [
+            "g61"
+          ],
+          [],
+          [
+            "g47"
+          ],
+          [
+            "g60"
+          ],
+          [
+            "g46"
+          ],
+          [],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g51"
+          ],
+          [],
+          [
+            "g45"
+          ],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g44"
+          ],
+          [
+            "g37"
+          ],
+          [
+            "g36"
+          ],
+          [
+            "g43"
+          ],
+          [],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g35",
+            "g39"
+          ],
+          [],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "2:0"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1",
+            "2:2"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 45,
+        "forcedMoves": 39,
+        "forcedMoveRate": 0.629,
+        "longestForcedRun": 35,
+        "meanChoices": 1.823,
+        "medianChoices": 1
+      },
+      {
+        "policy": "unlock-most",
+        "sequence": [
+          "g48",
+          "g47",
+          "g46",
+          "g55",
+          "g54",
+          "g53",
+          "g59",
+          "g52",
+          "g51",
+          "g50",
+          "g58",
+          "g57",
+          "g62",
+          "g61",
+          "g38",
+          "g49",
+          "g37",
+          "g36",
+          "g45",
+          "g60",
+          "g44",
+          "g43",
+          "g42",
+          "g56",
+          "g41",
+          "g40",
+          "g35",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g39",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g47"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g45"
+          ],
+          [
+            "g54"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g58"
+          ],
+          [
+            "g51"
+          ],
+          [
+            "g50"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g56"
+          ],
+          [
+            "g61"
+          ],
+          [
+            "g60"
+          ],
+          [],
+          [
+            "g37"
+          ],
+          [
+            "g36"
+          ],
+          [],
+          [],
+          [
+            "g44"
+          ],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g35",
+            "g39"
+          ],
+          [
+            "g34"
+          ],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1",
+            "2:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 43,
+        "forcedMoves": 23,
+        "forcedMoveRate": 0.371,
+        "longestForcedRun": 20,
+        "meanChoices": 2.468,
+        "medianChoices": 2
+      },
+      {
+        "policy": "region-change",
+        "sequence": [
+          "g55",
+          "g59",
+          "g54",
+          "g53",
+          "g52",
+          "g58",
+          "g51",
+          "g57",
+          "g56",
+          "g38",
+          "g48",
+          "g47",
+          "g50",
+          "g46",
+          "g45",
+          "g49",
+          "g62",
+          "g37",
+          "g36",
+          "g61",
+          "g60",
+          "g44",
+          "g43",
+          "g42",
+          "g41",
+          "g40",
+          "g35",
+          "g39",
+          "g34",
+          "g33",
+          "g32",
+          "g31",
+          "g30",
+          "g29",
+          "g28",
+          "g27",
+          "g26",
+          "g25",
+          "g24",
+          "g23",
+          "g22",
+          "g21",
+          "g20",
+          "g19",
+          "g18",
+          "g17",
+          "g16",
+          "g15",
+          "g14",
+          "g13",
+          "g12",
+          "g11",
+          "g10",
+          "g09",
+          "g08",
+          "g07",
+          "g06",
+          "g05",
+          "g04",
+          "g03",
+          "g02",
+          "g01"
+        ],
+        "choiceCounts": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g38",
+            "g48",
+            "g55",
+            "g59",
+            "g62"
+          ],
+          [
+            "g54"
+          ],
+          [
+            "g58"
+          ],
+          [
+            "g53"
+          ],
+          [
+            "g52"
+          ],
+          [
+            "g51"
+          ],
+          [
+            "g57"
+          ],
+          [
+            "g50"
+          ],
+          [
+            "g56"
+          ],
+          [],
+          [],
+          [
+            "g47"
+          ],
+          [
+            "g46"
+          ],
+          [
+            "g49"
+          ],
+          [
+            "g45"
+          ],
+          [],
+          [],
+          [
+            "g37",
+            "g61"
+          ],
+          [
+            "g36"
+          ],
+          [],
+          [
+            "g60"
+          ],
+          [
+            "g44"
+          ],
+          [
+            "g43"
+          ],
+          [
+            "g42"
+          ],
+          [
+            "g41"
+          ],
+          [
+            "g40"
+          ],
+          [
+            "g35",
+            "g39"
+          ],
+          [
+            "g34"
+          ],
+          [],
+          [
+            "g33"
+          ],
+          [
+            "g32"
+          ],
+          [
+            "g31"
+          ],
+          [
+            "g30"
+          ],
+          [
+            "g29"
+          ],
+          [
+            "g28"
+          ],
+          [
+            "g27"
+          ],
+          [
+            "g26"
+          ],
+          [
+            "g25"
+          ],
+          [
+            "g24"
+          ],
+          [
+            "g23"
+          ],
+          [
+            "g22"
+          ],
+          [
+            "g21"
+          ],
+          [
+            "g20"
+          ],
+          [
+            "g19"
+          ],
+          [
+            "g18"
+          ],
+          [
+            "g17"
+          ],
+          [
+            "g16"
+          ],
+          [
+            "g15"
+          ],
+          [
+            "g14"
+          ],
+          [
+            "g13"
+          ],
+          [
+            "g12"
+          ],
+          [
+            "g11"
+          ],
+          [
+            "g10"
+          ],
+          [
+            "g09"
+          ],
+          [
+            "g08"
+          ],
+          [
+            "g07"
+          ],
+          [
+            "g06"
+          ],
+          [
+            "g05"
+          ],
+          [
+            "g04"
+          ],
+          [
+            "g03"
+          ],
+          [
+            "g02"
+          ],
+          [
+            "g01"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "2:0",
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "1:2",
+            "2:1"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1",
+            "2:2"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ]
+        ],
+        "regionChanges": 50,
+        "forcedMoves": 42,
+        "forcedMoveRate": 0.6774,
+        "longestForcedRun": 34,
+        "meanChoices": 1.871,
+        "medianChoices": 1
+      }
+    ],
+    "sampledOrderDisagreement": 0.0449,
+    "solvability": {
+      "method": "static-blocker-dag",
+      "complete": true,
+      "openingMoves": [
+        "g38",
+        "g48",
+        "g55",
+        "g59",
+        "g62"
+      ],
+      "witness": [
+        {
+          "arrowId": "g38",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g48",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g47",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g46",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g45",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g55",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g54",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g53",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g52",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g59",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g51",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g50",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g49",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g58",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g57",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g56",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g62",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g37",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g36",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g61",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g60",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g44",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g43",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g42",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g41",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g40",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g35",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g34",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g33",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g32",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g31",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g25",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g24",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g39",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g14",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01",
+          "outcome": "exit",
+          "portals": []
+        }
+      ]
+    }
+  },
+  "candidate": {
+    "dimensions": [
+      18,
+      18
+    ],
+    "arrowCount": 33,
+    "devices": [],
+    "geometry": {
+      "board": [
+        18,
+        18
+      ],
+      "arrowCount": 33,
+      "totalRouteLength": 223.037,
+      "routeLengths": [
+        2.414,
+        2.414,
+        2.828,
+        3,
+        3.414,
+        3.828,
+        3.828,
+        4,
+        4.414,
+        4.414,
+        4.828,
+        4.828,
+        4.828,
+        5.414,
+        5.828,
+        5.828,
+        6.243,
+        6.243,
+        7.243,
+        7.243,
+        7.657,
+        7.657,
+        7.828,
+        8.243,
+        8.657,
+        9.657,
+        9.657,
+        10.071,
+        10.243,
+        10.657,
+        12.071,
+        13.485,
+        14.071
+      ],
+      "routeLengthBands": {
+        "short": 8,
+        "medium": 24,
+        "long": 1
+      },
+      "averageRouteLength": 6.759,
+      "medianRouteLength": 6.243,
+      "shortestRoute": 2.414213562373095,
+      "longestRoute": 14.071067811865476,
+      "turns": {
+        "total": 148,
+        "average": 4.485,
+        "distribution": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          9,
+          9,
+          10
+        ]
+      },
+      "segmentCount": 187,
+      "segmentDirections": {
+        "E": 19,
+        "SE": 21,
+        "S": 27,
+        "SW": 29,
+        "W": 32,
+        "NW": 18,
+        "N": 22,
+        "NE": 19
+      },
+      "exitDirections": {
+        "NW": 3,
+        "NE": 3,
+        "SW": 8,
+        "S": 3,
+        "N": 3,
+        "W": 7,
+        "SE": 5,
+        "E": 1
+      },
+      "segmentDirectionEntropy": 2.969,
+      "segmentDirectionUniformity": 0.99,
+      "tailRegions": {
+        "0:0": 3,
+        "0:1": 2,
+        "0:2": 2,
+        "1:0": 4,
+        "1:1": 5,
+        "1:2": 5,
+        "2:0": 1,
+        "2:1": 5,
+        "2:2": 6
+      },
+      "headRegions": {
+        "0:0": 3,
+        "0:1": 5,
+        "0:2": 4,
+        "1:0": 2,
+        "1:1": 4,
+        "1:2": 3,
+        "2:0": 2,
+        "2:1": 5,
+        "2:2": 5
+      },
+      "occupiedIntersections": 220,
+      "intersectionCoverage": 0.6094,
+      "sampledOccupiedCells": 236,
+      "cellCoverage": 0.7284,
+      "spatiallyCoveredRegions3x3": 9,
+      "emptyRegions4x4": 0,
+      "routesCrossingRegionCounts": {
+        "g01-01": 4,
+        "g01-02": 4,
+        "g01-03": 3,
+        "g01-04": 2,
+        "g01-05": 2,
+        "g01-06": 2,
+        "g01-07": 2,
+        "g01-08": 2,
+        "g01-09": 2,
+        "g01-10": 2,
+        "g01-11": 1,
+        "g01-12": 1,
+        "g01-13": 2,
+        "g01-14": 2,
+        "g01-15": 1,
+        "g01-16": 2,
+        "g01-17": 1,
+        "g01-18": 1,
+        "g01-19": 2,
+        "g01-20": 2,
+        "g01-21": 1,
+        "g01-22": 2,
+        "g01-23": 2,
+        "g01-24": 1,
+        "g01-25": 2,
+        "g01-26": 1,
+        "g01-27": 1,
+        "g01-28": 1,
+        "g01-29": 2,
+        "g01-30": 1,
+        "g01-31": 1,
+        "g01-32": 1,
+        "g01-33": 1
+      },
+      "interleavedPairs": 26,
+      "interleavedPairsPerArrow": 0.788,
+      "distinctNeighborPairs": 77,
+      "meanDistinctNeighborsPerArrow": 4.667,
+      "closeSegmentContacts": 522,
+      "parallelContacts": 116,
+      "bendAssociatedContacts": 500,
+      "neighborIdsByArrow": {
+        "g01-01": [
+          "g01-03",
+          "g01-05",
+          "g01-07",
+          "g01-08",
+          "g01-13",
+          "g01-16",
+          "g01-19",
+          "g01-25",
+          "g01-26",
+          "g01-28"
+        ],
+        "g01-02": [
+          "g01-04",
+          "g01-07",
+          "g01-10",
+          "g01-12",
+          "g01-18",
+          "g01-21",
+          "g01-23"
+        ],
+        "g01-03": [
+          "g01-01",
+          "g01-05",
+          "g01-09",
+          "g01-11",
+          "g01-25",
+          "g01-26",
+          "g01-31"
+        ],
+        "g01-04": [
+          "g01-02",
+          "g01-05",
+          "g01-06",
+          "g01-15",
+          "g01-17",
+          "g01-18",
+          "g01-21",
+          "g01-23",
+          "g01-29"
+        ],
+        "g01-05": [
+          "g01-01",
+          "g01-03",
+          "g01-04",
+          "g01-09",
+          "g01-17",
+          "g01-18",
+          "g01-20",
+          "g01-22",
+          "g01-25",
+          "g01-27"
+        ],
+        "g01-06": [
+          "g01-04",
+          "g01-15",
+          "g01-21",
+          "g01-24",
+          "g01-29",
+          "g01-33"
+        ],
+        "g01-07": [
+          "g01-01",
+          "g01-02",
+          "g01-10",
+          "g01-18",
+          "g01-19",
+          "g01-28",
+          "g01-30"
+        ],
+        "g01-08": [
+          "g01-01",
+          "g01-14",
+          "g01-16",
+          "g01-26"
+        ],
+        "g01-09": [
+          "g01-03",
+          "g01-05",
+          "g01-11",
+          "g01-27",
+          "g01-31"
+        ],
+        "g01-10": [
+          "g01-02",
+          "g01-07",
+          "g01-12",
+          "g01-30"
+        ],
+        "g01-11": [
+          "g01-03",
+          "g01-09"
+        ],
+        "g01-12": [
+          "g01-02",
+          "g01-10"
+        ],
+        "g01-13": [
+          "g01-01",
+          "g01-19"
+        ],
+        "g01-14": [
+          "g01-08",
+          "g01-16"
+        ],
+        "g01-15": [
+          "g01-04",
+          "g01-06",
+          "g01-17",
+          "g01-20",
+          "g01-24",
+          "g01-29"
+        ],
+        "g01-16": [
+          "g01-01",
+          "g01-08",
+          "g01-14",
+          "g01-19"
+        ],
+        "g01-17": [
+          "g01-04",
+          "g01-05",
+          "g01-15",
+          "g01-20",
+          "g01-24",
+          "g01-29",
+          "g01-32"
+        ],
+        "g01-18": [
+          "g01-02",
+          "g01-04",
+          "g01-05",
+          "g01-07",
+          "g01-22",
+          "g01-28"
+        ],
+        "g01-19": [
+          "g01-01",
+          "g01-07",
+          "g01-13",
+          "g01-16",
+          "g01-30"
+        ],
+        "g01-20": [
+          "g01-05",
+          "g01-15",
+          "g01-17",
+          "g01-27"
+        ],
+        "g01-21": [
+          "g01-02",
+          "g01-04",
+          "g01-06",
+          "g01-23",
+          "g01-29",
+          "g01-33"
+        ],
+        "g01-22": [
+          "g01-05",
+          "g01-18",
+          "g01-25"
+        ],
+        "g01-23": [
+          "g01-02",
+          "g01-04",
+          "g01-21"
+        ],
+        "g01-24": [
+          "g01-06",
+          "g01-15",
+          "g01-17",
+          "g01-32"
+        ],
+        "g01-25": [
+          "g01-01",
+          "g01-03",
+          "g01-05",
+          "g01-22",
+          "g01-28"
+        ],
+        "g01-26": [
+          "g01-01",
+          "g01-03",
+          "g01-08"
+        ],
+        "g01-27": [
+          "g01-05",
+          "g01-09",
+          "g01-20"
+        ],
+        "g01-28": [
+          "g01-01",
+          "g01-07",
+          "g01-18",
+          "g01-25"
+        ],
+        "g01-29": [
+          "g01-04",
+          "g01-06",
+          "g01-15",
+          "g01-17",
+          "g01-21"
+        ],
+        "g01-30": [
+          "g01-07",
+          "g01-10",
+          "g01-19"
+        ],
+        "g01-31": [
+          "g01-03",
+          "g01-09"
+        ],
+        "g01-32": [
+          "g01-17",
+          "g01-24"
+        ],
+        "g01-33": [
+          "g01-06",
+          "g01-21"
+        ]
+      },
+      "existingMetricBlockerLinks": 103,
+      "existingMetricDependencyDepth": 17,
+      "occupancyRatio": 0.6884,
+      "adjacentGridPathRatio": 0.4631
+    },
+    "ruleMetrics": {
+      "interleavedPairs": 26,
+      "interleavedPairsByArrow": {
+        "g01-01": 4,
+        "g01-02": 5,
+        "g01-03": 1,
+        "g01-04": 2,
+        "g01-05": 3,
+        "g01-06": 2,
+        "g01-07": 3,
+        "g01-08": 2,
+        "g01-09": 1,
+        "g01-10": 4,
+        "g01-11": 0,
+        "g01-12": 2,
+        "g01-13": 1,
+        "g01-14": 1,
+        "g01-15": 1,
+        "g01-16": 2,
+        "g01-17": 3,
+        "g01-18": 2,
+        "g01-19": 2,
+        "g01-20": 2,
+        "g01-21": 1,
+        "g01-22": 2,
+        "g01-23": 0,
+        "g01-24": 1,
+        "g01-25": 1,
+        "g01-26": 0,
+        "g01-27": 1,
+        "g01-28": 1,
+        "g01-29": 1,
+        "g01-30": 1,
+        "g01-31": 0,
+        "g01-32": 0,
+        "g01-33": 0
+      },
+      "closeSegmentContacts": 522,
+      "closeSegmentContactsByArrow": {
+        "g01-01": 74,
+        "g01-02": 53,
+        "g01-03": 39,
+        "g01-04": 53,
+        "g01-05": 59,
+        "g01-06": 36,
+        "g01-07": 42,
+        "g01-08": 36,
+        "g01-09": 29,
+        "g01-10": 35,
+        "g01-11": 5,
+        "g01-12": 18,
+        "g01-13": 18,
+        "g01-14": 19,
+        "g01-15": 34,
+        "g01-16": 41,
+        "g01-17": 52,
+        "g01-18": 47,
+        "g01-19": 37,
+        "g01-20": 36,
+        "g01-21": 29,
+        "g01-22": 35,
+        "g01-23": 15,
+        "g01-24": 24,
+        "g01-25": 33,
+        "g01-26": 12,
+        "g01-27": 14,
+        "g01-28": 27,
+        "g01-29": 32,
+        "g01-30": 15,
+        "g01-31": 21,
+        "g01-32": 13,
+        "g01-33": 11
+      },
+      "occupancyRatio": 0.6883845059458621,
+      "blockingDependencies": 103,
+      "blockersByArrow": {
+        "g01-01": 1,
+        "g01-02": 0,
+        "g01-03": 0,
+        "g01-04": 2,
+        "g01-05": 4,
+        "g01-06": 8,
+        "g01-07": 4,
+        "g01-08": 3,
+        "g01-09": 4,
+        "g01-10": 4,
+        "g01-11": 5,
+        "g01-12": 6,
+        "g01-13": 6,
+        "g01-14": 7,
+        "g01-15": 6,
+        "g01-16": 1,
+        "g01-17": 4,
+        "g01-18": 5,
+        "g01-19": 4,
+        "g01-20": 0,
+        "g01-21": 4,
+        "g01-22": 2,
+        "g01-23": 5,
+        "g01-24": 2,
+        "g01-25": 2,
+        "g01-26": 0,
+        "g01-27": 0,
+        "g01-28": 3,
+        "g01-29": 7,
+        "g01-30": 3,
+        "g01-31": 1,
+        "g01-32": 0,
+        "g01-33": 0
+      },
+      "initiallyRemovable": 7,
+      "newlyUnlockedByRemoval": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "dependencyDepth": 17,
+      "pathLengths": [
+        14.071067811865476,
+        13.485281374238571,
+        12.071067811865476,
+        10.242640687119286,
+        10.65685424949238,
+        9.656854249492381,
+        9.656854249492381,
+        8.65685424949238,
+        8.242640687119284,
+        7.242640687119285,
+        7.65685424949238,
+        5.82842712474619,
+        6.242640687119285,
+        4,
+        4.82842712474619,
+        10.071067811865476,
+        7.82842712474619,
+        7.242640687119285,
+        7.65685424949238,
+        6.242640687119285,
+        5.414213562373095,
+        5.82842712474619,
+        4.82842712474619,
+        4.414213562373095,
+        4.414213562373095,
+        4.82842712474619,
+        3.82842712474619,
+        3.82842712474619,
+        3.414213562373095,
+        3,
+        2.414213562373095,
+        2.414213562373095,
+        2.8284271247461903
+      ],
+      "turnCounts": [
+        10,
+        9,
+        9,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        7,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "dependencies": {
+      "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+      "edgeCount": 103,
+      "edges": [
+        {
+          "blockedArrow": "g01-01",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-04",
+          "blockingArrow": "g01-17"
+        },
+        {
+          "blockedArrow": "g01-04",
+          "blockingArrow": "g01-20"
+        },
+        {
+          "blockedArrow": "g01-05",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-05",
+          "blockingArrow": "g01-19"
+        },
+        {
+          "blockedArrow": "g01-05",
+          "blockingArrow": "g01-25"
+        },
+        {
+          "blockedArrow": "g01-05",
+          "blockingArrow": "g01-28"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-04"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-18"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-22"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-06",
+          "blockingArrow": "g01-29"
+        },
+        {
+          "blockedArrow": "g01-07",
+          "blockingArrow": "g01-02"
+        },
+        {
+          "blockedArrow": "g01-07",
+          "blockingArrow": "g01-04"
+        },
+        {
+          "blockedArrow": "g01-07",
+          "blockingArrow": "g01-06"
+        },
+        {
+          "blockedArrow": "g01-07",
+          "blockingArrow": "g01-29"
+        },
+        {
+          "blockedArrow": "g01-08",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-08",
+          "blockingArrow": "g01-20"
+        },
+        {
+          "blockedArrow": "g01-08",
+          "blockingArrow": "g01-27"
+        },
+        {
+          "blockedArrow": "g01-09",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-09",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-09",
+          "blockingArrow": "g01-08"
+        },
+        {
+          "blockedArrow": "g01-09",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-10",
+          "blockingArrow": "g01-02"
+        },
+        {
+          "blockedArrow": "g01-10",
+          "blockingArrow": "g01-21"
+        },
+        {
+          "blockedArrow": "g01-10",
+          "blockingArrow": "g01-23"
+        },
+        {
+          "blockedArrow": "g01-10",
+          "blockingArrow": "g01-33"
+        },
+        {
+          "blockedArrow": "g01-11",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-11",
+          "blockingArrow": "g01-02"
+        },
+        {
+          "blockedArrow": "g01-11",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-11",
+          "blockingArrow": "g01-18"
+        },
+        {
+          "blockedArrow": "g01-11",
+          "blockingArrow": "g01-25"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-07"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-10"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-25"
+        },
+        {
+          "blockedArrow": "g01-12",
+          "blockingArrow": "g01-28"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-04"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-06"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-18"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-19"
+        },
+        {
+          "blockedArrow": "g01-13",
+          "blockingArrow": "g01-29"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-02"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-07"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-08"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-23"
+        },
+        {
+          "blockedArrow": "g01-14",
+          "blockingArrow": "g01-28"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-09"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-17"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-20"
+        },
+        {
+          "blockedArrow": "g01-15",
+          "blockingArrow": "g01-31"
+        },
+        {
+          "blockedArrow": "g01-16",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-17",
+          "blockingArrow": "g01-09"
+        },
+        {
+          "blockedArrow": "g01-17",
+          "blockingArrow": "g01-11"
+        },
+        {
+          "blockedArrow": "g01-17",
+          "blockingArrow": "g01-20"
+        },
+        {
+          "blockedArrow": "g01-17",
+          "blockingArrow": "g01-27"
+        },
+        {
+          "blockedArrow": "g01-18",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-18",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-18",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-18",
+          "blockingArrow": "g01-22"
+        },
+        {
+          "blockedArrow": "g01-18",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-19",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-19",
+          "blockingArrow": "g01-08"
+        },
+        {
+          "blockedArrow": "g01-19",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-19",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-21",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-21",
+          "blockingArrow": "g01-17"
+        },
+        {
+          "blockedArrow": "g01-21",
+          "blockingArrow": "g01-20"
+        },
+        {
+          "blockedArrow": "g01-21",
+          "blockingArrow": "g01-29"
+        },
+        {
+          "blockedArrow": "g01-22",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-22",
+          "blockingArrow": "g01-09"
+        },
+        {
+          "blockedArrow": "g01-23",
+          "blockingArrow": "g01-06"
+        },
+        {
+          "blockedArrow": "g01-23",
+          "blockingArrow": "g01-21"
+        },
+        {
+          "blockedArrow": "g01-23",
+          "blockingArrow": "g01-24"
+        },
+        {
+          "blockedArrow": "g01-23",
+          "blockingArrow": "g01-32"
+        },
+        {
+          "blockedArrow": "g01-23",
+          "blockingArrow": "g01-33"
+        },
+        {
+          "blockedArrow": "g01-24",
+          "blockingArrow": "g01-06"
+        },
+        {
+          "blockedArrow": "g01-24",
+          "blockingArrow": "g01-33"
+        },
+        {
+          "blockedArrow": "g01-25",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-25",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-28",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-28",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-28",
+          "blockingArrow": "g01-19"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-01"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-03"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-04"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-05"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-18"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-22"
+        },
+        {
+          "blockedArrow": "g01-29",
+          "blockingArrow": "g01-26"
+        },
+        {
+          "blockedArrow": "g01-30",
+          "blockingArrow": "g01-13"
+        },
+        {
+          "blockedArrow": "g01-30",
+          "blockingArrow": "g01-16"
+        },
+        {
+          "blockedArrow": "g01-30",
+          "blockingArrow": "g01-19"
+        },
+        {
+          "blockedArrow": "g01-31",
+          "blockingArrow": "g01-09"
+        }
+      ],
+      "fanIn": {
+        "0": 7,
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 7,
+        "5": 3,
+        "6": 3,
+        "7": 2,
+        "8": 1
+      },
+      "fanOut": {
+        "0": 4,
+        "1": 6,
+        "2": 4,
+        "3": 6,
+        "4": 7,
+        "5": 1,
+        "6": 3,
+        "8": 1,
+        "12": 1
+      },
+      "arrowsWithMultipleBlockers": 23,
+      "arrowsUnlockingMultiple": 23,
+      "dependencyDepth": 16,
+      "hasCycle": false,
+      "topologicallyOrderedArrowCount": 33,
+      "dependencyDepthFraction": 0.485,
+      "crossRegionDependencyLinks": 91,
+      "components": [
+        33
+      ],
+      "componentCount": 1,
+      "perArrow": {
+        "g01-01": {
+          "blockers": [
+            "g01-16"
+          ],
+          "unlocks": [
+            "g01-05",
+            "g01-06",
+            "g01-09",
+            "g01-11",
+            "g01-12",
+            "g01-13",
+            "g01-14",
+            "g01-18",
+            "g01-19",
+            "g01-25",
+            "g01-28",
+            "g01-29"
+          ],
+          "depth": 14
+        },
+        "g01-02": {
+          "blockers": [],
+          "unlocks": [
+            "g01-07",
+            "g01-10",
+            "g01-11",
+            "g01-14"
+          ],
+          "depth": 9
+        },
+        "g01-03": {
+          "blockers": [],
+          "unlocks": [
+            "g01-06",
+            "g01-08",
+            "g01-09",
+            "g01-11",
+            "g01-12",
+            "g01-15",
+            "g01-18",
+            "g01-29"
+          ],
+          "depth": 15
+        },
+        "g01-04": {
+          "blockers": [
+            "g01-17",
+            "g01-20"
+          ],
+          "unlocks": [
+            "g01-06",
+            "g01-07",
+            "g01-13",
+            "g01-29"
+          ],
+          "depth": 6
+        },
+        "g01-05": {
+          "blockers": [
+            "g01-01",
+            "g01-19",
+            "g01-25",
+            "g01-28"
+          ],
+          "unlocks": [
+            "g01-06",
+            "g01-15",
+            "g01-18",
+            "g01-21",
+            "g01-22",
+            "g01-29"
+          ],
+          "depth": 11
+        },
+        "g01-06": {
+          "blockers": [
+            "g01-01",
+            "g01-03",
+            "g01-04",
+            "g01-05",
+            "g01-18",
+            "g01-22",
+            "g01-26",
+            "g01-29"
+          ],
+          "unlocks": [
+            "g01-07",
+            "g01-13",
+            "g01-23",
+            "g01-24"
+          ],
+          "depth": 4
+        },
+        "g01-07": {
+          "blockers": [
+            "g01-02",
+            "g01-04",
+            "g01-06",
+            "g01-29"
+          ],
+          "unlocks": [
+            "g01-12",
+            "g01-14"
+          ],
+          "depth": 1
+        },
+        "g01-08": {
+          "blockers": [
+            "g01-03",
+            "g01-20",
+            "g01-27"
+          ],
+          "unlocks": [
+            "g01-09",
+            "g01-14",
+            "g01-19"
+          ],
+          "depth": 14
+        },
+        "g01-09": {
+          "blockers": [
+            "g01-01",
+            "g01-03",
+            "g01-08",
+            "g01-16"
+          ],
+          "unlocks": [
+            "g01-15",
+            "g01-17",
+            "g01-22",
+            "g01-31"
+          ],
+          "depth": 11
+        },
+        "g01-10": {
+          "blockers": [
+            "g01-02",
+            "g01-21",
+            "g01-23",
+            "g01-33"
+          ],
+          "unlocks": [
+            "g01-12"
+          ],
+          "depth": 1
+        },
+        "g01-11": {
+          "blockers": [
+            "g01-01",
+            "g01-02",
+            "g01-03",
+            "g01-18",
+            "g01-25"
+          ],
+          "unlocks": [
+            "g01-17"
+          ],
+          "depth": 8
+        },
+        "g01-12": {
+          "blockers": [
+            "g01-01",
+            "g01-03",
+            "g01-07",
+            "g01-10",
+            "g01-25",
+            "g01-28"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "g01-13": {
+          "blockers": [
+            "g01-01",
+            "g01-04",
+            "g01-06",
+            "g01-18",
+            "g01-19",
+            "g01-29"
+          ],
+          "unlocks": [
+            "g01-30"
+          ],
+          "depth": 1
+        },
+        "g01-14": {
+          "blockers": [
+            "g01-01",
+            "g01-02",
+            "g01-07",
+            "g01-08",
+            "g01-16",
+            "g01-23",
+            "g01-28"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "g01-15": {
+          "blockers": [
+            "g01-03",
+            "g01-05",
+            "g01-09",
+            "g01-17",
+            "g01-20",
+            "g01-31"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "g01-16": {
+          "blockers": [
+            "g01-26"
+          ],
+          "unlocks": [
+            "g01-01",
+            "g01-09",
+            "g01-14",
+            "g01-19",
+            "g01-28",
+            "g01-30"
+          ],
+          "depth": 15
+        },
+        "g01-17": {
+          "blockers": [
+            "g01-09",
+            "g01-11",
+            "g01-20",
+            "g01-27"
+          ],
+          "unlocks": [
+            "g01-04",
+            "g01-15",
+            "g01-21"
+          ],
+          "depth": 7
+        },
+        "g01-18": {
+          "blockers": [
+            "g01-01",
+            "g01-03",
+            "g01-05",
+            "g01-22",
+            "g01-26"
+          ],
+          "unlocks": [
+            "g01-06",
+            "g01-11",
+            "g01-13",
+            "g01-29"
+          ],
+          "depth": 9
+        },
+        "g01-19": {
+          "blockers": [
+            "g01-01",
+            "g01-08",
+            "g01-16",
+            "g01-26"
+          ],
+          "unlocks": [
+            "g01-05",
+            "g01-13",
+            "g01-28",
+            "g01-30"
+          ],
+          "depth": 13
+        },
+        "g01-20": {
+          "blockers": [],
+          "unlocks": [
+            "g01-04",
+            "g01-08",
+            "g01-15",
+            "g01-17",
+            "g01-21"
+          ],
+          "depth": 15
+        },
+        "g01-21": {
+          "blockers": [
+            "g01-05",
+            "g01-17",
+            "g01-20",
+            "g01-29"
+          ],
+          "unlocks": [
+            "g01-10",
+            "g01-23"
+          ],
+          "depth": 3
+        },
+        "g01-22": {
+          "blockers": [
+            "g01-05",
+            "g01-09"
+          ],
+          "unlocks": [
+            "g01-06",
+            "g01-18",
+            "g01-29"
+          ],
+          "depth": 10
+        },
+        "g01-23": {
+          "blockers": [
+            "g01-06",
+            "g01-21",
+            "g01-24",
+            "g01-32",
+            "g01-33"
+          ],
+          "unlocks": [
+            "g01-10",
+            "g01-14"
+          ],
+          "depth": 2
+        },
+        "g01-24": {
+          "blockers": [
+            "g01-06",
+            "g01-33"
+          ],
+          "unlocks": [
+            "g01-23"
+          ],
+          "depth": 3
+        },
+        "g01-25": {
+          "blockers": [
+            "g01-01",
+            "g01-26"
+          ],
+          "unlocks": [
+            "g01-05",
+            "g01-11",
+            "g01-12"
+          ],
+          "depth": 12
+        },
+        "g01-26": {
+          "blockers": [],
+          "unlocks": [
+            "g01-06",
+            "g01-16",
+            "g01-18",
+            "g01-19",
+            "g01-25",
+            "g01-29"
+          ],
+          "depth": 16
+        },
+        "g01-27": {
+          "blockers": [],
+          "unlocks": [
+            "g01-08",
+            "g01-17"
+          ],
+          "depth": 15
+        },
+        "g01-28": {
+          "blockers": [
+            "g01-01",
+            "g01-16",
+            "g01-19"
+          ],
+          "unlocks": [
+            "g01-05",
+            "g01-12",
+            "g01-14"
+          ],
+          "depth": 12
+        },
+        "g01-29": {
+          "blockers": [
+            "g01-01",
+            "g01-03",
+            "g01-04",
+            "g01-05",
+            "g01-18",
+            "g01-22",
+            "g01-26"
+          ],
+          "unlocks": [
+            "g01-06",
+            "g01-07",
+            "g01-13",
+            "g01-21"
+          ],
+          "depth": 5
+        },
+        "g01-30": {
+          "blockers": [
+            "g01-13",
+            "g01-16",
+            "g01-19"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "g01-31": {
+          "blockers": [
+            "g01-09"
+          ],
+          "unlocks": [
+            "g01-15"
+          ],
+          "depth": 1
+        },
+        "g01-32": {
+          "blockers": [],
+          "unlocks": [
+            "g01-23"
+          ],
+          "depth": 3
+        },
+        "g01-33": {
+          "blockers": [],
+          "unlocks": [
+            "g01-10",
+            "g01-23",
+            "g01-24"
+          ],
+          "depth": 4
+        }
+      }
+    },
+    "trajectories": [
+      {
+        "policy": "uppermost",
+        "sequence": [
+          "g01-02",
+          "g01-26",
+          "g01-16",
+          "g01-01",
+          "g01-25",
+          "g01-33",
+          "g01-03",
+          "g01-20",
+          "g01-27",
+          "g01-08",
+          "g01-19",
+          "g01-28",
+          "g01-05",
+          "g01-09",
+          "g01-22",
+          "g01-18",
+          "g01-31",
+          "g01-11",
+          "g01-17",
+          "g01-04",
+          "g01-29",
+          "g01-21",
+          "g01-06",
+          "g01-13",
+          "g01-30",
+          "g01-07",
+          "g01-15",
+          "g01-24",
+          "g01-32",
+          "g01-23",
+          "g01-10",
+          "g01-12",
+          "g01-14"
+        ],
+        "choiceCounts": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          4,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          4,
+          3,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-25"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [
+            "g01-09",
+            "g01-19"
+          ],
+          [
+            "g01-28"
+          ],
+          [
+            "g01-05"
+          ],
+          [],
+          [
+            "g01-22",
+            "g01-31"
+          ],
+          [
+            "g01-18"
+          ],
+          [
+            "g01-11"
+          ],
+          [],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [],
+          [
+            "g01-07",
+            "g01-13",
+            "g01-24"
+          ],
+          [
+            "g01-30"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10",
+            "g01-14"
+          ],
+          [
+            "g01-12"
+          ],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [],
+          [
+            "0:2",
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [
+            "0:0",
+            "1:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          []
+        ],
+        "regionChanges": 24,
+        "forcedMoves": 3,
+        "forcedMoveRate": 0.0909,
+        "longestForcedRun": 2,
+        "meanChoices": 3.333,
+        "medianChoices": 3
+      },
+      {
+        "policy": "leftmost",
+        "sequence": [
+          "g01-26",
+          "g01-16",
+          "g01-03",
+          "g01-01",
+          "g01-25",
+          "g01-27",
+          "g01-20",
+          "g01-08",
+          "g01-09",
+          "g01-31",
+          "g01-19",
+          "g01-28",
+          "g01-05",
+          "g01-22",
+          "g01-18",
+          "g01-02",
+          "g01-11",
+          "g01-17",
+          "g01-04",
+          "g01-29",
+          "g01-15",
+          "g01-21",
+          "g01-06",
+          "g01-13",
+          "g01-30",
+          "g01-07",
+          "g01-32",
+          "g01-33",
+          "g01-24",
+          "g01-23",
+          "g01-14",
+          "g01-10",
+          "g01-12"
+        ],
+        "choiceCounts": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          5,
+          4,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          4,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-01"
+          ],
+          [],
+          [
+            "g01-25"
+          ],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [
+            "g01-09",
+            "g01-19"
+          ],
+          [
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-28"
+          ],
+          [
+            "g01-05"
+          ],
+          [
+            "g01-22"
+          ],
+          [
+            "g01-18"
+          ],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [],
+          [],
+          [
+            "g01-07",
+            "g01-13"
+          ],
+          [
+            "g01-30"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-24"
+          ],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10",
+            "g01-14"
+          ],
+          [],
+          [
+            "g01-12"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "1:1"
+          ],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [],
+          [
+            "2:0"
+          ]
+        ],
+        "regionChanges": 27,
+        "forcedMoves": 5,
+        "forcedMoveRate": 0.1515,
+        "longestForcedRun": 3,
+        "meanChoices": 3.788,
+        "medianChoices": 4
+      },
+      {
+        "policy": "nearest",
+        "sequence": [
+          "g01-02",
+          "g01-33",
+          "g01-32",
+          "g01-20",
+          "g01-27",
+          "g01-03",
+          "g01-26",
+          "g01-08",
+          "g01-16",
+          "g01-01",
+          "g01-25",
+          "g01-09",
+          "g01-31",
+          "g01-19",
+          "g01-28",
+          "g01-05",
+          "g01-22",
+          "g01-18",
+          "g01-11",
+          "g01-17",
+          "g01-15",
+          "g01-04",
+          "g01-29",
+          "g01-06",
+          "g01-24",
+          "g01-21",
+          "g01-23",
+          "g01-10",
+          "g01-07",
+          "g01-13",
+          "g01-30",
+          "g01-12",
+          "g01-14"
+        ],
+        "choiceCounts": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          4,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [
+            "g01-16"
+          ],
+          [],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-09",
+            "g01-19",
+            "g01-25"
+          ],
+          [],
+          [
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-28"
+          ],
+          [
+            "g01-05"
+          ],
+          [
+            "g01-22"
+          ],
+          [
+            "g01-18"
+          ],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [
+            "g01-07",
+            "g01-13",
+            "g01-24"
+          ],
+          [],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10"
+          ],
+          [],
+          [
+            "g01-12",
+            "g01-14"
+          ],
+          [
+            "g01-30"
+          ],
+          [],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:0"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0",
+            "1:1"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "1:1"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0",
+            "1:0",
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "0:0",
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          []
+        ],
+        "regionChanges": 23,
+        "forcedMoves": 12,
+        "forcedMoveRate": 0.3636,
+        "longestForcedRun": 7,
+        "meanChoices": 2.333,
+        "medianChoices": 2
+      },
+      {
+        "policy": "exit-sweep",
+        "sequence": [
+          "g01-32",
+          "g01-03",
+          "g01-20",
+          "g01-27",
+          "g01-08",
+          "g01-26",
+          "g01-16",
+          "g01-01",
+          "g01-19",
+          "g01-25",
+          "g01-28",
+          "g01-05",
+          "g01-09",
+          "g01-31",
+          "g01-22",
+          "g01-18",
+          "g01-02",
+          "g01-11",
+          "g01-17",
+          "g01-04",
+          "g01-15",
+          "g01-29",
+          "g01-21",
+          "g01-06",
+          "g01-07",
+          "g01-13",
+          "g01-30",
+          "g01-33",
+          "g01-24",
+          "g01-23",
+          "g01-14",
+          "g01-10",
+          "g01-12"
+        ],
+        "choiceCounts": [
+          7,
+          6,
+          5,
+          4,
+          4,
+          3,
+          3,
+          3,
+          5,
+          5,
+          4,
+          4,
+          3,
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          3,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-09",
+            "g01-19",
+            "g01-25"
+          ],
+          [
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-05"
+          ],
+          [],
+          [
+            "g01-22",
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-18"
+          ],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [
+            "g01-29"
+          ],
+          [],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [],
+          [
+            "g01-07",
+            "g01-13"
+          ],
+          [],
+          [
+            "g01-30"
+          ],
+          [],
+          [
+            "g01-24"
+          ],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10",
+            "g01-14"
+          ],
+          [],
+          [
+            "g01-12"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0",
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [],
+          [
+            "0:2",
+            "1:1"
+          ],
+          [],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [],
+          [
+            "2:0"
+          ]
+        ],
+        "regionChanges": 26,
+        "forcedMoves": 5,
+        "forcedMoveRate": 0.1515,
+        "longestForcedRun": 3,
+        "meanChoices": 3,
+        "medianChoices": 3
+      },
+      {
+        "policy": "seeded-random",
+        "seed": 174104,
+        "sequence": [
+          "g01-27",
+          "g01-32",
+          "g01-26",
+          "g01-33",
+          "g01-02",
+          "g01-03",
+          "g01-20",
+          "g01-08",
+          "g01-16",
+          "g01-01",
+          "g01-19",
+          "g01-25",
+          "g01-09",
+          "g01-31",
+          "g01-28",
+          "g01-05",
+          "g01-22",
+          "g01-18",
+          "g01-11",
+          "g01-17",
+          "g01-15",
+          "g01-04",
+          "g01-29",
+          "g01-06",
+          "g01-13",
+          "g01-21",
+          "g01-30",
+          "g01-24",
+          "g01-23",
+          "g01-10",
+          "g01-07",
+          "g01-12",
+          "g01-14"
+        ],
+        "choiceCounts": [
+          7,
+          6,
+          5,
+          5,
+          4,
+          3,
+          2,
+          2,
+          1,
+          1,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          4,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          3,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          3,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [],
+          [],
+          [
+            "g01-16"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-09",
+            "g01-19",
+            "g01-25"
+          ],
+          [
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-05"
+          ],
+          [
+            "g01-22"
+          ],
+          [
+            "g01-18"
+          ],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [
+            "g01-07",
+            "g01-13",
+            "g01-24"
+          ],
+          [
+            "g01-30"
+          ],
+          [],
+          [],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10"
+          ],
+          [],
+          [
+            "g01-12",
+            "g01-14"
+          ],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [],
+          [
+            "0:0"
+          ],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0",
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0",
+            "1:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "0:0",
+            "2:0"
+          ],
+          []
+        ],
+        "regionChanges": 27,
+        "forcedMoves": 12,
+        "forcedMoveRate": 0.3636,
+        "longestForcedRun": 6,
+        "meanChoices": 2.394,
+        "medianChoices": 2
+      },
+      {
+        "policy": "unlock-most",
+        "sequence": [
+          "g01-26",
+          "g01-16",
+          "g01-01",
+          "g01-02",
+          "g01-03",
+          "g01-20",
+          "g01-27",
+          "g01-08",
+          "g01-09",
+          "g01-19",
+          "g01-25",
+          "g01-28",
+          "g01-05",
+          "g01-22",
+          "g01-18",
+          "g01-11",
+          "g01-17",
+          "g01-04",
+          "g01-29",
+          "g01-06",
+          "g01-13",
+          "g01-31",
+          "g01-33",
+          "g01-07",
+          "g01-15",
+          "g01-21",
+          "g01-24",
+          "g01-32",
+          "g01-23",
+          "g01-10",
+          "g01-12",
+          "g01-14",
+          "g01-30"
+        ],
+        "choiceCounts": [
+          7,
+          7,
+          7,
+          7,
+          6,
+          5,
+          4,
+          4,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          4,
+          3,
+          2,
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-25"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [
+            "g01-09",
+            "g01-19"
+          ],
+          [
+            "g01-31"
+          ],
+          [
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-05"
+          ],
+          [
+            "g01-22"
+          ],
+          [
+            "g01-18"
+          ],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04"
+          ],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [
+            "g01-07",
+            "g01-13"
+          ],
+          [
+            "g01-30"
+          ],
+          [
+            "g01-15"
+          ],
+          [
+            "g01-24"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10",
+            "g01-14"
+          ],
+          [
+            "g01-12"
+          ],
+          [],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          []
+        ],
+        "regionChanges": 27,
+        "forcedMoves": 1,
+        "forcedMoveRate": 0.0303,
+        "longestForcedRun": 1,
+        "meanChoices": 4.485,
+        "medianChoices": 4
+      },
+      {
+        "policy": "region-change",
+        "sequence": [
+          "g01-26",
+          "g01-16",
+          "g01-01",
+          "g01-03",
+          "g01-25",
+          "g01-20",
+          "g01-02",
+          "g01-27",
+          "g01-08",
+          "g01-09",
+          "g01-19",
+          "g01-31",
+          "g01-28",
+          "g01-05",
+          "g01-22",
+          "g01-33",
+          "g01-18",
+          "g01-11",
+          "g01-17",
+          "g01-04",
+          "g01-15",
+          "g01-29",
+          "g01-06",
+          "g01-13",
+          "g01-07",
+          "g01-21",
+          "g01-30",
+          "g01-24",
+          "g01-32",
+          "g01-23",
+          "g01-14",
+          "g01-10",
+          "g01-12"
+        ],
+        "choiceCounts": [
+          7,
+          7,
+          7,
+          7,
+          6,
+          5,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          3,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          7,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-02",
+            "g01-03",
+            "g01-20",
+            "g01-26",
+            "g01-27",
+            "g01-32",
+            "g01-33"
+          ],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-01"
+          ],
+          [
+            "g01-25"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-08"
+          ],
+          [
+            "g01-09",
+            "g01-19"
+          ],
+          [
+            "g01-31"
+          ],
+          [
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-05"
+          ],
+          [
+            "g01-22"
+          ],
+          [
+            "g01-18"
+          ],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-04",
+            "g01-15"
+          ],
+          [
+            "g01-29"
+          ],
+          [],
+          [
+            "g01-06",
+            "g01-21"
+          ],
+          [
+            "g01-07",
+            "g01-13",
+            "g01-24"
+          ],
+          [
+            "g01-30"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-23"
+          ],
+          [
+            "g01-10",
+            "g01-14"
+          ],
+          [],
+          [
+            "g01-12"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:1",
+            "0:2",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "1:1"
+          ],
+          [
+            "1:1"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "2:1",
+            "2:2"
+          ],
+          [
+            "0:0",
+            "1:0",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "0:0",
+            "1:0"
+          ],
+          [],
+          [
+            "2:0"
+          ]
+        ],
+        "regionChanges": 31,
+        "forcedMoves": 4,
+        "forcedMoveRate": 0.1212,
+        "longestForcedRun": 2,
+        "meanChoices": 3.485,
+        "medianChoices": 3
+      }
+    ],
+    "sampledOrderDisagreement": 0.1227,
+    "solvability": {
+      "method": "static-blocker-dag",
+      "complete": true,
+      "openingMoves": [
+        "g01-02",
+        "g01-03",
+        "g01-20",
+        "g01-26",
+        "g01-27",
+        "g01-32",
+        "g01-33"
+      ],
+      "witness": [
+        {
+          "arrowId": "g01-02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-01",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-25",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-31",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-32",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-33",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-24",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "g01-14",
+          "outcome": "exit",
+          "portals": []
+        }
+      ]
+    }
+  },
+  "previews": {
+    "full": "docs/previews/round-17a-condensed-tangles/level-10-seed-173014/level-10-before-after.svg",
+    "phone": "docs/previews/round-17a-condensed-tangles/level-10-seed-173014/level-10-before-after-phone-390x844.svg",
+    "arrowIds": "docs/previews/round-17a-condensed-tangles/level-10-seed-173014/level-10-candidate-arrow-ids.svg"
+  }
+}

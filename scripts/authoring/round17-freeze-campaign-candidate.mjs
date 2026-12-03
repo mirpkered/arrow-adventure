@@ -52,7 +52,8 @@ try {
   const newPuzzleFingerprint = sha(JSON.stringify(candidate.puzzle));
   const oldContentFingerprint = sha(catalog.catalogContentSignature(previous));
   const newContentFingerprint = sha(catalog.catalogContentSignature(candidate));
-  const archivePath = `docs/archive/round-17/level-${String(levelNumber).padStart(2, '0')}-before.json`;
+  const archiveDirectory = process.env.ROUND17_ARCHIVE_DIR ?? 'docs/archive/round-17';
+  const archivePath = `${archiveDirectory}/level-${String(levelNumber).padStart(2, '0')}-before-round17a.json`;
   mkdirSync(dirname(archivePath), { recursive: true });
   writeFileSync(archivePath, `${JSON.stringify(previous, null, 2)}\n`);
   data.levels = proposedLevels;
@@ -68,7 +69,7 @@ try {
     validation: { complete: true, method: puzzle.arrows.length <= stateAudit.MAX_EXACT_AUDIT_ARROWS ? 'catalog-gates-with-exact-reachable-state-audit-and-static-dag' : 'catalog-gates-with-static-blocker-dag', catalogEntries: proposedLevels.length },
     archive: archivePath,
   };
-  const reportPath = 'docs/round17-candidate-decisions.json';
+  const reportPath = process.env.ROUND17_DECISIONS_PATH ?? 'docs/round17-candidate-decisions.json';
   let report;
   try { report = JSON.parse(readFileSync(reportPath, 'utf8')); } catch { report = { schema: 'round17-candidate-decisions-v1', decisions: [] }; }
   report.decisions = [...(report.decisions ?? []), record];

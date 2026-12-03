@@ -7,6 +7,7 @@ import { analyzeLevel, completeLevel, simulateMove, solveLevel, validateLevel } 
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
 import type { CuratedLevel } from '../src/game/types';
 import round10 from '../src/game/archive/adventure-catalog-first-flight-r2.json';
+import approvedRound17aBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 
 const routeLengths = (entry: CuratedLevel) => entry.puzzle.arrows.map(({ path }) => path.length - 1);
 const fingerprint = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -21,7 +22,7 @@ describe('Round 11 compactness refinement', () => {
     ]);
     expect(CURATED_LEVELS).toHaveLength(20);
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 2, 3, 2, 2, 1, 1]);
+    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 3, 3, 2, 1]);
     expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 20 ? 2 : 1))).toBe(true);
     expect(fingerprint(round10)).toBe('ec345f51cdf681be57f044c9bd62c88600715ff0efd65c55c05979a48a6ba8c0');
     for (const entry of CURATED_LEVELS.slice(0, 11)) {
@@ -33,7 +34,7 @@ describe('Round 11 compactness refinement', () => {
         expect(Number.isInteger(point.x) && Number.isInteger(point.y)).toBe(true);
         if (index) {
           const dx = Math.abs(point.x - arrow.path[index - 1].x), dy = Math.abs(point.y - arrow.path[index - 1].y);
-          expect(dx === 0 || dy === 0 || [5, 6, 7, 8, 9].includes(entry.number) && dx === dy).toBe(true);
+          expect(dx === 0 || dy === 0 || [5, 6, 7, 8, 9, 10].includes(entry.number) && dx === dy).toBe(true);
           expect(Math.max(dx, dy)).toBe(1);
         }
       }
@@ -116,7 +117,9 @@ describe('Round 11 compactness refinement', () => {
   });
 
   it('adds dense 10×10, 12×12, and 14×14 puzzles with exact/graph certificates and stable fingerprints', () => {
-    const large = CURATED_LEVELS.slice(5, 8);
+    // This is the original Round 11 snapshot test. Round 17A retains these
+    // definitions as a recoverable campaign revision baseline.
+    const large = approvedRound17aBaseline.levels.slice(5, 8) as CuratedLevel[];
     expect(large.map(({ id, authoringSeed, contentVersion }) => [id, authoringSeed, contentVersion])).toEqual([
       ['first-flight-006', 176600, 2], ['first-flight-007', 177700, 3], ['first-flight-008', 180804, 2],
     ]);

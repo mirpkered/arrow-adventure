@@ -1,0 +1,2395 @@
+{
+  "schema": "round16b-local-refinement-v1",
+  "source": "C:\\Users\\TheVi\\AppData\\Local\\Temp\\aa-round17a-level09.json",
+  "seed": 1721,
+  "requestedLengths": [
+    8,
+    7,
+    6,
+    5
+  ],
+  "added": [
+    {
+      "id": "h01-31",
+      "requestedEdges": 8,
+      "score": 2.25,
+      "path": [
+        {
+          "x": 0,
+          "y": 14
+        },
+        {
+          "x": 0,
+          "y": 15
+        },
+        {
+          "x": 1,
+          "y": 14
+        },
+        {
+          "x": 2,
+          "y": 14
+        },
+        {
+          "x": 3,
+          "y": 15
+        },
+        {
+          "x": 4,
+          "y": 16
+        },
+        {
+          "x": 5,
+          "y": 16
+        },
+        {
+          "x": 4,
+          "y": 15
+        },
+        {
+          "x": 3,
+          "y": 14
+        }
+      ]
+    },
+    {
+      "id": "h01-32",
+      "requestedEdges": 7,
+      "score": 6.93,
+      "path": [
+        {
+          "x": 16,
+          "y": 0
+        },
+        {
+          "x": 15,
+          "y": 1
+        },
+        {
+          "x": 16,
+          "y": 1
+        },
+        {
+          "x": 16,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 2
+        },
+        {
+          "x": 16,
+          "y": 3
+        },
+        {
+          "x": 16,
+          "y": 4
+        },
+        {
+          "x": 15,
+          "y": 3
+        }
+      ]
+    },
+    {
+      "id": "h01-33",
+      "requestedEdges": 6,
+      "score": 12.45,
+      "path": [
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 1
+        },
+        {
+          "x": 6,
+          "y": 2
+        },
+        {
+          "x": 7,
+          "y": 3
+        }
+      ]
+    }
+  ],
+  "level": {
+    "number": 9,
+    "width": 16,
+    "height": 16,
+    "grid": {
+      "spacing": 1,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "pathOffset": 0,
+      "includeOuterBoundary": true
+    },
+    "arrows": [
+      {
+        "id": "h01-01",
+        "path": [
+          {
+            "x": 3,
+            "y": 6
+          },
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "h01-02",
+        "path": [
+          {
+            "x": 9,
+            "y": 4
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 8,
+            "y": 2
+          },
+          {
+            "x": 9,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 1
+          },
+          {
+            "x": 11,
+            "y": 1
+          }
+        ]
+      },
+      {
+        "id": "h01-03",
+        "path": [
+          {
+            "x": 5,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 9
+          },
+          {
+            "x": 6,
+            "y": 10
+          },
+          {
+            "x": 6,
+            "y": 11
+          },
+          {
+            "x": 5,
+            "y": 11
+          },
+          {
+            "x": 4,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "id": "h01-04",
+        "path": [
+          {
+            "x": 9,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 11,
+            "y": 8
+          },
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 12,
+            "y": 10
+          },
+          {
+            "x": 12,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "h01-05",
+        "path": [
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "h01-06",
+        "path": [
+          {
+            "x": 14,
+            "y": 6
+          },
+          {
+            "x": 13,
+            "y": 5
+          },
+          {
+            "x": 12,
+            "y": 6
+          },
+          {
+            "x": 11,
+            "y": 7
+          },
+          {
+            "x": 10,
+            "y": 6
+          },
+          {
+            "x": 11,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "h01-07",
+        "path": [
+          {
+            "x": 7,
+            "y": 13
+          },
+          {
+            "x": 7,
+            "y": 12
+          },
+          {
+            "x": 6,
+            "y": 12
+          },
+          {
+            "x": 6,
+            "y": 13
+          },
+          {
+            "x": 5,
+            "y": 12
+          },
+          {
+            "x": 5,
+            "y": 13
+          }
+        ]
+      },
+      {
+        "id": "h01-08",
+        "path": [
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 5,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 6,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "h01-09",
+        "path": [
+          {
+            "x": 9,
+            "y": 7
+          },
+          {
+            "x": 9,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 5
+          },
+          {
+            "x": 7,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "h01-10",
+        "path": [
+          {
+            "x": 11,
+            "y": 11
+          },
+          {
+            "x": 10,
+            "y": 10
+          },
+          {
+            "x": 9,
+            "y": 11
+          },
+          {
+            "x": 9,
+            "y": 12
+          },
+          {
+            "x": 8,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "h01-11",
+        "path": [
+          {
+            "x": 9,
+            "y": 13
+          },
+          {
+            "x": 10,
+            "y": 13
+          },
+          {
+            "x": 9,
+            "y": 14
+          },
+          {
+            "x": 9,
+            "y": 15
+          },
+          {
+            "x": 8,
+            "y": 14
+          }
+        ]
+      },
+      {
+        "id": "h01-12",
+        "path": [
+          {
+            "x": 2,
+            "y": 7
+          },
+          {
+            "x": 3,
+            "y": 8
+          },
+          {
+            "x": 4,
+            "y": 8
+          },
+          {
+            "x": 4,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "h01-13",
+        "path": [
+          {
+            "x": 1,
+            "y": 10
+          },
+          {
+            "x": 2,
+            "y": 11
+          },
+          {
+            "x": 2,
+            "y": 10
+          },
+          {
+            "x": 2,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "h01-14",
+        "path": [
+          {
+            "x": 7,
+            "y": 7
+          },
+          {
+            "x": 7,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 9
+          },
+          {
+            "x": 7,
+            "y": 9
+          }
+        ]
+      },
+      {
+        "id": "h01-15",
+        "path": [
+          {
+            "x": 6,
+            "y": 4
+          },
+          {
+            "x": 7,
+            "y": 4
+          },
+          {
+            "x": 8,
+            "y": 4
+          },
+          {
+            "x": 9,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "h01-16",
+        "path": [
+          {
+            "x": 12,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 3
+          },
+          {
+            "x": 10,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": "h01-17",
+        "path": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "h01-18",
+        "path": [
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 7,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "h01-19",
+        "path": [
+          {
+            "x": 13,
+            "y": 8
+          },
+          {
+            "x": 13,
+            "y": 7
+          },
+          {
+            "x": 12,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "h01-20",
+        "path": [
+          {
+            "x": 7,
+            "y": 14
+          },
+          {
+            "x": 7,
+            "y": 15
+          },
+          {
+            "x": 8,
+            "y": 15
+          }
+        ]
+      },
+      {
+        "id": "h01-21",
+        "path": [
+          {
+            "x": 15,
+            "y": 7
+          },
+          {
+            "x": 14,
+            "y": 7
+          },
+          {
+            "x": 13,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "h01-22",
+        "path": [
+          {
+            "x": 15,
+            "y": 8
+          },
+          {
+            "x": 16,
+            "y": 7
+          },
+          {
+            "x": 15,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "h01-23",
+        "path": [
+          {
+            "x": 16,
+            "y": 5
+          },
+          {
+            "x": 15,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "h01-24",
+        "path": [
+          {
+            "x": 13,
+            "y": 2
+          },
+          {
+            "x": 12,
+            "y": 2
+          }
+        ]
+      },
+      {
+        "id": "h01-25",
+        "path": [
+          {
+            "x": 12,
+            "y": 14
+          },
+          {
+            "x": 11,
+            "y": 15
+          },
+          {
+            "x": 10,
+            "y": 14
+          },
+          {
+            "x": 11,
+            "y": 14
+          },
+          {
+            "x": 11,
+            "y": 13
+          },
+          {
+            "x": 12,
+            "y": 13
+          },
+          {
+            "x": 12,
+            "y": 12
+          },
+          {
+            "x": 13,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "h01-26",
+        "path": [
+          {
+            "x": 13,
+            "y": 9
+          },
+          {
+            "x": 13,
+            "y": 10
+          },
+          {
+            "x": 14,
+            "y": 10
+          },
+          {
+            "x": 14,
+            "y": 11
+          },
+          {
+            "x": 15,
+            "y": 12
+          },
+          {
+            "x": 14,
+            "y": 13
+          },
+          {
+            "x": 15,
+            "y": 14
+          }
+        ]
+      },
+      {
+        "id": "h01-27",
+        "path": [
+          {
+            "x": 1,
+            "y": 11
+          },
+          {
+            "x": 0,
+            "y": 10
+          },
+          {
+            "x": 0,
+            "y": 9
+          },
+          {
+            "x": 1,
+            "y": 8
+          },
+          {
+            "x": 1,
+            "y": 7
+          },
+          {
+            "x": 2,
+            "y": 6
+          }
+        ]
+      },
+      {
+        "id": "h01-28",
+        "path": [
+          {
+            "x": 15,
+            "y": 4
+          },
+          {
+            "x": 14,
+            "y": 5
+          },
+          {
+            "x": 14,
+            "y": 4
+          },
+          {
+            "x": 13,
+            "y": 4
+          },
+          {
+            "x": 12,
+            "y": 5
+          }
+        ]
+      },
+      {
+        "id": "h01-29",
+        "path": [
+          {
+            "x": 3,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 11
+          },
+          {
+            "x": 2,
+            "y": 12
+          },
+          {
+            "x": 1,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "id": "h01-30",
+        "path": [
+          {
+            "x": 4,
+            "y": 10
+          },
+          {
+            "x": 5,
+            "y": 10
+          },
+          {
+            "x": 4,
+            "y": 11
+          }
+        ]
+      },
+      {
+        "id": "h01-31",
+        "path": [
+          {
+            "x": 0,
+            "y": 14
+          },
+          {
+            "x": 0,
+            "y": 15
+          },
+          {
+            "x": 1,
+            "y": 14
+          },
+          {
+            "x": 2,
+            "y": 14
+          },
+          {
+            "x": 3,
+            "y": 15
+          },
+          {
+            "x": 4,
+            "y": 16
+          },
+          {
+            "x": 5,
+            "y": 16
+          },
+          {
+            "x": 4,
+            "y": 15
+          },
+          {
+            "x": 3,
+            "y": 14
+          }
+        ]
+      },
+      {
+        "id": "h01-32",
+        "path": [
+          {
+            "x": 16,
+            "y": 0
+          },
+          {
+            "x": 15,
+            "y": 1
+          },
+          {
+            "x": 16,
+            "y": 1
+          },
+          {
+            "x": 16,
+            "y": 2
+          },
+          {
+            "x": 15,
+            "y": 2
+          },
+          {
+            "x": 16,
+            "y": 3
+          },
+          {
+            "x": 16,
+            "y": 4
+          },
+          {
+            "x": 15,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "h01-33",
+        "path": [
+          {
+            "x": 9,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 3
+          }
+        ]
+      }
+    ]
+  },
+  "witness": [
+    "h01-01",
+    "h01-05",
+    "h01-18",
+    "h01-26",
+    "h01-25",
+    "h01-04",
+    "h01-09",
+    "h01-29",
+    "h01-03",
+    "h01-31",
+    "h01-07",
+    "h01-08",
+    "h01-30",
+    "h01-12",
+    "h01-32",
+    "h01-02",
+    "h01-06",
+    "h01-15",
+    "h01-33",
+    "h01-27",
+    "h01-10",
+    "h01-11",
+    "h01-13",
+    "h01-14",
+    "h01-16",
+    "h01-17",
+    "h01-19",
+    "h01-20",
+    "h01-24",
+    "h01-28",
+    "h01-21",
+    "h01-22",
+    "h01-23"
+  ],
+  "certificate": {
+    "method": "static-blocker-dag",
+    "stateEnumeration": false,
+    "completeGuarantee": true,
+    "arrowCount": 33,
+    "blockerEdges": 88,
+    "initialLegalMoves": [
+      "h01-01",
+      "h01-05",
+      "h01-26",
+      "h01-29",
+      "h01-32"
+    ],
+    "removalSequence": [
+      "h01-01",
+      "h01-05",
+      "h01-18",
+      "h01-26",
+      "h01-25",
+      "h01-04",
+      "h01-09",
+      "h01-29",
+      "h01-03",
+      "h01-31",
+      "h01-07",
+      "h01-08",
+      "h01-30",
+      "h01-12",
+      "h01-32",
+      "h01-02",
+      "h01-06",
+      "h01-15",
+      "h01-33",
+      "h01-27",
+      "h01-10",
+      "h01-11",
+      "h01-13",
+      "h01-14",
+      "h01-16",
+      "h01-17",
+      "h01-19",
+      "h01-20",
+      "h01-24",
+      "h01-28",
+      "h01-21",
+      "h01-22",
+      "h01-23"
+    ],
+    "dependencyCycles": []
+  },
+  "replay": [
+    {
+      "id": "h01-01",
+      "legal": true
+    },
+    {
+      "id": "h01-05",
+      "legal": true
+    },
+    {
+      "id": "h01-18",
+      "legal": true
+    },
+    {
+      "id": "h01-26",
+      "legal": true
+    },
+    {
+      "id": "h01-25",
+      "legal": true
+    },
+    {
+      "id": "h01-04",
+      "legal": true
+    },
+    {
+      "id": "h01-09",
+      "legal": true
+    },
+    {
+      "id": "h01-29",
+      "legal": true
+    },
+    {
+      "id": "h01-03",
+      "legal": true
+    },
+    {
+      "id": "h01-31",
+      "legal": true
+    },
+    {
+      "id": "h01-07",
+      "legal": true
+    },
+    {
+      "id": "h01-08",
+      "legal": true
+    },
+    {
+      "id": "h01-30",
+      "legal": true
+    },
+    {
+      "id": "h01-12",
+      "legal": true
+    },
+    {
+      "id": "h01-32",
+      "legal": true
+    },
+    {
+      "id": "h01-02",
+      "legal": true
+    },
+    {
+      "id": "h01-06",
+      "legal": true
+    },
+    {
+      "id": "h01-15",
+      "legal": true
+    },
+    {
+      "id": "h01-33",
+      "legal": true
+    },
+    {
+      "id": "h01-27",
+      "legal": true
+    },
+    {
+      "id": "h01-10",
+      "legal": true
+    },
+    {
+      "id": "h01-11",
+      "legal": true
+    },
+    {
+      "id": "h01-13",
+      "legal": true
+    },
+    {
+      "id": "h01-14",
+      "legal": true
+    },
+    {
+      "id": "h01-16",
+      "legal": true
+    },
+    {
+      "id": "h01-17",
+      "legal": true
+    },
+    {
+      "id": "h01-19",
+      "legal": true
+    },
+    {
+      "id": "h01-20",
+      "legal": true
+    },
+    {
+      "id": "h01-24",
+      "legal": true
+    },
+    {
+      "id": "h01-28",
+      "legal": true
+    },
+    {
+      "id": "h01-21",
+      "legal": true
+    },
+    {
+      "id": "h01-22",
+      "legal": true
+    },
+    {
+      "id": "h01-23",
+      "legal": true
+    }
+  ],
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 88,
+    "edges": [
+      {
+        "blockedArrow": "h01-02",
+        "blockingArrow": "h01-32"
+      },
+      {
+        "blockedArrow": "h01-03",
+        "blockingArrow": "h01-29"
+      },
+      {
+        "blockedArrow": "h01-04",
+        "blockingArrow": "h01-25"
+      },
+      {
+        "blockedArrow": "h01-06",
+        "blockingArrow": "h01-32"
+      },
+      {
+        "blockedArrow": "h01-07",
+        "blockingArrow": "h01-31"
+      },
+      {
+        "blockedArrow": "h01-08",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-08",
+        "blockingArrow": "h01-07"
+      },
+      {
+        "blockedArrow": "h01-09",
+        "blockingArrow": "h01-04"
+      },
+      {
+        "blockedArrow": "h01-09",
+        "blockingArrow": "h01-25"
+      },
+      {
+        "blockedArrow": "h01-09",
+        "blockingArrow": "h01-26"
+      },
+      {
+        "blockedArrow": "h01-10",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-10",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-10",
+        "blockingArrow": "h01-08"
+      },
+      {
+        "blockedArrow": "h01-10",
+        "blockingArrow": "h01-27"
+      },
+      {
+        "blockedArrow": "h01-11",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-11",
+        "blockingArrow": "h01-07"
+      },
+      {
+        "blockedArrow": "h01-11",
+        "blockingArrow": "h01-27"
+      },
+      {
+        "blockedArrow": "h01-11",
+        "blockingArrow": "h01-30"
+      },
+      {
+        "blockedArrow": "h01-12",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-12",
+        "blockingArrow": "h01-30"
+      },
+      {
+        "blockedArrow": "h01-12",
+        "blockingArrow": "h01-31"
+      },
+      {
+        "blockedArrow": "h01-13",
+        "blockingArrow": "h01-05"
+      },
+      {
+        "blockedArrow": "h01-13",
+        "blockingArrow": "h01-12"
+      },
+      {
+        "blockedArrow": "h01-13",
+        "blockingArrow": "h01-27"
+      },
+      {
+        "blockedArrow": "h01-14",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-14",
+        "blockingArrow": "h01-08"
+      },
+      {
+        "blockedArrow": "h01-14",
+        "blockingArrow": "h01-12"
+      },
+      {
+        "blockedArrow": "h01-14",
+        "blockingArrow": "h01-13"
+      },
+      {
+        "blockedArrow": "h01-14",
+        "blockingArrow": "h01-27"
+      },
+      {
+        "blockedArrow": "h01-15",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-15",
+        "blockingArrow": "h01-26"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-08"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-09"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-14"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-15"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-29"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-30"
+      },
+      {
+        "blockedArrow": "h01-16",
+        "blockingArrow": "h01-31"
+      },
+      {
+        "blockedArrow": "h01-17",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-17",
+        "blockingArrow": "h01-08"
+      },
+      {
+        "blockedArrow": "h01-17",
+        "blockingArrow": "h01-10"
+      },
+      {
+        "blockedArrow": "h01-17",
+        "blockingArrow": "h01-14"
+      },
+      {
+        "blockedArrow": "h01-17",
+        "blockingArrow": "h01-25"
+      },
+      {
+        "blockedArrow": "h01-18",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-08"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-09"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-12"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-14"
+      },
+      {
+        "blockedArrow": "h01-19",
+        "blockingArrow": "h01-27"
+      },
+      {
+        "blockedArrow": "h01-20",
+        "blockingArrow": "h01-11"
+      },
+      {
+        "blockedArrow": "h01-20",
+        "blockingArrow": "h01-25"
+      },
+      {
+        "blockedArrow": "h01-21",
+        "blockingArrow": "h01-02"
+      },
+      {
+        "blockedArrow": "h01-21",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-21",
+        "blockingArrow": "h01-16"
+      },
+      {
+        "blockedArrow": "h01-21",
+        "blockingArrow": "h01-28"
+      },
+      {
+        "blockedArrow": "h01-21",
+        "blockingArrow": "h01-33"
+      },
+      {
+        "blockedArrow": "h01-22",
+        "blockingArrow": "h01-02"
+      },
+      {
+        "blockedArrow": "h01-22",
+        "blockingArrow": "h01-16"
+      },
+      {
+        "blockedArrow": "h01-22",
+        "blockingArrow": "h01-28"
+      },
+      {
+        "blockedArrow": "h01-22",
+        "blockingArrow": "h01-33"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-09"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-15"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-18"
+      },
+      {
+        "blockedArrow": "h01-23",
+        "blockingArrow": "h01-28"
+      },
+      {
+        "blockedArrow": "h01-24",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-24",
+        "blockingArrow": "h01-02"
+      },
+      {
+        "blockedArrow": "h01-24",
+        "blockingArrow": "h01-05"
+      },
+      {
+        "blockedArrow": "h01-24",
+        "blockingArrow": "h01-17"
+      },
+      {
+        "blockedArrow": "h01-24",
+        "blockingArrow": "h01-33"
+      },
+      {
+        "blockedArrow": "h01-25",
+        "blockingArrow": "h01-26"
+      },
+      {
+        "blockedArrow": "h01-27",
+        "blockingArrow": "h01-01"
+      },
+      {
+        "blockedArrow": "h01-27",
+        "blockingArrow": "h01-05"
+      },
+      {
+        "blockedArrow": "h01-27",
+        "blockingArrow": "h01-33"
+      },
+      {
+        "blockedArrow": "h01-28",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-28",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-28",
+        "blockingArrow": "h01-07"
+      },
+      {
+        "blockedArrow": "h01-28",
+        "blockingArrow": "h01-14"
+      },
+      {
+        "blockedArrow": "h01-28",
+        "blockingArrow": "h01-31"
+      },
+      {
+        "blockedArrow": "h01-30",
+        "blockingArrow": "h01-03"
+      },
+      {
+        "blockedArrow": "h01-30",
+        "blockingArrow": "h01-31"
+      },
+      {
+        "blockedArrow": "h01-31",
+        "blockingArrow": "h01-29"
+      },
+      {
+        "blockedArrow": "h01-33",
+        "blockingArrow": "h01-06"
+      },
+      {
+        "blockedArrow": "h01-33",
+        "blockingArrow": "h01-15"
+      },
+      {
+        "blockedArrow": "h01-33",
+        "blockingArrow": "h01-26"
+      }
+    ],
+    "fanIn": {
+      "0": 5,
+      "1": 8,
+      "2": 4,
+      "3": 5,
+      "4": 3,
+      "5": 5,
+      "6": 2,
+      "8": 1
+    },
+    "fanOut": {
+      "0": 6,
+      "1": 6,
+      "2": 2,
+      "3": 9,
+      "4": 4,
+      "5": 3,
+      "6": 2,
+      "8": 1
+    },
+    "arrowsWithMultipleBlockers": 20,
+    "arrowsUnlockingMultiple": 21,
+    "dependencyDepth": 8,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 33,
+    "dependencyDepthFraction": 0.242,
+    "crossRegionDependencyLinks": 73,
+    "components": [
+      33
+    ],
+    "componentCount": 1,
+    "perArrow": {
+      "h01-01": {
+        "blockers": [],
+        "unlocks": [
+          "h01-10",
+          "h01-17",
+          "h01-18",
+          "h01-23",
+          "h01-24",
+          "h01-27"
+        ],
+        "depth": 5
+      },
+      "h01-02": {
+        "blockers": [
+          "h01-32"
+        ],
+        "unlocks": [
+          "h01-21",
+          "h01-22",
+          "h01-24"
+        ],
+        "depth": 1
+      },
+      "h01-03": {
+        "blockers": [
+          "h01-29"
+        ],
+        "unlocks": [
+          "h01-08",
+          "h01-10",
+          "h01-11",
+          "h01-12",
+          "h01-14",
+          "h01-16",
+          "h01-28",
+          "h01-30"
+        ],
+        "depth": 6
+      },
+      "h01-04": {
+        "blockers": [
+          "h01-25"
+        ],
+        "unlocks": [
+          "h01-09"
+        ],
+        "depth": 3
+      },
+      "h01-05": {
+        "blockers": [],
+        "unlocks": [
+          "h01-13",
+          "h01-24",
+          "h01-27"
+        ],
+        "depth": 5
+      },
+      "h01-06": {
+        "blockers": [
+          "h01-32"
+        ],
+        "unlocks": [
+          "h01-15",
+          "h01-19",
+          "h01-21",
+          "h01-23",
+          "h01-28",
+          "h01-33"
+        ],
+        "depth": 7
+      },
+      "h01-07": {
+        "blockers": [
+          "h01-31"
+        ],
+        "unlocks": [
+          "h01-08",
+          "h01-11",
+          "h01-28"
+        ],
+        "depth": 4
+      },
+      "h01-08": {
+        "blockers": [
+          "h01-03",
+          "h01-07"
+        ],
+        "unlocks": [
+          "h01-10",
+          "h01-14",
+          "h01-16",
+          "h01-17",
+          "h01-19"
+        ],
+        "depth": 3
+      },
+      "h01-09": {
+        "blockers": [
+          "h01-04",
+          "h01-25",
+          "h01-26"
+        ],
+        "unlocks": [
+          "h01-16",
+          "h01-19",
+          "h01-23"
+        ],
+        "depth": 2
+      },
+      "h01-10": {
+        "blockers": [
+          "h01-01",
+          "h01-03",
+          "h01-08",
+          "h01-27"
+        ],
+        "unlocks": [
+          "h01-17"
+        ],
+        "depth": 2
+      },
+      "h01-11": {
+        "blockers": [
+          "h01-03",
+          "h01-07",
+          "h01-27",
+          "h01-30"
+        ],
+        "unlocks": [
+          "h01-20"
+        ],
+        "depth": 1
+      },
+      "h01-12": {
+        "blockers": [
+          "h01-03",
+          "h01-30",
+          "h01-31"
+        ],
+        "unlocks": [
+          "h01-13",
+          "h01-14",
+          "h01-19"
+        ],
+        "depth": 4
+      },
+      "h01-13": {
+        "blockers": [
+          "h01-05",
+          "h01-12",
+          "h01-27"
+        ],
+        "unlocks": [
+          "h01-14"
+        ],
+        "depth": 3
+      },
+      "h01-14": {
+        "blockers": [
+          "h01-03",
+          "h01-08",
+          "h01-12",
+          "h01-13",
+          "h01-27"
+        ],
+        "unlocks": [
+          "h01-16",
+          "h01-17",
+          "h01-19",
+          "h01-28"
+        ],
+        "depth": 2
+      },
+      "h01-15": {
+        "blockers": [
+          "h01-06",
+          "h01-26"
+        ],
+        "unlocks": [
+          "h01-16",
+          "h01-23",
+          "h01-33"
+        ],
+        "depth": 6
+      },
+      "h01-16": {
+        "blockers": [
+          "h01-03",
+          "h01-08",
+          "h01-09",
+          "h01-14",
+          "h01-15",
+          "h01-29",
+          "h01-30",
+          "h01-31"
+        ],
+        "unlocks": [
+          "h01-21",
+          "h01-22"
+        ],
+        "depth": 1
+      },
+      "h01-17": {
+        "blockers": [
+          "h01-01",
+          "h01-08",
+          "h01-10",
+          "h01-14",
+          "h01-25"
+        ],
+        "unlocks": [
+          "h01-24"
+        ],
+        "depth": 1
+      },
+      "h01-18": {
+        "blockers": [
+          "h01-01"
+        ],
+        "unlocks": [
+          "h01-23"
+        ],
+        "depth": 1
+      },
+      "h01-19": {
+        "blockers": [
+          "h01-06",
+          "h01-08",
+          "h01-09",
+          "h01-12",
+          "h01-14",
+          "h01-27"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-20": {
+        "blockers": [
+          "h01-11",
+          "h01-25"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-21": {
+        "blockers": [
+          "h01-02",
+          "h01-06",
+          "h01-16",
+          "h01-28",
+          "h01-33"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-22": {
+        "blockers": [
+          "h01-02",
+          "h01-16",
+          "h01-28",
+          "h01-33"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-23": {
+        "blockers": [
+          "h01-01",
+          "h01-06",
+          "h01-09",
+          "h01-15",
+          "h01-18",
+          "h01-28"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-24": {
+        "blockers": [
+          "h01-01",
+          "h01-02",
+          "h01-05",
+          "h01-17",
+          "h01-33"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "h01-25": {
+        "blockers": [
+          "h01-26"
+        ],
+        "unlocks": [
+          "h01-04",
+          "h01-09",
+          "h01-17",
+          "h01-20"
+        ],
+        "depth": 4
+      },
+      "h01-26": {
+        "blockers": [],
+        "unlocks": [
+          "h01-09",
+          "h01-15",
+          "h01-25",
+          "h01-33"
+        ],
+        "depth": 7
+      },
+      "h01-27": {
+        "blockers": [
+          "h01-01",
+          "h01-05",
+          "h01-33"
+        ],
+        "unlocks": [
+          "h01-10",
+          "h01-11",
+          "h01-13",
+          "h01-14",
+          "h01-19"
+        ],
+        "depth": 4
+      },
+      "h01-28": {
+        "blockers": [
+          "h01-03",
+          "h01-06",
+          "h01-07",
+          "h01-14",
+          "h01-31"
+        ],
+        "unlocks": [
+          "h01-21",
+          "h01-22",
+          "h01-23"
+        ],
+        "depth": 1
+      },
+      "h01-29": {
+        "blockers": [],
+        "unlocks": [
+          "h01-03",
+          "h01-16",
+          "h01-31"
+        ],
+        "depth": 7
+      },
+      "h01-30": {
+        "blockers": [
+          "h01-03",
+          "h01-31"
+        ],
+        "unlocks": [
+          "h01-11",
+          "h01-12",
+          "h01-16"
+        ],
+        "depth": 5
+      },
+      "h01-31": {
+        "blockers": [
+          "h01-29"
+        ],
+        "unlocks": [
+          "h01-07",
+          "h01-12",
+          "h01-16",
+          "h01-28",
+          "h01-30"
+        ],
+        "depth": 6
+      },
+      "h01-32": {
+        "blockers": [],
+        "unlocks": [
+          "h01-02",
+          "h01-06"
+        ],
+        "depth": 8
+      },
+      "h01-33": {
+        "blockers": [
+          "h01-06",
+          "h01-15",
+          "h01-26"
+        ],
+        "unlocks": [
+          "h01-21",
+          "h01-22",
+          "h01-24",
+          "h01-27"
+        ],
+        "depth": 5
+      }
+    }
+  },
+  "geometry": {
+    "board": [
+      16,
+      16
+    ],
+    "arrowCount": 33,
+    "totalRouteLength": 161.338,
+    "routeLengths": [
+      1,
+      1,
+      2,
+      2,
+      2.414,
+      2.414,
+      2.414,
+      2.414,
+      2.414,
+      2.828,
+      3.414,
+      3.414,
+      3.414,
+      3.414,
+      3.414,
+      4.828,
+      4.828,
+      4.828,
+      5.243,
+      5.243,
+      5.414,
+      6.243,
+      6.414,
+      6.657,
+      6.828,
+      7.071,
+      7.243,
+      7.243,
+      8.243,
+      8.243,
+      8.657,
+      10.071,
+      10.071
+    ],
+    "routeLengthBands": {
+      "short": 15,
+      "medium": 18,
+      "long": 0
+    },
+    "averageRouteLength": 4.889,
+    "medianRouteLength": 4.828,
+    "shortestRoute": 1,
+    "longestRoute": 10.071067811865476,
+    "turns": {
+      "total": 93,
+      "average": 2.818,
+      "distribution": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        7
+      ]
+    },
+    "segmentCount": 134,
+    "segmentDirections": {
+      "E": 16,
+      "SE": 17,
+      "S": 22,
+      "SW": 17,
+      "W": 16,
+      "NW": 19,
+      "N": 14,
+      "NE": 13
+    },
+    "exitDirections": {
+      "N": 2,
+      "E": 2,
+      "W": 7,
+      "S": 4,
+      "NE": 4,
+      "SE": 5,
+      "NW": 6,
+      "SW": 3
+    },
+    "segmentDirectionEntropy": 2.983,
+    "segmentDirectionUniformity": 0.994,
+    "tailRegions": {
+      "0:0": 2,
+      "0:1": 7,
+      "0:2": 2,
+      "1:0": 3,
+      "1:1": 4,
+      "1:2": 3,
+      "2:0": 5,
+      "2:1": 5,
+      "2:2": 2
+    },
+    "headRegions": {
+      "0:0": 3,
+      "0:1": 3,
+      "0:2": 5,
+      "1:0": 4,
+      "1:1": 3,
+      "1:2": 3,
+      "2:0": 6,
+      "2:1": 3,
+      "2:2": 3
+    },
+    "occupiedIntersections": 167,
+    "intersectionCoverage": 0.5779,
+    "sampledOccupiedCells": 170,
+    "cellCoverage": 0.6641,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "h01-01": 3,
+      "h01-02": 2,
+      "h01-03": 4,
+      "h01-04": 3,
+      "h01-05": 1,
+      "h01-06": 3,
+      "h01-07": 2,
+      "h01-08": 2,
+      "h01-09": 2,
+      "h01-10": 3,
+      "h01-11": 1,
+      "h01-12": 1,
+      "h01-13": 2,
+      "h01-14": 1,
+      "h01-15": 1,
+      "h01-16": 2,
+      "h01-17": 1,
+      "h01-18": 2,
+      "h01-19": 1,
+      "h01-20": 1,
+      "h01-21": 1,
+      "h01-22": 1,
+      "h01-23": 1,
+      "h01-24": 1,
+      "h01-25": 2,
+      "h01-26": 2,
+      "h01-27": 2,
+      "h01-28": 1,
+      "h01-29": 2,
+      "h01-30": 2,
+      "h01-31": 1,
+      "h01-32": 1,
+      "h01-33": 1
+    },
+    "interleavedPairs": 11,
+    "interleavedPairsPerArrow": 0.333,
+    "distinctNeighborPairs": 77,
+    "meanDistinctNeighborsPerArrow": 4.667,
+    "closeSegmentContacts": 329,
+    "parallelContacts": 74,
+    "bendAssociatedContacts": 294,
+    "neighborIdsByArrow": {
+      "h01-01": [
+        "h01-02",
+        "h01-05",
+        "h01-08",
+        "h01-12",
+        "h01-15",
+        "h01-18",
+        "h01-27",
+        "h01-33"
+      ],
+      "h01-02": [
+        "h01-01",
+        "h01-09",
+        "h01-15",
+        "h01-16",
+        "h01-24",
+        "h01-33"
+      ],
+      "h01-03": [
+        "h01-07",
+        "h01-08",
+        "h01-12",
+        "h01-13",
+        "h01-14",
+        "h01-29",
+        "h01-30"
+      ],
+      "h01-04": [
+        "h01-06",
+        "h01-09",
+        "h01-10",
+        "h01-14",
+        "h01-19",
+        "h01-25",
+        "h01-26"
+      ],
+      "h01-05": [
+        "h01-01",
+        "h01-15",
+        "h01-17",
+        "h01-33"
+      ],
+      "h01-06": [
+        "h01-04",
+        "h01-09",
+        "h01-15",
+        "h01-16",
+        "h01-19",
+        "h01-21",
+        "h01-22",
+        "h01-23",
+        "h01-28"
+      ],
+      "h01-07": [
+        "h01-03",
+        "h01-10",
+        "h01-11",
+        "h01-20",
+        "h01-30"
+      ],
+      "h01-08": [
+        "h01-01",
+        "h01-03",
+        "h01-12",
+        "h01-14",
+        "h01-18",
+        "h01-30"
+      ],
+      "h01-09": [
+        "h01-02",
+        "h01-04",
+        "h01-06",
+        "h01-14",
+        "h01-15",
+        "h01-18"
+      ],
+      "h01-10": [
+        "h01-04",
+        "h01-07",
+        "h01-11",
+        "h01-25"
+      ],
+      "h01-11": [
+        "h01-07",
+        "h01-10",
+        "h01-20",
+        "h01-25"
+      ],
+      "h01-12": [
+        "h01-01",
+        "h01-03",
+        "h01-08",
+        "h01-13",
+        "h01-27",
+        "h01-29",
+        "h01-30"
+      ],
+      "h01-13": [
+        "h01-03",
+        "h01-12",
+        "h01-27",
+        "h01-29"
+      ],
+      "h01-14": [
+        "h01-03",
+        "h01-04",
+        "h01-08",
+        "h01-09",
+        "h01-18"
+      ],
+      "h01-15": [
+        "h01-01",
+        "h01-02",
+        "h01-05",
+        "h01-06",
+        "h01-09",
+        "h01-16",
+        "h01-18",
+        "h01-33"
+      ],
+      "h01-16": [
+        "h01-02",
+        "h01-06",
+        "h01-15",
+        "h01-24",
+        "h01-28"
+      ],
+      "h01-17": [
+        "h01-05"
+      ],
+      "h01-18": [
+        "h01-01",
+        "h01-08",
+        "h01-09",
+        "h01-14",
+        "h01-15"
+      ],
+      "h01-19": [
+        "h01-04",
+        "h01-06",
+        "h01-21",
+        "h01-26"
+      ],
+      "h01-20": [
+        "h01-07",
+        "h01-11"
+      ],
+      "h01-21": [
+        "h01-06",
+        "h01-19",
+        "h01-22",
+        "h01-28"
+      ],
+      "h01-22": [
+        "h01-06",
+        "h01-21",
+        "h01-23",
+        "h01-28"
+      ],
+      "h01-23": [
+        "h01-06",
+        "h01-22",
+        "h01-28",
+        "h01-32"
+      ],
+      "h01-24": [
+        "h01-02",
+        "h01-16"
+      ],
+      "h01-25": [
+        "h01-04",
+        "h01-10",
+        "h01-11",
+        "h01-26"
+      ],
+      "h01-26": [
+        "h01-04",
+        "h01-19",
+        "h01-25"
+      ],
+      "h01-27": [
+        "h01-01",
+        "h01-12",
+        "h01-13",
+        "h01-29"
+      ],
+      "h01-28": [
+        "h01-06",
+        "h01-16",
+        "h01-21",
+        "h01-22",
+        "h01-23",
+        "h01-32"
+      ],
+      "h01-29": [
+        "h01-03",
+        "h01-12",
+        "h01-13",
+        "h01-27",
+        "h01-30"
+      ],
+      "h01-30": [
+        "h01-03",
+        "h01-07",
+        "h01-08",
+        "h01-12",
+        "h01-29"
+      ],
+      "h01-31": [],
+      "h01-32": [
+        "h01-23",
+        "h01-28"
+      ],
+      "h01-33": [
+        "h01-01",
+        "h01-02",
+        "h01-05",
+        "h01-15"
+      ]
+    },
+    "existingMetricBlockerLinks": 88,
+    "existingMetricDependencyDepth": 9,
+    "occupancyRatio": 0.6302,
+    "adjacentGridPathRatio": 0.5143
+  },
+  "rejected": "incomplete local extension or certificate failure"
+}

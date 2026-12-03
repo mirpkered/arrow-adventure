@@ -1,0 +1,56 @@
+{
+  "baselineSha": "cdb47f0ac1928eb174b7766b6df63f6e6acfa4bc",
+  "campaignLevels": 20,
+  "revisedLevels": [
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "contentVersion": 3,
+      "arrows": 19
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "contentVersion": 4,
+      "arrows": 23
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "contentVersion": 3,
+      "arrows": 26
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "contentVersion": 3,
+      "arrows": 33
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "contentVersion": 2,
+      "arrows": 33
+    }
+  ],
+  "staticPreviews": [
+    "docs/previews/round-17a-condensed-tangles/final/campaign-before-contact-sheet.svg",
+    "docs/previews/round-17a-condensed-tangles/final/campaign-current-contact-sheet.svg",
+    "docs/previews/round-17a-condensed-tangles/final/revised-levels-contact-sheet.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-06-current-full.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-06-current-phone-390x844.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-07-current-full.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-07-current-phone-390x844.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-08-current-full.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-08-current-phone-390x844.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-09-current-full.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-09-current-phone-390x844.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-10-current-full.svg",
+    "docs/previews/round-17a-condensed-tangles/final/level-10-current-phone-390x844.svg"
+  ]
+}
