@@ -2,7 +2,7 @@
 
 ## Outcome
 
-Round 17 delivered two independently recoverable changes. The countdown-blocker collision correction was deployed first at source `761454228c41e6302d4545b34dc048ed5c183811`. Campaign reconstruction is in progress on `round-17/campaign-reconstruction`: Levels 5–9 have new, completely validated independent-route definitions; Levels 1–4 and 10–20 are retained unchanged. This is a partial reconstruction, not completion of the twenty-level campaign overhaul. The reconstructed catalog has not been deployed yet.
+Round 17 delivered two independently recoverable changes. The countdown-blocker collision correction was deployed first at source `761454228c41e6302d4545b34dc048ed5c183811`. Campaign reconstruction is partially released from `round-17/campaign-reconstruction`: Levels 5–9 have new, completely validated independent-route definitions; Levels 1–4 and 10–20 are retained unchanged. This is a partial reconstruction, not completion of the twenty-level campaign overhaul. The revised catalog is live for physical review.
 
 All twenty level identities and order remain in the catalog. The five revised entries keep their IDs, numbers, titles, dimensions, mechanic sequence, and completion-credit compatibility. Their `contentVersion` values were incremented. Prior definitions are preserved in `docs/archive/round-17/`. Save schema v5 is unchanged.
 
@@ -55,6 +55,16 @@ Measurements below come from seven deterministic legal-play policy samples, exce
 | 8 old → new | 185 → 125.539 | 100 → 58 | 95/10 → 52/6 | 9 → 6 | .2282 → .2686 | 5 → 4 |
 | 9 old → new | 239 → 135.782 | 125 → 71 | 104/15 → 73/7 | 13 → 7 | .2422 → .2108 | 6 → 2 |
 
+Additional shape comparisons (route bands use the analyzer’s fixed short ≤4, medium >4–14, long >14 path-unit cutoffs):
+
+| Level | Arrows | Route bands: short / medium / long | Turns | Proximity-based interleaved pairs |
+|---:|---:|---:|---:|---:|
+| 5 old → new | 15 → 14 | 7/8/0 → 9/5/0 | 50 → 32 | 11 → 6 |
+| 6 old → new | 20 → 18 | 8/12/0 → 11/7/0 | 73 → 38 | 17 → 10 |
+| 7 old → new | 30 → 20 | 14/16/0 → 11/9/0 | 101 → 52 | 24 → 7 |
+| 8 old → new | 40 → 25 | 17/23/0 → 11/14/0 | 138 → 76 | 36 → 7 |
+| 9 old → new | 50 → 30 | 22/28/0 → 15/15/0 | 178 → 77 | 42 → 8 |
+
 All revised boards have fewer arrows and less total path length. Route-length bands, turns, spatial coverage, individual policy traces, and device metrics are preserved in the detailed comparison JSON files. Increased whitespace is an acknowledged design tradeoff, especially for Levels 7–9. The reduced forced runs for Levels 6, 8, and 9 are encouraging diagnostics; Level 5 and 7 have longer observed runs, and Level 6/7 order-disagreement samples are lower. The accepted set should be judged as a visual-style reconstruction for developer playtesting, not a universal improvement on every dimension.
 
 ## Quality audit and visual evidence
@@ -87,7 +97,7 @@ Levels 1 and 2 were screened with independent-route packing, but the generated c
 
 The campaign remains twenty contiguous levels. Levels 1–4 and 10–20 have the exact same catalog-content fingerprints as the starting baseline. The ten Mechanics Lab and six physically approved Design Lab puzzle definitions are unchanged. Save schema v5, fresh-start Continue, completion credits, and test-session isolation are unchanged. Permanent mechanics remain available without temporary lab features. QA remains paused, and temporary QA-to-production synchronization remains disabled.
 
-The blocker correction is live; the campaign geometry changes are branch-only pending final validation and a separate promotion. Production was not changed by the candidate work at the time this report was written. The correction release checkpoint is `checkpoint/round-17-countdown-correction`; the starting recovery checkpoint is `checkpoint/round-17-before-campaign-reconstruction`. The reconstruction checkpoint is created at the final campaign candidate commit.
+The blocker correction is live from `761454228c41e6302d4545b34dc048ed5c183811`. The campaign reconstruction code commit `ecc2a3b9bf796aa85b92888b4d7bdbf87ae42bf0` was promoted with [production workflow 47199189057](https://github.com/mirpkered/arrow-adventure/actions/runs/47199189057), which passed the full test, TypeScript, five feature-flag build, artifact-isolation, deploy, and live-verification jobs. The workflow’s live verifier reported the expected source SHA, HTTP 200 page, and nine successful asset checks. The deployed prelaunch variant enables Level Select, Mechanics Lab, and Design Lab; public-launch variants exclude both labs and selector controls. QA remains paused and QA-to-production synchronization remains disabled. The correction checkpoint is `checkpoint/round-17-countdown-correction`; the starting recovery checkpoint is `checkpoint/round-17-before-campaign-reconstruction`; the reconstruction candidate is preserved at `checkpoint/round-17-campaign-reconstruction`.
 
 ## Validation and physical review
 
