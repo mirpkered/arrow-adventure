@@ -4,7 +4,7 @@
 
 Round 16B adds six frozen, playable experiments to a temporary **Design Lab**, separate from both Adventure Mode and the existing Mechanics Lab. The experiments use individually constructed arrow routes and deterministic local refinement rather than slicing one board-filling path into arrows. They are available for prelaunch physical design review; none is approved permanent campaign content.
 
-The active twenty-level campaign, its frozen geometry, all ten Mechanics Lab experiments, schema v5, existing completion credit, and campaign save behavior are unchanged. The live production source remains the prior production release until the validated Round 16B commit is promoted and deployed. QA remains paused.
+The active twenty-level campaign, its frozen geometry, all ten Mechanics Lab experiments, schema v5, existing completion credit, and campaign save behavior are unchanged. Round 16B was promoted to `main` at `8b98863fc210cfb47085f15397ef062a390f7811` and deployed by [production workflow 47148252274](https://github.com/mirpkered/arrow-adventure/actions/runs/47148252274). The live deployment metadata reports that source revision; the page, JavaScript, stylesheet, manifest, and icons returned HTTP 200 during verification. QA remains paused.
 
 ## Experiments
 
