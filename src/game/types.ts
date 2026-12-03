@@ -24,6 +24,13 @@ export type PuzzleDevice =
   | { id: string; kind: 'hole'; at: Point }
   | { id: string; kind: 'portal'; at: Point; partner: string };
 
+/** The physical cause of an unsuccessful swept movement, classified by the simulator. */
+export type BlockedMoveCollision =
+  | { kind: 'arrow'; id: string }
+  | { kind: 'countdown'; id: string }
+  | { kind: 'portal-loop'; id: string }
+  | { kind: 'boundary'; id: 'boundary' };
+
 export type Level = {
   number: number;
   width: number;
@@ -57,4 +64,4 @@ export type CuratedLevel = {
 
 export type MoveResult =
   | { ok: true; frames: Point[][]; travelDistance: number }
-  | { ok: false; blockedBy: string; travelDistance: number };
+  | { ok: false; blockedBy: string; collision: BlockedMoveCollision; travelDistance: number };

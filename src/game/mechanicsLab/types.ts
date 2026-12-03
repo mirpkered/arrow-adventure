@@ -1,4 +1,4 @@
-import type { Level, Point, PuzzleDevice } from '../types';
+import type { BlockedMoveCollision, Level, Point, PuzzleDevice } from '../types';
 
 export type Device = PuzzleDevice;
 
@@ -22,6 +22,8 @@ export type LabMove = {
   routeLength: number;
   bodyLength: number;
   blockedBy?: string;
+  /** Set by the swept simulator for every blocked result; never inferred by the UI. */
+  collision?: BlockedMoveCollision;
   portals: string[];
 };
 

@@ -1,6 +1,7 @@
 import { arrowHeadTriangle, arrowsCollide, findSelfBodyClearanceIssue, findSelfHeadClearanceIssue, pathBounds, pathBoundsMayCollide, pointToPolylineDistance, segmentDistance } from '../geometry';
 import { exitDirection, validateLevel } from '../rules';
-import type { Arrow, Point } from '../types';
+import { resolveSimultaneousContacts } from '../collisionPolicy';
+import type { Arrow, BlockedMoveCollision, Point } from '../types';
 import { DEVICE_RADIUS, SAMPLE_STEP, type LabLevel, type LabState, type LabMove, type RouteSegment } from './types';
 
 const length = (a: Point, b: Point) => Math.hypot(b.x - a.x, b.y - a.y);
@@ -53,7 +54,7 @@ export function simulateLabMove(level: LabLevel, state: LabState, id: string, re
   for (let i=1;i<arrow.path.length;i++) add(segments, arrow.path[i-1], arrow.path[i]);
   const bodyLength = segments.at(-1)!.end; const exit = exitDirection(arrow); const magnitude = Math.hypot(exit.x, exit.y);
   const direction = { x: exit.x/magnitude, y: exit.y/magnitude };
-  let at = arrow.path.at(-1)!; let ignored = ''; let kind: LabMove['kind'] = 'exit'; let plannedBlockedBy:string|undefined; const portals: string[] = [];
+  let at = arrow.path.at(-1)!; let ignored = ''; let kind: LabMove['kind'] = 'exit'; let plannedCollision:LabMove['collision']; const portals: string[] = [];
   const bound = Math.hypot(level.puzzle.width, level.puzzle.height) + bodyLength + 2;
   for (let hop=0;;hop++) {
     if (hop > 16) throw new Error('Portal traversal limit: nonterminal route');
@@ -66,7 +67,7 @@ export function simulateLabMove(level: LabLevel, state: LabState, id: string, re
     // A same-direction reciprocal pair can send the head straight back into the
     // portal it already used. Stop at that re-entry instead of simulating an
     // infinite loop or drawing a teleport jump through the board.
-    if(target.device.kind==='portal'&&portals.includes(target.device.id)) { kind='blocked'; plannedBlockedBy=`portal-loop:${target.device.id}`; break; }
+    if(target.device.kind==='portal'&&portals.includes(target.device.id)) { kind='blocked'; plannedCollision={kind:'portal-loop',id:`portal-loop:${target.device.id}`}; break; }
     add(segments, at, target.device.at);
     if (target.device.kind === 'hole') { kind = 'absorbed'; break; }
     if(target.device.kind!=='portal')throw new Error('Unsupported route device '+target.device.kind);
@@ -76,24 +77,30 @@ export function simulateLabMove(level: LabLevel, state: LabState, id: string, re
     if (!partner || partner.kind !== 'portal') throw new Error('Missing portal partner');
     at = partner.at; ignored = partner.id;
   }
-  const routeLength = segments.at(-1)!.end; const move: LabMove = { kind, distance: routeLength, routeLength, bodyLength, segments, portals,blockedBy:plannedBlockedBy };
+  const routeLength = segments.at(-1)!.end; const move: LabMove = { kind, distance: routeLength, routeLength, bodyLength, segments, portals, collision: plannedCollision, blockedBy: plannedCollision?.id };
   const others = level.puzzle.arrows.filter((entry) => state.remaining.includes(entry.id) && entry.id !== id);
   const otherBounds = new Map(others.map((other) => [other.id, pathBounds(other.path)]));
   for (let travel=0;travel<=move.distance+SAMPLE_STEP;travel+=SAMPLE_STEP) {
-    const t=Math.min(travel,move.distance); const parts=labFrame(move,t); let blockedBy: string|undefined;
+    const t=Math.min(travel,move.distance); const parts=labFrame(move,t);
+    let arrowCollision:Extract<BlockedMoveCollision,{kind:'arrow'}>|undefined;
+    let countdownCollision:Extract<BlockedMoveCollision,{kind:'countdown'}>|undefined;
     for (let i=0;i<parts.length;i++) {
       const points=parts[i]; const moving:Arrow={id,path:points};
       const movingBounds = pathBounds(points);
-      blockedBy=others.find((other)=>pathBoundsMayCollide(movingBounds,otherBounds.get(other.id)!,SAMPLE_STEP)&&arrowsCollide(moving,other,SAMPLE_STEP,0))?.id;
-      if (blockedBy) break;
+      const arrowBlocker=others.find((other)=>pathBoundsMayCollide(movingBounds,otherBounds.get(other.id)!,SAMPLE_STEP)&&arrowsCollide(moving,other,SAMPLE_STEP,0));
+      if (arrowBlocker && !arrowCollision) arrowCollision={kind:'arrow',id:arrowBlocker.id};
+      if (arrowCollision) break;
       if (findSelfBodyClearanceIssue(points,SAMPLE_STEP,0) || findSelfHeadClearanceIssue(points,SAMPLE_STEP,0)) throw new Error('Moving self-contact: '+id);
       for (let j=0;j<i;j++) if (arrowsCollide(moving,{id:'self-part',path:parts[j]},SAMPLE_STEP,0)) throw new Error('Portal body self-contact: '+id);
       for (const device of level.devices) {
-        if (device.kind==='countdown' && device.initialCount-removed>0 && squareContact(points,device.at,i===parts.length-1)) { blockedBy=device.id; break; }
+        if (device.kind==='countdown' && device.initialCount-removed>0 && squareContact(points,device.at,i===parts.length-1) && !countdownCollision) countdownCollision={kind:'countdown',id:device.id};
       }
-      if (blockedBy) break;
     }
-    if (blockedBy) return { ...move, kind:'blocked', distance:Math.max(0,t-SAMPLE_STEP), blockedBy };
+    // Contacts within the same sampled movement frame are simultaneous; the
+    // explicit tie policy favors an ordinary arrow collision. Earlier frames
+    // always win, so a blocker met first still has its no-heart outcome.
+    const collision=resolveSimultaneousContacts(arrowCollision,countdownCollision);
+    if (collision) return { ...move, kind:'blocked', distance:Math.max(0,t-SAMPLE_STEP), collision, blockedBy:collision.id };
     if (kind==='exit' && parts.length) {
       const all=parts.flat(); const width=level.puzzle.width; const height=level.puzzle.height;
       if (all.every((point)=>point.x>width+.5)||all.every((point)=>point.x<-.5)||all.every((point)=>point.y>height+.5)||all.every((point)=>point.y<-.5)) return { ...move, distance:t };

@@ -13,7 +13,8 @@ import { renderLevelSelect, selectableLevel } from './app/levelSelect';
 import type { Arrow, Level, Point } from './game/types';
 import { labFrame, simulateLabMove, transitionLab } from './game/mechanicsLab/engine';
 import { countdownValue, initialLabState, type LabLevel, type LabMove, type LabState } from './game/mechanicsLab/types';
-import { labArrowSvg, labDevicesSvg } from './game/mechanicsLab/render';
+import { highlightCountdownBlocker, labArrowSvg, labDevicesSvg } from './game/mechanicsLab/render';
+import { blockedMoveCostsHeart } from './game/collisionPolicy';
 import { legalMoves } from './game/stateAudit';
 import type { DiagnosticFlags, QABoardSnapshot } from './qa/qaPanel';
 import './style.css';
@@ -112,7 +113,11 @@ function mechanicLevelForEntry(entry: typeof catalogEntry): LabLevel | null {
   const kinds = new Set(entry.devices.map(({ kind }) => kind));
   const group: LabLevel['group'] = kinds.size > 1 ? 'Combined Mechanics'
     : kinds.has('portal') ? 'Portals' : kinds.has('hole') ? 'Black Holes' : 'Countdown Blockers';
-  return { id: entry.id, title: entry.title, group, purpose: entry.mechanicIntroduction ?? entry.designNote, puzzle: entry.puzzle, devices: entry.devices };
+  const authoredPurpose = entry.mechanicIntroduction ?? entry.designNote;
+  const purpose = entry.devices.some(({ kind }) => kind === 'countdown')
+    ? `Numbered blocks disappear after enough arrows are cleared. Hitting a numbered block does not cost a heart. ${authoredPurpose}`
+    : authoredPurpose;
+  return { id: entry.id, title: entry.title, group, purpose, puzzle: entry.puzzle, devices: entry.devices };
 }
 
 /** Animation frames are never persisted; only campaign identity and completion credits are saved. */
@@ -416,17 +421,22 @@ function attemptMove(id: string): void {
   group.classList.add('moving');
   const token = ++animationToken;
   if (!result.ok) {
-    hearts = loseHeart(hearts);
-    notice = `Blocked by another arrow. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
-    updateHearts();
+    const penalized = blockedMoveCostsHeart(result.collision);
+    if (penalized) {
+      hearts = loseHeart(hearts);
+      notice = `Blocked by another arrow. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
+      updateHearts();
+    } else notice = 'This route is obstructed.';
     const noticeNode = app.querySelector<HTMLElement>('.prompt-row');
     if (noticeNode) noticeNode.textContent = notice;
     animateDistance(arrow, group, 0, result.travelDistance, NORMAL_MOVE_SPEED * speedMultiplier, token, () => {
       if (token !== animationToken) return;
-      redArrowIds.add(id);
-      group.classList.add('is-red', 'at-impact');
-      window.setTimeout(() => group.classList.remove('at-impact'), 120);
-      audio.play('blocked');
+      if (penalized) {
+        redArrowIds.add(id);
+        group.classList.add('is-red', 'at-impact');
+        window.setTimeout(() => group.classList.remove('at-impact'), 120);
+        audio.play('blocked');
+      }
       const returning = { ...arrow, path: original.map((point) => ({ ...point })) };
       animateDistance(returning, group, result.travelDistance, 0, RETURN_MOVE_SPEED * speedMultiplier, token, () => {
         arrow.path = original;
@@ -471,17 +481,23 @@ function attemptMechanicMove(arrow: Arrow, group: SVGGElement): void {
   group.classList.add('moving');
   const token = ++animationToken;
   if (move.kind === 'blocked') {
-    hearts = loseHeart(hearts);
-    notice = `Blocked by ${move.blockedBy ?? 'an obstacle'}. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
-    updateHearts();
+    const penalized = blockedMoveCostsHeart(move.collision);
+    if (penalized) {
+      hearts = loseHeart(hearts);
+      notice = `Blocked by another arrow. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
+      updateHearts();
+    } else if (move.collision?.kind === 'countdown') notice = 'Blocked by a numbered block. No heart was lost.';
+    else notice = 'This route is obstructed.';
     const noticeNode = app.querySelector<HTMLElement>('.prompt-row');
     if (noticeNode) noticeNode.textContent = notice;
     animateMechanicDistance(arrow, group, move, 0, move.distance, NORMAL_MOVE_SPEED * speedMultiplier, token, () => {
       if (token !== animationToken) return;
-      redArrowIds.add(arrow.id);
-      group.classList.add('is-red', 'at-impact');
-      window.setTimeout(() => group.classList.remove('at-impact'), 120);
-      audio.play('blocked');
+      if (penalized) {
+        redArrowIds.add(arrow.id);
+        group.classList.add('is-red', 'at-impact');
+        window.setTimeout(() => group.classList.remove('at-impact'), 120);
+        audio.play('blocked');
+      } else if (move.collision?.kind === 'countdown') highlightCountdownBlocker(app, move.collision.id);
       animateMechanicDistance(arrow, group, move, move.distance, 0, RETURN_MOVE_SPEED * speedMultiplier, token, () => {
         if (token !== animationToken) return;
         arrow.path = level.arrows.find(({ id }) => id === arrow.id)?.path ?? arrow.path;

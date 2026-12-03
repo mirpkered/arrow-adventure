@@ -65,9 +65,11 @@
 .lab-devices text{font-family:system-ui,sans-serif}
 .countdown-changed{transform-box:fill-box;transform-origin:center;animation:countdown-tick 220ms ease-out}
 .countdown-vanishing{transform-box:fill-box;transform-origin:center;animation:countdown-vanish 280ms ease-in forwards}
+.countdown-contact{transform-box:fill-box;transform-origin:center;animation:countdown-contact 260ms ease-out}
 @keyframes countdown-tick{0%{transform:scale(.82)}65%{transform:scale(1.12)}100%{transform:scale(1)}}
 @keyframes countdown-vanish{to{opacity:0;transform:scale(.55)}}
-@media(prefers-reduced-motion:reduce){.countdown-changed,.countdown-vanishing{animation:none}}
+@keyframes countdown-contact{0%{filter:drop-shadow(0 0 0 transparent)}45%{filter:drop-shadow(0 0 .18px var(--accent))}100%{filter:drop-shadow(0 0 0 transparent)}}
+@media(prefers-reduced-motion:reduce){.countdown-changed,.countdown-vanishing,.countdown-contact{animation:none}.countdown-contact{filter:drop-shadow(0 0 .14px var(--accent))}}
 
 /* Separate prelaunch test collections remain scrollable and thumb-friendly. */
 .level-select-section-title,.level-select-section h2,.experiment-group h2{margin:12px 2px 2px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}

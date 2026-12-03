@@ -251,13 +251,13 @@ export function simulateMove(arrow: Arrow, others: Arrow[], width: number, heigh
         if (arrowsCollide({ ...arrow, path: impactPath }, blocker, COLLISION_STEP, grid.pathOffset)) high = midpoint;
         else low = midpoint;
       }
-      return { ok: false, blockedBy: blocker.id, travelDistance: high };
+      return { ok: false, blockedBy: blocker.id, collision: { kind: 'arrow', id: blocker.id }, travelDistance: high };
     }
     frames.push(moving.path);
     if (fullyExited(moving.path, width, height, direction, grid)) return { ok: true, frames, travelDistance: traveled };
     lastSafeTravel = traveled;
   }
-  return { ok: false, blockedBy: 'boundary', travelDistance: maxTravel };
+  return { ok: false, blockedBy: 'boundary', collision: { kind: 'boundary', id: 'boundary' }, travelDistance: maxTravel };
 }
 
 /** Conservative swept-path broad phase for gameplay and blocker construction.

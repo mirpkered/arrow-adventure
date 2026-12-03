@@ -112,14 +112,14 @@ describe('Round 15A Mechanics Lab exact content',()=>{
 
  it('stops before a countdown obstacle that lies ahead of a black hole, then absorbs after unlock',()=>{
   const level:LabLevel={id:'test-countdown-before-hole',title:'test',group:'Combined Mechanics',purpose:'test',devices:[{id:'count',kind:'countdown',at:{x:3,y:2},initialCount:1},{id:'void',kind:'hole',at:{x:5,y:2}}],puzzle:{number:1,width:6,height:6,grid:{spacing:1,origin:{x:0,y:0},pathOffset:0,includeOuterBoundary:true},arrows:[{id:'seeker',path:[{x:1,y:2},{x:2,y:2}]},{id:'free',path:[{x:0,y:0},{x:1,y:0}]}]}};
-  expect(()=>validateLab(level)).not.toThrow();let state=initialLabState(level);const blocked=simulateLabMove(level,state,'seeker');expect(blocked.kind).toBe('blocked');expect(blocked.blockedBy).toBe('count');
+  expect(()=>validateLab(level)).not.toThrow();let state=initialLabState(level);const blocked=simulateLabMove(level,state,'seeker');expect(blocked.kind).toBe('blocked');expect(blocked.blockedBy).toBe('count');expect(blocked.collision).toEqual({kind:'countdown',id:'count'});
   const clear=simulateLabMove(level,state,'free');state=transitionLab(state,'free',clear);expect(countdownValue(level,state,level.devices[0] as Extract<Device,{kind:'countdown'}>)).toBe(0);
   const absorbed=simulateLabMove(level,state,'seeker');expect(absorbed.kind).toBe('absorbed');expect(absorbed.blockedBy).toBeUndefined();expect(assertLabSolvable(level).deadlocks).toEqual([]);
  });
 
  it('rejects an obstructed portal emergence instead of transporting through an arrow',()=>{
   const level:LabLevel={id:'test-portal-arrival-collision',title:'test',group:'Portals',purpose:'test',devices:[{id:'P',kind:'portal',at:{x:3,y:3},partner:'Q'},{id:'Q',kind:'portal',at:{x:6,y:3},partner:'P'}],puzzle:{number:1,width:10,height:7,grid:{spacing:1,origin:{x:0,y:0},pathOffset:0,includeOuterBoundary:true},arrows:[{id:'traveler',path:[{x:1,y:3},{x:2,y:3}]},{id:'arrival',path:[{x:8,y:3},{x:9,y:3}]}]}};
-  expect(()=>validateLab(level)).not.toThrow();const move=simulateLabMove(level,initialLabState(level),'traveler');expect(move.kind).toBe('blocked');expect(move.blockedBy).toBe('arrival');expect(move.portals).toEqual(['P']);expect(move.distance).toBeLessThan(move.routeLength);
+  expect(()=>validateLab(level)).not.toThrow();const move=simulateLabMove(level,initialLabState(level),'traveler');expect(move.kind).toBe('blocked');expect(move.blockedBy).toBe('arrival');expect(move.collision).toEqual({kind:'arrow',id:'arrival'});expect(move.portals).toEqual(['P']);expect(move.distance).toBeLessThan(move.routeLength);
  });
 
  it('counts a portal-assisted successful exit once, but portal travel is not a separate removal',()=>{
