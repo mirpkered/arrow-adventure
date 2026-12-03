@@ -1,0 +1,60 @@
+{
+  "schema": "round16b-candidate-decisions-v1",
+  "purpose": "Record the construction families and the final design selected for each playable experiment. The raw candidate files created during exploration are working artifacts, not validated catalog entries.",
+  "outcome": "six frozen experimental levels; no campaign level replaced",
+  "decisions": [
+    {
+      "id": "design-nested-tangle-001",
+      "selectedSeed": 161630,
+      "method": "seeded independent diagonal hook routes",
+      "rejectedAlternatives": ["An earlier orthogonal candidate read as several parallel lanes during static visual review."],
+      "selectionReason": "The diagonal hook composition gave distinct route lengths and direction changes on the introductory footprint while retaining an exact small-state audit."
+    },
+    {
+      "id": "design-interlocking-maze-001",
+      "selectedSeed": 161722,
+      "method": "seeded independent routes with candidate screening",
+      "rejectedAlternatives": ["Other screened variants had weaker neighbor relationships or less balanced route shape."],
+      "selectionReason": "It retained an exact audit with a compact 15-arrow composition and a mix of short, medium, and longer routes."
+    },
+    {
+      "id": "design-branching-tangle-001",
+      "selectedSeed": 161821,
+      "refinementSeed": 163910,
+      "method": "seeded base plus four locally refined routes",
+      "rejectedAlternatives": ["The unrefined base was visually lighter and had fewer spatial dependencies."],
+      "selectionReason": "The accepted version expands neighboring relationships and opening choices; the complete static blocker-DAG proof and witness replay pass."
+    },
+    {
+      "id": "design-locked-tangle-001",
+      "selectedSeed": 161822,
+      "refinementSeed": 163911,
+      "method": "device-first countdown placement with local route refinement",
+      "devices": [{"id":"countdown-upper","at":[8,2],"initialCount":4},{"id":"countdown-lower","at":[2,10],"initialCount":9}],
+      "rejectedAlternatives": ["Countdown arrangements that obstructed no meaningful route or clustered in one local area."],
+      "selectionReason": "Both countdowns obstruct routes in separate regions, have distinct thresholds, and participate in a fully replayed monotonic certificate."
+    },
+    {
+      "id": "design-portal-tangle-001",
+      "selectedSeed": 163802,
+      "refinementSeed": 163901,
+      "method": "independent route field with separated portal planning and local additions",
+      "devices": [{"id":"P","at":[12,6]},{"id":"Q","at":[1,10]}],
+      "rejectedAlternatives": ["A longer route/device labeling variant was rejected because its portal marker labels crowded nearby geometry."],
+      "selectionReason": "The reciprocal pair connects distant regions and the verified witness uses both endpoints without introducing additional pairs."
+    },
+    {
+      "id": "design-ultimate-knot-001",
+      "selectedSeed": 163951,
+      "refinementSeed": 163952,
+      "method": "combined-device planning and six local route refinements",
+      "deviation": "Final candidate is 16×16 with 22 arrows rather than the 20×20, 55–75-arrow target.",
+      "selectionReason": "This is the strongest completely certified combined-mechanic prototype completed in this run. It demonstrates two countdowns, one distant portal pair, black-hole absorption after portal travel, and ordinary exits. The larger arrow-count target remains future work."
+    }
+  ],
+  "screeningRules": [
+    "Reject malformed true-grid paths, unsafe collision geometry, unsupported devices, cycles/deadlocks, incomplete searches, and unreplayable witnesses.",
+    "Use route/contact/dependency and deterministic legal-policy metrics only to screen and compare; do not equate a higher score with a better human puzzle.",
+    "Perform visual inspection after structural and solvability gates; no existing Adventure Mode definition is replaced by these experiments."
+  ]
+}

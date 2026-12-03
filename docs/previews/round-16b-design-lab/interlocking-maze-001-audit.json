@@ -1,0 +1,1270 @@
+{
+  "id": "design-interlocking-maze-001",
+  "fingerprint": "64abea9ad9f6310ab2d06213f922129f8684fbcdb2f05ad378a8eee04ce0bdd8",
+  "method": "exact-reachable-state-enumeration",
+  "exact": true,
+  "stateEnumeration": true,
+  "states": 174,
+  "transitions": 473,
+  "initialActions": 4,
+  "completeGuarantee": true,
+  "witness": [
+    "maze-01",
+    "maze-02",
+    "maze-03",
+    "maze-04",
+    "maze-05",
+    "maze-06",
+    "maze-07",
+    "maze-08",
+    "maze-09",
+    "maze-10",
+    "maze-11",
+    "maze-12",
+    "maze-13",
+    "maze-14",
+    "maze-15"
+  ],
+  "witnessOutcomes": [
+    "maze-01: exit",
+    "maze-02: exit",
+    "maze-03: exit",
+    "maze-04: exit",
+    "maze-05: exit",
+    "maze-06: exit",
+    "maze-07: exit",
+    "maze-08: exit",
+    "maze-09: exit",
+    "maze-10: exit",
+    "maze-11: exit",
+    "maze-12: exit",
+    "maze-13: exit",
+    "maze-14: exit",
+    "maze-15: exit"
+  ],
+  "quality": {
+    "board": [
+      10,
+      10
+    ],
+    "arrowCount": 15,
+    "totalRouteLength": 58.527,
+    "routeLengths": [
+      1,
+      2,
+      2,
+      2,
+      2.414,
+      3.414,
+      3.414,
+      3.828,
+      3.828,
+      4.828,
+      5.243,
+      5.243,
+      5.414,
+      6.243,
+      7.657
+    ],
+    "routeLengthBands": {
+      "short": 9,
+      "medium": 6,
+      "long": 0
+    },
+    "averageRouteLength": 3.902,
+    "medianRouteLength": 3.828,
+    "shortestRoute": 1,
+    "longestRoute": 7.656854249492381,
+    "turns": {
+      "total": 32,
+      "average": 2.133,
+      "distribution": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5
+      ]
+    },
+    "segmentCount": 49,
+    "segmentDirections": {
+      "E": 5,
+      "SE": 2,
+      "S": 6,
+      "SW": 9,
+      "W": 8,
+      "NW": 5,
+      "N": 7,
+      "NE": 7
+    },
+    "exitDirections": {
+      "W": 1,
+      "E": 1,
+      "SW": 3,
+      "NE": 2,
+      "S": 4,
+      "N": 4
+    },
+    "segmentDirectionEntropy": 2.909,
+    "segmentDirectionUniformity": 0.97,
+    "tailRegions": {
+      "0:0": 1,
+      "0:1": 1,
+      "0:2": 2,
+      "1:0": 1,
+      "1:2": 2,
+      "2:0": 2,
+      "2:1": 2,
+      "2:2": 4
+    },
+    "headRegions": {
+      "0:0": 2,
+      "0:1": 2,
+      "0:2": 1,
+      "1:0": 1,
+      "1:2": 2,
+      "2:0": 3,
+      "2:2": 4
+    },
+    "occupiedIntersections": 64,
+    "intersectionCoverage": 0.5289,
+    "sampledOccupiedCells": 62,
+    "cellCoverage": 0.62,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 1,
+    "routesCrossingRegionCounts": {
+      "maze-01": 5,
+      "maze-02": 4,
+      "maze-03": 4,
+      "maze-04": 4,
+      "maze-05": 1,
+      "maze-06": 1,
+      "maze-07": 1,
+      "maze-08": 2,
+      "maze-09": 1,
+      "maze-10": 2,
+      "maze-11": 1,
+      "maze-12": 1,
+      "maze-13": 2,
+      "maze-14": 1,
+      "maze-15": 1
+    },
+    "interleavedPairs": 5,
+    "interleavedPairsPerArrow": 0.333,
+    "distinctNeighborPairs": 30,
+    "meanDistinctNeighborsPerArrow": 4,
+    "closeSegmentContacts": 118,
+    "parallelContacts": 27,
+    "bendAssociatedContacts": 108,
+    "neighborIdsByArrow": {
+      "maze-01": [
+        "maze-02",
+        "maze-03",
+        "maze-04",
+        "maze-05",
+        "maze-07",
+        "maze-08",
+        "maze-09"
+      ],
+      "maze-02": [
+        "maze-01",
+        "maze-04",
+        "maze-06",
+        "maze-07",
+        "maze-15"
+      ],
+      "maze-03": [
+        "maze-01",
+        "maze-05",
+        "maze-09",
+        "maze-13"
+      ],
+      "maze-04": [
+        "maze-01",
+        "maze-02",
+        "maze-05",
+        "maze-08",
+        "maze-10",
+        "maze-11",
+        "maze-12"
+      ],
+      "maze-05": [
+        "maze-01",
+        "maze-03",
+        "maze-04",
+        "maze-08"
+      ],
+      "maze-06": [
+        "maze-02",
+        "maze-07",
+        "maze-15"
+      ],
+      "maze-07": [
+        "maze-01",
+        "maze-02",
+        "maze-06",
+        "maze-14",
+        "maze-15"
+      ],
+      "maze-08": [
+        "maze-01",
+        "maze-04",
+        "maze-05",
+        "maze-10",
+        "maze-11"
+      ],
+      "maze-09": [
+        "maze-01",
+        "maze-03",
+        "maze-13"
+      ],
+      "maze-10": [
+        "maze-04",
+        "maze-08",
+        "maze-11",
+        "maze-12"
+      ],
+      "maze-11": [
+        "maze-04",
+        "maze-08",
+        "maze-10",
+        "maze-12"
+      ],
+      "maze-12": [
+        "maze-04",
+        "maze-10",
+        "maze-11"
+      ],
+      "maze-13": [
+        "maze-03",
+        "maze-09"
+      ],
+      "maze-14": [
+        "maze-07"
+      ],
+      "maze-15": [
+        "maze-02",
+        "maze-06",
+        "maze-07"
+      ]
+    },
+    "existingMetricBlockerLinks": 26,
+    "existingMetricDependencyDepth": 6,
+    "occupancyRatio": 0.5853,
+    "adjacentGridPathRatio": 0.3583
+  },
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 26,
+    "edges": [
+      {
+        "blockedArrow": "maze-05",
+        "blockingArrow": "maze-04"
+      },
+      {
+        "blockedArrow": "maze-06",
+        "blockingArrow": "maze-01"
+      },
+      {
+        "blockedArrow": "maze-06",
+        "blockingArrow": "maze-02"
+      },
+      {
+        "blockedArrow": "maze-06",
+        "blockingArrow": "maze-03"
+      },
+      {
+        "blockedArrow": "maze-07",
+        "blockingArrow": "maze-01"
+      },
+      {
+        "blockedArrow": "maze-07",
+        "blockingArrow": "maze-03"
+      },
+      {
+        "blockedArrow": "maze-07",
+        "blockingArrow": "maze-05"
+      },
+      {
+        "blockedArrow": "maze-08",
+        "blockingArrow": "maze-01"
+      },
+      {
+        "blockedArrow": "maze-08",
+        "blockingArrow": "maze-02"
+      },
+      {
+        "blockedArrow": "maze-08",
+        "blockingArrow": "maze-04"
+      },
+      {
+        "blockedArrow": "maze-08",
+        "blockingArrow": "maze-07"
+      },
+      {
+        "blockedArrow": "maze-09",
+        "blockingArrow": "maze-03"
+      },
+      {
+        "blockedArrow": "maze-10",
+        "blockingArrow": "maze-08"
+      },
+      {
+        "blockedArrow": "maze-11",
+        "blockingArrow": "maze-02"
+      },
+      {
+        "blockedArrow": "maze-11",
+        "blockingArrow": "maze-04"
+      },
+      {
+        "blockedArrow": "maze-11",
+        "blockingArrow": "maze-06"
+      },
+      {
+        "blockedArrow": "maze-11",
+        "blockingArrow": "maze-10"
+      },
+      {
+        "blockedArrow": "maze-12",
+        "blockingArrow": "maze-06"
+      },
+      {
+        "blockedArrow": "maze-12",
+        "blockingArrow": "maze-10"
+      },
+      {
+        "blockedArrow": "maze-13",
+        "blockingArrow": "maze-09"
+      },
+      {
+        "blockedArrow": "maze-14",
+        "blockingArrow": "maze-01"
+      },
+      {
+        "blockedArrow": "maze-14",
+        "blockingArrow": "maze-03"
+      },
+      {
+        "blockedArrow": "maze-15",
+        "blockingArrow": "maze-02"
+      },
+      {
+        "blockedArrow": "maze-15",
+        "blockingArrow": "maze-04"
+      },
+      {
+        "blockedArrow": "maze-15",
+        "blockingArrow": "maze-06"
+      },
+      {
+        "blockedArrow": "maze-15",
+        "blockingArrow": "maze-08"
+      }
+    ],
+    "fanIn": {
+      "0": 4,
+      "1": 4,
+      "2": 2,
+      "3": 2,
+      "4": 3
+    },
+    "fanOut": {
+      "0": 5,
+      "1": 3,
+      "2": 2,
+      "3": 1,
+      "4": 4
+    },
+    "arrowsWithMultipleBlockers": 7,
+    "arrowsUnlockingMultiple": 7,
+    "dependencyDepth": 5,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 15,
+    "dependencyDepthFraction": 0.333,
+    "crossRegionDependencyLinks": 23,
+    "components": [
+      15
+    ],
+    "componentCount": 1,
+    "perArrow": {
+      "maze-01": {
+        "blockers": [],
+        "unlocks": [
+          "maze-06",
+          "maze-07",
+          "maze-08",
+          "maze-14"
+        ],
+        "depth": 4
+      },
+      "maze-02": {
+        "blockers": [],
+        "unlocks": [
+          "maze-06",
+          "maze-08",
+          "maze-11",
+          "maze-15"
+        ],
+        "depth": 3
+      },
+      "maze-03": {
+        "blockers": [],
+        "unlocks": [
+          "maze-06",
+          "maze-07",
+          "maze-09",
+          "maze-14"
+        ],
+        "depth": 4
+      },
+      "maze-04": {
+        "blockers": [],
+        "unlocks": [
+          "maze-05",
+          "maze-08",
+          "maze-11",
+          "maze-15"
+        ],
+        "depth": 5
+      },
+      "maze-05": {
+        "blockers": [
+          "maze-04"
+        ],
+        "unlocks": [
+          "maze-07"
+        ],
+        "depth": 4
+      },
+      "maze-06": {
+        "blockers": [
+          "maze-01",
+          "maze-02",
+          "maze-03"
+        ],
+        "unlocks": [
+          "maze-11",
+          "maze-12",
+          "maze-15"
+        ],
+        "depth": 1
+      },
+      "maze-07": {
+        "blockers": [
+          "maze-01",
+          "maze-03",
+          "maze-05"
+        ],
+        "unlocks": [
+          "maze-08"
+        ],
+        "depth": 3
+      },
+      "maze-08": {
+        "blockers": [
+          "maze-01",
+          "maze-02",
+          "maze-04",
+          "maze-07"
+        ],
+        "unlocks": [
+          "maze-10",
+          "maze-15"
+        ],
+        "depth": 2
+      },
+      "maze-09": {
+        "blockers": [
+          "maze-03"
+        ],
+        "unlocks": [
+          "maze-13"
+        ],
+        "depth": 1
+      },
+      "maze-10": {
+        "blockers": [
+          "maze-08"
+        ],
+        "unlocks": [
+          "maze-11",
+          "maze-12"
+        ],
+        "depth": 1
+      },
+      "maze-11": {
+        "blockers": [
+          "maze-02",
+          "maze-04",
+          "maze-06",
+          "maze-10"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "maze-12": {
+        "blockers": [
+          "maze-06",
+          "maze-10"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "maze-13": {
+        "blockers": [
+          "maze-09"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "maze-14": {
+        "blockers": [
+          "maze-01",
+          "maze-03"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "maze-15": {
+        "blockers": [
+          "maze-02",
+          "maze-04",
+          "maze-06",
+          "maze-08"
+        ],
+        "unlocks": [],
+        "depth": 0
+      }
+    }
+  },
+  "traces": [
+    {
+      "policy": "uppermost",
+      "sequence": [
+        "maze-02",
+        "maze-01",
+        "maze-04",
+        "maze-03",
+        "maze-14",
+        "maze-06",
+        "maze-09",
+        "maze-13",
+        "maze-05",
+        "maze-07",
+        "maze-08",
+        "maze-15",
+        "maze-10",
+        "maze-12",
+        "maze-11"
+      ],
+      "choiceCounts": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        4,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "maze-01",
+          "maze-02",
+          "maze-03",
+          "maze-04"
+        ],
+        [],
+        [],
+        [
+          "maze-05"
+        ],
+        [
+          "maze-06",
+          "maze-09",
+          "maze-14"
+        ],
+        [],
+        [],
+        [
+          "maze-13"
+        ],
+        [],
+        [
+          "maze-07"
+        ],
+        [
+          "maze-08"
+        ],
+        [
+          "maze-10",
+          "maze-15"
+        ],
+        [],
+        [
+          "maze-11",
+          "maze-12"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "1:1",
+          "2:1"
+        ],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "0:0",
+          "0:1",
+          "2:0"
+        ],
+        [],
+        [],
+        [
+          "0:2"
+        ],
+        [],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [
+          "2:2"
+        ],
+        []
+      ],
+      "regionChanges": 12,
+      "forcedMoves": 5,
+      "forcedMoveRate": 0.3333,
+      "longestForcedRun": 3,
+      "meanChoices": 2.067,
+      "medianChoices": 2
+    },
+    {
+      "policy": "leftmost",
+      "sequence": [
+        "maze-03",
+        "maze-09",
+        "maze-13",
+        "maze-01",
+        "maze-14",
+        "maze-02",
+        "maze-04",
+        "maze-05",
+        "maze-07",
+        "maze-08",
+        "maze-06",
+        "maze-15",
+        "maze-10",
+        "maze-11",
+        "maze-12"
+      ],
+      "choiceCounts": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        4,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "maze-01",
+          "maze-02",
+          "maze-03",
+          "maze-04"
+        ],
+        [
+          "maze-09"
+        ],
+        [
+          "maze-13"
+        ],
+        [],
+        [
+          "maze-14"
+        ],
+        [],
+        [
+          "maze-06"
+        ],
+        [
+          "maze-05"
+        ],
+        [
+          "maze-07"
+        ],
+        [
+          "maze-08"
+        ],
+        [
+          "maze-10"
+        ],
+        [
+          "maze-15"
+        ],
+        [],
+        [
+          "maze-11",
+          "maze-12"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "1:1",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2"
+        ],
+        [],
+        [
+          "0:0"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "2:0"
+        ],
+        [],
+        [
+          "2:2"
+        ],
+        []
+      ],
+      "regionChanges": 11,
+      "forcedMoves": 2,
+      "forcedMoveRate": 0.1333,
+      "longestForcedRun": 1,
+      "meanChoices": 2.4,
+      "medianChoices": 2
+    },
+    {
+      "policy": "seeded-random",
+      "seed": 160603,
+      "sequence": [
+        "maze-03",
+        "maze-09",
+        "maze-01",
+        "maze-04",
+        "maze-14",
+        "maze-02",
+        "maze-05",
+        "maze-07",
+        "maze-13",
+        "maze-08",
+        "maze-06",
+        "maze-10",
+        "maze-11",
+        "maze-12",
+        "maze-15"
+      ],
+      "choiceCounts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "maze-01",
+          "maze-02",
+          "maze-03",
+          "maze-04"
+        ],
+        [
+          "maze-09"
+        ],
+        [
+          "maze-13"
+        ],
+        [
+          "maze-14"
+        ],
+        [
+          "maze-05"
+        ],
+        [],
+        [
+          "maze-06"
+        ],
+        [
+          "maze-07"
+        ],
+        [
+          "maze-08"
+        ],
+        [],
+        [
+          "maze-10"
+        ],
+        [
+          "maze-15"
+        ],
+        [
+          "maze-11",
+          "maze-12"
+        ],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "1:1",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "2:2"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "2:2"
+        ],
+        [],
+        []
+      ],
+      "regionChanges": 12,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0667,
+      "longestForcedRun": 1,
+      "meanChoices": 2.933,
+      "medianChoices": 3
+    },
+    {
+      "policy": "unlock-most",
+      "sequence": [
+        "maze-03",
+        "maze-01",
+        "maze-02",
+        "maze-04",
+        "maze-05",
+        "maze-07",
+        "maze-08",
+        "maze-06",
+        "maze-10",
+        "maze-09",
+        "maze-11",
+        "maze-12",
+        "maze-13",
+        "maze-14",
+        "maze-15"
+      ],
+      "choiceCounts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "maze-01",
+          "maze-02",
+          "maze-03",
+          "maze-04"
+        ],
+        [
+          "maze-09"
+        ],
+        [
+          "maze-14"
+        ],
+        [
+          "maze-06"
+        ],
+        [
+          "maze-05"
+        ],
+        [
+          "maze-07"
+        ],
+        [
+          "maze-08"
+        ],
+        [
+          "maze-10"
+        ],
+        [
+          "maze-15"
+        ],
+        [
+          "maze-11",
+          "maze-12"
+        ],
+        [
+          "maze-13"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "1:1",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "0:2"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 13,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0667,
+      "longestForcedRun": 1,
+      "meanChoices": 3.733,
+      "medianChoices": 4
+    },
+    {
+      "policy": "region-change",
+      "sequence": [
+        "maze-03",
+        "maze-09",
+        "maze-13",
+        "maze-02",
+        "maze-01",
+        "maze-14",
+        "maze-06",
+        "maze-04",
+        "maze-05",
+        "maze-07",
+        "maze-08",
+        "maze-15",
+        "maze-10",
+        "maze-11",
+        "maze-12"
+      ],
+      "choiceCounts": [
+        4,
+        4,
+        4,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        4,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "maze-01",
+          "maze-02",
+          "maze-03",
+          "maze-04"
+        ],
+        [
+          "maze-09"
+        ],
+        [
+          "maze-13"
+        ],
+        [],
+        [],
+        [
+          "maze-06",
+          "maze-14"
+        ],
+        [],
+        [],
+        [
+          "maze-05"
+        ],
+        [
+          "maze-07"
+        ],
+        [
+          "maze-08"
+        ],
+        [
+          "maze-10",
+          "maze-15"
+        ],
+        [],
+        [
+          "maze-11",
+          "maze-12"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "1:1",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2"
+        ],
+        [],
+        [],
+        [
+          "0:0",
+          "2:0"
+        ],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [
+          "2:2"
+        ],
+        []
+      ],
+      "regionChanges": 12,
+      "forcedMoves": 6,
+      "forcedMoveRate": 0.4,
+      "longestForcedRun": 4,
+      "meanChoices": 2.133,
+      "medianChoices": 2
+    }
+  ],
+  "removalOrderDiversity": 0.1981
+}

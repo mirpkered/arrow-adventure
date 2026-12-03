@@ -24,6 +24,12 @@ Open **Select Level → Mechanics Lab** for ten isolated experiments in four gro
 
 Both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_MECHANICS_LAB=true` are required. The current prelaunch production build enables both. Setting the lab flag to `false` removes the lab independently; setting both flags to `false` builds the public-launch variant. Artifact checks verify the active lab catalog is absent from that disabled build. QA remains paused.
 
+## Design Lab (prelaunch)
+
+Open **Select Level → Design Lab** to play six independent-route composition experiments. The Design Lab is for evaluating visual and logical tangling; the Mechanics Lab remains the separate behavior regression collection. The Design Lab boards start fresh with three hearts, support pause/restart/settings/zoom/pan, and never change campaign saves or completion credit. The six frozen experiments range from 8×8/9 arrows to a 16×16/22-arrow combined-mechanics prototype. They are experimental boards, not approved Adventure Mode levels.
+
+`VITE_ENABLE_DESIGN_LAB=true` enables this collection only when `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true`. It is independently disabled with `VITE_ENABLE_DESIGN_LAB=false`; turning off Level Select excludes both labs regardless of their individual flags. The release workflow builds and verifies the independent flag combinations and the all-temporary-features-disabled public variant. See [Round 16B](docs/ROUND_16B_DESIGN_LAB.md), [independent route authoring](docs/INDEPENDENT_ROUTE_AUTHORING.md), and the [static preview collection](docs/previews/round-16b-design-lab/).
+
 The Mechanics Lab remains a separate collection of ten isolated experiments. Permanent campaign levels 12–20 now use the same approved countdown, portal, and black-hole simulation rules; lab test progress still never enters normal campaign saving. See the [Round 16 report](docs/ROUND_16_ADVENTURE_MECHANICS.md), [mechanic solvability proof](docs/MECHANICS_SOLVABILITY.md), and [Round 15A lab documentation](docs/ROUND_15A_MECHANICS_REFINEMENT.md).
 
 ## Local development and validation
@@ -49,7 +55,7 @@ npm run build
 
 To preview the prelaunch level selector locally, set `$env:VITE_ENABLE_PRELAUNCH_LEVEL_SELECT='true'` before running Vite or building. The production workflow sets this flag explicitly for the current prelaunch game and also builds a disabled public-launch variant to verify that the selector and test-session navigation are removed.
 
-Developer diagnostics and QA Prototype Review are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. The temporary prelaunch Select Level is separate from those diagnostics: it lists active Adventure levels and, when its separate flag is enabled, opens the isolated Mechanics Lab. Historical prototypes and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
+Developer diagnostics and QA Prototype Review are available only in development or builds with `VITE_QA_MODE=true`; they are excluded from production bundles. The temporary prelaunch Select Level is separate from those diagnostics: it lists active Adventure levels and, when independently enabled, opens the isolated Mechanics Lab and Design Lab. Historical prototypes and the paused QA deployment are retained for future review, but are not part of Adventure Mode.
 
 ## Deployment
 

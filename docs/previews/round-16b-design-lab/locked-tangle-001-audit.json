@@ -1,0 +1,1690 @@
+{
+  "id": "design-locked-tangle-001",
+  "fingerprint": "e26a154bb6ba6096c74f45d91923b15a71f00172c2f7003b008455f64e07c6e1",
+  "method": "monotonic-mechanics-certificate",
+  "exact": false,
+  "stateEnumeration": false,
+  "initialActions": 7,
+  "completeGuarantee": true,
+  "witness": [
+    "locked-01",
+    "locked-03",
+    "locked-07",
+    "locked-09",
+    "locked-02",
+    "locked-13",
+    "locked-16",
+    "locked-17",
+    "locked-18",
+    "locked-05",
+    "locked-11",
+    "locked-19",
+    "locked-04",
+    "locked-08",
+    "locked-20",
+    "locked-06",
+    "locked-10",
+    "locked-12",
+    "locked-14",
+    "locked-15"
+  ],
+  "witnessOutcomes": [
+    {
+      "arrowId": "locked-01",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 1
+    },
+    {
+      "arrowId": "locked-03",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 2
+    },
+    {
+      "arrowId": "locked-07",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 3
+    },
+    {
+      "arrowId": "locked-09",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 4
+    },
+    {
+      "arrowId": "locked-02",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 5
+    },
+    {
+      "arrowId": "locked-13",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 6
+    },
+    {
+      "arrowId": "locked-16",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 7
+    },
+    {
+      "arrowId": "locked-17",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 8
+    },
+    {
+      "arrowId": "locked-18",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 9
+    },
+    {
+      "arrowId": "locked-05",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 10
+    },
+    {
+      "arrowId": "locked-11",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 11
+    },
+    {
+      "arrowId": "locked-19",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 12
+    },
+    {
+      "arrowId": "locked-04",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 13
+    },
+    {
+      "arrowId": "locked-08",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 14
+    },
+    {
+      "arrowId": "locked-20",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 15
+    },
+    {
+      "arrowId": "locked-06",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 16
+    },
+    {
+      "arrowId": "locked-10",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 17
+    },
+    {
+      "arrowId": "locked-12",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 18
+    },
+    {
+      "arrowId": "locked-14",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 19
+    },
+    {
+      "arrowId": "locked-15",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 20
+    }
+  ],
+  "quality": {
+    "board": [
+      12,
+      12
+    ],
+    "arrowCount": 20,
+    "totalRouteLength": 88.497,
+    "routeLengths": [
+      1,
+      2,
+      2,
+      2.414,
+      2.414,
+      2.414,
+      3.414,
+      3.414,
+      3.828,
+      3.828,
+      3.828,
+      4.414,
+      4.828,
+      5.243,
+      5.828,
+      5.828,
+      6.657,
+      7.657,
+      8.243,
+      9.243
+    ],
+    "routeLengthBands": {
+      "short": 11,
+      "medium": 9,
+      "long": 0
+    },
+    "averageRouteLength": 4.425,
+    "medianRouteLength": 3.828,
+    "shortestRoute": 1,
+    "longestRoute": 9.242640687119286,
+    "turns": {
+      "total": 51,
+      "average": 2.55,
+      "distribution": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6
+      ]
+    },
+    "segmentCount": 74,
+    "segmentDirections": {
+      "E": 9,
+      "SE": 9,
+      "S": 10,
+      "SW": 8,
+      "W": 8,
+      "NW": 14,
+      "N": 12,
+      "NE": 4
+    },
+    "exitDirections": {
+      "NW": 4,
+      "N": 4,
+      "W": 3,
+      "E": 3,
+      "S": 4,
+      "SW": 2
+    },
+    "segmentDirectionEntropy": 2.931,
+    "segmentDirectionUniformity": 0.977,
+    "tailRegions": {
+      "0:0": 1,
+      "0:1": 1,
+      "0:2": 1,
+      "1:0": 1,
+      "1:1": 3,
+      "1:2": 3,
+      "2:0": 2,
+      "2:1": 3,
+      "2:2": 5
+    },
+    "headRegions": {
+      "0:0": 3,
+      "0:1": 1,
+      "0:2": 3,
+      "1:0": 1,
+      "1:2": 2,
+      "2:0": 2,
+      "2:1": 5,
+      "2:2": 3
+    },
+    "occupiedIntersections": 94,
+    "intersectionCoverage": 0.5562,
+    "sampledOccupiedCells": 93,
+    "cellCoverage": 0.6458,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "locked-01": 4,
+      "locked-02": 3,
+      "locked-03": 3,
+      "locked-04": 2,
+      "locked-05": 2,
+      "locked-06": 2,
+      "locked-07": 1,
+      "locked-08": 2,
+      "locked-09": 1,
+      "locked-10": 1,
+      "locked-11": 1,
+      "locked-12": 2,
+      "locked-13": 2,
+      "locked-14": 2,
+      "locked-15": 1,
+      "locked-16": 1,
+      "locked-17": 1,
+      "locked-18": 1,
+      "locked-19": 2,
+      "locked-20": 2
+    },
+    "interleavedPairs": 9,
+    "interleavedPairsPerArrow": 0.45,
+    "distinctNeighborPairs": 46,
+    "meanDistinctNeighborsPerArrow": 4.6,
+    "closeSegmentContacts": 223,
+    "parallelContacts": 59,
+    "bendAssociatedContacts": 201,
+    "neighborIdsByArrow": {
+      "locked-01": [
+        "locked-02",
+        "locked-03",
+        "locked-04",
+        "locked-13",
+        "locked-14",
+        "locked-15",
+        "locked-20"
+      ],
+      "locked-02": [
+        "locked-01",
+        "locked-07",
+        "locked-11",
+        "locked-13",
+        "locked-18"
+      ],
+      "locked-03": [
+        "locked-01",
+        "locked-04",
+        "locked-05",
+        "locked-06",
+        "locked-08",
+        "locked-20"
+      ],
+      "locked-04": [
+        "locked-01",
+        "locked-03",
+        "locked-08",
+        "locked-10",
+        "locked-11",
+        "locked-13",
+        "locked-17",
+        "locked-18"
+      ],
+      "locked-05": [
+        "locked-03",
+        "locked-06",
+        "locked-08",
+        "locked-16",
+        "locked-20"
+      ],
+      "locked-06": [
+        "locked-03",
+        "locked-05",
+        "locked-08",
+        "locked-09"
+      ],
+      "locked-07": [
+        "locked-02",
+        "locked-12",
+        "locked-18"
+      ],
+      "locked-08": [
+        "locked-03",
+        "locked-04",
+        "locked-05",
+        "locked-06",
+        "locked-09",
+        "locked-10",
+        "locked-17"
+      ],
+      "locked-09": [
+        "locked-06",
+        "locked-08",
+        "locked-17",
+        "locked-19"
+      ],
+      "locked-10": [
+        "locked-04",
+        "locked-08",
+        "locked-11",
+        "locked-17",
+        "locked-18"
+      ],
+      "locked-11": [
+        "locked-02",
+        "locked-04",
+        "locked-10",
+        "locked-12",
+        "locked-18",
+        "locked-19"
+      ],
+      "locked-12": [
+        "locked-07",
+        "locked-11",
+        "locked-18"
+      ],
+      "locked-13": [
+        "locked-01",
+        "locked-02",
+        "locked-04"
+      ],
+      "locked-14": [
+        "locked-01",
+        "locked-15"
+      ],
+      "locked-15": [
+        "locked-01",
+        "locked-14"
+      ],
+      "locked-16": [
+        "locked-05"
+      ],
+      "locked-17": [
+        "locked-04",
+        "locked-08",
+        "locked-09",
+        "locked-10",
+        "locked-18",
+        "locked-19"
+      ],
+      "locked-18": [
+        "locked-02",
+        "locked-04",
+        "locked-07",
+        "locked-10",
+        "locked-11",
+        "locked-12",
+        "locked-17",
+        "locked-19"
+      ],
+      "locked-19": [
+        "locked-09",
+        "locked-11",
+        "locked-17",
+        "locked-18"
+      ],
+      "locked-20": [
+        "locked-01",
+        "locked-03",
+        "locked-05"
+      ]
+    },
+    "existingMetricBlockerLinks": 30,
+    "existingMetricDependencyDepth": 9,
+    "occupancyRatio": 0.6146,
+    "adjacentGridPathRatio": 0.585
+  },
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 30,
+    "edges": [
+      {
+        "blockedArrow": "locked-04",
+        "blockingArrow": "locked-17"
+      },
+      {
+        "blockedArrow": "locked-04",
+        "blockingArrow": "locked-19"
+      },
+      {
+        "blockedArrow": "locked-06",
+        "blockingArrow": "locked-03"
+      },
+      {
+        "blockedArrow": "locked-06",
+        "blockingArrow": "locked-20"
+      },
+      {
+        "blockedArrow": "locked-08",
+        "blockingArrow": "locked-02"
+      },
+      {
+        "blockedArrow": "locked-08",
+        "blockingArrow": "locked-04"
+      },
+      {
+        "blockedArrow": "locked-10",
+        "blockingArrow": "locked-01"
+      },
+      {
+        "blockedArrow": "locked-10",
+        "blockingArrow": "locked-03"
+      },
+      {
+        "blockedArrow": "locked-10",
+        "blockingArrow": "locked-04"
+      },
+      {
+        "blockedArrow": "locked-10",
+        "blockingArrow": "locked-20"
+      },
+      {
+        "blockedArrow": "locked-11",
+        "blockingArrow": "locked-18"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-04"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-05"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-06"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-08"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-10"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-11"
+      },
+      {
+        "blockedArrow": "locked-12",
+        "blockingArrow": "locked-18"
+      },
+      {
+        "blockedArrow": "locked-13",
+        "blockingArrow": "locked-02"
+      },
+      {
+        "blockedArrow": "locked-14",
+        "blockingArrow": "locked-01"
+      },
+      {
+        "blockedArrow": "locked-14",
+        "blockingArrow": "locked-02"
+      },
+      {
+        "blockedArrow": "locked-14",
+        "blockingArrow": "locked-07"
+      },
+      {
+        "blockedArrow": "locked-14",
+        "blockingArrow": "locked-12"
+      },
+      {
+        "blockedArrow": "locked-14",
+        "blockingArrow": "locked-13"
+      },
+      {
+        "blockedArrow": "locked-15",
+        "blockingArrow": "locked-14"
+      },
+      {
+        "blockedArrow": "locked-18",
+        "blockingArrow": "locked-09"
+      },
+      {
+        "blockedArrow": "locked-18",
+        "blockingArrow": "locked-17"
+      },
+      {
+        "blockedArrow": "locked-19",
+        "blockingArrow": "locked-02"
+      },
+      {
+        "blockedArrow": "locked-19",
+        "blockingArrow": "locked-11"
+      },
+      {
+        "blockedArrow": "locked-19",
+        "blockingArrow": "locked-18"
+      }
+    ],
+    "fanIn": {
+      "0": 9,
+      "1": 3,
+      "2": 4,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "7": 1
+    },
+    "fanOut": {
+      "0": 2,
+      "1": 10,
+      "2": 5,
+      "3": 2,
+      "4": 1
+    },
+    "arrowsWithMultipleBlockers": 8,
+    "arrowsUnlockingMultiple": 8,
+    "dependencyDepth": 8,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 20,
+    "dependencyDepthFraction": 0.4,
+    "crossRegionDependencyLinks": 24,
+    "components": [
+      19,
+      1
+    ],
+    "componentCount": 2,
+    "perArrow": {
+      "locked-01": {
+        "blockers": [],
+        "unlocks": [
+          "locked-10",
+          "locked-14"
+        ],
+        "depth": 4
+      },
+      "locked-02": {
+        "blockers": [],
+        "unlocks": [
+          "locked-08",
+          "locked-13",
+          "locked-14",
+          "locked-19"
+        ],
+        "depth": 6
+      },
+      "locked-03": {
+        "blockers": [],
+        "unlocks": [
+          "locked-06",
+          "locked-10"
+        ],
+        "depth": 4
+      },
+      "locked-04": {
+        "blockers": [
+          "locked-17",
+          "locked-19"
+        ],
+        "unlocks": [
+          "locked-08",
+          "locked-10",
+          "locked-12"
+        ],
+        "depth": 4
+      },
+      "locked-05": {
+        "blockers": [],
+        "unlocks": [
+          "locked-12"
+        ],
+        "depth": 3
+      },
+      "locked-06": {
+        "blockers": [
+          "locked-03",
+          "locked-20"
+        ],
+        "unlocks": [
+          "locked-12"
+        ],
+        "depth": 3
+      },
+      "locked-07": {
+        "blockers": [],
+        "unlocks": [
+          "locked-14"
+        ],
+        "depth": 2
+      },
+      "locked-08": {
+        "blockers": [
+          "locked-02",
+          "locked-04"
+        ],
+        "unlocks": [
+          "locked-12"
+        ],
+        "depth": 3
+      },
+      "locked-09": {
+        "blockers": [],
+        "unlocks": [
+          "locked-18"
+        ],
+        "depth": 8
+      },
+      "locked-10": {
+        "blockers": [
+          "locked-01",
+          "locked-03",
+          "locked-04",
+          "locked-20"
+        ],
+        "unlocks": [
+          "locked-12"
+        ],
+        "depth": 3
+      },
+      "locked-11": {
+        "blockers": [
+          "locked-18"
+        ],
+        "unlocks": [
+          "locked-12",
+          "locked-19"
+        ],
+        "depth": 6
+      },
+      "locked-12": {
+        "blockers": [
+          "locked-04",
+          "locked-05",
+          "locked-06",
+          "locked-08",
+          "locked-10",
+          "locked-11",
+          "locked-18"
+        ],
+        "unlocks": [
+          "locked-14"
+        ],
+        "depth": 2
+      },
+      "locked-13": {
+        "blockers": [
+          "locked-02"
+        ],
+        "unlocks": [
+          "locked-14"
+        ],
+        "depth": 2
+      },
+      "locked-14": {
+        "blockers": [
+          "locked-01",
+          "locked-02",
+          "locked-07",
+          "locked-12",
+          "locked-13"
+        ],
+        "unlocks": [
+          "locked-15"
+        ],
+        "depth": 1
+      },
+      "locked-15": {
+        "blockers": [
+          "locked-14"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "locked-16": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      },
+      "locked-17": {
+        "blockers": [],
+        "unlocks": [
+          "locked-04",
+          "locked-18"
+        ],
+        "depth": 8
+      },
+      "locked-18": {
+        "blockers": [
+          "locked-09",
+          "locked-17"
+        ],
+        "unlocks": [
+          "locked-11",
+          "locked-12",
+          "locked-19"
+        ],
+        "depth": 7
+      },
+      "locked-19": {
+        "blockers": [
+          "locked-02",
+          "locked-11",
+          "locked-18"
+        ],
+        "unlocks": [
+          "locked-04"
+        ],
+        "depth": 5
+      },
+      "locked-20": {
+        "blockers": [],
+        "unlocks": [
+          "locked-06",
+          "locked-10"
+        ],
+        "depth": 4
+      }
+    }
+  },
+  "traces": [
+    {
+      "policy": "uppermost",
+      "sequence": [
+        "locked-01",
+        "locked-07",
+        "locked-20",
+        "locked-03",
+        "locked-02",
+        "locked-13",
+        "locked-17",
+        "locked-06",
+        "locked-09",
+        "locked-18",
+        "locked-11",
+        "locked-19",
+        "locked-04",
+        "locked-10",
+        "locked-08",
+        "locked-05",
+        "locked-12",
+        "locked-14",
+        "locked-15",
+        "locked-16"
+      ],
+      "choiceCounts": [
+        7,
+        6,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        7,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "locked-01",
+          "locked-03",
+          "locked-07",
+          "locked-09",
+          "locked-16",
+          "locked-17",
+          "locked-20"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-02",
+          "locked-06"
+        ],
+        [
+          "locked-13"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-05",
+          "locked-18"
+        ],
+        [
+          "locked-11"
+        ],
+        [
+          "locked-19"
+        ],
+        [
+          "locked-04"
+        ],
+        [
+          "locked-08",
+          "locked-10"
+        ],
+        [],
+        [],
+        [
+          "locked-12"
+        ],
+        [
+          "locked-14"
+        ],
+        [
+          "locked-15"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:1",
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:0"
+        ],
+        []
+      ],
+      "regionChanges": 14,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.05,
+      "longestForcedRun": 1,
+      "meanChoices": 3.45,
+      "medianChoices": 3
+    },
+    {
+      "policy": "leftmost",
+      "sequence": [
+        "locked-20",
+        "locked-16",
+        "locked-01",
+        "locked-03",
+        "locked-02",
+        "locked-13",
+        "locked-06",
+        "locked-07",
+        "locked-09",
+        "locked-05",
+        "locked-17",
+        "locked-18",
+        "locked-11",
+        "locked-19",
+        "locked-04",
+        "locked-08",
+        "locked-10",
+        "locked-12",
+        "locked-14",
+        "locked-15"
+      ],
+      "choiceCounts": [
+        7,
+        6,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        7,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "locked-01",
+          "locked-03",
+          "locked-07",
+          "locked-09",
+          "locked-16",
+          "locked-17",
+          "locked-20"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-02",
+          "locked-06"
+        ],
+        [
+          "locked-13"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-05"
+        ],
+        [],
+        [
+          "locked-18"
+        ],
+        [
+          "locked-11"
+        ],
+        [
+          "locked-19"
+        ],
+        [
+          "locked-04"
+        ],
+        [
+          "locked-08",
+          "locked-10"
+        ],
+        [],
+        [
+          "locked-12"
+        ],
+        [
+          "locked-14"
+        ],
+        [
+          "locked-15"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:1",
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:0"
+        ]
+      ],
+      "regionChanges": 15,
+      "forcedMoves": 9,
+      "forcedMoveRate": 0.45,
+      "longestForcedRun": 5,
+      "meanChoices": 2.7,
+      "medianChoices": 2
+    },
+    {
+      "policy": "seeded-random",
+      "seed": 160603,
+      "sequence": [
+        "locked-16",
+        "locked-20",
+        "locked-01",
+        "locked-07",
+        "locked-17",
+        "locked-02",
+        "locked-03",
+        "locked-09",
+        "locked-18",
+        "locked-11",
+        "locked-05",
+        "locked-13",
+        "locked-06",
+        "locked-19",
+        "locked-04",
+        "locked-10",
+        "locked-08",
+        "locked-12",
+        "locked-14",
+        "locked-15"
+      ],
+      "choiceCounts": [
+        7,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        7,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "locked-01",
+          "locked-03",
+          "locked-07",
+          "locked-09",
+          "locked-16",
+          "locked-17",
+          "locked-20"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-02"
+        ],
+        [],
+        [
+          "locked-13"
+        ],
+        [
+          "locked-06"
+        ],
+        [
+          "locked-18"
+        ],
+        [
+          "locked-05",
+          "locked-11"
+        ],
+        [
+          "locked-19"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-04"
+        ],
+        [
+          "locked-08",
+          "locked-10"
+        ],
+        [],
+        [
+          "locked-12"
+        ],
+        [
+          "locked-14"
+        ],
+        [
+          "locked-15"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:1",
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:0"
+        ],
+        [],
+        [
+          "1:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:0"
+        ]
+      ],
+      "regionChanges": 17,
+      "forcedMoves": 6,
+      "forcedMoveRate": 0.3,
+      "longestForcedRun": 4,
+      "meanChoices": 2.95,
+      "medianChoices": 3
+    },
+    {
+      "policy": "unlock-most",
+      "sequence": [
+        "locked-01",
+        "locked-03",
+        "locked-20",
+        "locked-06",
+        "locked-02",
+        "locked-07",
+        "locked-09",
+        "locked-17",
+        "locked-18",
+        "locked-11",
+        "locked-19",
+        "locked-04",
+        "locked-05",
+        "locked-08",
+        "locked-10",
+        "locked-12",
+        "locked-13",
+        "locked-14",
+        "locked-15",
+        "locked-16"
+      ],
+      "choiceCounts": [
+        7,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        7,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "locked-01",
+          "locked-03",
+          "locked-07",
+          "locked-09",
+          "locked-16",
+          "locked-17",
+          "locked-20"
+        ],
+        [],
+        [],
+        [
+          "locked-06"
+        ],
+        [
+          "locked-02"
+        ],
+        [
+          "locked-13"
+        ],
+        [],
+        [],
+        [
+          "locked-18"
+        ],
+        [
+          "locked-05",
+          "locked-11"
+        ],
+        [
+          "locked-19"
+        ],
+        [
+          "locked-04"
+        ],
+        [
+          "locked-08",
+          "locked-10"
+        ],
+        [],
+        [],
+        [
+          "locked-12"
+        ],
+        [],
+        [
+          "locked-14"
+        ],
+        [
+          "locked-15"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:1",
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "1:0"
+        ],
+        [],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [],
+        [
+          "2:0"
+        ],
+        [],
+        [
+          "0:0"
+        ],
+        [
+          "0:0"
+        ],
+        []
+      ],
+      "regionChanges": 14,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.05,
+      "longestForcedRun": 1,
+      "meanChoices": 3.85,
+      "medianChoices": 4
+    },
+    {
+      "policy": "region-change",
+      "sequence": [
+        "locked-01",
+        "locked-20",
+        "locked-16",
+        "locked-03",
+        "locked-02",
+        "locked-06",
+        "locked-13",
+        "locked-07",
+        "locked-09",
+        "locked-05",
+        "locked-17",
+        "locked-18",
+        "locked-11",
+        "locked-19",
+        "locked-04",
+        "locked-08",
+        "locked-10",
+        "locked-12",
+        "locked-14",
+        "locked-15"
+      ],
+      "choiceCounts": [
+        7,
+        6,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        7,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "locked-01",
+          "locked-03",
+          "locked-07",
+          "locked-09",
+          "locked-16",
+          "locked-17",
+          "locked-20"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-02",
+          "locked-06"
+        ],
+        [
+          "locked-13"
+        ],
+        [],
+        [],
+        [],
+        [
+          "locked-05"
+        ],
+        [],
+        [
+          "locked-18"
+        ],
+        [
+          "locked-11"
+        ],
+        [
+          "locked-19"
+        ],
+        [
+          "locked-04"
+        ],
+        [
+          "locked-08",
+          "locked-10"
+        ],
+        [],
+        [
+          "locked-12"
+        ],
+        [
+          "locked-14"
+        ],
+        [
+          "locked-15"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:1",
+          "2:0",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:0"
+        ]
+      ],
+      "regionChanges": 16,
+      "forcedMoves": 9,
+      "forcedMoveRate": 0.45,
+      "longestForcedRun": 5,
+      "meanChoices": 2.7,
+      "medianChoices": 2
+    }
+  ],
+  "removalOrderDiversity": 0.1547
+}

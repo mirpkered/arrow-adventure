@@ -1,0 +1,797 @@
+{
+  "schema": "round16b-design-lab-quality-v1",
+  "source": "frozen Design Lab content and renderer-generated offline audits",
+  "notes": [
+    "Exact reachable-state counts are reported only for exhaustive audits.",
+    "Static blocker-DAG and monotonic-mechanics validations are complete certificates, not state counts.",
+    "Contact and interleaving measures are geometry heuristics; proximity does not prove visual or logical tangling.",
+    "Removal-sequence results sample deterministic legal policies and do not predict human enjoyment."
+  ],
+  "levels": [
+    {
+      "id": "design-nested-tangle-001",
+      "title": "Nested Tangle",
+      "group": "Nested Routes",
+      "construction": "Deterministic diagonal-hook composition (seed 161630); independently generated routes, then frozen.",
+      "fingerprint": "ac44fe675ac9eb4431937dd62dc3b0bf7819b06253a164e3fa977c88c669c571",
+      "board": [
+        8,
+        8
+      ],
+      "arrowCount": 9,
+      "devices": [],
+      "validation": {
+        "method": "exact-reachable-state-enumeration",
+        "completeGuarantee": true,
+        "exhaustive": true,
+        "reachableStates": 49,
+        "legalTransitions": 116,
+        "witnessLength": 9,
+        "initialLegalActions": 3,
+        "outcomeCounts": {},
+        "portalTraversalsInWitness": 0,
+        "countdownUnlocks": []
+      },
+      "geometry": {
+        "routeLengths": [
+          1,
+          2,
+          2.414,
+          3.414,
+          3.828,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ],
+        "routeLengthBands": {
+          "short": 5,
+          "medium": 4,
+          "long": 0
+        },
+        "totalRouteLength": 41.87,
+        "averageRouteLength": 4.652,
+        "medianRouteLength": 3.828,
+        "turns": {
+          "total": 24,
+          "average": 2.667,
+          "distribution": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        "exitDirections": {
+          "SW": 2,
+          "S": 2,
+          "SE": 1,
+          "NE": 2,
+          "E": 2
+        },
+        "segmentDirectionEntropy": 2.911,
+        "intersectionCoverage": 0.5309,
+        "cellCoverage": 0.6875,
+        "spatiallyCoveredRegions3x3": 8,
+        "emptyRegions4x4": 1,
+        "interleavedPairsHeuristic": 4,
+        "distinctNeighborPairs": 16,
+        "meanDistinctNeighborsPerArrow": 3.556,
+        "bendAssociatedContacts": 73
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 13,
+        "depth": 2,
+        "arrowsWithMultipleBlockers": 5,
+        "arrowsUnlockingMultiple": 4,
+        "crossRegionLinks": 12,
+        "componentCount": 1
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.1778,
+        "longestForcedRunObserved": 1,
+        "meanChoiceCount": 2.733,
+        "meanRegionChanges": 7.6,
+        "removalOrderDiversity": 0.2278
+      }
+    },
+    {
+      "id": "design-interlocking-maze-001",
+      "title": "Interlocking Maze",
+      "group": "Interlocking Routes",
+      "construction": "Deterministic diagonal independent-route composition (seed 161722); manually selected from screened variants.",
+      "fingerprint": "64abea9ad9f6310ab2d06213f922129f8684fbcdb2f05ad378a8eee04ce0bdd8",
+      "board": [
+        10,
+        10
+      ],
+      "arrowCount": 15,
+      "devices": [],
+      "validation": {
+        "method": "exact-reachable-state-enumeration",
+        "completeGuarantee": true,
+        "exhaustive": true,
+        "reachableStates": 174,
+        "legalTransitions": 473,
+        "witnessLength": 15,
+        "initialLegalActions": 4,
+        "outcomeCounts": {},
+        "portalTraversalsInWitness": 0,
+        "countdownUnlocks": []
+      },
+      "geometry": {
+        "routeLengths": [
+          1,
+          2,
+          2,
+          2,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          4.828,
+          5.243,
+          5.243,
+          5.414,
+          6.243,
+          7.657
+        ],
+        "routeLengthBands": {
+          "short": 9,
+          "medium": 6,
+          "long": 0
+        },
+        "totalRouteLength": 58.527,
+        "averageRouteLength": 3.902,
+        "medianRouteLength": 3.828,
+        "turns": {
+          "total": 32,
+          "average": 2.133,
+          "distribution": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ]
+        },
+        "exitDirections": {
+          "W": 1,
+          "E": 1,
+          "SW": 3,
+          "NE": 2,
+          "S": 4,
+          "N": 4
+        },
+        "segmentDirectionEntropy": 2.909,
+        "intersectionCoverage": 0.5289,
+        "cellCoverage": 0.62,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 1,
+        "interleavedPairsHeuristic": 5,
+        "distinctNeighborPairs": 30,
+        "meanDistinctNeighborsPerArrow": 4,
+        "bendAssociatedContacts": 108
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 26,
+        "depth": 5,
+        "arrowsWithMultipleBlockers": 7,
+        "arrowsUnlockingMultiple": 7,
+        "crossRegionLinks": 23,
+        "componentCount": 1
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.2,
+        "longestForcedRunObserved": 4,
+        "meanChoiceCount": 2.653,
+        "meanRegionChanges": 12,
+        "removalOrderDiversity": 0.1981
+      }
+    },
+    {
+      "id": "design-branching-tangle-001",
+      "title": "Branching Tangle",
+      "group": "Branching Dependencies",
+      "construction": "Hybrid: seed 161821 composition with four locally generated/refined routes (refinement seed 163910).",
+      "fingerprint": "22e315dc5e57cdf93bce0f41db9d2466e741626c471e9f2b6c7601d7daec3e42",
+      "board": [
+        12,
+        12
+      ],
+      "arrowCount": 20,
+      "devices": [],
+      "validation": {
+        "method": "static-blocker-dag",
+        "completeGuarantee": true,
+        "exhaustive": false,
+        "witnessLength": 20,
+        "initialLegalActions": 5,
+        "outcomeCounts": {},
+        "portalTraversalsInWitness": 0,
+        "countdownUnlocks": []
+      },
+      "geometry": {
+        "routeLengths": [
+          1,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          3.828,
+          4.828,
+          4.828,
+          4.828,
+          5.414,
+          6.243,
+          6.243,
+          7.243,
+          8.243,
+          10.071
+        ],
+        "routeLengthBands": {
+          "short": 11,
+          "medium": 9,
+          "long": 0
+        },
+        "totalRouteLength": 88.497,
+        "averageRouteLength": 4.425,
+        "medianRouteLength": 3.414,
+        "turns": {
+          "total": 52,
+          "average": 2.6,
+          "distribution": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ]
+        },
+        "exitDirections": {
+          "N": 4,
+          "E": 2,
+          "SW": 5,
+          "SE": 4,
+          "W": 1,
+          "NE": 2,
+          "S": 1,
+          "NW": 1
+        },
+        "segmentDirectionEntropy": 2.938,
+        "intersectionCoverage": 0.5562,
+        "cellCoverage": 0.6597,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 1,
+        "interleavedPairsHeuristic": 9,
+        "distinctNeighborPairs": 44,
+        "meanDistinctNeighborsPerArrow": 4.4,
+        "bendAssociatedContacts": 187
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 34,
+        "depth": 8,
+        "arrowsWithMultipleBlockers": 9,
+        "arrowsUnlockingMultiple": 9,
+        "crossRegionLinks": 24,
+        "componentCount": 1
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.19,
+        "longestForcedRunObserved": 2,
+        "meanChoiceCount": 2.67,
+        "meanRegionChanges": 15.4,
+        "removalOrderDiversity": 0.14
+      }
+    },
+    {
+      "id": "design-locked-tangle-001",
+      "title": "Locked Tangle",
+      "group": "Countdown Weave",
+      "construction": "Hybrid: seed 161822 composition; countdown positions chosen before final local route refinement (refinement seed 163911).",
+      "fingerprint": "e26a154bb6ba6096c74f45d91923b15a71f00172c2f7003b008455f64e07c6e1",
+      "board": [
+        12,
+        12
+      ],
+      "arrowCount": 20,
+      "devices": [
+        {
+          "id": "countdown-upper",
+          "kind": "countdown",
+          "at": {
+            "x": 8,
+            "y": 2
+          },
+          "initialCount": 4
+        },
+        {
+          "id": "countdown-lower",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 10
+          },
+          "initialCount": 9
+        }
+      ],
+      "validation": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "exhaustive": false,
+        "witnessLength": 20,
+        "initialLegalActions": 7,
+        "outcomeCounts": {
+          "exit": 20
+        },
+        "portalTraversalsInWitness": 0,
+        "countdownUnlocks": [
+          {
+            "id": "countdown-upper",
+            "value": 4,
+            "disappearsAfterSuccessfulRemovals": 4
+          },
+          {
+            "id": "countdown-lower",
+            "value": 9,
+            "disappearsAfterSuccessfulRemovals": 9
+          }
+        ]
+      },
+      "geometry": {
+        "routeLengths": [
+          1,
+          2,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          3.828,
+          4.414,
+          4.828,
+          5.243,
+          5.828,
+          5.828,
+          6.657,
+          7.657,
+          8.243,
+          9.243
+        ],
+        "routeLengthBands": {
+          "short": 11,
+          "medium": 9,
+          "long": 0
+        },
+        "totalRouteLength": 88.497,
+        "averageRouteLength": 4.425,
+        "medianRouteLength": 3.828,
+        "turns": {
+          "total": 51,
+          "average": 2.55,
+          "distribution": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6
+          ]
+        },
+        "exitDirections": {
+          "NW": 4,
+          "N": 4,
+          "W": 3,
+          "E": 3,
+          "S": 4,
+          "SW": 2
+        },
+        "segmentDirectionEntropy": 2.931,
+        "intersectionCoverage": 0.5562,
+        "cellCoverage": 0.6458,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairsHeuristic": 9,
+        "distinctNeighborPairs": 46,
+        "meanDistinctNeighborsPerArrow": 4.6,
+        "bendAssociatedContacts": 201
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 30,
+        "depth": 8,
+        "arrowsWithMultipleBlockers": 8,
+        "arrowsUnlockingMultiple": 8,
+        "crossRegionLinks": 24,
+        "componentCount": 2
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.26,
+        "longestForcedRunObserved": 5,
+        "meanChoiceCount": 3.13,
+        "meanRegionChanges": 15.2,
+        "removalOrderDiversity": 0.1547
+      }
+    },
+    {
+      "id": "design-portal-tangle-001",
+      "title": "Portal Tangle",
+      "group": "Portal Weave",
+      "construction": "Hybrid: seed 163802 independent-route composition; separated portal pair reserved and three routes locally refined (composition seed 163901).",
+      "fingerprint": "0b1da9ea891457894c45c5ccb061d5df0518d4b6e7ed8b888343227731668dd2",
+      "board": [
+        14,
+        14
+      ],
+      "arrowCount": 19,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 1,
+            "y": 10
+          },
+          "partner": "P"
+        }
+      ],
+      "validation": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "exhaustive": false,
+        "witnessLength": 19,
+        "initialLegalActions": 6,
+        "outcomeCounts": {
+          "exit": 19
+        },
+        "portalTraversalsInWitness": 3,
+        "countdownUnlocks": []
+      },
+      "geometry": {
+        "routeLengths": [
+          1,
+          2,
+          2.828,
+          3,
+          3.414,
+          3.828,
+          4.828,
+          4.828,
+          5.243,
+          5.414,
+          5.828,
+          6.243,
+          6.414,
+          7.243,
+          8.657,
+          10.071,
+          10.657,
+          12.071,
+          14.899
+        ],
+        "routeLengthBands": {
+          "short": 6,
+          "medium": 12,
+          "long": 1
+        },
+        "totalRouteLength": 118.468,
+        "averageRouteLength": 6.235,
+        "medianRouteLength": 5.414,
+        "turns": {
+          "total": 78,
+          "average": 4.105,
+          "distribution": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ]
+        },
+        "exitDirections": {
+          "SW": 2,
+          "NE": 2,
+          "W": 2,
+          "E": 4,
+          "SE": 1,
+          "S": 4,
+          "NW": 4
+        },
+        "segmentDirectionEntropy": 2.962,
+        "intersectionCoverage": 0.5244,
+        "cellCoverage": 0.6531,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairsHeuristic": 10,
+        "distinctNeighborPairs": 33,
+        "meanDistinctNeighborsPerArrow": 3.474,
+        "bendAssociatedContacts": 172
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 30,
+        "depth": 6,
+        "arrowsWithMultipleBlockers": 9,
+        "arrowsUnlockingMultiple": 9,
+        "crossRegionLinks": 23,
+        "componentCount": 2
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.1158,
+        "longestForcedRunObserved": 4,
+        "meanChoiceCount": 3.337,
+        "meanRegionChanges": 15.2,
+        "removalOrderDiversity": 0.2374
+      }
+    },
+    {
+      "id": "design-ultimate-knot-001",
+      "title": "The Ultimate Knot",
+      "group": "Combined Knot",
+      "construction": "Hybrid: seed 163951 composition; mechanic placements planned with the layout; six locally refined routes (refinement seed 163952).",
+      "fingerprint": "2330c37c37bb6146d485b040deb14e84c1cd5504aee96ee5256b0fb6d1f9ede0",
+      "board": [
+        16,
+        16
+      ],
+      "arrowCount": 22,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 14,
+            "y": 5
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 13
+          },
+          "partner": "P"
+        },
+        {
+          "id": "black-hole",
+          "kind": "hole",
+          "at": {
+            "x": 1,
+            "y": 5
+          }
+        },
+        {
+          "id": "countdown-1",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 1
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "countdown-2",
+          "kind": "countdown",
+          "at": {
+            "x": 15,
+            "y": 11
+          },
+          "initialCount": 15
+        }
+      ],
+      "validation": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "exhaustive": false,
+        "witnessLength": 22,
+        "initialLegalActions": 8,
+        "outcomeCounts": {
+          "exit": 21,
+          "absorbed": 1
+        },
+        "portalTraversalsInWitness": 2,
+        "countdownUnlocks": [
+          {
+            "id": "countdown-1",
+            "value": 5,
+            "disappearsAfterSuccessfulRemovals": 5
+          },
+          {
+            "id": "countdown-2",
+            "value": 15,
+            "disappearsAfterSuccessfulRemovals": 15
+          }
+        ]
+      },
+      "geometry": {
+        "routeLengths": [
+          1.414,
+          2.414,
+          2.414,
+          2.414,
+          3,
+          3.414,
+          3.414,
+          3.828,
+          4.828,
+          4.828,
+          5.243,
+          5.414,
+          6.243,
+          6.243,
+          6.828,
+          7.243,
+          7.243,
+          8.243,
+          9.657,
+          10.657,
+          12.899,
+          14.485
+        ],
+        "routeLengthBands": {
+          "short": 8,
+          "medium": 13,
+          "long": 1
+        },
+        "totalRouteLength": 132.368,
+        "averageRouteLength": 6.017,
+        "medianRouteLength": 5.243,
+        "turns": {
+          "total": 83,
+          "average": 3.773,
+          "distribution": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            9,
+            10
+          ]
+        },
+        "exitDirections": {
+          "NW": 4,
+          "SE": 3,
+          "SW": 2,
+          "NE": 3,
+          "W": 3,
+          "E": 5,
+          "N": 2
+        },
+        "segmentDirectionEntropy": 2.962,
+        "intersectionCoverage": 0.4567,
+        "cellCoverage": 0.5391,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairsHeuristic": 17,
+        "distinctNeighborPairs": 51,
+        "meanDistinctNeighborsPerArrow": 4.636,
+        "bendAssociatedContacts": 293
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "links": 35,
+        "depth": 5,
+        "arrowsWithMultipleBlockers": 9,
+        "arrowsUnlockingMultiple": 9,
+        "crossRegionLinks": 27,
+        "componentCount": 5
+      },
+      "sampledLegalPlay": {
+        "kind": "deterministic policy samples; not exhaustive and not a human-difficulty measure",
+        "policies": 5,
+        "meanForcedMoveRate": 0.0818,
+        "longestForcedRunObserved": 2,
+        "meanChoiceCount": 4.955,
+        "meanRegionChanges": 19.2,
+        "removalOrderDiversity": 0.2329
+      }
+    }
+  ]
+}

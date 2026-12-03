@@ -9,6 +9,7 @@ const productionBuildVerifier = read('../scripts/verify-production-build.mjs');
 const productionDeployVerifier = read('../scripts/verify-production-deployment.mjs');
 const productionStamp = read('../scripts/stamp-production-build.mjs');
 const levelSelectBuildVerifier = read('../scripts/verify-prelaunch-level-select.mjs');
+const designLabBuildVerifier = read('../scripts/verify-design-lab-build.mjs');
 
 describe('production-only release pipeline', () => {
   it('tests, typechecks, builds, and deploys the exact main revision without consulting QA', () => {
@@ -20,6 +21,13 @@ describe('production-only release pipeline', () => {
     expect(pagesWorkflow).toContain('npm run build -- --base=/arrow-adventure/');
     expect(pagesWorkflow).toContain("VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'");
     expect(pagesWorkflow).toContain("VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'");
+    expect(pagesWorkflow.match(/VITE_ENABLE_DESIGN_LAB:/g)?.length).toBeGreaterThanOrEqual(4);
+    expect(pagesWorkflow).toContain("VITE_ENABLE_DESIGN_LAB: 'true'");
+    expect(pagesWorkflow).toContain("VITE_ENABLE_DESIGN_LAB: 'false'");
+    expect(pagesWorkflow).toMatch(/name: Build with labs requested[\s\S]*?env:\s+VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'\s+VITE_ENABLE_MECHANICS_LAB: 'true'\s+VITE_ENABLE_DESIGN_LAB: 'true'/);
+    expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist-labs-without-selector disabled');
+    expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist enabled');
+    expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist-prelaunch-disabled disabled');
     expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled');
     expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist enabled');
     expect(levelSelectBuildVerifier).toContain('Public-launch build');
@@ -58,5 +66,11 @@ describe('production-only release pipeline', () => {
     }
     expect(productionBuildVerifier).toContain('site.webmanifest');
     expect(productionBuildVerifier).toContain('qaModulesExcluded: true');
+  });
+
+  it('keeps Design Lab behind its own prelaunch flag and excludes all six entries from disabled builds',()=>{
+    expect(designLabBuildVerifier).toContain('design-nested-tangle-001');
+    expect(designLabBuildVerifier).toContain('design-ultimate-knot-001');
+    expect(designLabBuildVerifier).toContain("content.includes('data-action=\"design-lab\"')");
   });
 });

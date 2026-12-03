@@ -1,5 +1,9 @@
 # Arrow Adventure Roadmap
 
+## Round 16B: independent-route Design Lab
+
+Six temporary Design Lab experiments now demonstrate independently shaped route composition, from Nested Tangle (8×8/9 arrows) to The Ultimate Knot (16×16/22 arrows). The boards use deterministic candidate construction and local refinements; mechanic positions are planned with the route field. Every experiment has complete validation and a replayed witness. This is playable design research, not new permanent campaign content. The 20 campaign levels, ten Mechanics Lab experiments, schema v5, and completion credit remain unchanged. The Design Lab is controlled by `VITE_ENABLE_DESIGN_LAB` and requires the temporary Level Select flag. The final 20×20/55–75-arrow capstone target remains future work; the completed combined prototype is 16×16/22. See [Round 16B](ROUND_16B_DESIGN_LAB.md), [authoring method](INDEPENDENT_ROUTE_AUTHORING.md), and [quality records](round16b-final-quality.json).
+
 ## Round 16: permanent campaign mechanics and Levels 12–20
 
 The approved countdown blockers, reciprocal multidirectional portals, and black holes are now supported in permanent Adventure Mode levels 12–20. The original eleven levels remain frozen. Permanent mechanics are independent of the temporary Level Select and Mechanics Lab feature flags; the lab remains isolated and can still be disabled without removing campaign simulation. The nine new puzzles range from 7×7/10 arrows to 20×20/70 arrows. Levels 12, 14, and 16 use exact state-aware enumeration (457 reachable states and 1,353 transitions combined). Levels 13, 15, and 17–20 use the complete monotonic-mechanics certificate, replaying a frozen witness through the shared simulator; see [the Round 16 report](ROUND_16_ADVENTURE_MECHANICS.md) and [proof assumptions](MECHANICS_SOLVABILITY.md). The new rendered SVGs are static previews; physical iPhone review remains required.

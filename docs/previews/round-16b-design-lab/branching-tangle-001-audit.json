@@ -1,0 +1,1583 @@
+{
+  "id": "design-branching-tangle-001",
+  "fingerprint": "22e315dc5e57cdf93bce0f41db9d2466e741626c471e9f2b6c7601d7daec3e42",
+  "method": "static-blocker-dag",
+  "exact": false,
+  "stateEnumeration": false,
+  "blockerEdges": 34,
+  "initialActions": 5,
+  "completeGuarantee": true,
+  "witness": [
+    "branch-02",
+    "branch-08",
+    "branch-09",
+    "branch-13",
+    "branch-20",
+    "branch-04",
+    "branch-05",
+    "branch-18",
+    "branch-01",
+    "branch-06",
+    "branch-11",
+    "branch-12",
+    "branch-17",
+    "branch-03",
+    "branch-07",
+    "branch-15",
+    "branch-19",
+    "branch-10",
+    "branch-14",
+    "branch-16"
+  ],
+  "quality": {
+    "board": [
+      12,
+      12
+    ],
+    "arrowCount": 20,
+    "totalRouteLength": 88.497,
+    "routeLengths": [
+      1,
+      2,
+      2.414,
+      2.414,
+      2.414,
+      2.828,
+      3.414,
+      3.414,
+      3.414,
+      3.414,
+      3.828,
+      4.828,
+      4.828,
+      4.828,
+      5.414,
+      6.243,
+      6.243,
+      7.243,
+      8.243,
+      10.071
+    ],
+    "routeLengthBands": {
+      "short": 11,
+      "medium": 9,
+      "long": 0
+    },
+    "averageRouteLength": 4.425,
+    "medianRouteLength": 3.414,
+    "shortestRoute": 1,
+    "longestRoute": 10.071067811865476,
+    "turns": {
+      "total": 52,
+      "average": 2.6,
+      "distribution": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6
+      ]
+    },
+    "segmentCount": 74,
+    "segmentDirections": {
+      "E": 9,
+      "SE": 5,
+      "S": 10,
+      "SW": 10,
+      "W": 7,
+      "NW": 13,
+      "N": 13,
+      "NE": 7
+    },
+    "exitDirections": {
+      "N": 4,
+      "E": 2,
+      "SW": 5,
+      "SE": 4,
+      "W": 1,
+      "NE": 2,
+      "S": 1,
+      "NW": 1
+    },
+    "segmentDirectionEntropy": 2.938,
+    "segmentDirectionUniformity": 0.979,
+    "tailRegions": {
+      "0:1": 1,
+      "0:2": 2,
+      "1:0": 2,
+      "1:1": 3,
+      "1:2": 3,
+      "2:0": 2,
+      "2:1": 6,
+      "2:2": 1
+    },
+    "headRegions": {
+      "0:0": 2,
+      "0:1": 1,
+      "0:2": 3,
+      "1:0": 1,
+      "1:1": 2,
+      "1:2": 2,
+      "2:0": 2,
+      "2:1": 4,
+      "2:2": 3
+    },
+    "occupiedIntersections": 94,
+    "intersectionCoverage": 0.5562,
+    "sampledOccupiedCells": 95,
+    "cellCoverage": 0.6597,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 1,
+    "routesCrossingRegionCounts": {
+      "branch-01": 4,
+      "branch-02": 4,
+      "branch-03": 3,
+      "branch-04": 2,
+      "branch-05": 2,
+      "branch-06": 2,
+      "branch-07": 1,
+      "branch-08": 2,
+      "branch-09": 2,
+      "branch-10": 1,
+      "branch-11": 2,
+      "branch-12": 2,
+      "branch-13": 1,
+      "branch-14": 1,
+      "branch-15": 1,
+      "branch-16": 1,
+      "branch-17": 1,
+      "branch-18": 2,
+      "branch-19": 2,
+      "branch-20": 1
+    },
+    "interleavedPairs": 9,
+    "interleavedPairsPerArrow": 0.45,
+    "distinctNeighborPairs": 44,
+    "meanDistinctNeighborsPerArrow": 4.4,
+    "closeSegmentContacts": 204,
+    "parallelContacts": 54,
+    "bendAssociatedContacts": 187,
+    "neighborIdsByArrow": {
+      "branch-01": [
+        "branch-03",
+        "branch-05",
+        "branch-12",
+        "branch-13",
+        "branch-15",
+        "branch-17",
+        "branch-18"
+      ],
+      "branch-02": [
+        "branch-05",
+        "branch-06",
+        "branch-08",
+        "branch-16"
+      ],
+      "branch-03": [
+        "branch-01",
+        "branch-04",
+        "branch-07",
+        "branch-09",
+        "branch-13",
+        "branch-15",
+        "branch-17",
+        "branch-19"
+      ],
+      "branch-04": [
+        "branch-03",
+        "branch-07",
+        "branch-19",
+        "branch-20"
+      ],
+      "branch-05": [
+        "branch-01",
+        "branch-02",
+        "branch-06",
+        "branch-15",
+        "branch-18"
+      ],
+      "branch-06": [
+        "branch-02",
+        "branch-05",
+        "branch-18"
+      ],
+      "branch-07": [
+        "branch-03",
+        "branch-04",
+        "branch-13",
+        "branch-17",
+        "branch-19"
+      ],
+      "branch-08": [
+        "branch-02",
+        "branch-10",
+        "branch-11",
+        "branch-16"
+      ],
+      "branch-09": [
+        "branch-03",
+        "branch-10",
+        "branch-14",
+        "branch-16",
+        "branch-20"
+      ],
+      "branch-10": [
+        "branch-08",
+        "branch-09",
+        "branch-11",
+        "branch-14",
+        "branch-16"
+      ],
+      "branch-11": [
+        "branch-08",
+        "branch-10",
+        "branch-16"
+      ],
+      "branch-12": [
+        "branch-01",
+        "branch-13"
+      ],
+      "branch-13": [
+        "branch-01",
+        "branch-03",
+        "branch-07",
+        "branch-12",
+        "branch-17"
+      ],
+      "branch-14": [
+        "branch-09",
+        "branch-10",
+        "branch-16",
+        "branch-20"
+      ],
+      "branch-15": [
+        "branch-01",
+        "branch-03",
+        "branch-05"
+      ],
+      "branch-16": [
+        "branch-02",
+        "branch-08",
+        "branch-09",
+        "branch-10",
+        "branch-11",
+        "branch-14"
+      ],
+      "branch-17": [
+        "branch-01",
+        "branch-03",
+        "branch-07",
+        "branch-13"
+      ],
+      "branch-18": [
+        "branch-01",
+        "branch-05",
+        "branch-06"
+      ],
+      "branch-19": [
+        "branch-03",
+        "branch-04",
+        "branch-07",
+        "branch-20"
+      ],
+      "branch-20": [
+        "branch-04",
+        "branch-09",
+        "branch-14",
+        "branch-19"
+      ]
+    },
+    "existingMetricBlockerLinks": 34,
+    "existingMetricDependencyDepth": 9,
+    "occupancyRatio": 0.6146,
+    "adjacentGridPathRatio": 0.4439
+  },
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 34,
+    "edges": [
+      {
+        "blockedArrow": "branch-01",
+        "blockingArrow": "branch-18"
+      },
+      {
+        "blockedArrow": "branch-03",
+        "blockingArrow": "branch-17"
+      },
+      {
+        "blockedArrow": "branch-04",
+        "blockingArrow": "branch-20"
+      },
+      {
+        "blockedArrow": "branch-05",
+        "blockingArrow": "branch-20"
+      },
+      {
+        "blockedArrow": "branch-06",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-06",
+        "blockingArrow": "branch-05"
+      },
+      {
+        "blockedArrow": "branch-07",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-07",
+        "blockingArrow": "branch-03"
+      },
+      {
+        "blockedArrow": "branch-07",
+        "blockingArrow": "branch-05"
+      },
+      {
+        "blockedArrow": "branch-07",
+        "blockingArrow": "branch-18"
+      },
+      {
+        "blockedArrow": "branch-10",
+        "blockingArrow": "branch-04"
+      },
+      {
+        "blockedArrow": "branch-10",
+        "blockingArrow": "branch-07"
+      },
+      {
+        "blockedArrow": "branch-10",
+        "blockingArrow": "branch-09"
+      },
+      {
+        "blockedArrow": "branch-10",
+        "blockingArrow": "branch-19"
+      },
+      {
+        "blockedArrow": "branch-11",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-11",
+        "blockingArrow": "branch-02"
+      },
+      {
+        "blockedArrow": "branch-11",
+        "blockingArrow": "branch-05"
+      },
+      {
+        "blockedArrow": "branch-11",
+        "blockingArrow": "branch-08"
+      },
+      {
+        "blockedArrow": "branch-12",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-12",
+        "blockingArrow": "branch-05"
+      },
+      {
+        "blockedArrow": "branch-12",
+        "blockingArrow": "branch-06"
+      },
+      {
+        "blockedArrow": "branch-14",
+        "blockingArrow": "branch-10"
+      },
+      {
+        "blockedArrow": "branch-15",
+        "blockingArrow": "branch-03"
+      },
+      {
+        "blockedArrow": "branch-15",
+        "blockingArrow": "branch-04"
+      },
+      {
+        "blockedArrow": "branch-15",
+        "blockingArrow": "branch-07"
+      },
+      {
+        "blockedArrow": "branch-16",
+        "blockingArrow": "branch-10"
+      },
+      {
+        "blockedArrow": "branch-17",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-17",
+        "blockingArrow": "branch-13"
+      },
+      {
+        "blockedArrow": "branch-17",
+        "blockingArrow": "branch-18"
+      },
+      {
+        "blockedArrow": "branch-18",
+        "blockingArrow": "branch-05"
+      },
+      {
+        "blockedArrow": "branch-18",
+        "blockingArrow": "branch-09"
+      },
+      {
+        "blockedArrow": "branch-19",
+        "blockingArrow": "branch-01"
+      },
+      {
+        "blockedArrow": "branch-19",
+        "blockingArrow": "branch-03"
+      },
+      {
+        "blockedArrow": "branch-19",
+        "blockingArrow": "branch-04"
+      }
+    ],
+    "fanIn": {
+      "0": 5,
+      "1": 6,
+      "2": 2,
+      "3": 4,
+      "4": 3
+    },
+    "fanOut": {
+      "0": 5,
+      "1": 6,
+      "2": 4,
+      "3": 3,
+      "5": 1,
+      "6": 1
+    },
+    "arrowsWithMultipleBlockers": 9,
+    "arrowsUnlockingMultiple": 9,
+    "dependencyDepth": 8,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 20,
+    "dependencyDepthFraction": 0.4,
+    "crossRegionDependencyLinks": 24,
+    "components": [
+      20
+    ],
+    "componentCount": 1,
+    "perArrow": {
+      "branch-01": {
+        "blockers": [
+          "branch-18"
+        ],
+        "unlocks": [
+          "branch-06",
+          "branch-07",
+          "branch-11",
+          "branch-12",
+          "branch-17",
+          "branch-19"
+        ],
+        "depth": 5
+      },
+      "branch-02": {
+        "blockers": [],
+        "unlocks": [
+          "branch-11"
+        ],
+        "depth": 1
+      },
+      "branch-03": {
+        "blockers": [
+          "branch-17"
+        ],
+        "unlocks": [
+          "branch-07",
+          "branch-15",
+          "branch-19"
+        ],
+        "depth": 3
+      },
+      "branch-04": {
+        "blockers": [
+          "branch-20"
+        ],
+        "unlocks": [
+          "branch-10",
+          "branch-15",
+          "branch-19"
+        ],
+        "depth": 3
+      },
+      "branch-05": {
+        "blockers": [
+          "branch-20"
+        ],
+        "unlocks": [
+          "branch-06",
+          "branch-07",
+          "branch-11",
+          "branch-12",
+          "branch-18"
+        ],
+        "depth": 7
+      },
+      "branch-06": {
+        "blockers": [
+          "branch-01",
+          "branch-05"
+        ],
+        "unlocks": [
+          "branch-12"
+        ],
+        "depth": 1
+      },
+      "branch-07": {
+        "blockers": [
+          "branch-01",
+          "branch-03",
+          "branch-05",
+          "branch-18"
+        ],
+        "unlocks": [
+          "branch-10",
+          "branch-15"
+        ],
+        "depth": 2
+      },
+      "branch-08": {
+        "blockers": [],
+        "unlocks": [
+          "branch-11"
+        ],
+        "depth": 1
+      },
+      "branch-09": {
+        "blockers": [],
+        "unlocks": [
+          "branch-10",
+          "branch-18"
+        ],
+        "depth": 7
+      },
+      "branch-10": {
+        "blockers": [
+          "branch-04",
+          "branch-07",
+          "branch-09",
+          "branch-19"
+        ],
+        "unlocks": [
+          "branch-14",
+          "branch-16"
+        ],
+        "depth": 1
+      },
+      "branch-11": {
+        "blockers": [
+          "branch-01",
+          "branch-02",
+          "branch-05",
+          "branch-08"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "branch-12": {
+        "blockers": [
+          "branch-01",
+          "branch-05",
+          "branch-06"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "branch-13": {
+        "blockers": [],
+        "unlocks": [
+          "branch-17"
+        ],
+        "depth": 5
+      },
+      "branch-14": {
+        "blockers": [
+          "branch-10"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "branch-15": {
+        "blockers": [
+          "branch-03",
+          "branch-04",
+          "branch-07"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "branch-16": {
+        "blockers": [
+          "branch-10"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "branch-17": {
+        "blockers": [
+          "branch-01",
+          "branch-13",
+          "branch-18"
+        ],
+        "unlocks": [
+          "branch-03"
+        ],
+        "depth": 4
+      },
+      "branch-18": {
+        "blockers": [
+          "branch-05",
+          "branch-09"
+        ],
+        "unlocks": [
+          "branch-01",
+          "branch-07",
+          "branch-17"
+        ],
+        "depth": 6
+      },
+      "branch-19": {
+        "blockers": [
+          "branch-01",
+          "branch-03",
+          "branch-04"
+        ],
+        "unlocks": [
+          "branch-10"
+        ],
+        "depth": 2
+      },
+      "branch-20": {
+        "blockers": [],
+        "unlocks": [
+          "branch-04",
+          "branch-05"
+        ],
+        "depth": 8
+      }
+    }
+  },
+  "traces": [
+    {
+      "policy": "uppermost",
+      "sequence": [
+        "branch-02",
+        "branch-08",
+        "branch-09",
+        "branch-13",
+        "branch-20",
+        "branch-05",
+        "branch-18",
+        "branch-01",
+        "branch-06",
+        "branch-11",
+        "branch-12",
+        "branch-04",
+        "branch-17",
+        "branch-03",
+        "branch-19",
+        "branch-07",
+        "branch-15",
+        "branch-10",
+        "branch-16",
+        "branch-14"
+      ],
+      "choiceCounts": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "branch-02",
+          "branch-08",
+          "branch-09",
+          "branch-13",
+          "branch-20"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "branch-04",
+          "branch-05"
+        ],
+        [
+          "branch-18"
+        ],
+        [
+          "branch-01"
+        ],
+        [
+          "branch-06",
+          "branch-11",
+          "branch-17"
+        ],
+        [
+          "branch-12"
+        ],
+        [],
+        [],
+        [],
+        [
+          "branch-03"
+        ],
+        [
+          "branch-07",
+          "branch-19"
+        ],
+        [],
+        [
+          "branch-10",
+          "branch-15"
+        ],
+        [],
+        [
+          "branch-14",
+          "branch-16"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "2:0",
+          "2:1",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2",
+          "1:0",
+          "2:0"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "1:1",
+          "2:1"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        []
+      ],
+      "regionChanges": 15,
+      "forcedMoves": 6,
+      "forcedMoveRate": 0.3,
+      "longestForcedRun": 2,
+      "meanChoices": 2.25,
+      "medianChoices": 2
+    },
+    {
+      "policy": "leftmost",
+      "sequence": [
+        "branch-13",
+        "branch-02",
+        "branch-09",
+        "branch-08",
+        "branch-20",
+        "branch-05",
+        "branch-18",
+        "branch-01",
+        "branch-17",
+        "branch-03",
+        "branch-07",
+        "branch-06",
+        "branch-12",
+        "branch-04",
+        "branch-15",
+        "branch-19",
+        "branch-10",
+        "branch-16",
+        "branch-14",
+        "branch-11"
+      ],
+      "choiceCounts": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        3,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "branch-02",
+          "branch-08",
+          "branch-09",
+          "branch-13",
+          "branch-20"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "branch-04",
+          "branch-05"
+        ],
+        [
+          "branch-18"
+        ],
+        [
+          "branch-01"
+        ],
+        [
+          "branch-06",
+          "branch-11",
+          "branch-17"
+        ],
+        [
+          "branch-03"
+        ],
+        [
+          "branch-07"
+        ],
+        [],
+        [
+          "branch-12"
+        ],
+        [],
+        [
+          "branch-15",
+          "branch-19"
+        ],
+        [],
+        [
+          "branch-10"
+        ],
+        [
+          "branch-14",
+          "branch-16"
+        ],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "2:0",
+          "2:1",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2",
+          "1:0",
+          "2:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "1:1",
+          "1:2"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        []
+      ],
+      "regionChanges": 16,
+      "forcedMoves": 2,
+      "forcedMoveRate": 0.1,
+      "longestForcedRun": 1,
+      "meanChoices": 2.7,
+      "medianChoices": 2
+    },
+    {
+      "policy": "seeded-random",
+      "seed": 160603,
+      "sequence": [
+        "branch-13",
+        "branch-20",
+        "branch-02",
+        "branch-05",
+        "branch-09",
+        "branch-04",
+        "branch-08",
+        "branch-18",
+        "branch-01",
+        "branch-11",
+        "branch-06",
+        "branch-12",
+        "branch-17",
+        "branch-03",
+        "branch-07",
+        "branch-19",
+        "branch-15",
+        "branch-10",
+        "branch-16",
+        "branch-14"
+      ],
+      "choiceCounts": [
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        2,
+        1,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        5,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        3,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "branch-02",
+          "branch-08",
+          "branch-09",
+          "branch-13",
+          "branch-20"
+        ],
+        [],
+        [
+          "branch-04",
+          "branch-05"
+        ],
+        [],
+        [],
+        [
+          "branch-18"
+        ],
+        [],
+        [],
+        [
+          "branch-01"
+        ],
+        [
+          "branch-06",
+          "branch-11",
+          "branch-17"
+        ],
+        [],
+        [
+          "branch-12"
+        ],
+        [],
+        [
+          "branch-03"
+        ],
+        [
+          "branch-07",
+          "branch-19"
+        ],
+        [
+          "branch-15"
+        ],
+        [
+          "branch-10"
+        ],
+        [],
+        [
+          "branch-14",
+          "branch-16"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "2:0",
+          "2:1",
+          "2:2"
+        ],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [],
+        [],
+        [
+          "0:0"
+        ],
+        [],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "0:2",
+          "1:0",
+          "2:0"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        []
+      ],
+      "regionChanges": 14,
+      "forcedMoves": 6,
+      "forcedMoveRate": 0.3,
+      "longestForcedRun": 2,
+      "meanChoices": 2.35,
+      "medianChoices": 2
+    },
+    {
+      "policy": "unlock-most",
+      "sequence": [
+        "branch-20",
+        "branch-02",
+        "branch-04",
+        "branch-05",
+        "branch-09",
+        "branch-18",
+        "branch-01",
+        "branch-06",
+        "branch-08",
+        "branch-13",
+        "branch-17",
+        "branch-03",
+        "branch-07",
+        "branch-19",
+        "branch-10",
+        "branch-11",
+        "branch-12",
+        "branch-14",
+        "branch-15",
+        "branch-16"
+      ],
+      "choiceCounts": [
+        5,
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        5,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "branch-02",
+          "branch-08",
+          "branch-09",
+          "branch-13",
+          "branch-20"
+        ],
+        [
+          "branch-04",
+          "branch-05"
+        ],
+        [],
+        [],
+        [],
+        [
+          "branch-18"
+        ],
+        [
+          "branch-01"
+        ],
+        [
+          "branch-06"
+        ],
+        [
+          "branch-12"
+        ],
+        [
+          "branch-11"
+        ],
+        [
+          "branch-17"
+        ],
+        [
+          "branch-03"
+        ],
+        [
+          "branch-07",
+          "branch-19"
+        ],
+        [
+          "branch-15"
+        ],
+        [
+          "branch-10"
+        ],
+        [
+          "branch-14",
+          "branch-16"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "2:0",
+          "2:1",
+          "2:2"
+        ],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "0:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "0:2"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 16,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.05,
+      "longestForcedRun": 1,
+      "meanChoices": 3.55,
+      "medianChoices": 3
+    },
+    {
+      "policy": "region-change",
+      "sequence": [
+        "branch-13",
+        "branch-02",
+        "branch-08",
+        "branch-09",
+        "branch-20",
+        "branch-05",
+        "branch-18",
+        "branch-01",
+        "branch-17",
+        "branch-06",
+        "branch-12",
+        "branch-03",
+        "branch-11",
+        "branch-04",
+        "branch-07",
+        "branch-15",
+        "branch-19",
+        "branch-10",
+        "branch-14",
+        "branch-16"
+      ],
+      "choiceCounts": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        3,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "branch-02",
+          "branch-08",
+          "branch-09",
+          "branch-13",
+          "branch-20"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "branch-04",
+          "branch-05"
+        ],
+        [
+          "branch-18"
+        ],
+        [
+          "branch-01"
+        ],
+        [
+          "branch-06",
+          "branch-11",
+          "branch-17"
+        ],
+        [
+          "branch-03"
+        ],
+        [
+          "branch-12"
+        ],
+        [],
+        [
+          "branch-07"
+        ],
+        [],
+        [
+          "branch-19"
+        ],
+        [
+          "branch-15"
+        ],
+        [],
+        [
+          "branch-10"
+        ],
+        [
+          "branch-14",
+          "branch-16"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:2",
+          "1:0",
+          "2:0",
+          "2:1",
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "1:0",
+          "1:2"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:2",
+          "1:0",
+          "2:0"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:1"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "2:1"
+        ],
+        []
+      ],
+      "regionChanges": 16,
+      "forcedMoves": 4,
+      "forcedMoveRate": 0.2,
+      "longestForcedRun": 2,
+      "meanChoices": 2.5,
+      "medianChoices": 2
+    }
+  ],
+  "removalOrderDiversity": 0.14
+}

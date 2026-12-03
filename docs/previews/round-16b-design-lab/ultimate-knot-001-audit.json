@@ -1,0 +1,1837 @@
+{
+  "id": "design-ultimate-knot-001",
+  "fingerprint": "2330c37c37bb6146d485b040deb14e84c1cd5504aee96ee5256b0fb6d1f9ede0",
+  "method": "monotonic-mechanics-certificate",
+  "exact": false,
+  "stateEnumeration": false,
+  "initialActions": 8,
+  "completeGuarantee": true,
+  "witness": [
+    "knot-01",
+    "knot-03",
+    "knot-08",
+    "knot-10",
+    "knot-02",
+    "knot-12",
+    "knot-13",
+    "knot-15",
+    "knot-16",
+    "knot-17",
+    "knot-18",
+    "knot-19",
+    "knot-05",
+    "knot-11",
+    "knot-20",
+    "knot-04",
+    "knot-21",
+    "knot-06",
+    "knot-07",
+    "knot-09",
+    "knot-14",
+    "knot-22"
+  ],
+  "witnessOutcomes": [
+    {
+      "arrowId": "knot-01",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 1
+    },
+    {
+      "arrowId": "knot-03",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 2
+    },
+    {
+      "arrowId": "knot-08",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 3
+    },
+    {
+      "arrowId": "knot-10",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 4
+    },
+    {
+      "arrowId": "knot-02",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ],
+      "removalsAfter": 5
+    },
+    {
+      "arrowId": "knot-12",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 6
+    },
+    {
+      "arrowId": "knot-13",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 7
+    },
+    {
+      "arrowId": "knot-15",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 8
+    },
+    {
+      "arrowId": "knot-16",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 9
+    },
+    {
+      "arrowId": "knot-17",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 10
+    },
+    {
+      "arrowId": "knot-18",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 11
+    },
+    {
+      "arrowId": "knot-19",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 12
+    },
+    {
+      "arrowId": "knot-05",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 13
+    },
+    {
+      "arrowId": "knot-11",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 14
+    },
+    {
+      "arrowId": "knot-20",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 15
+    },
+    {
+      "arrowId": "knot-04",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 16
+    },
+    {
+      "arrowId": "knot-21",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 17
+    },
+    {
+      "arrowId": "knot-06",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 18
+    },
+    {
+      "arrowId": "knot-07",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 19
+    },
+    {
+      "arrowId": "knot-09",
+      "outcome": "absorbed",
+      "portals": [
+        "Q"
+      ],
+      "removalsAfter": 20
+    },
+    {
+      "arrowId": "knot-14",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 21
+    },
+    {
+      "arrowId": "knot-22",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 22
+    }
+  ],
+  "quality": {
+    "board": [
+      16,
+      16
+    ],
+    "arrowCount": 22,
+    "totalRouteLength": 132.368,
+    "routeLengths": [
+      1.414,
+      2.414,
+      2.414,
+      2.414,
+      3,
+      3.414,
+      3.414,
+      3.828,
+      4.828,
+      4.828,
+      5.243,
+      5.414,
+      6.243,
+      6.243,
+      6.828,
+      7.243,
+      7.243,
+      8.243,
+      9.657,
+      10.657,
+      12.899,
+      14.485
+    ],
+    "routeLengthBands": {
+      "short": 8,
+      "medium": 13,
+      "long": 1
+    },
+    "averageRouteLength": 6.017,
+    "medianRouteLength": 5.243,
+    "shortestRoute": 1.4142135623730951,
+    "longestRoute": 14.485281374238573,
+    "turns": {
+      "total": 83,
+      "average": 3.773,
+      "distribution": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        9,
+        10
+      ]
+    },
+    "segmentCount": 110,
+    "segmentDirections": {
+      "E": 17,
+      "SE": 14,
+      "S": 13,
+      "SW": 16,
+      "W": 18,
+      "NW": 13,
+      "N": 8,
+      "NE": 11
+    },
+    "exitDirections": {
+      "NW": 4,
+      "SE": 3,
+      "SW": 2,
+      "NE": 3,
+      "W": 3,
+      "E": 5,
+      "N": 2
+    },
+    "segmentDirectionEntropy": 2.962,
+    "segmentDirectionUniformity": 0.987,
+    "tailRegions": {
+      "0:0": 4,
+      "0:1": 3,
+      "0:2": 1,
+      "1:0": 2,
+      "1:1": 4,
+      "1:2": 6,
+      "2:0": 1,
+      "2:1": 1
+    },
+    "headRegions": {
+      "0:0": 3,
+      "0:1": 5,
+      "0:2": 3,
+      "1:0": 2,
+      "1:1": 3,
+      "1:2": 2,
+      "2:0": 1,
+      "2:1": 1,
+      "2:2": 2
+    },
+    "occupiedIntersections": 132,
+    "intersectionCoverage": 0.4567,
+    "sampledOccupiedCells": 138,
+    "cellCoverage": 0.5391,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "knot-01": 5,
+      "knot-02": 2,
+      "knot-03": 3,
+      "knot-04": 3,
+      "knot-05": 2,
+      "knot-06": 4,
+      "knot-07": 2,
+      "knot-08": 2,
+      "knot-09": 1,
+      "knot-10": 2,
+      "knot-11": 2,
+      "knot-12": 2,
+      "knot-13": 1,
+      "knot-14": 1,
+      "knot-15": 1,
+      "knot-16": 1,
+      "knot-17": 2,
+      "knot-18": 1,
+      "knot-19": 2,
+      "knot-20": 2,
+      "knot-21": 1,
+      "knot-22": 1
+    },
+    "interleavedPairs": 17,
+    "interleavedPairsPerArrow": 0.773,
+    "distinctNeighborPairs": 51,
+    "meanDistinctNeighborsPerArrow": 4.636,
+    "closeSegmentContacts": 318,
+    "parallelContacts": 83,
+    "bendAssociatedContacts": 293,
+    "neighborIdsByArrow": {
+      "knot-01": [
+        "knot-02",
+        "knot-03",
+        "knot-04",
+        "knot-06",
+        "knot-13",
+        "knot-15",
+        "knot-16",
+        "knot-17",
+        "knot-21"
+      ],
+      "knot-02": [
+        "knot-01",
+        "knot-13",
+        "knot-16"
+      ],
+      "knot-03": [
+        "knot-01",
+        "knot-04",
+        "knot-05",
+        "knot-07",
+        "knot-19",
+        "knot-20",
+        "knot-21"
+      ],
+      "knot-04": [
+        "knot-01",
+        "knot-03",
+        "knot-08",
+        "knot-12",
+        "knot-15",
+        "knot-20"
+      ],
+      "knot-05": [
+        "knot-03",
+        "knot-06",
+        "knot-11",
+        "knot-14",
+        "knot-19",
+        "knot-21"
+      ],
+      "knot-06": [
+        "knot-01",
+        "knot-05",
+        "knot-11",
+        "knot-16",
+        "knot-17",
+        "knot-18",
+        "knot-21"
+      ],
+      "knot-07": [
+        "knot-03",
+        "knot-08",
+        "knot-09",
+        "knot-10",
+        "knot-20"
+      ],
+      "knot-08": [
+        "knot-04",
+        "knot-07",
+        "knot-09",
+        "knot-12",
+        "knot-20"
+      ],
+      "knot-09": [
+        "knot-07",
+        "knot-08",
+        "knot-10",
+        "knot-12"
+      ],
+      "knot-10": [
+        "knot-07",
+        "knot-09"
+      ],
+      "knot-11": [
+        "knot-05",
+        "knot-06",
+        "knot-14",
+        "knot-17",
+        "knot-18",
+        "knot-19",
+        "knot-22"
+      ],
+      "knot-12": [
+        "knot-04",
+        "knot-08",
+        "knot-09"
+      ],
+      "knot-13": [
+        "knot-01",
+        "knot-02",
+        "knot-17"
+      ],
+      "knot-14": [
+        "knot-05",
+        "knot-11",
+        "knot-19",
+        "knot-22"
+      ],
+      "knot-15": [
+        "knot-01",
+        "knot-04"
+      ],
+      "knot-16": [
+        "knot-01",
+        "knot-02",
+        "knot-06",
+        "knot-21"
+      ],
+      "knot-17": [
+        "knot-01",
+        "knot-06",
+        "knot-11",
+        "knot-13",
+        "knot-18",
+        "knot-22"
+      ],
+      "knot-18": [
+        "knot-06",
+        "knot-11",
+        "knot-17"
+      ],
+      "knot-19": [
+        "knot-03",
+        "knot-05",
+        "knot-11",
+        "knot-14"
+      ],
+      "knot-20": [
+        "knot-03",
+        "knot-04",
+        "knot-07",
+        "knot-08"
+      ],
+      "knot-21": [
+        "knot-01",
+        "knot-03",
+        "knot-05",
+        "knot-06",
+        "knot-16"
+      ],
+      "knot-22": [
+        "knot-11",
+        "knot-14",
+        "knot-17"
+      ]
+    },
+    "existingMetricBlockerLinks": 30,
+    "existingMetricDependencyDepth": 6,
+    "occupancyRatio": 0.5171,
+    "adjacentGridPathRatio": 0.5156
+  },
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 35,
+    "edges": [
+      {
+        "blockedArrow": "knot-02",
+        "blockingArrow": "knot-10"
+      },
+      {
+        "blockedArrow": "knot-05",
+        "blockingArrow": "knot-19"
+      },
+      {
+        "blockedArrow": "knot-06",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-06",
+        "blockingArrow": "knot-21"
+      },
+      {
+        "blockedArrow": "knot-07",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-07",
+        "blockingArrow": "knot-03"
+      },
+      {
+        "blockedArrow": "knot-07",
+        "blockingArrow": "knot-05"
+      },
+      {
+        "blockedArrow": "knot-07",
+        "blockingArrow": "knot-06"
+      },
+      {
+        "blockedArrow": "knot-07",
+        "blockingArrow": "knot-17"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-06"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-07"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-11"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-16"
+      },
+      {
+        "blockedArrow": "knot-09",
+        "blockingArrow": "knot-17"
+      },
+      {
+        "blockedArrow": "knot-11",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-11",
+        "blockingArrow": "knot-03"
+      },
+      {
+        "blockedArrow": "knot-11",
+        "blockingArrow": "knot-05"
+      },
+      {
+        "blockedArrow": "knot-13",
+        "blockingArrow": "knot-02"
+      },
+      {
+        "blockedArrow": "knot-14",
+        "blockingArrow": "knot-03"
+      },
+      {
+        "blockedArrow": "knot-14",
+        "blockingArrow": "knot-07"
+      },
+      {
+        "blockedArrow": "knot-14",
+        "blockingArrow": "knot-09"
+      },
+      {
+        "blockedArrow": "knot-14",
+        "blockingArrow": "knot-19"
+      },
+      {
+        "blockedArrow": "knot-16",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-16",
+        "blockingArrow": "knot-02"
+      },
+      {
+        "blockedArrow": "knot-18",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-18",
+        "blockingArrow": "knot-13"
+      },
+      {
+        "blockedArrow": "knot-18",
+        "blockingArrow": "knot-17"
+      },
+      {
+        "blockedArrow": "knot-20",
+        "blockingArrow": "knot-03"
+      },
+      {
+        "blockedArrow": "knot-20",
+        "blockingArrow": "knot-05"
+      },
+      {
+        "blockedArrow": "knot-20",
+        "blockingArrow": "knot-19"
+      },
+      {
+        "blockedArrow": "knot-21",
+        "blockingArrow": "knot-01"
+      },
+      {
+        "blockedArrow": "knot-22",
+        "blockingArrow": "knot-11"
+      },
+      {
+        "blockedArrow": "knot-22",
+        "blockingArrow": "knot-17"
+      },
+      {
+        "blockedArrow": "knot-22",
+        "blockingArrow": "knot-18"
+      }
+    ],
+    "fanIn": {
+      "0": 9,
+      "1": 4,
+      "2": 2,
+      "3": 4,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
+    "fanOut": {
+      "0": 7,
+      "1": 6,
+      "2": 4,
+      "3": 2,
+      "4": 2,
+      "7": 1
+    },
+    "arrowsWithMultipleBlockers": 9,
+    "arrowsUnlockingMultiple": 9,
+    "dependencyDepth": 5,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 22,
+    "dependencyDepthFraction": 0.227,
+    "crossRegionDependencyLinks": 27,
+    "components": [
+      18,
+      1,
+      1,
+      1,
+      1
+    ],
+    "componentCount": 5,
+    "perArrow": {
+      "knot-01": {
+        "blockers": [],
+        "unlocks": [
+          "knot-06",
+          "knot-07",
+          "knot-09",
+          "knot-11",
+          "knot-16",
+          "knot-18",
+          "knot-21"
+        ],
+        "depth": 5
+      },
+      "knot-02": {
+        "blockers": [
+          "knot-10"
+        ],
+        "unlocks": [
+          "knot-13",
+          "knot-16"
+        ],
+        "depth": 3
+      },
+      "knot-03": {
+        "blockers": [],
+        "unlocks": [
+          "knot-07",
+          "knot-11",
+          "knot-14",
+          "knot-20"
+        ],
+        "depth": 3
+      },
+      "knot-04": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-05": {
+        "blockers": [
+          "knot-19"
+        ],
+        "unlocks": [
+          "knot-07",
+          "knot-11",
+          "knot-20"
+        ],
+        "depth": 3
+      },
+      "knot-06": {
+        "blockers": [
+          "knot-01",
+          "knot-21"
+        ],
+        "unlocks": [
+          "knot-07",
+          "knot-09"
+        ],
+        "depth": 3
+      },
+      "knot-07": {
+        "blockers": [
+          "knot-01",
+          "knot-03",
+          "knot-05",
+          "knot-06",
+          "knot-17"
+        ],
+        "unlocks": [
+          "knot-09",
+          "knot-14"
+        ],
+        "depth": 2
+      },
+      "knot-08": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-09": {
+        "blockers": [
+          "knot-01",
+          "knot-06",
+          "knot-07",
+          "knot-11",
+          "knot-16",
+          "knot-17"
+        ],
+        "unlocks": [
+          "knot-14"
+        ],
+        "depth": 1
+      },
+      "knot-10": {
+        "blockers": [],
+        "unlocks": [
+          "knot-02"
+        ],
+        "depth": 4
+      },
+      "knot-11": {
+        "blockers": [
+          "knot-01",
+          "knot-03",
+          "knot-05"
+        ],
+        "unlocks": [
+          "knot-09",
+          "knot-22"
+        ],
+        "depth": 2
+      },
+      "knot-12": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-13": {
+        "blockers": [
+          "knot-02"
+        ],
+        "unlocks": [
+          "knot-18"
+        ],
+        "depth": 2
+      },
+      "knot-14": {
+        "blockers": [
+          "knot-03",
+          "knot-07",
+          "knot-09",
+          "knot-19"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-15": {
+        "blockers": [],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-16": {
+        "blockers": [
+          "knot-01",
+          "knot-02"
+        ],
+        "unlocks": [
+          "knot-09"
+        ],
+        "depth": 2
+      },
+      "knot-17": {
+        "blockers": [],
+        "unlocks": [
+          "knot-07",
+          "knot-09",
+          "knot-18",
+          "knot-22"
+        ],
+        "depth": 3
+      },
+      "knot-18": {
+        "blockers": [
+          "knot-01",
+          "knot-13",
+          "knot-17"
+        ],
+        "unlocks": [
+          "knot-22"
+        ],
+        "depth": 1
+      },
+      "knot-19": {
+        "blockers": [],
+        "unlocks": [
+          "knot-05",
+          "knot-14",
+          "knot-20"
+        ],
+        "depth": 4
+      },
+      "knot-20": {
+        "blockers": [
+          "knot-03",
+          "knot-05",
+          "knot-19"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "knot-21": {
+        "blockers": [
+          "knot-01"
+        ],
+        "unlocks": [
+          "knot-06"
+        ],
+        "depth": 4
+      },
+      "knot-22": {
+        "blockers": [
+          "knot-11",
+          "knot-17",
+          "knot-18"
+        ],
+        "unlocks": [],
+        "depth": 0
+      }
+    }
+  },
+  "traces": [
+    {
+      "policy": "uppermost",
+      "sequence": [
+        "knot-01",
+        "knot-17",
+        "knot-21",
+        "knot-06",
+        "knot-03",
+        "knot-19",
+        "knot-05",
+        "knot-11",
+        "knot-15",
+        "knot-20",
+        "knot-07",
+        "knot-08",
+        "knot-12",
+        "knot-10",
+        "knot-02",
+        "knot-13",
+        "knot-18",
+        "knot-16",
+        "knot-22",
+        "knot-04",
+        "knot-09",
+        "knot-14"
+      ],
+      "choiceCounts": [
+        8,
+        8,
+        7,
+        7,
+        6,
+        5,
+        5,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        8,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "knot-01",
+          "knot-03",
+          "knot-08",
+          "knot-10",
+          "knot-12",
+          "knot-15",
+          "knot-17",
+          "knot-19"
+        ],
+        [
+          "knot-21"
+        ],
+        [],
+        [
+          "knot-06"
+        ],
+        [],
+        [],
+        [
+          "knot-05"
+        ],
+        [
+          "knot-07",
+          "knot-11",
+          "knot-20"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "knot-02"
+        ],
+        [
+          "knot-04",
+          "knot-13",
+          "knot-16"
+        ],
+        [
+          "knot-18"
+        ],
+        [
+          "knot-22"
+        ],
+        [
+          "knot-09"
+        ],
+        [],
+        [],
+        [
+          "knot-14"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:0",
+          "1:1",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "0:1",
+          "1:1",
+          "1:2"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "1:0",
+          "2:2"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [],
+        [
+          "0:1"
+        ]
+      ],
+      "regionChanges": 17,
+      "forcedMoves": 4,
+      "forcedMoveRate": 0.1818,
+      "longestForcedRun": 2,
+      "meanChoices": 4.136,
+      "medianChoices": 3
+    },
+    {
+      "policy": "leftmost",
+      "sequence": [
+        "knot-19",
+        "knot-17",
+        "knot-05",
+        "knot-03",
+        "knot-10",
+        "knot-01",
+        "knot-11",
+        "knot-21",
+        "knot-06",
+        "knot-07",
+        "knot-20",
+        "knot-08",
+        "knot-02",
+        "knot-13",
+        "knot-18",
+        "knot-22",
+        "knot-16",
+        "knot-09",
+        "knot-14",
+        "knot-12",
+        "knot-04",
+        "knot-15"
+      ],
+      "choiceCounts": [
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        8,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "knot-01",
+          "knot-03",
+          "knot-08",
+          "knot-10",
+          "knot-12",
+          "knot-15",
+          "knot-17",
+          "knot-19"
+        ],
+        [
+          "knot-05"
+        ],
+        [],
+        [],
+        [
+          "knot-20"
+        ],
+        [
+          "knot-02"
+        ],
+        [
+          "knot-11",
+          "knot-21"
+        ],
+        [],
+        [
+          "knot-06"
+        ],
+        [
+          "knot-07"
+        ],
+        [],
+        [],
+        [],
+        [
+          "knot-13",
+          "knot-16"
+        ],
+        [
+          "knot-18"
+        ],
+        [
+          "knot-04",
+          "knot-22"
+        ],
+        [],
+        [
+          "knot-09"
+        ],
+        [
+          "knot-14"
+        ],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:0",
+          "1:1",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "1:1"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "0:1",
+          "1:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1",
+          "2:2"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 21,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0455,
+      "longestForcedRun": 1,
+      "meanChoices": 4.955,
+      "medianChoices": 5
+    },
+    {
+      "policy": "seeded-random",
+      "seed": 160603,
+      "sequence": [
+        "knot-15",
+        "knot-19",
+        "knot-01",
+        "knot-08",
+        "knot-21",
+        "knot-05",
+        "knot-06",
+        "knot-10",
+        "knot-17",
+        "knot-03",
+        "knot-02",
+        "knot-12",
+        "knot-11",
+        "knot-13",
+        "knot-16",
+        "knot-18",
+        "knot-22",
+        "knot-20",
+        "knot-07",
+        "knot-04",
+        "knot-09",
+        "knot-14"
+      ],
+      "choiceCounts": [
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        5,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        8,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        3,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "knot-01",
+          "knot-03",
+          "knot-08",
+          "knot-10",
+          "knot-12",
+          "knot-15",
+          "knot-17",
+          "knot-19"
+        ],
+        [],
+        [
+          "knot-05"
+        ],
+        [
+          "knot-21"
+        ],
+        [],
+        [
+          "knot-06"
+        ],
+        [],
+        [],
+        [
+          "knot-02"
+        ],
+        [],
+        [
+          "knot-07",
+          "knot-11",
+          "knot-20"
+        ],
+        [
+          "knot-13",
+          "knot-16"
+        ],
+        [],
+        [],
+        [
+          "knot-18"
+        ],
+        [
+          "knot-04"
+        ],
+        [
+          "knot-22"
+        ],
+        [],
+        [],
+        [
+          "knot-09"
+        ],
+        [],
+        [
+          "knot-14"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:0",
+          "1:1",
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "1:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "2:0"
+        ],
+        [],
+        [
+          "0:1",
+          "1:1",
+          "1:2"
+        ],
+        [
+          "1:0"
+        ],
+        [],
+        [],
+        [
+          "0:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "0:1"
+        ]
+      ],
+      "regionChanges": 19,
+      "forcedMoves": 2,
+      "forcedMoveRate": 0.0909,
+      "longestForcedRun": 2,
+      "meanChoices": 4.455,
+      "medianChoices": 4
+    },
+    {
+      "policy": "unlock-most",
+      "sequence": [
+        "knot-01",
+        "knot-10",
+        "knot-02",
+        "knot-19",
+        "knot-21",
+        "knot-03",
+        "knot-05",
+        "knot-06",
+        "knot-17",
+        "knot-13",
+        "knot-07",
+        "knot-08",
+        "knot-11",
+        "knot-16",
+        "knot-09",
+        "knot-18",
+        "knot-04",
+        "knot-12",
+        "knot-14",
+        "knot-15",
+        "knot-20",
+        "knot-22"
+      ],
+      "choiceCounts": [
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        8,
+        9,
+        8,
+        8,
+        8,
+        7,
+        6,
+        5,
+        5,
+        6,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        8,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "knot-01",
+          "knot-03",
+          "knot-08",
+          "knot-10",
+          "knot-12",
+          "knot-15",
+          "knot-17",
+          "knot-19"
+        ],
+        [
+          "knot-21"
+        ],
+        [
+          "knot-02"
+        ],
+        [
+          "knot-13",
+          "knot-16"
+        ],
+        [
+          "knot-05"
+        ],
+        [
+          "knot-06"
+        ],
+        [],
+        [
+          "knot-11",
+          "knot-20"
+        ],
+        [],
+        [
+          "knot-07"
+        ],
+        [
+          "knot-18"
+        ],
+        [],
+        [],
+        [],
+        [
+          "knot-09"
+        ],
+        [
+          "knot-04",
+          "knot-14"
+        ],
+        [
+          "knot-22"
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:0",
+          "1:1",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "1:1"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "1:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "0:1",
+          "1:1"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "0:0"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "0:1",
+          "2:2"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 18,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0455,
+      "longestForcedRun": 1,
+      "meanChoices": 6.455,
+      "medianChoices": 7
+    },
+    {
+      "policy": "region-change",
+      "sequence": [
+        "knot-17",
+        "knot-19",
+        "knot-10",
+        "knot-05",
+        "knot-01",
+        "knot-03",
+        "knot-11",
+        "knot-20",
+        "knot-08",
+        "knot-21",
+        "knot-06",
+        "knot-07",
+        "knot-02",
+        "knot-13",
+        "knot-18",
+        "knot-22",
+        "knot-16",
+        "knot-09",
+        "knot-14",
+        "knot-12",
+        "knot-15",
+        "knot-04"
+      ],
+      "choiceCounts": [
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        8,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "knot-01",
+          "knot-03",
+          "knot-08",
+          "knot-10",
+          "knot-12",
+          "knot-15",
+          "knot-17",
+          "knot-19"
+        ],
+        [],
+        [
+          "knot-05"
+        ],
+        [
+          "knot-02"
+        ],
+        [],
+        [
+          "knot-21"
+        ],
+        [
+          "knot-11",
+          "knot-20"
+        ],
+        [],
+        [],
+        [],
+        [
+          "knot-06"
+        ],
+        [
+          "knot-07"
+        ],
+        [],
+        [
+          "knot-13",
+          "knot-16"
+        ],
+        [
+          "knot-18"
+        ],
+        [
+          "knot-04",
+          "knot-22"
+        ],
+        [],
+        [
+          "knot-09"
+        ],
+        [
+          "knot-14"
+        ],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "1:0",
+          "1:1",
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "2:0"
+        ],
+        [],
+        [
+          "1:1"
+        ],
+        [
+          "0:1",
+          "1:1"
+        ],
+        [],
+        [],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "1:0"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "0:1",
+          "2:2"
+        ],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 21,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0455,
+      "longestForcedRun": 1,
+      "meanChoices": 4.773,
+      "medianChoices": 4
+    }
+  ],
+  "removalOrderDiversity": 0.2329
+}

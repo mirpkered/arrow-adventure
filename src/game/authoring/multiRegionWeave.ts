@@ -13,6 +13,10 @@ export type MultiRegionWeaveOptions = {
   packRestarts?: number;
   /** Try to place the opening routes in distinct 3x3 board regions. */
   spreadOpeningMoves?: boolean;
+  /** Add exact 45-degree unit steps to the route proposal family. */
+  allowDiagonals?: boolean;
+  /** Keep non-opening additions from being forced into an artificial queue. */
+  requireLaterRoutesBlocked?: boolean;
 };
 
 export type MultiRegionWeaveResult = {
@@ -25,6 +29,7 @@ export type MultiRegionWeaveResult = {
 
 const grid: GridSpecification = { spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true };
 const cardinalDirections: Point[] = [{ x: 1, y: 0 }, { x: -1, y: 0 }, { x: 0, y: 1 }, { x: 0, y: -1 }];
+const diagonalDirections: Point[] = [{ x: 1, y: 1 }, { x: 1, y: -1 }, { x: -1, y: 1 }, { x: -1, y: -1 }];
 
 /**
  * Offline authoring experiment. It packs independently grown, winding routes
@@ -54,14 +59,15 @@ export function generateMultiRegionWeave(width: number, height: number, number: 
       let best: { arrow: Arrow; score: number } | undefined;
       for (let attempt = 0; attempt < proposalsPerRoute; attempt += 1) {
         proposals += 1;
-        const path = proposeRoute(width, height, desiredLength, random, index, openingMoveCount, options.spreadOpeningMoves ?? true);
+        const path = proposeRoute(width, height, desiredLength, random, index, openingMoveCount, options.spreadOpeningMoves ?? true, options.allowDiagonals ?? false);
         if (!path) continue;
         const arrow = { id: `r${number}-${String(index + 1).padStart(2, '0')}`, path };
         try { validateArrow(arrow, width, height, number, grid); } catch { continue; }
         if (arrows.some((other) => arrowsCollide(arrow, other, 0, grid.pathOffset))) continue;
 
         const initialMove = simulateMove(arrow, arrows, width, height, grid);
-        if (index < openingMoveCount ? !initialMove.ok : initialMove.ok) continue;
+        if (index < openingMoveCount && !initialMove.ok) continue;
+        if (index >= openingMoveCount && (options.requireLaterRoutesBlocked ?? true) && initialMove.ok) continue;
         if (!simulateMove(arrow, [], width, height, grid).ok) continue;
 
         // Before arrow `prior` is selected, only routes later in the authored
@@ -86,8 +92,9 @@ export function generateMultiRegionWeave(width: number, height: number, number: 
   return undefined;
 }
 
-function proposeRoute(width: number, height: number, edgeCount: number, random: () => number, routeIndex: number, openingCount: number, spreadOpenings: boolean): Point[] | undefined {
-  const directions = shuffled(cardinalDirections, random);
+function proposeRoute(width: number, height: number, edgeCount: number, random: () => number, routeIndex: number, openingCount: number, spreadOpenings: boolean, allowDiagonals: boolean): Point[] | undefined {
+  const routeDirections = allowDiagonals ? [...cardinalDirections, ...diagonalDirections] : cardinalDirections;
+  const directions = shuffled(routeDirections, random);
   const targetRegions = routeIndex < openingCount && spreadOpenings ? openingRegion(routeIndex, openingCount) : undefined;
   const heads: Point[] = [];
   const minimumMargin = 1;
@@ -104,7 +111,7 @@ function proposeRoute(width: number, height: number, edgeCount: number, random: 
     const visited = new Set([pointKey(head), pointKey(inward)]);
     while (backwards.length <= edgeCount) {
       const current = backwards.at(-1)!;
-      const choices = shuffled(cardinalDirections, random)
+      const choices = shuffled(routeDirections, random)
         .map((step) => ({ x: current.x + step.x, y: current.y + step.y }))
         .filter((point) => point.x >= 0 && point.x <= width && point.y >= 0 && point.y <= height && !visited.has(pointKey(point)));
       if (!choices.length) break;

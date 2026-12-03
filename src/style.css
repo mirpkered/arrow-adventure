@@ -68,3 +68,11 @@
 @keyframes countdown-tick{0%{transform:scale(.82)}65%{transform:scale(1.12)}100%{transform:scale(1)}}
 @keyframes countdown-vanish{to{opacity:0;transform:scale(.55)}}
 @media(prefers-reduced-motion:reduce){.countdown-changed,.countdown-vanishing{animation:none}}
+
+/* Separate prelaunch test collections remain scrollable and thumb-friendly. */
+.level-select-section-title,.level-select-section h2,.experiment-group h2{margin:12px 2px 2px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.level-select-labs{display:grid;grid-template-columns:1fr;gap:8px;margin-top:8px}
+.lab-launch{width:100%;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 15px;border:1px solid var(--line);border-radius:15px;background:var(--paper-soft);color:var(--ink);text-align:left;touch-action:manipulation}
+.lab-launch span:first-child{display:grid;gap:4px}.lab-launch strong{font-size:14px}.lab-launch small{color:var(--muted);font-size:11px}.lab-launch span:last-child{font-size:24px;color:var(--muted)}
+.experiment-list{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:2px 2px max(18px,var(--safe-bottom))}
+.experiment-group .level-select-list{flex:none;overflow:visible;min-height:0;padding:4px 0 8px;touch-action:pan-y}

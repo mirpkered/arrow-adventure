@@ -5,7 +5,7 @@ export type Device = PuzzleDevice;
 export type LabLevel = {
   id: string;
   title: string;
-  group: 'Countdown Blockers' | 'Portals' | 'Black Holes' | 'Combined Mechanics';
+  group: string;
   purpose: string;
   puzzle: Level;
   devices: Device[];

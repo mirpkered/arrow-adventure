@@ -1,0 +1,1617 @@
+{
+  "id": "design-portal-tangle-001",
+  "fingerprint": "0b1da9ea891457894c45c5ccb061d5df0518d4b6e7ed8b888343227731668dd2",
+  "method": "monotonic-mechanics-certificate",
+  "exact": false,
+  "stateEnumeration": false,
+  "initialActions": 6,
+  "completeGuarantee": true,
+  "witness": [
+    "portal-01",
+    "portal-02",
+    "portal-07",
+    "portal-08",
+    "portal-11",
+    "portal-13",
+    "portal-15",
+    "portal-05",
+    "portal-12",
+    "portal-16",
+    "portal-17",
+    "portal-03",
+    "portal-06",
+    "portal-14",
+    "portal-18",
+    "portal-04",
+    "portal-09",
+    "portal-10",
+    "portal-19"
+  ],
+  "witnessOutcomes": [
+    {
+      "arrowId": "portal-01",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 1
+    },
+    {
+      "arrowId": "portal-02",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 2
+    },
+    {
+      "arrowId": "portal-07",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 3
+    },
+    {
+      "arrowId": "portal-08",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 4
+    },
+    {
+      "arrowId": "portal-11",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 5
+    },
+    {
+      "arrowId": "portal-13",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 6
+    },
+    {
+      "arrowId": "portal-15",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 7
+    },
+    {
+      "arrowId": "portal-05",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ],
+      "removalsAfter": 8
+    },
+    {
+      "arrowId": "portal-12",
+      "outcome": "exit",
+      "portals": [
+        "P"
+      ],
+      "removalsAfter": 9
+    },
+    {
+      "arrowId": "portal-16",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 10
+    },
+    {
+      "arrowId": "portal-17",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 11
+    },
+    {
+      "arrowId": "portal-03",
+      "outcome": "exit",
+      "portals": [
+        "Q"
+      ],
+      "removalsAfter": 12
+    },
+    {
+      "arrowId": "portal-06",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 13
+    },
+    {
+      "arrowId": "portal-14",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 14
+    },
+    {
+      "arrowId": "portal-18",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 15
+    },
+    {
+      "arrowId": "portal-04",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 16
+    },
+    {
+      "arrowId": "portal-09",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 17
+    },
+    {
+      "arrowId": "portal-10",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 18
+    },
+    {
+      "arrowId": "portal-19",
+      "outcome": "exit",
+      "portals": [],
+      "removalsAfter": 19
+    }
+  ],
+  "quality": {
+    "board": [
+      14,
+      14
+    ],
+    "arrowCount": 19,
+    "totalRouteLength": 118.468,
+    "routeLengths": [
+      1,
+      2,
+      2.828,
+      3,
+      3.414,
+      3.828,
+      4.828,
+      4.828,
+      5.243,
+      5.414,
+      5.828,
+      6.243,
+      6.414,
+      7.243,
+      8.657,
+      10.071,
+      10.657,
+      12.071,
+      14.899
+    ],
+    "routeLengthBands": {
+      "short": 6,
+      "medium": 12,
+      "long": 1
+    },
+    "averageRouteLength": 6.235,
+    "medianRouteLength": 5.414,
+    "shortestRoute": 1,
+    "longestRoute": 14.899494936611667,
+    "turns": {
+      "total": 78,
+      "average": 4.105,
+      "distribution": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ]
+    },
+    "segmentCount": 99,
+    "segmentDirections": {
+      "E": 14,
+      "SE": 17,
+      "S": 11,
+      "SW": 13,
+      "W": 12,
+      "NW": 9,
+      "N": 15,
+      "NE": 8
+    },
+    "exitDirections": {
+      "SW": 2,
+      "NE": 2,
+      "W": 2,
+      "E": 4,
+      "SE": 1,
+      "S": 4,
+      "NW": 4
+    },
+    "segmentDirectionEntropy": 2.962,
+    "segmentDirectionUniformity": 0.987,
+    "tailRegions": {
+      "0:0": 2,
+      "0:1": 2,
+      "0:2": 1,
+      "1:0": 2,
+      "1:1": 2,
+      "1:2": 3,
+      "2:0": 2,
+      "2:1": 3,
+      "2:2": 2
+    },
+    "headRegions": {
+      "0:0": 3,
+      "0:1": 2,
+      "0:2": 2,
+      "1:0": 1,
+      "1:2": 3,
+      "2:0": 3,
+      "2:1": 3,
+      "2:2": 2
+    },
+    "occupiedIntersections": 118,
+    "intersectionCoverage": 0.5244,
+    "sampledOccupiedCells": 128,
+    "cellCoverage": 0.6531,
+    "spatiallyCoveredRegions3x3": 9,
+    "emptyRegions4x4": 0,
+    "routesCrossingRegionCounts": {
+      "portal-01": 4,
+      "portal-02": 4,
+      "portal-03": 4,
+      "portal-04": 3,
+      "portal-05": 2,
+      "portal-06": 1,
+      "portal-07": 1,
+      "portal-08": 1,
+      "portal-09": 2,
+      "portal-10": 1,
+      "portal-11": 1,
+      "portal-12": 1,
+      "portal-13": 2,
+      "portal-14": 1,
+      "portal-15": 1,
+      "portal-16": 2,
+      "portal-17": 2,
+      "portal-18": 2,
+      "portal-19": 1
+    },
+    "interleavedPairs": 10,
+    "interleavedPairsPerArrow": 0.526,
+    "distinctNeighborPairs": 33,
+    "meanDistinctNeighborsPerArrow": 3.474,
+    "closeSegmentContacts": 180,
+    "parallelContacts": 38,
+    "bendAssociatedContacts": 172,
+    "neighborIdsByArrow": {
+      "portal-01": [
+        "portal-02",
+        "portal-05",
+        "portal-06",
+        "portal-07",
+        "portal-17"
+      ],
+      "portal-02": [
+        "portal-01",
+        "portal-04",
+        "portal-05",
+        "portal-12",
+        "portal-13",
+        "portal-16",
+        "portal-17"
+      ],
+      "portal-03": [
+        "portal-04",
+        "portal-08",
+        "portal-14",
+        "portal-15",
+        "portal-17",
+        "portal-19"
+      ],
+      "portal-04": [
+        "portal-02",
+        "portal-03",
+        "portal-08",
+        "portal-09",
+        "portal-13",
+        "portal-17",
+        "portal-18",
+        "portal-19"
+      ],
+      "portal-05": [
+        "portal-01",
+        "portal-02",
+        "portal-12",
+        "portal-16"
+      ],
+      "portal-06": [
+        "portal-01",
+        "portal-07"
+      ],
+      "portal-07": [
+        "portal-01",
+        "portal-06"
+      ],
+      "portal-08": [
+        "portal-03",
+        "portal-04",
+        "portal-09",
+        "portal-19"
+      ],
+      "portal-09": [
+        "portal-04",
+        "portal-08",
+        "portal-10"
+      ],
+      "portal-10": [
+        "portal-09",
+        "portal-18"
+      ],
+      "portal-11": [
+        "portal-13",
+        "portal-18"
+      ],
+      "portal-12": [
+        "portal-02",
+        "portal-05"
+      ],
+      "portal-13": [
+        "portal-02",
+        "portal-04",
+        "portal-11"
+      ],
+      "portal-14": [
+        "portal-03",
+        "portal-17"
+      ],
+      "portal-15": [
+        "portal-03"
+      ],
+      "portal-16": [
+        "portal-02",
+        "portal-05"
+      ],
+      "portal-17": [
+        "portal-01",
+        "portal-02",
+        "portal-03",
+        "portal-04",
+        "portal-14"
+      ],
+      "portal-18": [
+        "portal-04",
+        "portal-10",
+        "portal-11"
+      ],
+      "portal-19": [
+        "portal-03",
+        "portal-04",
+        "portal-08"
+      ]
+    },
+    "existingMetricBlockerLinks": 30,
+    "existingMetricDependencyDepth": 8,
+    "occupancyRatio": 0.6044,
+    "adjacentGridPathRatio": 0.2396
+  },
+  "dependencies": {
+    "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+    "edgeCount": 30,
+    "edges": [
+      {
+        "blockedArrow": "portal-03",
+        "blockingArrow": "portal-02"
+      },
+      {
+        "blockedArrow": "portal-03",
+        "blockingArrow": "portal-13"
+      },
+      {
+        "blockedArrow": "portal-03",
+        "blockingArrow": "portal-17"
+      },
+      {
+        "blockedArrow": "portal-04",
+        "blockingArrow": "portal-18"
+      },
+      {
+        "blockedArrow": "portal-05",
+        "blockingArrow": "portal-02"
+      },
+      {
+        "blockedArrow": "portal-05",
+        "blockingArrow": "portal-15"
+      },
+      {
+        "blockedArrow": "portal-06",
+        "blockingArrow": "portal-01"
+      },
+      {
+        "blockedArrow": "portal-06",
+        "blockingArrow": "portal-03"
+      },
+      {
+        "blockedArrow": "portal-06",
+        "blockingArrow": "portal-17"
+      },
+      {
+        "blockedArrow": "portal-09",
+        "blockingArrow": "portal-03"
+      },
+      {
+        "blockedArrow": "portal-09",
+        "blockingArrow": "portal-04"
+      },
+      {
+        "blockedArrow": "portal-09",
+        "blockingArrow": "portal-07"
+      },
+      {
+        "blockedArrow": "portal-09",
+        "blockingArrow": "portal-17"
+      },
+      {
+        "blockedArrow": "portal-10",
+        "blockingArrow": "portal-01"
+      },
+      {
+        "blockedArrow": "portal-10",
+        "blockingArrow": "portal-02"
+      },
+      {
+        "blockedArrow": "portal-10",
+        "blockingArrow": "portal-06"
+      },
+      {
+        "blockedArrow": "portal-10",
+        "blockingArrow": "portal-18"
+      },
+      {
+        "blockedArrow": "portal-12",
+        "blockingArrow": "portal-02"
+      },
+      {
+        "blockedArrow": "portal-12",
+        "blockingArrow": "portal-15"
+      },
+      {
+        "blockedArrow": "portal-13",
+        "blockingArrow": "portal-11"
+      },
+      {
+        "blockedArrow": "portal-14",
+        "blockingArrow": "portal-01"
+      },
+      {
+        "blockedArrow": "portal-14",
+        "blockingArrow": "portal-05"
+      },
+      {
+        "blockedArrow": "portal-14",
+        "blockingArrow": "portal-17"
+      },
+      {
+        "blockedArrow": "portal-16",
+        "blockingArrow": "portal-05"
+      },
+      {
+        "blockedArrow": "portal-16",
+        "blockingArrow": "portal-12"
+      },
+      {
+        "blockedArrow": "portal-17",
+        "blockingArrow": "portal-07"
+      },
+      {
+        "blockedArrow": "portal-18",
+        "blockingArrow": "portal-01"
+      },
+      {
+        "blockedArrow": "portal-18",
+        "blockingArrow": "portal-02"
+      },
+      {
+        "blockedArrow": "portal-18",
+        "blockingArrow": "portal-06"
+      },
+      {
+        "blockedArrow": "portal-19",
+        "blockingArrow": "portal-08"
+      }
+    ],
+    "fanIn": {
+      "0": 6,
+      "1": 4,
+      "2": 3,
+      "3": 4,
+      "4": 2
+    },
+    "fanOut": {
+      "0": 5,
+      "1": 5,
+      "2": 6,
+      "4": 2,
+      "5": 1
+    },
+    "arrowsWithMultipleBlockers": 9,
+    "arrowsUnlockingMultiple": 9,
+    "dependencyDepth": 6,
+    "hasCycle": false,
+    "topologicallyOrderedArrowCount": 19,
+    "dependencyDepthFraction": 0.316,
+    "crossRegionDependencyLinks": 23,
+    "components": [
+      17,
+      2
+    ],
+    "componentCount": 2,
+    "perArrow": {
+      "portal-01": {
+        "blockers": [],
+        "unlocks": [
+          "portal-06",
+          "portal-10",
+          "portal-14",
+          "portal-18"
+        ],
+        "depth": 4
+      },
+      "portal-02": {
+        "blockers": [],
+        "unlocks": [
+          "portal-03",
+          "portal-05",
+          "portal-10",
+          "portal-12",
+          "portal-18"
+        ],
+        "depth": 5
+      },
+      "portal-03": {
+        "blockers": [
+          "portal-02",
+          "portal-13",
+          "portal-17"
+        ],
+        "unlocks": [
+          "portal-06",
+          "portal-09"
+        ],
+        "depth": 4
+      },
+      "portal-04": {
+        "blockers": [
+          "portal-18"
+        ],
+        "unlocks": [
+          "portal-09"
+        ],
+        "depth": 1
+      },
+      "portal-05": {
+        "blockers": [
+          "portal-02",
+          "portal-15"
+        ],
+        "unlocks": [
+          "portal-14",
+          "portal-16"
+        ],
+        "depth": 1
+      },
+      "portal-06": {
+        "blockers": [
+          "portal-01",
+          "portal-03",
+          "portal-17"
+        ],
+        "unlocks": [
+          "portal-10",
+          "portal-18"
+        ],
+        "depth": 3
+      },
+      "portal-07": {
+        "blockers": [],
+        "unlocks": [
+          "portal-09",
+          "portal-17"
+        ],
+        "depth": 6
+      },
+      "portal-08": {
+        "blockers": [],
+        "unlocks": [
+          "portal-19"
+        ],
+        "depth": 1
+      },
+      "portal-09": {
+        "blockers": [
+          "portal-03",
+          "portal-04",
+          "portal-07",
+          "portal-17"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "portal-10": {
+        "blockers": [
+          "portal-01",
+          "portal-02",
+          "portal-06",
+          "portal-18"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "portal-11": {
+        "blockers": [],
+        "unlocks": [
+          "portal-13"
+        ],
+        "depth": 6
+      },
+      "portal-12": {
+        "blockers": [
+          "portal-02",
+          "portal-15"
+        ],
+        "unlocks": [
+          "portal-16"
+        ],
+        "depth": 1
+      },
+      "portal-13": {
+        "blockers": [
+          "portal-11"
+        ],
+        "unlocks": [
+          "portal-03"
+        ],
+        "depth": 5
+      },
+      "portal-14": {
+        "blockers": [
+          "portal-01",
+          "portal-05",
+          "portal-17"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "portal-15": {
+        "blockers": [],
+        "unlocks": [
+          "portal-05",
+          "portal-12"
+        ],
+        "depth": 2
+      },
+      "portal-16": {
+        "blockers": [
+          "portal-05",
+          "portal-12"
+        ],
+        "unlocks": [],
+        "depth": 0
+      },
+      "portal-17": {
+        "blockers": [
+          "portal-07"
+        ],
+        "unlocks": [
+          "portal-03",
+          "portal-06",
+          "portal-09",
+          "portal-14"
+        ],
+        "depth": 5
+      },
+      "portal-18": {
+        "blockers": [
+          "portal-01",
+          "portal-02",
+          "portal-06"
+        ],
+        "unlocks": [
+          "portal-04",
+          "portal-10"
+        ],
+        "depth": 2
+      },
+      "portal-19": {
+        "blockers": [
+          "portal-08"
+        ],
+        "unlocks": [],
+        "depth": 0
+      }
+    }
+  },
+  "traces": [
+    {
+      "policy": "uppermost",
+      "sequence": [
+        "portal-01",
+        "portal-07",
+        "portal-02",
+        "portal-17",
+        "portal-11",
+        "portal-13",
+        "portal-03",
+        "portal-06",
+        "portal-18",
+        "portal-04",
+        "portal-15",
+        "portal-05",
+        "portal-12",
+        "portal-16",
+        "portal-14",
+        "portal-08",
+        "portal-19",
+        "portal-10",
+        "portal-09"
+      ],
+      "choiceCounts": [
+        6,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        6,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "portal-01",
+          "portal-02",
+          "portal-07",
+          "portal-08",
+          "portal-11",
+          "portal-15"
+        ],
+        [],
+        [
+          "portal-17"
+        ],
+        [],
+        [],
+        [
+          "portal-13"
+        ],
+        [
+          "portal-03"
+        ],
+        [
+          "portal-06"
+        ],
+        [
+          "portal-18"
+        ],
+        [
+          "portal-04",
+          "portal-10"
+        ],
+        [
+          "portal-09"
+        ],
+        [
+          "portal-05",
+          "portal-12"
+        ],
+        [
+          "portal-14"
+        ],
+        [
+          "portal-16"
+        ],
+        [],
+        [],
+        [
+          "portal-19"
+        ],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:2",
+          "1:0",
+          "1:2",
+          "2:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "1:1",
+          "2:2"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "1:0",
+          "2:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "2:0"
+        ],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        []
+      ],
+      "regionChanges": 14,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0526,
+      "longestForcedRun": 1,
+      "meanChoices": 3.737,
+      "medianChoices": 4
+    },
+    {
+      "policy": "leftmost",
+      "sequence": [
+        "portal-07",
+        "portal-15",
+        "portal-17",
+        "portal-01",
+        "portal-08",
+        "portal-19",
+        "portal-02",
+        "portal-05",
+        "portal-14",
+        "portal-11",
+        "portal-13",
+        "portal-03",
+        "portal-06",
+        "portal-18",
+        "portal-04",
+        "portal-09",
+        "portal-12",
+        "portal-16",
+        "portal-10"
+      ],
+      "choiceCounts": [
+        6,
+        6,
+        5,
+        4,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        6,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "portal-01",
+          "portal-02",
+          "portal-07",
+          "portal-08",
+          "portal-11",
+          "portal-15"
+        ],
+        [
+          "portal-17"
+        ],
+        [],
+        [],
+        [],
+        [
+          "portal-19"
+        ],
+        [],
+        [
+          "portal-05",
+          "portal-12"
+        ],
+        [
+          "portal-14"
+        ],
+        [],
+        [
+          "portal-13"
+        ],
+        [
+          "portal-03"
+        ],
+        [
+          "portal-06"
+        ],
+        [
+          "portal-18"
+        ],
+        [
+          "portal-04",
+          "portal-10"
+        ],
+        [
+          "portal-09"
+        ],
+        [],
+        [
+          "portal-16"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:2",
+          "1:0",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [],
+        [
+          "1:0",
+          "2:0"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "1:1",
+          "2:2"
+        ],
+        [
+          "2:2"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        []
+      ],
+      "regionChanges": 14,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0526,
+      "longestForcedRun": 1,
+      "meanChoices": 2.947,
+      "medianChoices": 3
+    },
+    {
+      "policy": "seeded-random",
+      "seed": 160603,
+      "sequence": [
+        "portal-08",
+        "portal-19",
+        "portal-01",
+        "portal-07",
+        "portal-17",
+        "portal-02",
+        "portal-11",
+        "portal-13",
+        "portal-15",
+        "portal-05",
+        "portal-03",
+        "portal-12",
+        "portal-06",
+        "portal-16",
+        "portal-14",
+        "portal-18",
+        "portal-10",
+        "portal-04",
+        "portal-09"
+      ],
+      "choiceCounts": [
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "newlyLegalByStep": [
+        6,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "portal-01",
+          "portal-02",
+          "portal-07",
+          "portal-08",
+          "portal-11",
+          "portal-15"
+        ],
+        [
+          "portal-19"
+        ],
+        [],
+        [],
+        [
+          "portal-17"
+        ],
+        [],
+        [],
+        [
+          "portal-13"
+        ],
+        [
+          "portal-03"
+        ],
+        [
+          "portal-05",
+          "portal-12"
+        ],
+        [
+          "portal-14"
+        ],
+        [
+          "portal-06"
+        ],
+        [
+          "portal-16"
+        ],
+        [
+          "portal-18"
+        ],
+        [],
+        [],
+        [
+          "portal-04",
+          "portal-10"
+        ],
+        [],
+        [
+          "portal-09"
+        ]
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:2",
+          "1:0",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "1:2"
+        ],
+        [],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "1:0",
+          "2:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:0"
+        ],
+        [
+          "2:2"
+        ],
+        [],
+        [],
+        [
+          "1:1",
+          "2:2"
+        ],
+        [],
+        [
+          "2:2"
+        ]
+      ],
+      "regionChanges": 15,
+      "forcedMoves": 3,
+      "forcedMoveRate": 0.1579,
+      "longestForcedRun": 2,
+      "meanChoices": 2.947,
+      "medianChoices": 3
+    },
+    {
+      "policy": "unlock-most",
+      "sequence": [
+        "portal-07",
+        "portal-08",
+        "portal-11",
+        "portal-01",
+        "portal-02",
+        "portal-15",
+        "portal-05",
+        "portal-12",
+        "portal-17",
+        "portal-13",
+        "portal-03",
+        "portal-06",
+        "portal-18",
+        "portal-04",
+        "portal-09",
+        "portal-10",
+        "portal-14",
+        "portal-16",
+        "portal-19"
+      ],
+      "choiceCounts": [
+        6,
+        6,
+        6,
+        6,
+        5,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        6,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "portal-01",
+          "portal-02",
+          "portal-07",
+          "portal-08",
+          "portal-11",
+          "portal-15"
+        ],
+        [
+          "portal-17"
+        ],
+        [
+          "portal-19"
+        ],
+        [
+          "portal-13"
+        ],
+        [],
+        [],
+        [
+          "portal-05",
+          "portal-12"
+        ],
+        [],
+        [
+          "portal-16"
+        ],
+        [
+          "portal-14"
+        ],
+        [
+          "portal-03"
+        ],
+        [
+          "portal-06"
+        ],
+        [
+          "portal-18"
+        ],
+        [
+          "portal-04",
+          "portal-10"
+        ],
+        [
+          "portal-09"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:2",
+          "1:0",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "1:2"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        [],
+        [
+          "1:0",
+          "2:0"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "1:1",
+          "2:2"
+        ],
+        [
+          "2:2"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "regionChanges": 16,
+      "forcedMoves": 1,
+      "forcedMoveRate": 0.0526,
+      "longestForcedRun": 1,
+      "meanChoices": 4.316,
+      "medianChoices": 4
+    },
+    {
+      "policy": "region-change",
+      "sequence": [
+        "portal-07",
+        "portal-17",
+        "portal-15",
+        "portal-01",
+        "portal-08",
+        "portal-02",
+        "portal-19",
+        "portal-05",
+        "portal-14",
+        "portal-12",
+        "portal-11",
+        "portal-16",
+        "portal-13",
+        "portal-03",
+        "portal-06",
+        "portal-18",
+        "portal-04",
+        "portal-09",
+        "portal-10"
+      ],
+      "choiceCounts": [
+        6,
+        6,
+        5,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "newlyLegalByStep": [
+        6,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "newlyLegalArrowIdsByStep": [
+        [
+          "portal-01",
+          "portal-02",
+          "portal-07",
+          "portal-08",
+          "portal-11",
+          "portal-15"
+        ],
+        [
+          "portal-17"
+        ],
+        [],
+        [],
+        [],
+        [
+          "portal-19"
+        ],
+        [
+          "portal-05",
+          "portal-12"
+        ],
+        [],
+        [
+          "portal-14"
+        ],
+        [],
+        [
+          "portal-16"
+        ],
+        [
+          "portal-13"
+        ],
+        [],
+        [
+          "portal-03"
+        ],
+        [
+          "portal-06"
+        ],
+        [
+          "portal-18"
+        ],
+        [
+          "portal-04",
+          "portal-10"
+        ],
+        [
+          "portal-09"
+        ],
+        []
+      ],
+      "newlyLegalRegionsByStep": [
+        [
+          "0:0",
+          "0:2",
+          "1:0",
+          "1:2",
+          "2:1"
+        ],
+        [
+          "0:1"
+        ],
+        [],
+        [],
+        [],
+        [
+          "1:2"
+        ],
+        [
+          "1:0",
+          "2:0"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [],
+        [
+          "2:0"
+        ],
+        [
+          "2:1"
+        ],
+        [],
+        [
+          "0:1"
+        ],
+        [
+          "0:0"
+        ],
+        [
+          "2:2"
+        ],
+        [
+          "1:1",
+          "2:2"
+        ],
+        [
+          "2:2"
+        ],
+        []
+      ],
+      "regionChanges": 17,
+      "forcedMoves": 5,
+      "forcedMoveRate": 0.2632,
+      "longestForcedRun": 4,
+      "meanChoices": 2.737,
+      "medianChoices": 2
+    }
+  ],
+  "removalOrderDiversity": 0.2374
+}
