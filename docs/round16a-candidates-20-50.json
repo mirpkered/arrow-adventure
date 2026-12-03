@@ -1,0 +1,42 @@
+{
+  "schema": "round16a-candidate-lab-v1",
+  "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+  "ranking": "Screening score is comparative diagnostic only; it does not establish visual quality or human difficulty.",
+  "candidatesTried": 2,
+  "validCandidates": 0,
+  "candidates": [
+    {
+      "level": 20,
+      "seed": 163600,
+      "style": "hamiltonian-long-15pct",
+      "stage": "candidate",
+      "diagnostics": {
+        "reserveSets": 12,
+        "devicePlacements": 36,
+        "geometryValid": 0,
+        "interactionValid": 0,
+        "certified": 0,
+        "witnessValid": 0,
+        "interactionExamples": []
+      },
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163641,
+      "style": "hamiltonian-long-18pct",
+      "stage": "candidate",
+      "diagnostics": {
+        "reserveSets": 12,
+        "devicePlacements": 36,
+        "geometryValid": 0,
+        "interactionValid": 0,
+        "certified": 0,
+        "witnessValid": 0,
+        "interactionExamples": []
+      },
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    }
+  ],
+  "topCandidates": []
+}

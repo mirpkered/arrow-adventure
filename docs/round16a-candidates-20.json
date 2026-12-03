@@ -1,0 +1,66 @@
+{
+  "schema": "round16a-candidate-lab-v1",
+  "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+  "ranking": "Screening score is comparative diagnostic only; it does not establish visual quality or human difficulty.",
+  "candidatesTried": 8,
+  "validCandidates": 0,
+  "candidates": [
+    {
+      "level": 20,
+      "seed": 163600,
+      "style": "hamiltonian-long-15pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163601,
+      "style": "hamiltonian-long-15pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163602,
+      "style": "hamiltonian-long-15pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163603,
+      "style": "hamiltonian-long-15pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163641,
+      "style": "hamiltonian-long-18pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163642,
+      "style": "hamiltonian-long-18pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163643,
+      "style": "hamiltonian-long-18pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    },
+    {
+      "level": 20,
+      "seed": 163644,
+      "style": "hamiltonian-long-18pct",
+      "stage": "candidate",
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    }
+  ],
+  "topCandidates": []
+}

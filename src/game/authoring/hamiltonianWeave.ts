@@ -7,6 +7,13 @@ export type HamiltonianWeaveResult = {
   partitionCost: number;
 };
 
+export type HamiltonianRouteScale = {
+  shortFraction?: number;
+  longFraction?: number;
+  shortMultiplier?: number;
+  longMultiplier?: number;
+};
+
 /** Offline authoring experiment: covers each visible grid intersection once,
  * then splits the continuous route only at clear straight-ahead handoffs. */
 export function generateHamiltonianWeave(
@@ -16,6 +23,7 @@ export function generateHamiltonianWeave(
   levelNumber: number,
   seed: number,
   searchNodeBudget = 500_000,
+  routeScale: HamiltonianRouteScale = {},
 ): HamiltonianWeaveResult | undefined {
   if (![width, height, arrowCount, levelNumber, seed, searchNodeBudget].every(Number.isInteger)
     || width < 2 || height < 2 || arrowCount < 2 || arrowCount >= (width + 1) * (height + 1) || searchNodeBudget < 1) {
@@ -29,7 +37,7 @@ export function generateHamiltonianWeave(
     if (!hasOutwardBoundaryExit(reversed, width, height)) return undefined;
     path = reversed;
   }
-  const selectedCuts = chooseCuts(path, width, height, arrowCount, seed ^ 0x5a17);
+  const selectedCuts = chooseCuts(path, width, height, arrowCount, seed ^ 0x5a17, routeScale);
   if (!selectedCuts) return undefined;
   const cuts = selectedCuts.map(({ index }) => index);
   const groups: Array<{ start: number; end: number }> = [];
@@ -102,7 +110,7 @@ function hasOutwardBoundaryExit(path: Point[], width: number, height: number): b
     || (end.y === height && previous.y === height - 1 && previous.x === end.x);
 }
 
-function chooseCuts(path: Point[], width: number, height: number, arrowCount: number, seed: number): Array<{ index: number; kind: 'dependent' | 'safe' }> | undefined {
+function chooseCuts(path: Point[], width: number, height: number, arrowCount: number, seed: number, routeScale: HamiltonianRouteScale): Array<{ index: number; kind: 'dependent' | 'safe' }> | undefined {
   const indexByPoint = new Map(path.map((point, index) => [`${point.x},${point.y}`, index]));
   const endIndex = path.length - 1;
   const eligible: Array<{ index: number; kind: 'dependent' | 'safe' }> = [];
@@ -128,13 +136,22 @@ function chooseCuts(path: Point[], width: number, height: number, arrowCount: nu
   }
   if (eligible.length < arrowCount - 1) return undefined;
 
+  const shortFraction = routeScale.shortFraction ?? 0.3;
+  const longFraction = routeScale.longFraction ?? 0.04;
+  const shortMultiplier = routeScale.shortMultiplier ?? 0.62;
+  const longMultiplier = routeScale.longMultiplier ?? 3.6;
+  if (![shortFraction, longFraction, shortMultiplier, longMultiplier].every(Number.isFinite)
+    || shortFraction < 0 || longFraction < 0 || shortFraction + longFraction >= 1
+    || shortMultiplier <= 0 || longMultiplier <= 0) throw new Error('Hamiltonian route-scale profile is invalid');
   const averageLength = (path.length - arrowCount) / arrowCount;
-  const shortCount = Math.round(arrowCount * 0.3);
-  const longCount = Math.max(2, Math.round(arrowCount * 0.04));
+  const shortCount = Math.round(arrowCount * shortFraction);
+  const longCount = Math.max(2, Math.round(arrowCount * longFraction));
+  const minimumLongLength = Object.keys(routeScale).length === 0 ? 16 : 15;
+  if (shortCount + longCount >= arrowCount) return undefined;
   const targets = [
-    ...Array.from({ length: shortCount }, () => Math.max(2, Math.round(averageLength * 0.62))),
+    ...Array.from({ length: shortCount }, () => Math.max(2, Math.round(averageLength * shortMultiplier))),
     ...Array.from({ length: arrowCount - shortCount - longCount }, () => Math.max(4, Math.round(averageLength))),
-    ...Array.from({ length: longCount }, () => Math.max(16, Math.round(averageLength * 3.6))),
+    ...Array.from({ length: longCount }, () => Math.max(minimumLongLength, Math.round(averageLength * longMultiplier))),
   ];
   const random = seededRandom(seed);
   for (let index = targets.length - 1; index > 0; index -= 1) {

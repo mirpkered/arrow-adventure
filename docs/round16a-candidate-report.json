@@ -1,0 +1,4210 @@
+{
+  "schema": "round16a-candidate-summary-v1",
+  "baselineCommit": "4251bd3e6bc8fecd3907cbe49a4c515478348262",
+  "baselineFingerprintSnapshot": [
+    {
+      "level": 1,
+      "id": "first-flight-001",
+      "fingerprint": "ecf01eceb6e93fc5dfbc90c11f9c0fd7c571711c73fd4f3617c9462117603fe2"
+    },
+    {
+      "level": 2,
+      "id": "first-flight-002",
+      "fingerprint": "798fa1f333d20f63013465680e6c78bcbd0538929114231584dd8d33e6a3259b"
+    },
+    {
+      "level": 3,
+      "id": "first-flight-003",
+      "fingerprint": "e540c7cf343eaf1db13a6241b04fc9f8367b6ad682f1ece43ff086d26cdfc910"
+    },
+    {
+      "level": 4,
+      "id": "first-flight-004",
+      "fingerprint": "b79a8cb12ad4a27d54a84eccfc9e1b0817f1207a3ec68daf02b8c7266b724d1a"
+    },
+    {
+      "level": 5,
+      "id": "first-flight-005",
+      "fingerprint": "9c52cd944eb7e6fc3407edf7b14b59de22d968dc46aa7d1077a053ca151c12aa"
+    },
+    {
+      "level": 6,
+      "id": "first-flight-006",
+      "fingerprint": "05d3a54eb833d768c5d88ee1109daaaaf9ab9c03566b3c7d60e6114103503844"
+    },
+    {
+      "level": 7,
+      "id": "first-flight-007",
+      "fingerprint": "78ac845e7b9a843c2d80e0d91a915013d9ecfc9f32cb002b28805b2834e5d1e2"
+    },
+    {
+      "level": 8,
+      "id": "first-flight-008",
+      "fingerprint": "a221d475d1270259a4b001ace2fe6fac5ab68ea383eae2b6cd96bab277523124"
+    },
+    {
+      "level": 9,
+      "id": "first-flight-009",
+      "fingerprint": "bf16ccdb72ccea84ae79f74cf1b29c6a9c69cc9fa92364c23623779148c4452e"
+    },
+    {
+      "level": 10,
+      "id": "first-flight-010",
+      "fingerprint": "3c69c4c195a788b275a36bf4234202f6f54d571189162f3a643c4d1a53f5ce9d"
+    },
+    {
+      "level": 11,
+      "id": "first-flight-011",
+      "fingerprint": "267aa5634d347293f87d670f0f24b95d2c5b7f6bca5c9e7b704560aef6fb1200"
+    },
+    {
+      "level": 12,
+      "id": "first-flight-012",
+      "fingerprint": "01336aaf061fc20b010bb2c64fe36020f18fcf09cdb6be0013fd4af55f26eac5"
+    },
+    {
+      "level": 13,
+      "id": "first-flight-013",
+      "fingerprint": "f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e"
+    },
+    {
+      "level": 14,
+      "id": "first-flight-014",
+      "fingerprint": "07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3"
+    },
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "fingerprint": "a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba"
+    },
+    {
+      "level": 16,
+      "id": "first-flight-016",
+      "fingerprint": "a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745"
+    },
+    {
+      "level": 17,
+      "id": "first-flight-017",
+      "fingerprint": "71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510"
+    },
+    {
+      "level": 18,
+      "id": "first-flight-018",
+      "fingerprint": "80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1"
+    },
+    {
+      "level": 19,
+      "id": "first-flight-019",
+      "fingerprint": "2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f"
+    },
+    {
+      "level": 20,
+      "id": "first-flight-020",
+      "fingerprint": "67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109"
+    }
+  ],
+  "method": "Deterministic offline experiments; candidate routes are omitted from this compact report and retained in the listed candidate source files.",
+  "scoreCaveat": "Candidate scores are heuristic screening values recorded by their source experiment. They are not acceptance thresholds, human-difficulty predictions, or proof of visual improvement; the reviewed decisions and complete validation gates control disposition.",
+  "reviewRule": "Complete certification is necessary but insufficient. Candidates are not accepted unless visual cohesion, route variety, mechanic involvement, and actual sampled move experience improve as a whole.",
+  "experiments": [
+    {
+      "file": "docs/round16a-candidates-12-19.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        12,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "attempts": 18,
+      "candidatesReturned": 18,
+      "completeCandidates": 9,
+      "rejectedStages": {
+        "orientation": 7,
+        "candidate": 2
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-15.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        15
+      ],
+      "attempts": 8,
+      "candidatesReturned": 8,
+      "completeCandidates": 2,
+      "rejectedStages": {
+        "orientation": 6
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-15-24.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        15
+      ],
+      "attempts": 9,
+      "candidatesReturned": 9,
+      "completeCandidates": 4,
+      "rejectedStages": {
+        "orientation": 5
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-15-extended.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        15
+      ],
+      "attempts": 3,
+      "candidatesReturned": 3,
+      "completeCandidates": 1,
+      "rejectedStages": {
+        "orientation": 2
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-17.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        17
+      ],
+      "attempts": 2,
+      "candidatesReturned": 2,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "orientation": 1,
+        "candidate": 1
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-17-extended.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        17
+      ],
+      "attempts": 3,
+      "candidatesReturned": 3,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "orientation": 1,
+        "candidate": 2
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-17-diagonal-final.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        17
+      ],
+      "attempts": 3,
+      "candidatesReturned": 3,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "orientation": 1,
+        "candidate": 2
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-20.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        20
+      ],
+      "attempts": 8,
+      "candidatesReturned": 8,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "candidate": 8
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-20-debug.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        20
+      ],
+      "attempts": 2,
+      "candidatesReturned": 2,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "candidate": 2
+      }
+    },
+    {
+      "file": "docs/round16a-candidates-20-50.json",
+      "schema": "round16a-candidate-lab-v1",
+      "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+      "levels": [
+        20
+      ],
+      "attempts": 2,
+      "candidatesReturned": 2,
+      "completeCandidates": 0,
+      "rejectedStages": {
+        "candidate": 2
+      }
+    },
+    {
+      "file": "docs/round16a-orientations-15.json",
+      "schema": "round16a-orientation-candidate-report-v1",
+      "generator": "fixed frozen route geometry; deterministic search over legal forward/reverse orientations; complete mechanic certificate required for accepted candidates",
+      "levels": [
+        15
+      ],
+      "attempts": 1024,
+      "candidatesReturned": 16,
+      "completeCandidates": 16,
+      "rejectedStages": {},
+      "rejectedCounts": []
+    },
+    {
+      "file": "docs/round16a-orientations-15-open8.json",
+      "schema": "round16a-orientation-candidate-report-v1",
+      "generator": "fixed frozen route geometry; deterministic search over legal forward/reverse orientations; complete mechanic certificate required for accepted candidates",
+      "levels": [
+        15
+      ],
+      "attempts": 512,
+      "candidatesReturned": 16,
+      "completeCandidates": 16,
+      "rejectedStages": {},
+      "rejectedCounts": []
+    }
+  ],
+  "completeCandidates": [
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 12,
+      "seed": 162800,
+      "style": "variable-b",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 52,
+        "routeLengthBands": {
+          "short": 6,
+          "medium": 3,
+          "long": 1
+        },
+        "turns": 37,
+        "interleavedPairs": 4,
+        "distinctNeighborsPerArrow": 4.2,
+        "cellCoverage": 1,
+        "intersectionCoverage": 0.9688
+      },
+      "dependencies": {
+        "links": 15,
+        "depth": 4,
+        "crossRegionLinks": 13,
+        "components": 2,
+        "openingMoves": 2
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 1.975,
+        "forcedMoveRate": 0.25,
+        "longestForcedRun": 2,
+        "meanRegionChanges": 8.25,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 0,
+            "y": 7
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 3,
+        "interleavedPairs": -3,
+        "distinctNeighborsPerArrow": 0.8,
+        "blockerLinks": 3,
+        "depth": 0
+      },
+      "score": {
+        "visual": 7.863,
+        "logical": 8,
+        "sequenceVariety": 6.3,
+        "mechanicDistribution": 0.9,
+        "overall": 23.063
+      },
+      "warnings": [
+        "dependency-components:2"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 12,
+      "seed": 162841,
+      "style": "variable-c",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 52,
+        "routeLengthBands": {
+          "short": 7,
+          "medium": 2,
+          "long": 1
+        },
+        "turns": 40,
+        "interleavedPairs": 5,
+        "distinctNeighborsPerArrow": 3.4,
+        "cellCoverage": 1,
+        "intersectionCoverage": 0.9688
+      },
+      "dependencies": {
+        "links": 10,
+        "depth": 3,
+        "crossRegionLinks": 10,
+        "components": 1,
+        "openingMoves": 4
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.325,
+        "forcedMoveRate": 0.275,
+        "longestForcedRun": 3,
+        "meanRegionChanges": 8.75,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 7,
+            "y": 7
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 3,
+        "interleavedPairs": -2,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -2,
+        "depth": -1
+      },
+      "score": {
+        "visual": 8.065,
+        "logical": 6.6,
+        "sequenceVariety": 6.4,
+        "mechanicDistribution": 0.8,
+        "overall": 21.865
+      },
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 12,
+      "seed": 162882,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 51,
+        "routeLengthBands": {
+          "short": 7,
+          "medium": 3,
+          "long": 0
+        },
+        "turns": 15,
+        "interleavedPairs": 6,
+        "distinctNeighborsPerArrow": 3.6,
+        "cellCoverage": 1,
+        "intersectionCoverage": 0.9531
+      },
+      "dependencies": {
+        "links": 12,
+        "depth": 3,
+        "crossRegionLinks": 12,
+        "components": 2,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.7,
+        "forcedMoveRate": 0.2,
+        "longestForcedRun": 3,
+        "meanRegionChanges": 9,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 6
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 2,
+        "interleavedPairs": -1,
+        "distinctNeighborsPerArrow": 0.2,
+        "blockerLinks": 0,
+        "depth": -1
+      },
+      "score": {
+        "visual": 7.844,
+        "logical": 7.4,
+        "sequenceVariety": 6.8,
+        "mechanicDistribution": 0.8,
+        "overall": 22.844
+      },
+      "warnings": [
+        "dependency-components:2"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 13,
+      "seed": 162982,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 20,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 82,
+        "routeLengthBands": {
+          "short": 17,
+          "medium": 3,
+          "long": 0
+        },
+        "turns": 21,
+        "interleavedPairs": 9,
+        "distinctNeighborsPerArrow": 4.5,
+        "cellCoverage": 0.85,
+        "intersectionCoverage": 0.843
+      },
+      "dependencies": {
+        "links": 34,
+        "depth": 7,
+        "crossRegionLinks": 31,
+        "components": 1,
+        "openingMoves": 4
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.45,
+        "forcedMoveRate": 0.2875,
+        "longestForcedRun": 4,
+        "meanRegionChanges": 15.25,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 1
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": -4,
+        "interleavedPairs": -3,
+        "distinctNeighborsPerArrow": 0.1,
+        "blockerLinks": -4,
+        "depth": 1
+      },
+      "score": {
+        "visual": 7.562,
+        "logical": 9.5,
+        "sequenceVariety": 5.9,
+        "mechanicDistribution": 1.65,
+        "overall": 24.612
+      },
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 14,
+      "seed": 163041,
+      "style": "variable-c",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 65,
+        "routeLengthBands": {
+          "short": 7,
+          "medium": 4,
+          "long": 1
+        },
+        "turns": 49,
+        "interleavedPairs": 9,
+        "distinctNeighborsPerArrow": 3.5,
+        "cellCoverage": 0.9688,
+        "intersectionCoverage": 0.9506
+      },
+      "dependencies": {
+        "links": 16,
+        "depth": 5,
+        "crossRegionLinks": 14,
+        "components": 1,
+        "openingMoves": 3
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 1.667,
+        "forcedMoveRate": 0.4583,
+        "longestForcedRun": 4,
+        "meanRegionChanges": 9.75,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 6
+          },
+          "initialCount": 3
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 4,
+        "interleavedPairs": 2,
+        "distinctNeighborsPerArrow": -0.333,
+        "blockerLinks": 4,
+        "depth": 1
+      },
+      "score": {
+        "visual": 8.496,
+        "logical": 7.333,
+        "sequenceVariety": 5.417,
+        "mechanicDistribution": 0.7,
+        "overall": 21.946
+      },
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 14,
+      "seed": 163082,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 65,
+        "routeLengthBands": {
+          "short": 8,
+          "medium": 3,
+          "long": 1
+        },
+        "turns": 17,
+        "interleavedPairs": 12,
+        "distinctNeighborsPerArrow": 4,
+        "cellCoverage": 0.9375,
+        "intersectionCoverage": 0.9506
+      },
+      "dependencies": {
+        "links": 16,
+        "depth": 4,
+        "crossRegionLinks": 15,
+        "components": 1,
+        "openingMoves": 3
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.271,
+        "forcedMoveRate": 0.1875,
+        "longestForcedRun": 2,
+        "meanRegionChanges": 9.75,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 4,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 4,
+        "interleavedPairs": 5,
+        "distinctNeighborsPerArrow": 0.167,
+        "blockerLinks": 4,
+        "depth": 0
+      },
+      "score": {
+        "visual": 8.991,
+        "logical": 7.834,
+        "sequenceVariety": 6.5,
+        "mechanicDistribution": 0.7,
+        "overall": 24.025
+      },
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 16,
+      "seed": 163200,
+      "style": "variable-b",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 54,
+        "routeLengthBands": {
+          "short": 7,
+          "medium": 5,
+          "long": 0
+        },
+        "turns": 41,
+        "interleavedPairs": 3,
+        "distinctNeighborsPerArrow": 2.667,
+        "cellCoverage": 0.7813,
+        "intersectionCoverage": 0.8148
+      },
+      "dependencies": {
+        "links": 9,
+        "depth": 4,
+        "crossRegionLinks": 8,
+        "components": 4,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.646,
+        "forcedMoveRate": 0.3334,
+        "longestForcedRun": 5,
+        "meanRegionChanges": 11,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 8
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": -3,
+        "interleavedPairs": -4,
+        "distinctNeighborsPerArrow": -1,
+        "blockerLinks": -2,
+        "depth": 1
+      },
+      "score": {
+        "visual": 6.495,
+        "logical": 4.667,
+        "sequenceVariety": 6.333,
+        "mechanicDistribution": 1.567,
+        "overall": 19.062
+      },
+      "warnings": [
+        "dependency-components:4",
+        "sampled-forced-run:5"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 18,
+      "seed": 163482,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 40,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 171,
+        "routeLengthBands": {
+          "short": 34,
+          "medium": 5,
+          "long": 1
+        },
+        "turns": 36,
+        "interleavedPairs": 21,
+        "distinctNeighborsPerArrow": 5.05,
+        "cellCoverage": 0.9643,
+        "intersectionCoverage": 0.9378
+      },
+      "dependencies": {
+        "links": 109,
+        "depth": 22,
+        "crossRegionLinks": 99,
+        "components": 1,
+        "openingMoves": 6
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.594,
+        "forcedMoveRate": 0.1625,
+        "longestForcedRun": 5,
+        "meanRegionChanges": 32.25,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 13
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 7,
+            "y": 14
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 10,
+        "interleavedPairs": -5,
+        "distinctNeighborsPerArrow": 0.6,
+        "blockerLinks": 30,
+        "depth": 15
+      },
+      "score": {
+        "visual": 7.799,
+        "logical": 13.45,
+        "sequenceVariety": 6.575,
+        "mechanicDistribution": 2.9,
+        "overall": 30.724
+      },
+      "warnings": [
+        "deep-serial-dependency-chain:22/40"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-12-19.json",
+      "level": 19,
+      "seed": 163582,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 50,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 226,
+        "routeLengthBands": {
+          "short": 42,
+          "medium": 6,
+          "long": 2
+        },
+        "turns": 41,
+        "interleavedPairs": 43,
+        "distinctNeighborsPerArrow": 5.2,
+        "cellCoverage": 0.9688,
+        "intersectionCoverage": 0.955
+      },
+      "dependencies": {
+        "links": 160,
+        "depth": 19,
+        "crossRegionLinks": 143,
+        "components": 1,
+        "openingMoves": 7
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 3.08,
+        "forcedMoveRate": 0.26,
+        "longestForcedRun": 18,
+        "meanRegionChanges": 37,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 3
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 1,
+            "y": 16
+          },
+          "partner": "P"
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 8
+          }
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 7,
+        "interleavedPairs": 6,
+        "distinctNeighborsPerArrow": 0.6,
+        "blockerLinks": 40,
+        "depth": 8
+      },
+      "score": {
+        "visual": 8.545,
+        "logical": 15.8,
+        "sequenceVariety": 5.92,
+        "mechanicDistribution": 2.24,
+        "overall": 32.505
+      },
+      "warnings": [
+        "device-row-or-column-concentration",
+        "sampled-forced-run:18"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15.json",
+      "level": 15,
+      "seed": 163103,
+      "style": "variable-b",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 125,
+        "routeLengthBands": {
+          "short": 18,
+          "medium": 12,
+          "long": 0
+        },
+        "turns": 92,
+        "interleavedPairs": 11,
+        "distinctNeighborsPerArrow": 4.467,
+        "cellCoverage": 0.9028,
+        "intersectionCoverage": 0.9172
+      },
+      "dependencies": {
+        "links": 49,
+        "depth": 5,
+        "crossRegionLinks": 34,
+        "components": 1,
+        "openingMoves": 8
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 4.058,
+        "forcedMoveRate": 0.1,
+        "longestForcedRun": 2,
+        "meanRegionChanges": 23.75,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 10,
+            "y": 4
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": -5,
+        "interleavedPairs": -9,
+        "distinctNeighborsPerArrow": -0.333,
+        "blockerLinks": -16,
+        "depth": -6
+      },
+      "score": {
+        "visual": 7.398,
+        "logical": 7.799,
+        "sequenceVariety": 6.767,
+        "mechanicDistribution": 1.4,
+        "overall": 23.364
+      },
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-candidates-15.json",
+      "level": 15,
+      "seed": 163143,
+      "style": "variable-c",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 135,
+        "routeLengthBands": {
+          "short": 20,
+          "medium": 9,
+          "long": 1
+        },
+        "turns": 97,
+        "interleavedPairs": 15,
+        "distinctNeighborsPerArrow": 4.533,
+        "cellCoverage": 0.9861,
+        "intersectionCoverage": 0.9763
+      },
+      "dependencies": {
+        "links": 42,
+        "depth": 7,
+        "crossRegionLinks": 27,
+        "components": 4,
+        "openingMoves": 10
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 5.2,
+        "forcedMoveRate": 0.1083,
+        "longestForcedRun": 6,
+        "meanRegionChanges": 23,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 0,
+            "y": 6
+          },
+          "initialCount": 12
+        },
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 8
+          },
+          "initialCount": 5
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 5,
+        "interleavedPairs": -5,
+        "distinctNeighborsPerArrow": -0.267,
+        "blockerLinks": -23,
+        "depth": -4
+      },
+      "score": {
+        "visual": 7.794,
+        "logical": 6.601,
+        "sequenceVariety": 6.633,
+        "mechanicDistribution": 1.4,
+        "overall": 22.428
+      },
+      "warnings": [
+        "dependency-components:4",
+        "sampled-forced-run:6"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15-24.json",
+      "level": 15,
+      "seed": 163141,
+      "style": "variable-c",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 24,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 141,
+        "routeLengthBands": {
+          "short": 16,
+          "medium": 3,
+          "long": 5
+        },
+        "turns": 104,
+        "interleavedPairs": 12,
+        "distinctNeighborsPerArrow": 4.417,
+        "cellCoverage": 0.9861,
+        "intersectionCoverage": 0.9763
+      },
+      "dependencies": {
+        "links": 38,
+        "depth": 4,
+        "crossRegionLinks": 25,
+        "components": 2,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 3.302,
+        "forcedMoveRate": 0.1563,
+        "longestForcedRun": 3,
+        "meanRegionChanges": 19.5,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 3,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 2
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 11,
+        "interleavedPairs": -8,
+        "distinctNeighborsPerArrow": -0.383,
+        "blockerLinks": -27,
+        "depth": -7
+      },
+      "score": {
+        "visual": 8.479,
+        "logical": 7.666,
+        "sequenceVariety": 6.625,
+        "mechanicDistribution": 1.4,
+        "overall": 24.17
+      },
+      "warnings": [
+        "dependency-components:2"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15-24.json",
+      "level": 15,
+      "seed": 163182,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 24,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 138,
+        "routeLengthBands": {
+          "short": 9,
+          "medium": 14,
+          "long": 1
+        },
+        "turns": 33,
+        "interleavedPairs": 16,
+        "distinctNeighborsPerArrow": 4.917,
+        "cellCoverage": 0.9722,
+        "intersectionCoverage": 0.9586
+      },
+      "dependencies": {
+        "links": 60,
+        "depth": 15,
+        "crossRegionLinks": 56,
+        "components": 1,
+        "openingMoves": 3
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 1.979,
+        "forcedMoveRate": 0.2187,
+        "longestForcedRun": 5,
+        "meanRegionChanges": 20,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 12
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 6,
+            "y": 2
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 8,
+        "interleavedPairs": -4,
+        "distinctNeighborsPerArrow": 0.117,
+        "blockerLinks": -5,
+        "depth": 4
+      },
+      "score": {
+        "visual": 8.16,
+        "logical": 12.667,
+        "sequenceVariety": 6.458,
+        "mechanicDistribution": 1.4,
+        "overall": 28.685
+      },
+      "warnings": [
+        "deep-serial-dependency-chain:15/24",
+        "sampled-forced-run:5"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15-24.json",
+      "level": 15,
+      "seed": 163183,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 24,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 138,
+        "routeLengthBands": {
+          "short": 11,
+          "medium": 12,
+          "long": 1
+        },
+        "turns": 34,
+        "interleavedPairs": 22,
+        "distinctNeighborsPerArrow": 4.917,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9586
+      },
+      "dependencies": {
+        "links": 54,
+        "depth": 12,
+        "crossRegionLinks": 50,
+        "components": 1,
+        "openingMoves": 3
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 1.906,
+        "forcedMoveRate": 0.3021,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 9,
+            "y": 5
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 8,
+        "interleavedPairs": 2,
+        "distinctNeighborsPerArrow": 0.117,
+        "blockerLinks": -11,
+        "depth": 1
+      },
+      "score": {
+        "visual": 8.653,
+        "logical": 11.917,
+        "sequenceVariety": 6.292,
+        "mechanicDistribution": 1.4,
+        "overall": 28.262
+      },
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15-24.json",
+      "level": 15,
+      "seed": 163184,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 24,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 136,
+        "routeLengthBands": {
+          "short": 10,
+          "medium": 11,
+          "long": 3
+        },
+        "turns": 31,
+        "interleavedPairs": 22,
+        "distinctNeighborsPerArrow": 4.667,
+        "cellCoverage": 0.9375,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 60,
+        "depth": 15,
+        "crossRegionLinks": 58,
+        "components": 1,
+        "openingMoves": 3
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 1.698,
+        "forcedMoveRate": 0.4479,
+        "longestForcedRun": 6,
+        "meanRegionChanges": 22,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 7,
+            "y": 2
+          },
+          "initialCount": 12
+        },
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 8
+          },
+          "initialCount": 5
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 6,
+        "interleavedPairs": 2,
+        "distinctNeighborsPerArrow": -0.133,
+        "blockerLinks": -5,
+        "depth": 4
+      },
+      "score": {
+        "visual": 8.993,
+        "logical": 13.25,
+        "sequenceVariety": 5.875,
+        "mechanicDistribution": 1.4,
+        "overall": 29.518
+      },
+      "warnings": [
+        "deep-serial-dependency-chain:15/24",
+        "sampled-forced-run:6"
+      ]
+    },
+    {
+      "source": "docs/round16a-candidates-15-extended.json",
+      "level": 15,
+      "seed": 163182,
+      "style": "hamiltonian-long-12pct",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 132,
+        "routeLengthBands": {
+          "short": 24,
+          "medium": 6,
+          "long": 0
+        },
+        "turns": 31,
+        "interleavedPairs": 18,
+        "distinctNeighborsPerArrow": 5.267,
+        "cellCoverage": 0.9722,
+        "intersectionCoverage": 0.9586
+      },
+      "dependencies": {
+        "links": 78,
+        "depth": 19,
+        "crossRegionLinks": 74,
+        "components": 1,
+        "openingMoves": 4
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.067,
+        "forcedMoveRate": 0.3334,
+        "longestForcedRun": 12,
+        "meanRegionChanges": 26.5,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "seeded-random",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 12
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 6,
+            "y": 9
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 2,
+        "interleavedPairs": -2,
+        "distinctNeighborsPerArrow": 0.467,
+        "blockerLinks": 13,
+        "depth": 8
+      },
+      "score": {
+        "visual": 7.858,
+        "logical": 13.401,
+        "sequenceVariety": 6.2,
+        "mechanicDistribution": 1.4,
+        "overall": 28.859
+      },
+      "warnings": [
+        "deep-serial-dependency-chain:19/30",
+        "sampled-forced-run:12"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 54,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.757,
+        "forcedMoveRate": 0.2619,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.714,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.4226,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.795,
+        "forcedMoveRate": 0.2381,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 20.857,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.3323,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.833,
+        "forcedMoveRate": 0.2238,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.143,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.3323,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.867,
+        "forcedMoveRate": 0.2333,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 20.714,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.3226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.929,
+        "forcedMoveRate": 0.2286,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 20.714,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.3226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.681,
+        "forcedMoveRate": 0.2619,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.857,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.3226,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.619,
+        "forcedMoveRate": 0.2476,
+        "longestForcedRun": 6,
+        "meanRegionChanges": 21.429,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.2656,
+      "warnings": [
+        "sampled-forced-run:6"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.762,
+        "forcedMoveRate": 0.2333,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 20.571,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.2323,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.809,
+        "forcedMoveRate": 0.2524,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.429,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.2226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.695,
+        "forcedMoveRate": 0.2524,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.143,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.2226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.786,
+        "forcedMoveRate": 0.2381,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.2226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.705,
+        "forcedMoveRate": 0.2476,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.857,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.2226,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.681,
+        "forcedMoveRate": 0.2238,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.571,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.2011,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.752,
+        "forcedMoveRate": 0.2238,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 8.1656,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.662,
+        "forcedMoveRate": 0.2429,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 20.571,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.1323,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15.json",
+      "level": 15,
+      "seed": 161615,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.686,
+        "forcedMoveRate": 0.2333,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 20.857,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 8.1323,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 67,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.7,
+        "forcedMoveRate": 0.2095,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 2,
+        "depth": 0
+      },
+      "score": 7.9345,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 54,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.814,
+        "forcedMoveRate": 0.2524,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 22,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.9226,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 67,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.667,
+        "forcedMoveRate": 0.2095,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.286,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 2,
+        "depth": 0
+      },
+      "score": 7.8345,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.809,
+        "forcedMoveRate": 0.2524,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.8226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 53,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.805,
+        "forcedMoveRate": 0.2476,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.286,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.8226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.719,
+        "forcedMoveRate": 0.2286,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.7226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.781,
+        "forcedMoveRate": 0.2381,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.286,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.7226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 2,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.729,
+        "forcedMoveRate": 0.2238,
+        "longestForcedRun": 4,
+        "meanRegionChanges": 21,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.6834,
+      "warnings": [
+        "dependency-components:2"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.733,
+        "forcedMoveRate": 0.2524,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.286,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.6226,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 2,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.862,
+        "forcedMoveRate": 0.2191,
+        "longestForcedRun": 4,
+        "meanRegionChanges": 20.714,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 0,
+        "depth": 0
+      },
+      "score": 7.5834,
+      "warnings": [
+        "dependency-components:2"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 64,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.419,
+        "forcedMoveRate": 0.2857,
+        "longestForcedRun": 4,
+        "meanRegionChanges": 21.429,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -1,
+        "depth": 0
+      },
+      "score": 7.5662,
+      "warnings": []
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 66,
+        "depth": 11,
+        "crossRegionLinks": 50,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.71,
+        "forcedMoveRate": 0.2095,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 21.143,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": 1,
+        "depth": 0
+      },
+      "score": 7.5011,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 64,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.886,
+        "forcedMoveRate": 0.2381,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 22.143,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -1,
+        "depth": 0
+      },
+      "score": 7.4892,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 64,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.757,
+        "forcedMoveRate": 0.2476,
+        "longestForcedRun": 8,
+        "meanRegionChanges": 21.857,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -1,
+        "depth": 0
+      },
+      "score": 7.4892,
+      "warnings": [
+        "sampled-forced-run:8"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 64,
+        "depth": 12,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.743,
+        "forcedMoveRate": 0.3143,
+        "longestForcedRun": 12,
+        "meanRegionChanges": 20.571,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -1,
+        "depth": 1
+      },
+      "score": 7.4892,
+      "warnings": [
+        "sampled-forced-run:12"
+      ]
+    },
+    {
+      "source": "docs/round16a-orientations-15-open8.json",
+      "level": 15,
+      "seed": 161616,
+      "style": "fixed-route-graph-ranked-orientation",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "completeGuarantee": true,
+      "geometry": {
+        "routeLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": 97,
+        "interleavedPairs": 20,
+        "distinctNeighborsPerArrow": 4.8,
+        "cellCoverage": 0.9514,
+        "intersectionCoverage": 0.9467
+      },
+      "dependencies": {
+        "links": 64,
+        "depth": 11,
+        "crossRegionLinks": 51,
+        "components": 1,
+        "openingMoves": 5
+      },
+      "sampledPlay": {
+        "kind": "deterministic legal-play samples",
+        "meanChoices": 2.795,
+        "forcedMoveRate": 0.2286,
+        "longestForcedRun": 7,
+        "meanRegionChanges": 22.429,
+        "policies": [
+          "uppermost",
+          "leftmost",
+          "nearest",
+          "exit-sweep",
+          "seeded-random",
+          "unlock-most",
+          "region-change"
+        ]
+      },
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "baselineDelta": {
+        "routeLength": 0,
+        "interleavedPairs": 0,
+        "distinctNeighborsPerArrow": 0,
+        "blockerLinks": -1,
+        "depth": 0
+      },
+      "score": 7.4892,
+      "warnings": [
+        "sampled-forced-run:7"
+      ]
+    }
+  ],
+  "reviewedDecisions": [
+    {
+      "level": 12,
+      "seed": 162800,
+      "evidence": "metrics-only",
+      "decision": "Retain baseline",
+      "reason": "Certified candidate improves openings and some neighbor counts but reduces interleaved pairs, splits into two dependency components, and does not establish an overall improvement."
+    },
+    {
+      "level": 12,
+      "seed": 162841,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Static comparison is dense but concentrates the route budget into seven short routes and one 15-unit route; absorption is a single corner destination and sampled forced rate rises."
+    },
+    {
+      "level": 12,
+      "seed": 162882,
+      "evidence": "metrics-only",
+      "decision": "Retain baseline",
+      "reason": "Hamiltonian-derived routes have substantially fewer turns and no long route; that route profile does not improve the introductory puzzle on measured evidence."
+    },
+    {
+      "level": 13,
+      "seed": 162982,
+      "evidence": "metrics-only",
+      "decision": "Retain baseline",
+      "reason": "Route-length distribution shifts to 17 short and three medium routes, with 21 turns versus 63 and fewer interleaved pairs; it does not establish a stronger winding challenge."
+    },
+    {
+      "level": 14,
+      "seed": 163082,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Candidate reads as horizontal and vertical lines despite a higher proximity-derived interleave count; its route has 17 turns versus 46 and no better opening-choice count."
+    },
+    {
+      "level": 15,
+      "seed": 163103,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Keeps 30 arrows and improves sampled forced-run/choice measures (maximum run 2 vs 6; mean choices 4.06 vs 2.75), but loses path coverage (.90 vs .95), interleaved pairs (11 vs 20), and neighbor average (4.467 vs 4.8). The static render shows more open space and horizontal bands, so the logical gain does not compensate for weaker visual tangling."
+    },
+    {
+      "level": 15,
+      "seed": 163143,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Keeps 30 arrows but lowers interleaved pairs (15 vs 20) and unique neighbors (4.533 vs 4.8); sequence samples and render do not establish a whole-puzzle improvement."
+    },
+    {
+      "level": 15,
+      "seed": 163184,
+      "evidence": "static-render-inspected",
+      "decision": "Reject",
+      "reason": "Reduces the puzzle from 30 to 24 arrows and creates longer forced sequences; visually reads as parallel lanes."
+    },
+    {
+      "level": 15,
+      "seed": 163182,
+      "evidence": "static-render-inspected",
+      "decision": "Reject",
+      "reason": "Reduces to 24 arrows, with mean sampled choices 1.98 and dependency depth 15; the render reads as parallel lanes."
+    },
+    {
+      "level": 17,
+      "evidence": "validation-screened",
+      "decision": "No candidate accepted",
+      "reason": "The bounded forest/Hamiltonian candidates did not preserve required distinct portal entrances and meaningful approach directions while passing certification."
+    },
+    {
+      "level": 18,
+      "seed": 163482,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Device positions are more spatially distributed, but the Hamiltonian route field becomes long parallel corridors; dependency depth rises 7→22 and blocker links 79→109."
+    },
+    {
+      "level": 19,
+      "seed": 163582,
+      "evidence": "static-render-inspected",
+      "decision": "Retain baseline",
+      "reason": "Portal endpoints are separated, but the candidate visibly becomes parallel lanes; dependency depth rises 11→19, sampled maximum forced run rises 4→18, and forced rate rises .07→.26."
+    },
+    {
+      "level": 20,
+      "seed": 161620,
+      "evidence": "validation-screened",
+      "decision": "No candidate accepted",
+      "reason": "The 200-attempt device-only placement search had 24 usable ray slots but zero layouts passed geometry, interaction, stage, and complete-certificate gates. Generated 16×16/50-arrow geometry experiments did not produce a complete valid replacement."
+    },
+    {
+      "level": 15,
+      "seed": 161615,
+      "evidence": "metrics-only",
+      "decision": "Retain baseline",
+      "reason": "A 1,024-attempt orientation search returned 16 certified orientations; top candidates kept the same depth and blocker count, with only five opening moves and a longest sampled forced run of seven."
+    },
+    {
+      "level": 15,
+      "seed": 161616,
+      "evidence": "metrics-only",
+      "decision": "Retain baseline",
+      "reason": "A 512-attempt search targeting more initial choices still found five rather than eight; top candidate depth remained 11 and blocker links 67 vs 65."
+    },
+    {
+      "level": 15,
+      "evidence": "validation-screened",
+      "decision": "Small-fixture-only experiment",
+      "reason": "Independent-route multi-region packing is deterministic and certified for a 6×6 test fixture (test seed 129); no dense 12×12 campaign candidate was found within the bounded packing attempts (probe seed 160015)."
+    }
+  ],
+  "candidateCount": 48,
+  "summaryFingerprint": "ba52938ce0dedd5cb424b7acb14b4228155964a82c649ae349b41017b591b12c"
+}

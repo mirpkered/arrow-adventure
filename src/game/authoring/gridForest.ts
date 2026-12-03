@@ -1,18 +1,30 @@
 import type { Level, Point } from '../types';
 
+export type GridForestOptions = {
+  /** Larger cap permits a deliberately wider short/long route distribution. */
+  maxRouteMultiplier?: number;
+  /** Biases candidate edge selection toward extending already-grown routes. */
+  scaleBias?: number;
+};
+
 /**
  * Deterministic offline composition aid. It partitions the full orthogonal
  * visible-intersection lattice into disjoint winding routes. Output is only a
  * candidate: geometry, dependencies, screenshots, and the frozen definition
  * still require review before publication.
  */
-export function generateGridForest(width: number, height: number, arrowCount: number, seed: number): Level {
+export function generateGridForest(width: number, height: number, arrowCount: number, seed: number, options: GridForestOptions = {}): Level {
   if (!Number.isInteger(width) || width < 1 || !Number.isInteger(height) || height < 1
     || !Number.isInteger(arrowCount) || arrowCount < 1 || arrowCount >= (width + 1) * (height + 1)) {
     throw new Error('Grid-forest dimensions and arrow count are invalid');
   }
   const pointCount = (width + 1) * (height + 1);
-  const maximumVertices = Math.ceil(pointCount / arrowCount * 1.35);
+  const maxRouteMultiplier = options.maxRouteMultiplier ?? 1.35;
+  const scaleBias = options.scaleBias ?? 0;
+  if (!Number.isFinite(maxRouteMultiplier) || maxRouteMultiplier < 1 || !Number.isFinite(scaleBias) || scaleBias < 0) {
+    throw new Error('Grid-forest scale options are invalid');
+  }
+  const maximumVertices = Math.ceil(pointCount / arrowCount * maxRouteMultiplier);
   for (let attempt = 0; attempt < 128; attempt += 1) {
     const random = seededRandom((seed + Math.imul(attempt, 0x9e3779b9)) >>> 0);
     const points = Array.from({ length: pointCount }, (_, id) => ({ id, x: id % (width + 1), y: Math.floor(id / (width + 1)) }));
@@ -46,9 +58,12 @@ export function generateGridForest(width: number, height: number, arrowCount: nu
         };
         const merged = size[rootA] + size[rootB];
         const target = pointCount / arrowCount;
+        const scaleVariance = scaleBias * Math.min(size[rootA], size[rootB])
+          - Math.max(0, merged - target * 1.5) * (scaleBias ? 0.008 : 0.04)
+          - Math.abs(size[rootA] - size[rootB]) * (scaleBias ? 0.002 : 0.008);
         const score = random() + bendPreference(edge.a) + bendPreference(edge.b)
           + (size[rootA] === 1 ? 1.8 : 0) + (size[rootB] === 1 ? 1.8 : 0)
-          - Math.max(0, merged - target * 1.5) * 0.04 - Math.abs(size[rootA] - size[rootB]) * 0.008;
+          + scaleVariance;
         if (score > bestScore) { best = { ...edge, rootA, rootB }; bestScore = score; }
       }
       if (!best) break;

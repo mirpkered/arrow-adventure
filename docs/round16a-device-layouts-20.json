@@ -1,0 +1,17 @@
+{
+  "schema": "round16a-mechanic-layout-search-v1",
+  "level": 20,
+  "seed": 161620,
+  "attempts": 200,
+  "usableRaySlots": 24,
+  "rejected": {
+    "geometry": 63,
+    "requiredInteractions": 134,
+    "countdownStages": 0,
+    "witness": 3,
+    "certificate": 0
+  },
+  "completeCandidates": 0,
+  "ranking": "Device relocation is only a mechanic-involvement experiment; route geometry and full puzzle quality require separate approval.",
+  "candidates": []
+}

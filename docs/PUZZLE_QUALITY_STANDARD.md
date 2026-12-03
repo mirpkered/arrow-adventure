@@ -1,0 +1,56 @@
+# Arrow Adventure Puzzle Quality Standard
+
+This document adds design diagnostics alongside the existing geometry and complete-solvability release gates. A certificate proves that a puzzle can be completed under the documented rules; it does not establish that the puzzle is visually tangled, varied, fair, or enjoyable.
+
+## Two independent dimensions
+
+**Visual tangling** describes how routes occupy and relate to the shared board: winding paths beside shorter hooks, routes distributed through multiple regions, bend-neighborhood contacts, mixed route lengths, and readable use of the footprint. Actual crossings, self-contact, doubled paths, and ambiguous heads are defects, not tangling.
+
+**Logical tangling** describes how removals change opportunities: arrows blocked by more than one other arrow, one removal freeing several routes, dependencies connecting spatial regions, and multiple legal choices whose effects appear in different parts of the board. A deep dependency chain alone is not a quality target.
+
+## Offline audit measures
+
+`src/game/authoring/puzzleQuality.ts` reports route dimensions, route-length bands, turn and segment-direction distributions, sampled cell and intersection coverage, regions covered, arrow-head/tail positions by region, close segment contacts, interleaved pairs, unique neighboring arrows, and direction concentration.
+
+The interleaved-pair/contact measures are proximity proxies: a pair of long parallel routes can score as neighbors without visually wrapping or crossing around one another. Read them with bend-associated contacts, route-direction uniformity, route span, and the rendered puzzle. The parallel-route regression fixture intentionally has three interleaved-pair contacts but zero bend-associated contacts.
+
+Dependency edges are written `blockedArrow → blockingArrow`: the left arrow needs the right arrow removed first. The report includes edge counts, fan-in, fan-out, multiply blocked arrows, arrows that unlock multiple routes, connected components, topological depth, and cross-region links. Countdown devices are analyzed separately because their obstacles are not static arrow-to-arrow dependencies.
+
+Seven deterministic, legal-play policies are sampled: uppermost, leftmost, nearest the previous removal, exit-direction sweep, seeded random, unlock-most, and region-change. Each records the number of legal choices at each step, forced moves and longest forced run, newly legal arrows and their regions, and the removed-arrow sequence. These trajectories are samples, not an enumeration of all reachable states. Exact enumeration or a complete certificate remains a separate field.
+
+`removalOrderDiversity` reports normalized pairwise Kendall disagreement among those sampled sequences. Zero means the recorded policies produced the same relative order; one means the compared orders are fully reversed. This is a compact measure of policy disagreement, not a human-interest or difficulty score. The Round 16A baseline is available in [round16a-baseline-quality.json](round16a-baseline-quality.json).
+
+Device diagnostics report normalized positions, row/column concentration, collinear triples, portal use by arrow and entry direction, head-first absorption opportunities, and arrow routes obstructed by countdown devices. Potential use after all arrows are removed is not counted as authored involvement: campaign-level interaction reports are paired with complete witness records.
+
+## Candidate comparison
+
+Use the measures as a multi-dimensional comparison, not a pass score. Compare candidates on:
+
+1. Visual cohesion and use of board regions.
+2. Route-length, turn, and direction variety.
+3. Distinct route neighbors and interleaving per arrow.
+4. Multi-blocker and multi-unlock structure, dependency components, and cross-region links.
+5. Choice counts, forced-move runs, newly legal opportunities, and differences between deterministic policies.
+6. Device involvement and spatial distribution.
+7. Readability, geometry, complete solvability, and observed play quality.
+
+No dimension substitutes for another. Normalize counts by arrows, available pairs, or board footprint when comparing different sizes. Do not reward arrow count by itself. A low forced-move rate can mean useful choices or an unstructured puzzle; a high choice count can also trivialize a level. Human review decides whether a measured tradeoff improves the experience.
+
+The offline candidate runner also records separate visual, logical, sampled-sequence, and mechanic-distribution screening values using normalized inputs. Their hand-selected weights only help sort a bounded candidate batch for inspection. They are not calibrated against player preference and are never a release gate; the candidate report records the source scores and separately labels which candidates were rendered and reviewed.
+
+## Authoring methods and limits
+
+The Round 16 campaign generator uses a grid-forest route partition for Levels 12–19 and one Hamiltonian route sliced into pieces for Level 20. Its acyclic orientation step favors valid removal orders; device placement follows route generation by searching exit rays. This makes a valid candidate reproducible, but it also couples route shapes and placements to a spanning-path template and can concentrate mechanics along convenient rays.
+
+Round 16A adds optional route-scale profiles, an independent-route packing experiment, fixed-route orientation search, device-layout search, and a repeatable quality audit. These are offline tools only. A generated candidate is rejected unless geometry and a complete applicable solvability method pass. It still requires actual renderer comparison and human review. The multi-region packer is currently demonstrated only on a small fixture; it has not produced a campaign-scale replacement. Orientation and device relocation searches have not yielded a stronger Level 15, 17, or 20 candidate. These experiments do not justify changing frozen campaign content.
+
+## Interpretation safeguards
+
+* Route proximity is not proof of meaningful interweaving.
+* Dependency links are pairwise obstruction relationships, not a full measure of player reasoning.
+* A graph certificate proves completion under monotonic rules, not difficulty or variety.
+* Seven deterministic legal plays do not establish exhaustive choice behavior.
+* Device spread can be decorative unless the devices affect the actual witnessed play.
+* Static SVGs help compare geometry and fit; they are not Safari screenshots or physical-device evidence.
+
+Keep baseline and final reports with their source fingerprints and commit provenance. If no candidate clearly improves the complete puzzle, retain the frozen version.

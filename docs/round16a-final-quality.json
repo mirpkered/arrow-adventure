@@ -1,0 +1,2624 @@
+{
+  "schema": "round16a-final-quality-v1",
+  "contentSourceCommit": "4251bd3e6bc8fecd3907cbe49a4c515478348262",
+  "comparedToBaseline": "docs/round16a-baseline-quality.json",
+  "campaignCount": 20,
+  "contentFingerprintMatch": true,
+  "changedLevels": [],
+  "acceptedCandidates": 0,
+  "disposition": "All campaign content remains on the verified baseline because no candidate passed the visual and logical quality bar. The per-level results below are the current unchanged catalog audit, not a claim that an experimental candidate was adopted.",
+  "candidateReport": "round16a-candidate-report.json",
+  "levels": [
+    {
+      "level": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "contentVersion": 2,
+      "fingerprint": "ecf01eceb6e93fc5dfbc90c11f9c0fd7c571711c73fd4f3617c9462117603fe2",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 8,
+        "transitions": 9,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.0762,
+      "quality": {
+        "board": [
+          5,
+          5
+        ],
+        "arrowCount": 5,
+        "totalRouteLength": 31,
+        "routeLengthBands": {
+          "short": 1,
+          "medium": 4,
+          "long": 0
+        },
+        "turns": {
+          "total": 22,
+          "average": 4.4,
+          "distribution": [
+            1,
+            4,
+            5,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 7,
+          "SE": 0,
+          "S": 7,
+          "SW": 0,
+          "W": 9,
+          "NW": 0,
+          "N": 8,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 2,
+          "E": 2,
+          "N": 1
+        },
+        "segmentDirectionEntropy": 1.992,
+        "occupiedIntersections": 36,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 3,
+        "meanDistinctNeighborsPerArrow": 2.8,
+        "bendAssociatedContacts": 65
+      },
+      "dependencies": {
+        "links": 4,
+        "depth": 3,
+        "crossRegionLinks": 4,
+        "components": 1,
+        "openingChoices": 2
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "contentVersion": 2,
+      "fingerprint": "798fa1f333d20f63013465680e6c78bcbd0538929114231584dd8d33e6a3259b",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 21,
+        "transitions": 35,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.1803,
+      "quality": {
+        "board": [
+          6,
+          6
+        ],
+        "arrowCount": 8,
+        "totalRouteLength": 41,
+        "routeLengthBands": {
+          "short": 3,
+          "medium": 5,
+          "long": 0
+        },
+        "turns": {
+          "total": 29,
+          "average": 3.625,
+          "distribution": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 12,
+          "SE": 0,
+          "S": 12,
+          "SW": 0,
+          "W": 9,
+          "NW": 0,
+          "N": 8,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 2,
+          "S": 2,
+          "N": 2,
+          "W": 2
+        },
+        "segmentDirectionEntropy": 1.978,
+        "occupiedIntersections": 49,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 8,
+        "meanDistinctNeighborsPerArrow": 3.25,
+        "bendAssociatedContacts": 97
+      },
+      "dependencies": {
+        "links": 9,
+        "depth": 4,
+        "crossRegionLinks": 9,
+        "components": 1,
+        "openingChoices": 3
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "contentVersion": 3,
+      "fingerprint": "e540c7cf343eaf1db13a6241b04fc9f8367b6ad682f1ece43ff086d26cdfc910",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 84,
+        "transitions": 212,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.2984,
+      "quality": {
+        "board": [
+          7,
+          7
+        ],
+        "arrowCount": 10,
+        "totalRouteLength": 54,
+        "routeLengthBands": {
+          "short": 3,
+          "medium": 7,
+          "long": 0
+        },
+        "turns": {
+          "total": 39,
+          "average": 3.9,
+          "distribution": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 16,
+          "SE": 0,
+          "S": 16,
+          "SW": 0,
+          "W": 14,
+          "NW": 0,
+          "N": 8,
+          "NE": 0
+        },
+        "exitDirections": {
+          "N": 4,
+          "E": 4,
+          "S": 1,
+          "W": 1
+        },
+        "segmentDirectionEntropy": 1.953,
+        "occupiedIntersections": 64,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 9,
+        "meanDistinctNeighborsPerArrow": 3.8,
+        "bendAssociatedContacts": 137
+      },
+      "dependencies": {
+        "links": 12,
+        "depth": 4,
+        "crossRegionLinks": 12,
+        "components": 3,
+        "openingChoices": 4
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "contentVersion": 2,
+      "fingerprint": "b79a8cb12ad4a27d54a84eccfc9e1b0817f1207a3ec68daf02b8c7266b724d1a",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 56,
+        "transitions": 124,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.1385,
+      "quality": {
+        "board": [
+          7,
+          8
+        ],
+        "arrowCount": 12,
+        "totalRouteLength": 60,
+        "routeLengthBands": {
+          "short": 4,
+          "medium": 8,
+          "long": 0
+        },
+        "turns": {
+          "total": 47,
+          "average": 3.917,
+          "distribution": [
+            0,
+            0,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            7
+          ]
+        },
+        "segmentDirections": {
+          "E": 18,
+          "SE": 0,
+          "S": 20,
+          "SW": 0,
+          "W": 11,
+          "NW": 0,
+          "N": 11,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 4,
+          "S": 5,
+          "N": 2,
+          "W": 1
+        },
+        "segmentDirectionEntropy": 1.947,
+        "occupiedIntersections": 72,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 9,
+        "meanDistinctNeighborsPerArrow": 3.5,
+        "bendAssociatedContacts": 171
+      },
+      "dependencies": {
+        "links": 16,
+        "depth": 7,
+        "crossRegionLinks": 14,
+        "components": 2,
+        "openingChoices": 4
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "contentVersion": 2,
+      "fingerprint": "9c52cd944eb7e6fc3407edf7b14b59de22d968dc46aa7d1077a053ca151c12aa",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 66,
+        "transitions": 137,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.1497,
+      "quality": {
+        "board": [
+          8,
+          8
+        ],
+        "arrowCount": 15,
+        "totalRouteLength": 66,
+        "routeLengthBands": {
+          "short": 7,
+          "medium": 8,
+          "long": 0
+        },
+        "turns": {
+          "total": 50,
+          "average": 3.333,
+          "distribution": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 21,
+          "SE": 0,
+          "S": 15,
+          "SW": 0,
+          "W": 13,
+          "NW": 0,
+          "N": 17,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 5,
+          "N": 5,
+          "S": 3,
+          "W": 2
+        },
+        "segmentDirectionEntropy": 1.977,
+        "occupiedIntersections": 81,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 11,
+        "meanDistinctNeighborsPerArrow": 3.867,
+        "bendAssociatedContacts": 196
+      },
+      "dependencies": {
+        "links": 28,
+        "depth": 8,
+        "crossRegionLinks": 26,
+        "components": 1,
+        "openingChoices": 3
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "contentVersion": 1,
+      "fingerprint": "05d3a54eb833d768c5d88ee1109daaaaf9ab9c03566b3c7d60e6114103503844",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 2206,
+        "transitions": 9163,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.3158,
+      "quality": {
+        "board": [
+          10,
+          10
+        ],
+        "arrowCount": 20,
+        "totalRouteLength": 101,
+        "routeLengthBands": {
+          "short": 8,
+          "medium": 12,
+          "long": 0
+        },
+        "turns": {
+          "total": 73,
+          "average": 3.65,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6,
+            6,
+            7,
+            7,
+            7
+          ]
+        },
+        "segmentDirections": {
+          "E": 29,
+          "SE": 0,
+          "S": 19,
+          "SW": 0,
+          "W": 25,
+          "NW": 0,
+          "N": 28,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 5,
+          "N": 6,
+          "W": 5,
+          "S": 4
+        },
+        "segmentDirectionEntropy": 1.982,
+        "occupiedIntersections": 121,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 17,
+        "meanDistinctNeighborsPerArrow": 4.4,
+        "bendAssociatedContacts": 292
+      },
+      "dependencies": {
+        "links": 31,
+        "depth": 4,
+        "crossRegionLinks": 25,
+        "components": 1,
+        "openingChoices": 5
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "contentVersion": 2,
+      "fingerprint": "78ac845e7b9a843c2d80e0d91a915013d9ecfc9f32cb002b28805b2834e5d1e2",
+      "solvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 30
+      },
+      "removalOrderDiversity": 0.3385,
+      "quality": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 139,
+        "routeLengthBands": {
+          "short": 14,
+          "medium": 16,
+          "long": 0
+        },
+        "turns": {
+          "total": 101,
+          "average": 3.367,
+          "distribution": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 40,
+          "SE": 0,
+          "S": 37,
+          "SW": 0,
+          "W": 31,
+          "NW": 0,
+          "N": 31,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 3,
+          "E": 11,
+          "N": 10,
+          "S": 6
+        },
+        "segmentDirectionEntropy": 1.991,
+        "occupiedIntersections": 169,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 24,
+        "meanDistinctNeighborsPerArrow": 4.6,
+        "bendAssociatedContacts": 416
+      },
+      "dependencies": {
+        "links": 62,
+        "depth": 6,
+        "crossRegionLinks": 46,
+        "components": 2,
+        "openingChoices": 4
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "contentVersion": 1,
+      "fingerprint": "a221d475d1270259a4b001ace2fe6fac5ab68ea383eae2b6cd96bab277523124",
+      "solvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 40
+      },
+      "removalOrderDiversity": 0.2325,
+      "quality": {
+        "board": [
+          14,
+          14
+        ],
+        "arrowCount": 40,
+        "totalRouteLength": 185,
+        "routeLengthBands": {
+          "short": 17,
+          "medium": 23,
+          "long": 0
+        },
+        "turns": {
+          "total": 138,
+          "average": 3.45,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 48,
+          "SE": 0,
+          "S": 55,
+          "SW": 0,
+          "W": 43,
+          "NW": 0,
+          "N": 39,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 10,
+          "N": 6,
+          "E": 11,
+          "S": 13
+        },
+        "segmentDirectionEntropy": 1.988,
+        "occupiedIntersections": 225,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 36,
+        "meanDistinctNeighborsPerArrow": 5,
+        "bendAssociatedContacts": 582
+      },
+      "dependencies": {
+        "links": 95,
+        "depth": 10,
+        "crossRegionLinks": 76,
+        "components": 2,
+        "openingChoices": 9
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "contentVersion": 1,
+      "fingerprint": "bf16ccdb72ccea84ae79f74cf1b29c6a9c69cc9fa92364c23623779148c4452e",
+      "solvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 50
+      },
+      "removalOrderDiversity": 0.238,
+      "quality": {
+        "board": [
+          16,
+          16
+        ],
+        "arrowCount": 50,
+        "totalRouteLength": 239,
+        "routeLengthBands": {
+          "short": 22,
+          "medium": 28,
+          "long": 0
+        },
+        "turns": {
+          "total": 178,
+          "average": 3.56,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 62,
+          "SE": 0,
+          "S": 64,
+          "SW": 0,
+          "W": 60,
+          "NW": 0,
+          "N": 53,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 13,
+          "N": 7,
+          "S": 18,
+          "W": 12
+        },
+        "segmentDirectionEntropy": 1.996,
+        "occupiedIntersections": 289,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 42,
+        "meanDistinctNeighborsPerArrow": 5,
+        "bendAssociatedContacts": 782
+      },
+      "dependencies": {
+        "links": 104,
+        "depth": 15,
+        "crossRegionLinks": 68,
+        "components": 2,
+        "openingChoices": 13
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "contentVersion": 1,
+      "fingerprint": "3c69c4c195a788b275a36bf4234202f6f54d571189162f3a643c4d1a53f5ce9d",
+      "solvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 62
+      },
+      "removalOrderDiversity": 0.0456,
+      "quality": {
+        "board": [
+          18,
+          18
+        ],
+        "arrowCount": 62,
+        "totalRouteLength": 299,
+        "routeLengthBands": {
+          "short": 26,
+          "medium": 34,
+          "long": 2
+        },
+        "turns": {
+          "total": 49,
+          "average": 0.79,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            9
+          ]
+        },
+        "segmentDirections": {
+          "E": 69,
+          "SE": 0,
+          "S": 88,
+          "SW": 0,
+          "W": 60,
+          "NW": 0,
+          "N": 82,
+          "NE": 0
+        },
+        "exitDirections": {
+          "S": 20,
+          "W": 12,
+          "E": 15,
+          "N": 15
+        },
+        "segmentDirectionEntropy": 1.984,
+        "occupiedIntersections": 361,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 76,
+        "meanDistinctNeighborsPerArrow": 5.645,
+        "bendAssociatedContacts": 334
+      },
+      "dependencies": {
+        "links": 237,
+        "depth": 43,
+        "crossRegionLinks": 217,
+        "components": 1,
+        "openingChoices": 5
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 11,
+      "id": "first-flight-011",
+      "title": "The Labyrinth",
+      "contentVersion": 1,
+      "fingerprint": "267aa5634d347293f87d670f0f24b95d2c5b7f6bca5c9e7b704560aef6fb1200",
+      "solvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 75
+      },
+      "removalOrderDiversity": 0.0881,
+      "quality": {
+        "board": [
+          20,
+          20
+        ],
+        "arrowCount": 75,
+        "totalRouteLength": 366,
+        "routeLengthBands": {
+          "short": 32,
+          "medium": 40,
+          "long": 3
+        },
+        "turns": {
+          "total": 54,
+          "average": 0.72,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5
+          ]
+        },
+        "segmentDirections": {
+          "E": 92,
+          "SE": 0,
+          "S": 98,
+          "SW": 0,
+          "W": 87,
+          "NW": 0,
+          "N": 89,
+          "NE": 0
+        },
+        "exitDirections": {
+          "S": 20,
+          "N": 21,
+          "W": 13,
+          "E": 21
+        },
+        "segmentDirectionEntropy": 1.999,
+        "occupiedIntersections": 441,
+        "intersectionCoverage": 1,
+        "cellCoverage": 1,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 91,
+        "meanDistinctNeighborsPerArrow": 5.787,
+        "bendAssociatedContacts": 375
+      },
+      "dependencies": {
+        "links": 325,
+        "depth": 48,
+        "crossRegionLinks": 291,
+        "components": 1,
+        "openingChoices": 6
+      },
+      "devices": {
+        "placements": [],
+        "collinearTriples": [],
+        "maximumRowConcentration": 0,
+        "maximumColumnConcentration": 0,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "contentVersion": 1,
+      "fingerprint": "01336aaf061fc20b010bb2c64fe36020f18fcf09cdb6be0013fd4af55f26eac5",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 68,
+        "transitions": 161,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.2413,
+      "quality": {
+        "board": [
+          7,
+          7
+        ],
+        "arrowCount": 10,
+        "totalRouteLength": 49,
+        "routeLengthBands": {
+          "short": 3,
+          "medium": 7,
+          "long": 0
+        },
+        "turns": {
+          "total": 37,
+          "average": 3.7,
+          "distribution": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "segmentDirections": {
+          "E": 7,
+          "SE": 0,
+          "S": 4,
+          "SW": 0,
+          "W": 16,
+          "NW": 0,
+          "N": 22,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 2,
+          "N": 5,
+          "E": 2,
+          "S": 1
+        },
+        "segmentDirectionEntropy": 1.742,
+        "occupiedIntersections": 59,
+        "intersectionCoverage": 0.9219,
+        "cellCoverage": 0.898,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 1,
+        "interleavedPairs": 7,
+        "meanDistinctNeighborsPerArrow": 3.4,
+        "bendAssociatedContacts": 119
+      },
+      "dependencies": {
+        "links": 12,
+        "depth": 4,
+        "crossRegionLinks": 10,
+        "components": 1,
+        "openingChoices": 2
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "void-1",
+            "kind": "hole",
+            "at": {
+              "x": 3,
+              "y": 0
+            },
+            "normalized": [
+              0.429,
+              0
+            ]
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 2
+        }
+      }
+    },
+    {
+      "level": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "contentVersion": 1,
+      "fingerprint": "f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 20
+      },
+      "removalOrderDiversity": 0.1509,
+      "quality": {
+        "board": [
+          10,
+          10
+        ],
+        "arrowCount": 20,
+        "totalRouteLength": 86,
+        "routeLengthBands": {
+          "short": 11,
+          "medium": 9,
+          "long": 0
+        },
+        "turns": {
+          "total": 63,
+          "average": 3.15,
+          "distribution": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 26,
+          "SE": 0,
+          "S": 31,
+          "SW": 0,
+          "W": 15,
+          "NW": 0,
+          "N": 14,
+          "NE": 0
+        },
+        "exitDirections": {
+          "S": 6,
+          "N": 4,
+          "E": 10
+        },
+        "segmentDirectionEntropy": 1.918,
+        "occupiedIntersections": 106,
+        "intersectionCoverage": 0.876,
+        "cellCoverage": 0.88,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 12,
+        "meanDistinctNeighborsPerArrow": 4.4,
+        "bendAssociatedContacts": 240
+      },
+      "dependencies": {
+        "links": 38,
+        "depth": 6,
+        "crossRegionLinks": 35,
+        "components": 2,
+        "openingChoices": 7
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "void-1",
+            "kind": "hole",
+            "at": {
+              "x": 8,
+              "y": 4
+            },
+            "normalized": [
+              0.8,
+              0.4
+            ]
+          },
+          {
+            "id": "void-2",
+            "kind": "hole",
+            "at": {
+              "x": 10,
+              "y": 1
+            },
+            "normalized": [
+              1,
+              0.1
+            ]
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 3
+        }
+      }
+    },
+    {
+      "level": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "contentVersion": 1,
+      "fingerprint": "07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 103,
+        "transitions": 241,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.2525,
+      "quality": {
+        "board": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "totalRouteLength": 61,
+        "routeLengthBands": {
+          "short": 3,
+          "medium": 9,
+          "long": 0
+        },
+        "turns": {
+          "total": 46,
+          "average": 3.833,
+          "distribution": [
+            0,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            7
+          ]
+        },
+        "segmentDirections": {
+          "E": 14,
+          "SE": 0,
+          "S": 23,
+          "SW": 0,
+          "W": 15,
+          "NW": 0,
+          "N": 9,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 3,
+          "S": 6,
+          "N": 2,
+          "E": 1
+        },
+        "segmentDirectionEntropy": 1.923,
+        "occupiedIntersections": 73,
+        "intersectionCoverage": 0.9012,
+        "cellCoverage": 0.875,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 1,
+        "interleavedPairs": 7,
+        "meanDistinctNeighborsPerArrow": 3.833,
+        "bendAssociatedContacts": 167
+      },
+      "dependencies": {
+        "links": 12,
+        "depth": 4,
+        "crossRegionLinks": 10,
+        "components": 2,
+        "openingChoices": 3
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "count-3",
+            "kind": "countdown",
+            "at": {
+              "x": 1,
+              "y": 2
+            },
+            "normalized": [
+              0.125,
+              0.25
+            ],
+            "initialCount": 3
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "contentVersion": 1,
+      "fingerprint": "a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 30
+      },
+      "removalOrderDiversity": 0.1141,
+      "quality": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 130,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": {
+          "total": 97,
+          "average": 3.233,
+          "distribution": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 35,
+          "SE": 0,
+          "S": 31,
+          "SW": 0,
+          "W": 28,
+          "NW": 0,
+          "N": 36,
+          "NE": 0
+        },
+        "exitDirections": {
+          "N": 12,
+          "W": 5,
+          "S": 8,
+          "E": 5
+        },
+        "segmentDirectionEntropy": 1.993,
+        "occupiedIntersections": 160,
+        "intersectionCoverage": 0.9467,
+        "cellCoverage": 0.9514,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 20,
+        "meanDistinctNeighborsPerArrow": 4.8,
+        "bendAssociatedContacts": 381
+      },
+      "dependencies": {
+        "links": 65,
+        "depth": 11,
+        "crossRegionLinks": 52,
+        "components": 1,
+        "openingChoices": 4
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 12,
+              "y": 0
+            },
+            "normalized": [
+              1,
+              0
+            ],
+            "initialCount": 5
+          },
+          {
+            "id": "count-12",
+            "kind": "countdown",
+            "at": {
+              "x": 11,
+              "y": 1
+            },
+            "normalized": [
+              0.917,
+              0.083
+            ],
+            "initialCount": 12
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "contentVersion": 1,
+      "fingerprint": "a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745",
+      "solvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 286,
+        "transitions": 951,
+        "deadlocks": 0
+      },
+      "removalOrderDiversity": 0.3579,
+      "quality": {
+        "board": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "totalRouteLength": 57,
+        "routeLengthBands": {
+          "short": 5,
+          "medium": 7,
+          "long": 0
+        },
+        "turns": {
+          "total": 41,
+          "average": 3.417,
+          "distribution": [
+            0,
+            1,
+            2,
+            2,
+            2,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "segmentDirections": {
+          "E": 9,
+          "SE": 0,
+          "S": 18,
+          "SW": 0,
+          "W": 20,
+          "NW": 0,
+          "N": 10,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 5,
+          "N": 1,
+          "S": 4,
+          "E": 2
+        },
+        "segmentDirectionEntropy": 1.916,
+        "occupiedIntersections": 69,
+        "intersectionCoverage": 0.8519,
+        "cellCoverage": 0.8438,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 7,
+        "meanDistinctNeighborsPerArrow": 3.667,
+        "bendAssociatedContacts": 128
+      },
+      "dependencies": {
+        "links": 11,
+        "depth": 3,
+        "crossRegionLinks": 10,
+        "components": 3,
+        "openingChoices": 4
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 5,
+              "y": 0
+            },
+            "normalized": [
+              0.625,
+              0
+            ],
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 4,
+              "y": 3
+            },
+            "normalized": [
+              0.5,
+              0.375
+            ],
+            "partner": "P"
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 2,
+          "uniquePortalArrows": 2,
+          "portalEntries": [
+            "P",
+            "Q"
+          ],
+          "portalDirections": [
+            "N",
+            "W"
+          ],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "contentVersion": 1,
+      "fingerprint": "71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 30
+      },
+      "removalOrderDiversity": 0.2157,
+      "quality": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 122.414,
+        "routeLengthBands": {
+          "short": 15,
+          "medium": 15,
+          "long": 0
+        },
+        "turns": {
+          "total": 89,
+          "average": 2.967,
+          "distribution": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "segmentDirections": {
+          "E": 36,
+          "SE": 0,
+          "S": 41,
+          "SW": 1,
+          "W": 28,
+          "NW": 0,
+          "N": 16,
+          "NE": 0
+        },
+        "exitDirections": {
+          "SW": 1,
+          "S": 11,
+          "E": 14,
+          "W": 4
+        },
+        "segmentDirectionEntropy": 1.977,
+        "occupiedIntersections": 152,
+        "intersectionCoverage": 0.8994,
+        "cellCoverage": 0.8958,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 14,
+        "meanDistinctNeighborsPerArrow": 4.267,
+        "bendAssociatedContacts": 313
+      },
+      "dependencies": {
+        "links": 67,
+        "depth": 9,
+        "crossRegionLinks": 57,
+        "components": 1,
+        "openingChoices": 6
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 2,
+              "y": 6
+            },
+            "normalized": [
+              0.167,
+              0.5
+            ],
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 6,
+              "y": 5
+            },
+            "normalized": [
+              0.5,
+              0.417
+            ],
+            "partner": "P"
+          }
+        ],
+        "collinearTriples": [],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 3,
+          "uniquePortalArrows": 3,
+          "portalEntries": [
+            "P",
+            "Q"
+          ],
+          "portalDirections": [
+            "SW",
+            "S",
+            "E"
+          ],
+          "absorptionRoutes": 0
+        }
+      }
+    },
+    {
+      "level": 18,
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "contentVersion": 1,
+      "fingerprint": "80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 40
+      },
+      "removalOrderDiversity": 0.1683,
+      "quality": {
+        "board": [
+          14,
+          14
+        ],
+        "arrowCount": 40,
+        "totalRouteLength": 161,
+        "routeLengthBands": {
+          "short": 23,
+          "medium": 17,
+          "long": 0
+        },
+        "turns": {
+          "total": 112,
+          "average": 2.8,
+          "distribution": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        "segmentDirections": {
+          "E": 29,
+          "SE": 0,
+          "S": 38,
+          "SW": 0,
+          "W": 47,
+          "NW": 0,
+          "N": 47,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 13,
+          "N": 12,
+          "S": 12,
+          "E": 3
+        },
+        "segmentDirectionEntropy": 1.974,
+        "occupiedIntersections": 201,
+        "intersectionCoverage": 0.8933,
+        "cellCoverage": 0.9133,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 26,
+        "meanDistinctNeighborsPerArrow": 4.45,
+        "bendAssociatedContacts": 449
+      },
+      "dependencies": {
+        "links": 79,
+        "depth": 7,
+        "crossRegionLinks": 61,
+        "components": 2,
+        "openingChoices": 9
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 4
+            },
+            "normalized": [
+              0.143,
+              0.286
+            ],
+            "initialCount": 5
+          },
+          {
+            "id": "count-20",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 5
+            },
+            "normalized": [
+              0.143,
+              0.357
+            ],
+            "initialCount": 20
+          },
+          {
+            "id": "void-1",
+            "kind": "hole",
+            "at": {
+              "x": 2,
+              "y": 6
+            },
+            "normalized": [
+              0.143,
+              0.429
+            ]
+          },
+          {
+            "id": "void-2",
+            "kind": "hole",
+            "at": {
+              "x": 2,
+              "y": 7
+            },
+            "normalized": [
+              0.143,
+              0.5
+            ]
+          }
+        ],
+        "collinearTriples": [
+          [
+            "count-5",
+            "count-20",
+            "void-1"
+          ],
+          [
+            "count-5",
+            "count-20",
+            "void-2"
+          ],
+          [
+            "count-5",
+            "void-1",
+            "void-2"
+          ],
+          [
+            "count-20",
+            "void-1",
+            "void-2"
+          ]
+        ],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 4,
+        "interactions": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 3
+        }
+      }
+    },
+    {
+      "level": 19,
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "contentVersion": 1,
+      "fingerprint": "2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 50
+      },
+      "removalOrderDiversity": 0.294,
+      "quality": {
+        "board": [
+          16,
+          16
+        ],
+        "arrowCount": 50,
+        "totalRouteLength": 219,
+        "routeLengthBands": {
+          "short": 23,
+          "medium": 27,
+          "long": 0
+        },
+        "turns": {
+          "total": 159,
+          "average": 3.18,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "segmentDirections": {
+          "E": 43,
+          "SE": 0,
+          "S": 63,
+          "SW": 0,
+          "W": 65,
+          "NW": 0,
+          "N": 48,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 7,
+          "W": 14,
+          "N": 14,
+          "S": 15
+        },
+        "segmentDirectionEntropy": 1.978,
+        "occupiedIntersections": 269,
+        "intersectionCoverage": 0.9308,
+        "cellCoverage": 0.9414,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 37,
+        "meanDistinctNeighborsPerArrow": 4.6,
+        "bendAssociatedContacts": 658
+      },
+      "dependencies": {
+        "links": 120,
+        "depth": 11,
+        "crossRegionLinks": 83,
+        "components": 2,
+        "openingChoices": 9
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 16,
+              "y": 12
+            },
+            "normalized": [
+              1,
+              0.75
+            ],
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 16,
+              "y": 13
+            },
+            "normalized": [
+              1,
+              0.813
+            ],
+            "partner": "P"
+          },
+          {
+            "id": "void-1",
+            "kind": "hole",
+            "at": {
+              "x": 16,
+              "y": 14
+            },
+            "normalized": [
+              1,
+              0.875
+            ]
+          }
+        ],
+        "collinearTriples": [
+          [
+            "P",
+            "Q",
+            "void-1"
+          ]
+        ],
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 3,
+        "interactions": {
+          "portalRoutes": 6,
+          "uniquePortalArrows": 6,
+          "portalEntries": [
+            "P",
+            "Q"
+          ],
+          "portalDirections": [
+            "S",
+            "E"
+          ],
+          "absorptionRoutes": 6
+        }
+      }
+    },
+    {
+      "level": 20,
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "contentVersion": 2,
+      "fingerprint": "67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109",
+      "solvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 70
+      },
+      "removalOrderDiversity": 0.0864,
+      "quality": {
+        "board": [
+          20,
+          20
+        ],
+        "arrowCount": 70,
+        "totalRouteLength": 338.828,
+        "routeLengthBands": {
+          "short": 30,
+          "medium": 37,
+          "long": 3
+        },
+        "turns": {
+          "total": 46,
+          "average": 0.657,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            10
+          ]
+        },
+        "segmentDirections": {
+          "E": 91,
+          "SE": 1,
+          "S": 68,
+          "SW": 0,
+          "W": 100,
+          "NW": 0,
+          "N": 77,
+          "NE": 1
+        },
+        "exitDirections": {
+          "W": 25,
+          "S": 16,
+          "E": 17,
+          "N": 12
+        },
+        "segmentDirectionEntropy": 2.031,
+        "occupiedIntersections": 408,
+        "intersectionCoverage": 0.9252,
+        "cellCoverage": 0.9175,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "interleavedPairs": 66,
+        "meanDistinctNeighborsPerArrow": 5.171,
+        "bendAssociatedContacts": 270
+      },
+      "dependencies": {
+        "links": 267,
+        "depth": 37,
+        "crossRegionLinks": 244,
+        "components": 1,
+        "openingChoices": 8
+      },
+      "devices": {
+        "placements": [
+          {
+            "id": "count-10",
+            "kind": "countdown",
+            "at": {
+              "x": 14,
+              "y": 6
+            },
+            "normalized": [
+              0.7,
+              0.3
+            ],
+            "initialCount": 10
+          },
+          {
+            "id": "count-25",
+            "kind": "countdown",
+            "at": {
+              "x": 13,
+              "y": 6
+            },
+            "normalized": [
+              0.65,
+              0.3
+            ],
+            "initialCount": 25
+          },
+          {
+            "id": "count-50",
+            "kind": "countdown",
+            "at": {
+              "x": 12,
+              "y": 6
+            },
+            "normalized": [
+              0.6,
+              0.3
+            ],
+            "initialCount": 50
+          },
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 11,
+              "y": 6
+            },
+            "normalized": [
+              0.55,
+              0.3
+            ],
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 10,
+              "y": 6
+            },
+            "normalized": [
+              0.5,
+              0.3
+            ],
+            "partner": "P"
+          },
+          {
+            "id": "void-1",
+            "kind": "hole",
+            "at": {
+              "x": 8,
+              "y": 6
+            },
+            "normalized": [
+              0.4,
+              0.3
+            ]
+          }
+        ],
+        "collinearTriples": [
+          [
+            "count-10",
+            "count-25",
+            "count-50"
+          ],
+          [
+            "count-10",
+            "count-25",
+            "P"
+          ],
+          [
+            "count-10",
+            "count-25",
+            "Q"
+          ],
+          [
+            "count-10",
+            "count-25",
+            "void-1"
+          ],
+          [
+            "count-10",
+            "count-50",
+            "P"
+          ],
+          [
+            "count-10",
+            "count-50",
+            "Q"
+          ],
+          [
+            "count-10",
+            "count-50",
+            "void-1"
+          ],
+          [
+            "count-10",
+            "P",
+            "Q"
+          ],
+          [
+            "count-10",
+            "P",
+            "void-1"
+          ],
+          [
+            "count-10",
+            "Q",
+            "void-1"
+          ],
+          [
+            "count-25",
+            "count-50",
+            "P"
+          ],
+          [
+            "count-25",
+            "count-50",
+            "Q"
+          ],
+          [
+            "count-25",
+            "count-50",
+            "void-1"
+          ],
+          [
+            "count-25",
+            "P",
+            "Q"
+          ],
+          [
+            "count-25",
+            "P",
+            "void-1"
+          ],
+          [
+            "count-25",
+            "Q",
+            "void-1"
+          ],
+          [
+            "count-50",
+            "P",
+            "Q"
+          ],
+          [
+            "count-50",
+            "P",
+            "void-1"
+          ],
+          [
+            "count-50",
+            "Q",
+            "void-1"
+          ],
+          [
+            "P",
+            "Q",
+            "void-1"
+          ]
+        ],
+        "maximumRowConcentration": 6,
+        "maximumColumnConcentration": 1,
+        "interactions": {
+          "portalRoutes": 2,
+          "uniquePortalArrows": 2,
+          "portalEntries": [
+            "P",
+            "Q"
+          ],
+          "portalDirections": [
+            "W",
+            "S"
+          ],
+          "absorptionRoutes": 2
+        }
+      }
+    }
+  ]
+}

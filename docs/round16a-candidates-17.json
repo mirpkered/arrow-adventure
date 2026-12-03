@@ -1,0 +1,32 @@
+{
+  "schema": "round16a-candidate-lab-v1",
+  "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+  "ranking": "Screening score is comparative diagnostic only; it does not establish visual quality or human difficulty.",
+  "candidatesTried": 2,
+  "validCandidates": 0,
+  "candidates": [
+    {
+      "level": 17,
+      "seed": 163300,
+      "style": "variable-b",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 17,
+      "seed": 163341,
+      "style": "variable-c",
+      "stage": "candidate",
+      "diagnostics": {
+        "reserveSets": 13,
+        "devicePlacements": 14,
+        "geometryValid": 13,
+        "interactionValid": 0,
+        "certified": 0,
+        "witnessValid": 0
+      },
+      "rejected": "No route/device layout passed validation, required interactions, and complete mechanic certification."
+    }
+  ],
+  "topCandidates": []
+}

@@ -1,0 +1,3267 @@
+{
+  "level": 18,
+  "grid": [
+    14,
+    14
+  ],
+  "freePointCount": 24,
+  "candidatePortalSlots": 9,
+  "best": [
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 9,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-31",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 6,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "-1,0",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-34",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 6,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "-1,0",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-14",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-15",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "-1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 5
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-17",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-18",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "-1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 9,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-14",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-15",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-31",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-14",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-15",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-34",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 5
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 9,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-17",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-18",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-31",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 5
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-17",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-18",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-34",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 5,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 9,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-31",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 4,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-34",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-36",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-40",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 4,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 9,
+            "y": 13
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-04",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-31",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 4,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "-1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 5
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r18-14",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-15",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-17",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r18-18",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 4,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    }
+  ]
+}
+{
+  "level": 19,
+  "grid": [
+    16,
+    16
+  ],
+  "freePointCount": 20,
+  "candidatePortalSlots": 15,
+  "best": [
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-15",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 8,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 14
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-15",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-44",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 8,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 14
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 14,
+            "y": 13
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-35",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-44",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 8,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 12
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-15",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 12
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 14,
+            "y": 13
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-35",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 14
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-44",
+          "entry": "Q",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-18",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 2
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-18",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 7,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-20",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 7,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-20",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-26",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r19-09",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-13",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-16",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-23",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-26",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-34",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r19-39",
+          "entry": "P",
+          "direction": "1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 7,
+      "endpointCount": 2,
+      "directions": [
+        "0,1",
+        "0,-1",
+        "1,0"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    }
+  ]
+}
+{
+  "level": 20,
+  "grid": [
+    20,
+    20
+  ],
+  "freePointCount": 33,
+  "candidatePortalSlots": 24,
+  "best": [
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-30",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 12,
+      "endpointCount": 2,
+      "directions": [
+        "0,-1",
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 10
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-04",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-05",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-14",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "0,-1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 10
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-04",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-05",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-14",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 3
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-23",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,-1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 3
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-22",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-23",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-24",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 15
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-30",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "0,-1",
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 17
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-30",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "P",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "0,-1",
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-36",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 9,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-01",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-03",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-30",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-31",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-32",
+          "entry": "Q",
+          "direction": "0,-1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-36",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-37",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-38",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 8,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1",
+        "0,-1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    },
+    {
+      "devices": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 16
+          },
+          "partner": "P"
+        }
+      ],
+      "interactions": [
+        {
+          "arrowId": "r20-01",
+          "entry": "P",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-03",
+          "entry": "P",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-47",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-48",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-49",
+          "entry": "Q",
+          "direction": "-1,0",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-52",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-53",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        },
+        {
+          "arrowId": "r20-54",
+          "entry": "Q",
+          "direction": "0,1",
+          "outcome": "exit"
+        }
+      ],
+      "distinctArrows": 8,
+      "endpointCount": 2,
+      "directions": [
+        "-1,0",
+        "0,1"
+      ],
+      "diagonal": false,
+      "absorptions": []
+    }
+  ]
+}

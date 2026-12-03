@@ -1,0 +1,7959 @@
+{
+  "schema": "round16a-candidate-lab-v1",
+  "generator": "scale-biased grid forest + dependency orientation + distributed exit-ray device search",
+  "ranking": "Screening score is comparative diagnostic only; it does not establish visual quality or human difficulty.",
+  "candidatesTried": 8,
+  "validCandidates": 2,
+  "candidates": [
+    {
+      "level": 15,
+      "seed": 163100,
+      "style": "variable-b",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 15,
+      "seed": 163101,
+      "style": "variable-b",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 15,
+      "seed": 163102,
+      "style": "variable-b",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "seed": 163103,
+      "style": "variable-b",
+      "reservedRouteIndexes": [
+        5,
+        8
+      ],
+      "orientationAttempts": 1,
+      "score": {
+        "visual": 7.398,
+        "logical": 7.799,
+        "sequenceVariety": 6.767,
+        "mechanicDistribution": 1.4,
+        "overall": 23.364
+      },
+      "dimensions": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometry": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 125,
+        "routeLengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          8,
+          9,
+          11,
+          11,
+          13
+        ],
+        "routeLengthBands": {
+          "short": 18,
+          "medium": 12,
+          "long": 0
+        },
+        "averageRouteLength": 4.167,
+        "medianRouteLength": 3,
+        "shortestRoute": 1,
+        "longestRoute": 13,
+        "turns": {
+          "total": 92,
+          "average": 3.067,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            7,
+            8,
+            10,
+            10,
+            10
+          ]
+        },
+        "segmentCount": 125,
+        "segmentDirections": {
+          "E": 26,
+          "SE": 0,
+          "S": 31,
+          "SW": 0,
+          "W": 33,
+          "NW": 0,
+          "N": 35,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 9,
+          "N": 6,
+          "E": 4,
+          "S": 11
+        },
+        "segmentDirectionEntropy": 1.992,
+        "segmentDirectionUniformity": 0.664,
+        "occupiedIntersections": 155,
+        "intersectionCoverage": 0.9172,
+        "sampledOccupiedCells": 130,
+        "cellCoverage": 0.9028,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "routesCrossingRegionCounts": {
+          "r15-01": 2,
+          "r15-02": 2,
+          "r15-03": 1,
+          "r15-04": 1,
+          "r15-05": 2,
+          "r15-06": 1,
+          "r15-07": 1,
+          "r15-08": 2,
+          "r15-09": 2,
+          "r15-10": 1,
+          "r15-11": 2,
+          "r15-12": 1,
+          "r15-13": 2,
+          "r15-14": 2,
+          "r15-15": 2,
+          "r15-16": 4,
+          "r15-17": 2,
+          "r15-18": 2,
+          "r15-19": 2,
+          "r15-20": 1,
+          "r15-21": 1,
+          "r15-22": 1,
+          "r15-23": 2,
+          "r15-24": 2,
+          "r15-25": 1,
+          "r15-26": 1,
+          "r15-27": 1,
+          "r15-28": 1,
+          "r15-29": 1,
+          "r15-30": 2
+        },
+        "interleavedPairs": 11,
+        "interleavedPairsPerArrow": 0.367,
+        "distinctNeighborPairs": 67,
+        "meanDistinctNeighborsPerArrow": 4.467,
+        "closeSegmentContacts": 356,
+        "parallelContacts": 172,
+        "bendAssociatedContacts": 321,
+        "neighborIdsByArrow": {
+          "r15-01": [
+            "r15-02",
+            "r15-05"
+          ],
+          "r15-02": [
+            "r15-01",
+            "r15-03",
+            "r15-05",
+            "r15-06",
+            "r15-07"
+          ],
+          "r15-03": [
+            "r15-02",
+            "r15-04",
+            "r15-07",
+            "r15-08"
+          ],
+          "r15-04": [
+            "r15-03",
+            "r15-08"
+          ],
+          "r15-05": [
+            "r15-01",
+            "r15-02",
+            "r15-06"
+          ],
+          "r15-06": [
+            "r15-02",
+            "r15-05",
+            "r15-07",
+            "r15-10",
+            "r15-11",
+            "r15-13"
+          ],
+          "r15-07": [
+            "r15-02",
+            "r15-03",
+            "r15-06",
+            "r15-10",
+            "r15-11"
+          ],
+          "r15-08": [
+            "r15-03",
+            "r15-04",
+            "r15-11"
+          ],
+          "r15-09": [
+            "r15-12",
+            "r15-13"
+          ],
+          "r15-10": [
+            "r15-06",
+            "r15-07",
+            "r15-11"
+          ],
+          "r15-11": [
+            "r15-06",
+            "r15-07",
+            "r15-08",
+            "r15-10",
+            "r15-13",
+            "r15-16",
+            "r15-17",
+            "r15-18",
+            "r15-19"
+          ],
+          "r15-12": [
+            "r15-09",
+            "r15-13",
+            "r15-14"
+          ],
+          "r15-13": [
+            "r15-06",
+            "r15-09",
+            "r15-11",
+            "r15-12",
+            "r15-14",
+            "r15-15",
+            "r15-16",
+            "r15-20"
+          ],
+          "r15-14": [
+            "r15-12",
+            "r15-13",
+            "r15-20"
+          ],
+          "r15-15": [
+            "r15-13",
+            "r15-16",
+            "r15-20",
+            "r15-21",
+            "r15-24"
+          ],
+          "r15-16": [
+            "r15-11",
+            "r15-13",
+            "r15-15",
+            "r15-17",
+            "r15-21",
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-25"
+          ],
+          "r15-17": [
+            "r15-11",
+            "r15-16",
+            "r15-18",
+            "r15-25"
+          ],
+          "r15-18": [
+            "r15-11",
+            "r15-17",
+            "r15-19",
+            "r15-25",
+            "r15-26"
+          ],
+          "r15-19": [
+            "r15-11",
+            "r15-18",
+            "r15-26"
+          ],
+          "r15-20": [
+            "r15-13",
+            "r15-14",
+            "r15-15",
+            "r15-21",
+            "r15-27"
+          ],
+          "r15-21": [
+            "r15-15",
+            "r15-16",
+            "r15-20",
+            "r15-24",
+            "r15-27",
+            "r15-28"
+          ],
+          "r15-22": [
+            "r15-16",
+            "r15-23",
+            "r15-24",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-23": [
+            "r15-16",
+            "r15-22",
+            "r15-25",
+            "r15-30"
+          ],
+          "r15-24": [
+            "r15-15",
+            "r15-16",
+            "r15-21",
+            "r15-22",
+            "r15-28",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-25": [
+            "r15-16",
+            "r15-17",
+            "r15-18",
+            "r15-23",
+            "r15-26",
+            "r15-30"
+          ],
+          "r15-26": [
+            "r15-18",
+            "r15-19",
+            "r15-25"
+          ],
+          "r15-27": [
+            "r15-20",
+            "r15-21",
+            "r15-28"
+          ],
+          "r15-28": [
+            "r15-21",
+            "r15-24",
+            "r15-27"
+          ],
+          "r15-29": [
+            "r15-22",
+            "r15-24",
+            "r15-30"
+          ],
+          "r15-30": [
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-25",
+            "r15-29"
+          ]
+        },
+        "existingMetricBlockerLinks": 49,
+        "existingMetricDependencyDepth": 6,
+        "occupancyRatio": 0.8681,
+        "adjacentGridPathRatio": 0
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "edgeCount": 49,
+        "edges": [
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-03",
+            "blockingArrow": "r15-04"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-06",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-06"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-12"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-10",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-13",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-14",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-14",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-01"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-07"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-18",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-19",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-21",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-22",
+            "blockingArrow": "r15-30"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-21"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-29"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-16"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-21"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-09"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-21"
+          }
+        ],
+        "fanIn": {
+          "0": 8,
+          "1": 11,
+          "2": 3,
+          "3": 2,
+          "4": 4,
+          "5": 2
+        },
+        "fanOut": {
+          "0": 7,
+          "1": 10,
+          "2": 5,
+          "3": 3,
+          "4": 5
+        },
+        "arrowsWithMultipleBlockers": 11,
+        "arrowsUnlockingMultiple": 13,
+        "dependencyDepth": 5,
+        "dependencyDepthFraction": 0.167,
+        "crossRegionDependencyLinks": 34,
+        "components": [
+          30
+        ],
+        "componentCount": 1,
+        "perArrow": {
+          "r15-01": {
+            "blockers": [
+              "r15-05"
+            ],
+            "unlocks": [
+              "r15-15"
+            ],
+            "depth": 1
+          },
+          "r15-02": {
+            "blockers": [],
+            "unlocks": [
+              "r15-06",
+              "r15-17"
+            ],
+            "depth": 0
+          },
+          "r15-03": {
+            "blockers": [
+              "r15-04"
+            ],
+            "unlocks": [],
+            "depth": 5
+          },
+          "r15-04": {
+            "blockers": [
+              "r15-08",
+              "r15-11",
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-03"
+            ],
+            "depth": 4
+          },
+          "r15-05": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-07",
+              "r15-15",
+              "r15-28"
+            ],
+            "depth": 0
+          },
+          "r15-06": {
+            "blockers": [
+              "r15-02"
+            ],
+            "unlocks": [
+              "r15-07"
+            ],
+            "depth": 1
+          },
+          "r15-07": {
+            "blockers": [
+              "r15-05",
+              "r15-06"
+            ],
+            "unlocks": [
+              "r15-17"
+            ],
+            "depth": 2
+          },
+          "r15-08": {
+            "blockers": [
+              "r15-11",
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-10"
+            ],
+            "depth": 3
+          },
+          "r15-09": {
+            "blockers": [
+              "r15-12",
+              "r15-14",
+              "r15-20",
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-28"
+            ],
+            "depth": 2
+          },
+          "r15-10": {
+            "blockers": [
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-17"
+            ],
+            "depth": 4
+          },
+          "r15-11": {
+            "blockers": [
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-17"
+            ],
+            "depth": 2
+          },
+          "r15-12": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 0
+          },
+          "r15-13": {
+            "blockers": [
+              "r15-14"
+            ],
+            "unlocks": [
+              "r15-15",
+              "r15-28"
+            ],
+            "depth": 2
+          },
+          "r15-14": {
+            "blockers": [
+              "r15-20",
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-09",
+              "r15-13"
+            ],
+            "depth": 1
+          },
+          "r15-15": {
+            "blockers": [
+              "r15-01",
+              "r15-05",
+              "r15-13"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-16": {
+            "blockers": [
+              "r15-24"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 2
+          },
+          "r15-17": {
+            "blockers": [
+              "r15-02",
+              "r15-07",
+              "r15-10",
+              "r15-11"
+            ],
+            "unlocks": [],
+            "depth": 5
+          },
+          "r15-18": {
+            "blockers": [
+              "r15-19"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-19": {
+            "blockers": [
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-11",
+              "r15-18"
+            ],
+            "depth": 1
+          },
+          "r15-20": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-14",
+              "r15-25",
+              "r15-28"
+            ],
+            "depth": 0
+          },
+          "r15-21": {
+            "blockers": [
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-25",
+              "r15-28"
+            ],
+            "depth": 1
+          },
+          "r15-22": {
+            "blockers": [
+              "r15-30"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-23": {
+            "blockers": [
+              "r15-21",
+              "r15-22",
+              "r15-24",
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-24": {
+            "blockers": [
+              "r15-29"
+            ],
+            "unlocks": [
+              "r15-16",
+              "r15-23",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-25": {
+            "blockers": [
+              "r15-16",
+              "r15-20",
+              "r15-21",
+              "r15-22",
+              "r15-24"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-26": {
+            "blockers": [],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-11",
+              "r15-19"
+            ],
+            "depth": 0
+          },
+          "r15-27": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-14",
+              "r15-21",
+              "r15-23"
+            ],
+            "depth": 0
+          },
+          "r15-28": {
+            "blockers": [
+              "r15-05",
+              "r15-09",
+              "r15-13",
+              "r15-20",
+              "r15-21"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-29": {
+            "blockers": [],
+            "unlocks": [
+              "r15-24"
+            ],
+            "depth": 0
+          },
+          "r15-30": {
+            "blockers": [],
+            "unlocks": [
+              "r15-22"
+            ],
+            "depth": 0
+          }
+        }
+      },
+      "deviceReport": {
+        "count": 2,
+        "devices": [
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 1,
+              "y": 0
+            },
+            "normalized": [
+              0.083,
+              0
+            ],
+            "initialCount": 5
+          },
+          {
+            "id": "count-12",
+            "kind": "countdown",
+            "at": {
+              "x": 10,
+              "y": 4
+            },
+            "normalized": [
+              0.833,
+              0.333
+            ],
+            "initialCount": 12
+          }
+        ],
+        "minimumSeparation": 9.849,
+        "meanSeparation": 9.849,
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "collinearDeviceTriples": [],
+        "routeInteractionCounts": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        },
+        "portalRoutes": [],
+        "countdownObstructions": [
+          {
+            "id": "count-5",
+            "blockedArrowIdsAtStart": [
+              "r15-01"
+            ]
+          },
+          {
+            "id": "count-12",
+            "blockedArrowIdsAtStart": [
+              "r15-10"
+            ]
+          }
+        ]
+      },
+      "trajectorySamples": [
+        {
+          "policy": "uppermost",
+          "forcedMoveRate": 0.1,
+          "longestForcedRun": 2,
+          "meanChoices": 4.2,
+          "regionChanges": 20
+        },
+        {
+          "policy": "leftmost",
+          "forcedMoveRate": 0.1667,
+          "longestForcedRun": 2,
+          "meanChoices": 3.933,
+          "regionChanges": 20
+        },
+        {
+          "policy": "seeded-random",
+          "forcedMoveRate": 0.0333,
+          "longestForcedRun": 1,
+          "meanChoices": 4.067,
+          "regionChanges": 27
+        },
+        {
+          "policy": "region-change",
+          "forcedMoveRate": 0.1,
+          "longestForcedRun": 2,
+          "meanChoices": 4.033,
+          "regionChanges": 28
+        }
+      ],
+      "warnings": [],
+      "completeGuarantee": true,
+      "witness": [
+        {
+          "arrowId": "r15-02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-01",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-14",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-24",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-25",
+          "outcome": "exit",
+          "portals": []
+        }
+      ],
+      "puzzle": {
+        "number": 15,
+        "width": 12,
+        "height": 12,
+        "grid": {
+          "spacing": 1,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "pathOffset": 0,
+          "includeOuterBoundary": true
+        },
+        "arrows": [
+          {
+            "id": "r15-01",
+            "path": [
+              {
+                "x": 4,
+                "y": 0
+              },
+              {
+                "x": 3,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-02",
+            "path": [
+              {
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 5,
+                "y": 0
+              },
+              {
+                "x": 6,
+                "y": 0
+              },
+              {
+                "x": 6,
+                "y": 1
+              },
+              {
+                "x": 7,
+                "y": 1
+              },
+              {
+                "x": 7,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-03",
+            "path": [
+              {
+                "x": 10,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 0
+              },
+              {
+                "x": 11,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-04",
+            "path": [
+              {
+                "x": 12,
+                "y": 0
+              },
+              {
+                "x": 12,
+                "y": 1
+              },
+              {
+                "x": 12,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-05",
+            "path": [
+              {
+                "x": 4,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-06",
+            "path": [
+              {
+                "x": 7,
+                "y": 3
+              },
+              {
+                "x": 7,
+                "y": 2
+              },
+              {
+                "x": 6,
+                "y": 2
+              },
+              {
+                "x": 6,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-07",
+            "path": [
+              {
+                "x": 8,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 2
+              },
+              {
+                "x": 8,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-08",
+            "path": [
+              {
+                "x": 11,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-09",
+            "path": [
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 0,
+                "y": 3
+              },
+              {
+                "x": 0,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-10",
+            "path": [
+              {
+                "x": 8,
+                "y": 4
+              },
+              {
+                "x": 9,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-11",
+            "path": [
+              {
+                "x": 7,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 6
+              },
+              {
+                "x": 9,
+                "y": 6
+              },
+              {
+                "x": 9,
+                "y": 5
+              },
+              {
+                "x": 10,
+                "y": 5
+              },
+              {
+                "x": 10,
+                "y": 6
+              },
+              {
+                "x": 11,
+                "y": 6
+              },
+              {
+                "x": 11,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-12",
+            "path": [
+              {
+                "x": 0,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 5
+              },
+              {
+                "x": 0,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "r15-13",
+            "path": [
+              {
+                "x": 5,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 6
+              },
+              {
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 2,
+                "y": 7
+              },
+              {
+                "x": 1,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-14",
+            "path": [
+              {
+                "x": 0,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-15",
+            "path": [
+              {
+                "x": 3,
+                "y": 8
+              },
+              {
+                "x": 3,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-16",
+            "path": [
+              {
+                "x": 7,
+                "y": 8
+              },
+              {
+                "x": 7,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 8
+              },
+              {
+                "x": 8,
+                "y": 7
+              },
+              {
+                "x": 7,
+                "y": 7
+              },
+              {
+                "x": 7,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 8
+              },
+              {
+                "x": 5,
+                "y": 8
+              },
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-17",
+            "path": [
+              {
+                "x": 9,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-18",
+            "path": [
+              {
+                "x": 11,
+                "y": 8
+              },
+              {
+                "x": 10,
+                "y": 8
+              },
+              {
+                "x": 10,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-19",
+            "path": [
+              {
+                "x": 12,
+                "y": 7
+              },
+              {
+                "x": 12,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-20",
+            "path": [
+              {
+                "x": 2,
+                "y": 8
+              },
+              {
+                "x": 1,
+                "y": 8
+              },
+              {
+                "x": 1,
+                "y": 9
+              },
+              {
+                "x": 0,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-21",
+            "path": [
+              {
+                "x": 3,
+                "y": 9
+              },
+              {
+                "x": 2,
+                "y": 9
+              },
+              {
+                "x": 2,
+                "y": 10
+              },
+              {
+                "x": 1,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-22",
+            "path": [
+              {
+                "x": 6,
+                "y": 9
+              },
+              {
+                "x": 6,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-23",
+            "path": [
+              {
+                "x": 8,
+                "y": 10
+              },
+              {
+                "x": 7,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-24",
+            "path": [
+              {
+                "x": 3,
+                "y": 12
+              },
+              {
+                "x": 4,
+                "y": 12
+              },
+              {
+                "x": 4,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-25",
+            "path": [
+              {
+                "x": 9,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 10
+              },
+              {
+                "x": 10,
+                "y": 10
+              },
+              {
+                "x": 10,
+                "y": 9
+              },
+              {
+                "x": 9,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-26",
+            "path": [
+              {
+                "x": 12,
+                "y": 12
+              },
+              {
+                "x": 11,
+                "y": 12
+              },
+              {
+                "x": 11,
+                "y": 11
+              },
+              {
+                "x": 12,
+                "y": 11
+              },
+              {
+                "x": 12,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 9
+              },
+              {
+                "x": 12,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-27",
+            "path": [
+              {
+                "x": 0,
+                "y": 10
+              },
+              {
+                "x": 0,
+                "y": 11
+              },
+              {
+                "x": 1,
+                "y": 11
+              },
+              {
+                "x": 1,
+                "y": 12
+              },
+              {
+                "x": 0,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-28",
+            "path": [
+              {
+                "x": 2,
+                "y": 12
+              },
+              {
+                "x": 2,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-29",
+            "path": [
+              {
+                "x": 5,
+                "y": 11
+              },
+              {
+                "x": 5,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-30",
+            "path": [
+              {
+                "x": 8,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 12
+              }
+            ]
+          }
+        ]
+      },
+      "devices": [
+        {
+          "at": {
+            "x": 1,
+            "y": 0
+          },
+          "id": "count-5",
+          "kind": "countdown",
+          "initialCount": 5
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 4
+          },
+          "id": "count-12",
+          "kind": "countdown",
+          "initialCount": 12
+        }
+      ],
+      "mechanicWitness": [
+        "r15-02",
+        "r15-05",
+        "r15-06",
+        "r15-07",
+        "r15-12",
+        "r15-01",
+        "r15-20",
+        "r15-26",
+        "r15-19",
+        "r15-11",
+        "r15-08",
+        "r15-04",
+        "r15-03",
+        "r15-10",
+        "r15-17",
+        "r15-18",
+        "r15-27",
+        "r15-14",
+        "r15-09",
+        "r15-13",
+        "r15-15",
+        "r15-21",
+        "r15-28",
+        "r15-29",
+        "r15-24",
+        "r15-16",
+        "r15-30",
+        "r15-22",
+        "r15-23",
+        "r15-25"
+      ],
+      "contentVersion": 2
+    },
+    {
+      "level": 15,
+      "seed": 163141,
+      "style": "variable-c",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 15,
+      "seed": 163142,
+      "style": "variable-c",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    },
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "seed": 163143,
+      "style": "variable-c",
+      "reservedRouteIndexes": [
+        13,
+        15
+      ],
+      "orientationAttempts": 1,
+      "score": {
+        "visual": 7.794,
+        "logical": 6.601,
+        "sequenceVariety": 6.633,
+        "mechanicDistribution": 1.4,
+        "overall": 22.428
+      },
+      "dimensions": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometry": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 135,
+        "routeLengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          7,
+          9,
+          10,
+          11,
+          11,
+          11,
+          12,
+          13,
+          15
+        ],
+        "routeLengthBands": {
+          "short": 20,
+          "medium": 9,
+          "long": 1
+        },
+        "averageRouteLength": 4.5,
+        "medianRouteLength": 1,
+        "shortestRoute": 1,
+        "longestRoute": 15,
+        "turns": {
+          "total": 97,
+          "average": 3.233,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            5,
+            5,
+            7,
+            8,
+            9,
+            10,
+            10,
+            10,
+            11,
+            12
+          ]
+        },
+        "segmentCount": 135,
+        "segmentDirections": {
+          "E": 33,
+          "SE": 0,
+          "S": 26,
+          "SW": 0,
+          "W": 39,
+          "NW": 0,
+          "N": 37,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 10,
+          "N": 4,
+          "W": 11,
+          "S": 5
+        },
+        "segmentDirectionEntropy": 1.984,
+        "segmentDirectionUniformity": 0.661,
+        "occupiedIntersections": 165,
+        "intersectionCoverage": 0.9763,
+        "sampledOccupiedCells": 142,
+        "cellCoverage": 0.9861,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "routesCrossingRegionCounts": {
+          "r15-01": 1,
+          "r15-02": 1,
+          "r15-03": 2,
+          "r15-04": 1,
+          "r15-05": 2,
+          "r15-06": 1,
+          "r15-07": 1,
+          "r15-08": 2,
+          "r15-09": 2,
+          "r15-10": 2,
+          "r15-11": 2,
+          "r15-12": 2,
+          "r15-13": 3,
+          "r15-14": 1,
+          "r15-15": 2,
+          "r15-16": 3,
+          "r15-17": 1,
+          "r15-18": 1,
+          "r15-19": 1,
+          "r15-20": 1,
+          "r15-21": 1,
+          "r15-22": 2,
+          "r15-23": 1,
+          "r15-24": 1,
+          "r15-25": 1,
+          "r15-26": 2,
+          "r15-27": 1,
+          "r15-28": 1,
+          "r15-29": 2,
+          "r15-30": 1
+        },
+        "interleavedPairs": 15,
+        "interleavedPairsPerArrow": 0.5,
+        "distinctNeighborPairs": 68,
+        "meanDistinctNeighborsPerArrow": 4.533,
+        "closeSegmentContacts": 407,
+        "parallelContacts": 204,
+        "bendAssociatedContacts": 357,
+        "neighborIdsByArrow": {
+          "r15-01": [
+            "r15-05",
+            "r15-08",
+            "r15-13"
+          ],
+          "r15-02": [
+            "r15-03",
+            "r15-10"
+          ],
+          "r15-03": [
+            "r15-02",
+            "r15-04",
+            "r15-07",
+            "r15-08",
+            "r15-09",
+            "r15-10"
+          ],
+          "r15-04": [
+            "r15-03",
+            "r15-07",
+            "r15-09"
+          ],
+          "r15-05": [
+            "r15-01",
+            "r15-11",
+            "r15-13"
+          ],
+          "r15-06": [
+            "r15-08",
+            "r15-13"
+          ],
+          "r15-07": [
+            "r15-03",
+            "r15-04",
+            "r15-09",
+            "r15-10",
+            "r15-12"
+          ],
+          "r15-08": [
+            "r15-01",
+            "r15-03",
+            "r15-06",
+            "r15-09",
+            "r15-12",
+            "r15-13",
+            "r15-15",
+            "r15-16"
+          ],
+          "r15-09": [
+            "r15-03",
+            "r15-04",
+            "r15-07",
+            "r15-08",
+            "r15-10",
+            "r15-12"
+          ],
+          "r15-10": [
+            "r15-02",
+            "r15-03",
+            "r15-07",
+            "r15-09",
+            "r15-12",
+            "r15-14"
+          ],
+          "r15-11": [
+            "r15-05",
+            "r15-13"
+          ],
+          "r15-12": [
+            "r15-07",
+            "r15-08",
+            "r15-09",
+            "r15-10",
+            "r15-14",
+            "r15-16"
+          ],
+          "r15-13": [
+            "r15-01",
+            "r15-05",
+            "r15-06",
+            "r15-08",
+            "r15-11",
+            "r15-15",
+            "r15-17",
+            "r15-22"
+          ],
+          "r15-14": [
+            "r15-10",
+            "r15-12",
+            "r15-16",
+            "r15-18"
+          ],
+          "r15-15": [
+            "r15-08",
+            "r15-13",
+            "r15-16",
+            "r15-20",
+            "r15-22",
+            "r15-24"
+          ],
+          "r15-16": [
+            "r15-08",
+            "r15-12",
+            "r15-14",
+            "r15-15",
+            "r15-18",
+            "r15-20",
+            "r15-25",
+            "r15-26"
+          ],
+          "r15-17": [
+            "r15-13",
+            "r15-19",
+            "r15-22"
+          ],
+          "r15-18": [
+            "r15-14",
+            "r15-16",
+            "r15-21",
+            "r15-25"
+          ],
+          "r15-19": [
+            "r15-17",
+            "r15-22"
+          ],
+          "r15-20": [
+            "r15-15",
+            "r15-16",
+            "r15-24",
+            "r15-26"
+          ],
+          "r15-21": [
+            "r15-18",
+            "r15-25",
+            "r15-27"
+          ],
+          "r15-22": [
+            "r15-13",
+            "r15-15",
+            "r15-17",
+            "r15-19",
+            "r15-23",
+            "r15-24",
+            "r15-28",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-23": [
+            "r15-22",
+            "r15-28",
+            "r15-29"
+          ],
+          "r15-24": [
+            "r15-15",
+            "r15-20",
+            "r15-22",
+            "r15-26",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-25": [
+            "r15-16",
+            "r15-18",
+            "r15-21",
+            "r15-26",
+            "r15-27"
+          ],
+          "r15-26": [
+            "r15-16",
+            "r15-20",
+            "r15-24",
+            "r15-25",
+            "r15-30"
+          ],
+          "r15-27": [
+            "r15-21",
+            "r15-25"
+          ],
+          "r15-28": [
+            "r15-22",
+            "r15-23",
+            "r15-29"
+          ],
+          "r15-29": [
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-28",
+            "r15-30"
+          ],
+          "r15-30": [
+            "r15-22",
+            "r15-24",
+            "r15-26",
+            "r15-29"
+          ]
+        },
+        "existingMetricBlockerLinks": 42,
+        "existingMetricDependencyDepth": 8,
+        "occupancyRatio": 0.9375,
+        "adjacentGridPathRatio": 0
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "edgeCount": 42,
+        "edges": [
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-06",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-06"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-01"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-12",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-12",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-15"
+          },
+          {
+            "blockedArrow": "r15-19",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-20",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-21",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-25"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-15"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-16"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-29"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-30"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-29",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-29",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-29"
+          }
+        ],
+        "fanIn": {
+          "0": 10,
+          "1": 9,
+          "2": 5,
+          "3": 3,
+          "4": 1,
+          "5": 2
+        },
+        "fanOut": {
+          "0": 9,
+          "1": 10,
+          "2": 6,
+          "3": 2,
+          "4": 2,
+          "6": 1
+        },
+        "arrowsWithMultipleBlockers": 11,
+        "arrowsUnlockingMultiple": 11,
+        "dependencyDepth": 7,
+        "dependencyDepthFraction": 0.233,
+        "crossRegionDependencyLinks": 27,
+        "components": [
+          24,
+          4,
+          1,
+          1
+        ],
+        "componentCount": 4,
+        "perArrow": {
+          "r15-01": {
+            "blockers": [
+              "r15-02",
+              "r15-03",
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-11"
+            ],
+            "depth": 2
+          },
+          "r15-02": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-08"
+            ],
+            "depth": 0
+          },
+          "r15-03": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-04",
+              "r15-08"
+            ],
+            "depth": 0
+          },
+          "r15-04": {
+            "blockers": [
+              "r15-03"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-05": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 0
+          },
+          "r15-06": {
+            "blockers": [
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 2
+          },
+          "r15-07": {
+            "blockers": [
+              "r15-10"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-08": {
+            "blockers": [
+              "r15-02",
+              "r15-03"
+            ],
+            "unlocks": [
+              "r15-01",
+              "r15-06",
+              "r15-09"
+            ],
+            "depth": 1
+          },
+          "r15-09": {
+            "blockers": [
+              "r15-05",
+              "r15-06",
+              "r15-08",
+              "r15-11",
+              "r15-13"
+            ],
+            "unlocks": [],
+            "depth": 4
+          },
+          "r15-10": {
+            "blockers": [],
+            "unlocks": [
+              "r15-07",
+              "r15-12"
+            ],
+            "depth": 0
+          },
+          "r15-11": {
+            "blockers": [
+              "r15-01",
+              "r15-13"
+            ],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 3
+          },
+          "r15-12": {
+            "blockers": [
+              "r15-10",
+              "r15-14"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-13": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-11",
+              "r15-15",
+              "r15-16"
+            ],
+            "depth": 0
+          },
+          "r15-14": {
+            "blockers": [],
+            "unlocks": [
+              "r15-12"
+            ],
+            "depth": 0
+          },
+          "r15-15": {
+            "blockers": [
+              "r15-13"
+            ],
+            "unlocks": [
+              "r15-16",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-16": {
+            "blockers": [
+              "r15-13",
+              "r15-15"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 2
+          },
+          "r15-17": {
+            "blockers": [],
+            "unlocks": [],
+            "depth": 0
+          },
+          "r15-18": {
+            "blockers": [],
+            "unlocks": [],
+            "depth": 0
+          },
+          "r15-19": {
+            "blockers": [
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-20": {
+            "blockers": [
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 5
+          },
+          "r15-21": {
+            "blockers": [
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-22": {
+            "blockers": [],
+            "unlocks": [
+              "r15-19",
+              "r15-25",
+              "r15-26",
+              "r15-28",
+              "r15-29",
+              "r15-30"
+            ],
+            "depth": 0
+          },
+          "r15-23": {
+            "blockers": [
+              "r15-28"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-24": {
+            "blockers": [
+              "r15-25",
+              "r15-26",
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 7
+          },
+          "r15-25": {
+            "blockers": [
+              "r15-15",
+              "r15-16",
+              "r15-19",
+              "r15-20",
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-24"
+            ],
+            "depth": 6
+          },
+          "r15-26": {
+            "blockers": [
+              "r15-22",
+              "r15-28",
+              "r15-29",
+              "r15-30"
+            ],
+            "unlocks": [
+              "r15-20",
+              "r15-24"
+            ],
+            "depth": 4
+          },
+          "r15-27": {
+            "blockers": [],
+            "unlocks": [
+              "r15-21",
+              "r15-24"
+            ],
+            "depth": 0
+          },
+          "r15-28": {
+            "blockers": [
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-26",
+              "r15-29",
+              "r15-30"
+            ],
+            "depth": 1
+          },
+          "r15-29": {
+            "blockers": [
+              "r15-22",
+              "r15-28"
+            ],
+            "unlocks": [
+              "r15-26",
+              "r15-30"
+            ],
+            "depth": 2
+          },
+          "r15-30": {
+            "blockers": [
+              "r15-22",
+              "r15-28",
+              "r15-29"
+            ],
+            "unlocks": [
+              "r15-26"
+            ],
+            "depth": 3
+          }
+        }
+      },
+      "deviceReport": {
+        "count": 2,
+        "devices": [
+          {
+            "id": "count-12",
+            "kind": "countdown",
+            "at": {
+              "x": 0,
+              "y": 6
+            },
+            "normalized": [
+              0,
+              0.5
+            ],
+            "initialCount": 12
+          },
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 12,
+              "y": 8
+            },
+            "normalized": [
+              1,
+              0.667
+            ],
+            "initialCount": 5
+          }
+        ],
+        "minimumSeparation": 12.166,
+        "meanSeparation": 12.166,
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "collinearDeviceTriples": [],
+        "routeInteractionCounts": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        },
+        "portalRoutes": [],
+        "countdownObstructions": [
+          {
+            "id": "count-12",
+            "blockedArrowIdsAtStart": [
+              "r15-15"
+            ]
+          },
+          {
+            "id": "count-5",
+            "blockedArrowIdsAtStart": [
+              "r15-18"
+            ]
+          }
+        ]
+      },
+      "trajectorySamples": [
+        {
+          "policy": "uppermost",
+          "forcedMoveRate": 0.2333,
+          "longestForcedRun": 6,
+          "meanChoices": 4.8,
+          "regionChanges": 21
+        },
+        {
+          "policy": "leftmost",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 1,
+          "meanChoices": 5.167,
+          "regionChanges": 18
+        },
+        {
+          "policy": "seeded-random",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 2,
+          "meanChoices": 4.833,
+          "regionChanges": 26
+        },
+        {
+          "policy": "region-change",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 1,
+          "meanChoices": 6,
+          "regionChanges": 27
+        }
+      ],
+      "warnings": [
+        "dependency-components:4",
+        "sampled-forced-run:6"
+      ],
+      "completeGuarantee": true,
+      "witness": [
+        {
+          "arrowId": "r15-02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-01",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-14",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-25",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-24",
+          "outcome": "exit",
+          "portals": []
+        }
+      ],
+      "puzzle": {
+        "number": 15,
+        "width": 12,
+        "height": 12,
+        "grid": {
+          "spacing": 1,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "pathOffset": 0,
+          "includeOuterBoundary": true
+        },
+        "arrows": [
+          {
+            "id": "r15-01",
+            "path": [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 3,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-02",
+            "path": [
+              {
+                "x": 11,
+                "y": 0
+              },
+              {
+                "x": 12,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-03",
+            "path": [
+              {
+                "x": 6,
+                "y": 2
+              },
+              {
+                "x": 7,
+                "y": 2
+              },
+              {
+                "x": 7,
+                "y": 1
+              },
+              {
+                "x": 6,
+                "y": 1
+              },
+              {
+                "x": 6,
+                "y": 0
+              },
+              {
+                "x": 7,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 0
+              },
+              {
+                "x": 9,
+                "y": 0
+              },
+              {
+                "x": 9,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-04",
+            "path": [
+              {
+                "x": 8,
+                "y": 2
+              },
+              {
+                "x": 8,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "r15-05",
+            "path": [
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 1,
+                "y": 5
+              },
+              {
+                "x": 1,
+                "y": 4
+              },
+              {
+                "x": 0,
+                "y": 4
+              },
+              {
+                "x": 0,
+                "y": 3
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 1,
+                "y": 2
+              },
+              {
+                "x": 0,
+                "y": 2
+              },
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-06",
+            "path": [
+              {
+                "x": 4,
+                "y": 3
+              },
+              {
+                "x": 4,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-07",
+            "path": [
+              {
+                "x": 10,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 2
+              },
+              {
+                "x": 10,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-08",
+            "path": [
+              {
+                "x": 6,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 2
+              },
+              {
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 0
+              },
+              {
+                "x": 5,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-09",
+            "path": [
+              {
+                "x": 8,
+                "y": 3
+              },
+              {
+                "x": 7,
+                "y": 3
+              }
+            ]
+          },
+          {
+            "id": "r15-10",
+            "path": [
+              {
+                "x": 9,
+                "y": 4
+              },
+              {
+                "x": 10,
+                "y": 4
+              },
+              {
+                "x": 10,
+                "y": 5
+              },
+              {
+                "x": 11,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 1
+              },
+              {
+                "x": 12,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "r15-11",
+            "path": [
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 2,
+                "y": 3
+              }
+            ]
+          },
+          {
+            "id": "r15-12",
+            "path": [
+              {
+                "x": 8,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "r15-13",
+            "path": [
+              {
+                "x": 3,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 3
+              },
+              {
+                "x": 3,
+                "y": 4
+              },
+              {
+                "x": 4,
+                "y": 4
+              },
+              {
+                "x": 4,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 6
+              },
+              {
+                "x": 3,
+                "y": 7
+              },
+              {
+                "x": 2,
+                "y": 7
+              },
+              {
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-14",
+            "path": [
+              {
+                "x": 9,
+                "y": 5
+              },
+              {
+                "x": 9,
+                "y": 6
+              },
+              {
+                "x": 10,
+                "y": 6
+              },
+              {
+                "x": 10,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 6
+              },
+              {
+                "x": 12,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-15",
+            "path": [
+              {
+                "x": 7,
+                "y": 8
+              },
+              {
+                "x": 6,
+                "y": 8
+              },
+              {
+                "x": 6,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 8
+              },
+              {
+                "x": 4,
+                "y": 8
+              },
+              {
+                "x": 4,
+                "y": 7
+              },
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 5,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-16",
+            "path": [
+              {
+                "x": 8,
+                "y": 10
+              },
+              {
+                "x": 9,
+                "y": 10
+              },
+              {
+                "x": 9,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 7
+              },
+              {
+                "x": 8,
+                "y": 7
+              },
+              {
+                "x": 8,
+                "y": 6
+              },
+              {
+                "x": 7,
+                "y": 6
+              },
+              {
+                "x": 7,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-17",
+            "path": [
+              {
+                "x": 1,
+                "y": 8
+              },
+              {
+                "x": 0,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-18",
+            "path": [
+              {
+                "x": 10,
+                "y": 8
+              },
+              {
+                "x": 11,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-19",
+            "path": [
+              {
+                "x": 0,
+                "y": 9
+              },
+              {
+                "x": 0,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-20",
+            "path": [
+              {
+                "x": 7,
+                "y": 9
+              },
+              {
+                "x": 7,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-21",
+            "path": [
+              {
+                "x": 12,
+                "y": 9
+              },
+              {
+                "x": 12,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-22",
+            "path": [
+              {
+                "x": 4,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 9
+              },
+              {
+                "x": 3,
+                "y": 9
+              },
+              {
+                "x": 3,
+                "y": 8
+              },
+              {
+                "x": 2,
+                "y": 8
+              },
+              {
+                "x": 2,
+                "y": 9
+              },
+              {
+                "x": 1,
+                "y": 9
+              },
+              {
+                "x": 1,
+                "y": 10
+              },
+              {
+                "x": 1,
+                "y": 11
+              },
+              {
+                "x": 0,
+                "y": 11
+              },
+              {
+                "x": 0,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-23",
+            "path": [
+              {
+                "x": 2,
+                "y": 10
+              },
+              {
+                "x": 2,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-24",
+            "path": [
+              {
+                "x": 6,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-25",
+            "path": [
+              {
+                "x": 9,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 11
+              },
+              {
+                "x": 10,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 9
+              },
+              {
+                "x": 10,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-26",
+            "path": [
+              {
+                "x": 7,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-27",
+            "path": [
+              {
+                "x": 12,
+                "y": 11
+              },
+              {
+                "x": 11,
+                "y": 11
+              },
+              {
+                "x": 11,
+                "y": 12
+              },
+              {
+                "x": 12,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-28",
+            "path": [
+              {
+                "x": 2,
+                "y": 12
+              },
+              {
+                "x": 1,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-29",
+            "path": [
+              {
+                "x": 4,
+                "y": 12
+              },
+              {
+                "x": 3,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-30",
+            "path": [
+              {
+                "x": 6,
+                "y": 12
+              },
+              {
+                "x": 5,
+                "y": 12
+              }
+            ]
+          }
+        ]
+      },
+      "devices": [
+        {
+          "at": {
+            "x": 0,
+            "y": 6
+          },
+          "id": "count-12",
+          "kind": "countdown",
+          "initialCount": 12
+        },
+        {
+          "at": {
+            "x": 12,
+            "y": 8
+          },
+          "id": "count-5",
+          "kind": "countdown",
+          "initialCount": 5
+        }
+      ],
+      "mechanicWitness": [
+        "r15-02",
+        "r15-03",
+        "r15-04",
+        "r15-05",
+        "r15-08",
+        "r15-01",
+        "r15-06",
+        "r15-10",
+        "r15-07",
+        "r15-13",
+        "r15-11",
+        "r15-09",
+        "r15-14",
+        "r15-12",
+        "r15-15",
+        "r15-16",
+        "r15-17",
+        "r15-18",
+        "r15-22",
+        "r15-19",
+        "r15-27",
+        "r15-21",
+        "r15-28",
+        "r15-23",
+        "r15-29",
+        "r15-30",
+        "r15-26",
+        "r15-20",
+        "r15-25",
+        "r15-24"
+      ],
+      "contentVersion": 2
+    },
+    {
+      "level": 15,
+      "seed": 163144,
+      "style": "variable-c",
+      "stage": "orientation",
+      "rejected": "No DAG orientation found within 512 sink-peeling attempts."
+    }
+  ],
+  "topCandidates": [
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "seed": 163103,
+      "style": "variable-b",
+      "reservedRouteIndexes": [
+        5,
+        8
+      ],
+      "orientationAttempts": 1,
+      "score": {
+        "visual": 7.398,
+        "logical": 7.799,
+        "sequenceVariety": 6.767,
+        "mechanicDistribution": 1.4,
+        "overall": 23.364
+      },
+      "dimensions": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometry": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 125,
+        "routeLengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          8,
+          9,
+          11,
+          11,
+          13
+        ],
+        "routeLengthBands": {
+          "short": 18,
+          "medium": 12,
+          "long": 0
+        },
+        "averageRouteLength": 4.167,
+        "medianRouteLength": 3,
+        "shortestRoute": 1,
+        "longestRoute": 13,
+        "turns": {
+          "total": 92,
+          "average": 3.067,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            7,
+            8,
+            10,
+            10,
+            10
+          ]
+        },
+        "segmentCount": 125,
+        "segmentDirections": {
+          "E": 26,
+          "SE": 0,
+          "S": 31,
+          "SW": 0,
+          "W": 33,
+          "NW": 0,
+          "N": 35,
+          "NE": 0
+        },
+        "exitDirections": {
+          "W": 9,
+          "N": 6,
+          "E": 4,
+          "S": 11
+        },
+        "segmentDirectionEntropy": 1.992,
+        "segmentDirectionUniformity": 0.664,
+        "occupiedIntersections": 155,
+        "intersectionCoverage": 0.9172,
+        "sampledOccupiedCells": 130,
+        "cellCoverage": 0.9028,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "routesCrossingRegionCounts": {
+          "r15-01": 2,
+          "r15-02": 2,
+          "r15-03": 1,
+          "r15-04": 1,
+          "r15-05": 2,
+          "r15-06": 1,
+          "r15-07": 1,
+          "r15-08": 2,
+          "r15-09": 2,
+          "r15-10": 1,
+          "r15-11": 2,
+          "r15-12": 1,
+          "r15-13": 2,
+          "r15-14": 2,
+          "r15-15": 2,
+          "r15-16": 4,
+          "r15-17": 2,
+          "r15-18": 2,
+          "r15-19": 2,
+          "r15-20": 1,
+          "r15-21": 1,
+          "r15-22": 1,
+          "r15-23": 2,
+          "r15-24": 2,
+          "r15-25": 1,
+          "r15-26": 1,
+          "r15-27": 1,
+          "r15-28": 1,
+          "r15-29": 1,
+          "r15-30": 2
+        },
+        "interleavedPairs": 11,
+        "interleavedPairsPerArrow": 0.367,
+        "distinctNeighborPairs": 67,
+        "meanDistinctNeighborsPerArrow": 4.467,
+        "closeSegmentContacts": 356,
+        "parallelContacts": 172,
+        "bendAssociatedContacts": 321,
+        "neighborIdsByArrow": {
+          "r15-01": [
+            "r15-02",
+            "r15-05"
+          ],
+          "r15-02": [
+            "r15-01",
+            "r15-03",
+            "r15-05",
+            "r15-06",
+            "r15-07"
+          ],
+          "r15-03": [
+            "r15-02",
+            "r15-04",
+            "r15-07",
+            "r15-08"
+          ],
+          "r15-04": [
+            "r15-03",
+            "r15-08"
+          ],
+          "r15-05": [
+            "r15-01",
+            "r15-02",
+            "r15-06"
+          ],
+          "r15-06": [
+            "r15-02",
+            "r15-05",
+            "r15-07",
+            "r15-10",
+            "r15-11",
+            "r15-13"
+          ],
+          "r15-07": [
+            "r15-02",
+            "r15-03",
+            "r15-06",
+            "r15-10",
+            "r15-11"
+          ],
+          "r15-08": [
+            "r15-03",
+            "r15-04",
+            "r15-11"
+          ],
+          "r15-09": [
+            "r15-12",
+            "r15-13"
+          ],
+          "r15-10": [
+            "r15-06",
+            "r15-07",
+            "r15-11"
+          ],
+          "r15-11": [
+            "r15-06",
+            "r15-07",
+            "r15-08",
+            "r15-10",
+            "r15-13",
+            "r15-16",
+            "r15-17",
+            "r15-18",
+            "r15-19"
+          ],
+          "r15-12": [
+            "r15-09",
+            "r15-13",
+            "r15-14"
+          ],
+          "r15-13": [
+            "r15-06",
+            "r15-09",
+            "r15-11",
+            "r15-12",
+            "r15-14",
+            "r15-15",
+            "r15-16",
+            "r15-20"
+          ],
+          "r15-14": [
+            "r15-12",
+            "r15-13",
+            "r15-20"
+          ],
+          "r15-15": [
+            "r15-13",
+            "r15-16",
+            "r15-20",
+            "r15-21",
+            "r15-24"
+          ],
+          "r15-16": [
+            "r15-11",
+            "r15-13",
+            "r15-15",
+            "r15-17",
+            "r15-21",
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-25"
+          ],
+          "r15-17": [
+            "r15-11",
+            "r15-16",
+            "r15-18",
+            "r15-25"
+          ],
+          "r15-18": [
+            "r15-11",
+            "r15-17",
+            "r15-19",
+            "r15-25",
+            "r15-26"
+          ],
+          "r15-19": [
+            "r15-11",
+            "r15-18",
+            "r15-26"
+          ],
+          "r15-20": [
+            "r15-13",
+            "r15-14",
+            "r15-15",
+            "r15-21",
+            "r15-27"
+          ],
+          "r15-21": [
+            "r15-15",
+            "r15-16",
+            "r15-20",
+            "r15-24",
+            "r15-27",
+            "r15-28"
+          ],
+          "r15-22": [
+            "r15-16",
+            "r15-23",
+            "r15-24",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-23": [
+            "r15-16",
+            "r15-22",
+            "r15-25",
+            "r15-30"
+          ],
+          "r15-24": [
+            "r15-15",
+            "r15-16",
+            "r15-21",
+            "r15-22",
+            "r15-28",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-25": [
+            "r15-16",
+            "r15-17",
+            "r15-18",
+            "r15-23",
+            "r15-26",
+            "r15-30"
+          ],
+          "r15-26": [
+            "r15-18",
+            "r15-19",
+            "r15-25"
+          ],
+          "r15-27": [
+            "r15-20",
+            "r15-21",
+            "r15-28"
+          ],
+          "r15-28": [
+            "r15-21",
+            "r15-24",
+            "r15-27"
+          ],
+          "r15-29": [
+            "r15-22",
+            "r15-24",
+            "r15-30"
+          ],
+          "r15-30": [
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-25",
+            "r15-29"
+          ]
+        },
+        "existingMetricBlockerLinks": 49,
+        "existingMetricDependencyDepth": 6,
+        "occupancyRatio": 0.8681,
+        "adjacentGridPathRatio": 0
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "edgeCount": 49,
+        "edges": [
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-03",
+            "blockingArrow": "r15-04"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-06",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-06"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-12"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-10",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-13",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-14",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-14",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-01"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-07"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-17",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-18",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-19",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-21",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-22",
+            "blockingArrow": "r15-30"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-21"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-29"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-16"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-21"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-24"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-09"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-21"
+          }
+        ],
+        "fanIn": {
+          "0": 8,
+          "1": 11,
+          "2": 3,
+          "3": 2,
+          "4": 4,
+          "5": 2
+        },
+        "fanOut": {
+          "0": 7,
+          "1": 10,
+          "2": 5,
+          "3": 3,
+          "4": 5
+        },
+        "arrowsWithMultipleBlockers": 11,
+        "arrowsUnlockingMultiple": 13,
+        "dependencyDepth": 5,
+        "dependencyDepthFraction": 0.167,
+        "crossRegionDependencyLinks": 34,
+        "components": [
+          30
+        ],
+        "componentCount": 1,
+        "perArrow": {
+          "r15-01": {
+            "blockers": [
+              "r15-05"
+            ],
+            "unlocks": [
+              "r15-15"
+            ],
+            "depth": 1
+          },
+          "r15-02": {
+            "blockers": [],
+            "unlocks": [
+              "r15-06",
+              "r15-17"
+            ],
+            "depth": 0
+          },
+          "r15-03": {
+            "blockers": [
+              "r15-04"
+            ],
+            "unlocks": [],
+            "depth": 5
+          },
+          "r15-04": {
+            "blockers": [
+              "r15-08",
+              "r15-11",
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-03"
+            ],
+            "depth": 4
+          },
+          "r15-05": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-07",
+              "r15-15",
+              "r15-28"
+            ],
+            "depth": 0
+          },
+          "r15-06": {
+            "blockers": [
+              "r15-02"
+            ],
+            "unlocks": [
+              "r15-07"
+            ],
+            "depth": 1
+          },
+          "r15-07": {
+            "blockers": [
+              "r15-05",
+              "r15-06"
+            ],
+            "unlocks": [
+              "r15-17"
+            ],
+            "depth": 2
+          },
+          "r15-08": {
+            "blockers": [
+              "r15-11",
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-10"
+            ],
+            "depth": 3
+          },
+          "r15-09": {
+            "blockers": [
+              "r15-12",
+              "r15-14",
+              "r15-20",
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-28"
+            ],
+            "depth": 2
+          },
+          "r15-10": {
+            "blockers": [
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-17"
+            ],
+            "depth": 4
+          },
+          "r15-11": {
+            "blockers": [
+              "r15-19",
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-17"
+            ],
+            "depth": 2
+          },
+          "r15-12": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 0
+          },
+          "r15-13": {
+            "blockers": [
+              "r15-14"
+            ],
+            "unlocks": [
+              "r15-15",
+              "r15-28"
+            ],
+            "depth": 2
+          },
+          "r15-14": {
+            "blockers": [
+              "r15-20",
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-09",
+              "r15-13"
+            ],
+            "depth": 1
+          },
+          "r15-15": {
+            "blockers": [
+              "r15-01",
+              "r15-05",
+              "r15-13"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-16": {
+            "blockers": [
+              "r15-24"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 2
+          },
+          "r15-17": {
+            "blockers": [
+              "r15-02",
+              "r15-07",
+              "r15-10",
+              "r15-11"
+            ],
+            "unlocks": [],
+            "depth": 5
+          },
+          "r15-18": {
+            "blockers": [
+              "r15-19"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-19": {
+            "blockers": [
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-11",
+              "r15-18"
+            ],
+            "depth": 1
+          },
+          "r15-20": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-14",
+              "r15-25",
+              "r15-28"
+            ],
+            "depth": 0
+          },
+          "r15-21": {
+            "blockers": [
+              "r15-27"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-25",
+              "r15-28"
+            ],
+            "depth": 1
+          },
+          "r15-22": {
+            "blockers": [
+              "r15-30"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-23": {
+            "blockers": [
+              "r15-21",
+              "r15-22",
+              "r15-24",
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-24": {
+            "blockers": [
+              "r15-29"
+            ],
+            "unlocks": [
+              "r15-16",
+              "r15-23",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-25": {
+            "blockers": [
+              "r15-16",
+              "r15-20",
+              "r15-21",
+              "r15-22",
+              "r15-24"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-26": {
+            "blockers": [],
+            "unlocks": [
+              "r15-04",
+              "r15-08",
+              "r15-11",
+              "r15-19"
+            ],
+            "depth": 0
+          },
+          "r15-27": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-14",
+              "r15-21",
+              "r15-23"
+            ],
+            "depth": 0
+          },
+          "r15-28": {
+            "blockers": [
+              "r15-05",
+              "r15-09",
+              "r15-13",
+              "r15-20",
+              "r15-21"
+            ],
+            "unlocks": [],
+            "depth": 3
+          },
+          "r15-29": {
+            "blockers": [],
+            "unlocks": [
+              "r15-24"
+            ],
+            "depth": 0
+          },
+          "r15-30": {
+            "blockers": [],
+            "unlocks": [
+              "r15-22"
+            ],
+            "depth": 0
+          }
+        }
+      },
+      "deviceReport": {
+        "count": 2,
+        "devices": [
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 1,
+              "y": 0
+            },
+            "normalized": [
+              0.083,
+              0
+            ],
+            "initialCount": 5
+          },
+          {
+            "id": "count-12",
+            "kind": "countdown",
+            "at": {
+              "x": 10,
+              "y": 4
+            },
+            "normalized": [
+              0.833,
+              0.333
+            ],
+            "initialCount": 12
+          }
+        ],
+        "minimumSeparation": 9.849,
+        "meanSeparation": 9.849,
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "collinearDeviceTriples": [],
+        "routeInteractionCounts": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        },
+        "portalRoutes": [],
+        "countdownObstructions": [
+          {
+            "id": "count-5",
+            "blockedArrowIdsAtStart": [
+              "r15-01"
+            ]
+          },
+          {
+            "id": "count-12",
+            "blockedArrowIdsAtStart": [
+              "r15-10"
+            ]
+          }
+        ]
+      },
+      "trajectorySamples": [
+        {
+          "policy": "uppermost",
+          "forcedMoveRate": 0.1,
+          "longestForcedRun": 2,
+          "meanChoices": 4.2,
+          "regionChanges": 20
+        },
+        {
+          "policy": "leftmost",
+          "forcedMoveRate": 0.1667,
+          "longestForcedRun": 2,
+          "meanChoices": 3.933,
+          "regionChanges": 20
+        },
+        {
+          "policy": "seeded-random",
+          "forcedMoveRate": 0.0333,
+          "longestForcedRun": 1,
+          "meanChoices": 4.067,
+          "regionChanges": 27
+        },
+        {
+          "policy": "region-change",
+          "forcedMoveRate": 0.1,
+          "longestForcedRun": 2,
+          "meanChoices": 4.033,
+          "regionChanges": 28
+        }
+      ],
+      "warnings": [],
+      "completeGuarantee": true,
+      "witness": [
+        {
+          "arrowId": "r15-02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-01",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-14",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-24",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-25",
+          "outcome": "exit",
+          "portals": []
+        }
+      ],
+      "puzzle": {
+        "number": 15,
+        "width": 12,
+        "height": 12,
+        "grid": {
+          "spacing": 1,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "pathOffset": 0,
+          "includeOuterBoundary": true
+        },
+        "arrows": [
+          {
+            "id": "r15-01",
+            "path": [
+              {
+                "x": 4,
+                "y": 0
+              },
+              {
+                "x": 3,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-02",
+            "path": [
+              {
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 5,
+                "y": 0
+              },
+              {
+                "x": 6,
+                "y": 0
+              },
+              {
+                "x": 6,
+                "y": 1
+              },
+              {
+                "x": 7,
+                "y": 1
+              },
+              {
+                "x": 7,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-03",
+            "path": [
+              {
+                "x": 10,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 0
+              },
+              {
+                "x": 11,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-04",
+            "path": [
+              {
+                "x": 12,
+                "y": 0
+              },
+              {
+                "x": 12,
+                "y": 1
+              },
+              {
+                "x": 12,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-05",
+            "path": [
+              {
+                "x": 4,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-06",
+            "path": [
+              {
+                "x": 7,
+                "y": 3
+              },
+              {
+                "x": 7,
+                "y": 2
+              },
+              {
+                "x": 6,
+                "y": 2
+              },
+              {
+                "x": 6,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-07",
+            "path": [
+              {
+                "x": 8,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 2
+              },
+              {
+                "x": 8,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-08",
+            "path": [
+              {
+                "x": 11,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-09",
+            "path": [
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 0,
+                "y": 3
+              },
+              {
+                "x": 0,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-10",
+            "path": [
+              {
+                "x": 8,
+                "y": 4
+              },
+              {
+                "x": 9,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "r15-11",
+            "path": [
+              {
+                "x": 7,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 6
+              },
+              {
+                "x": 9,
+                "y": 6
+              },
+              {
+                "x": 9,
+                "y": 5
+              },
+              {
+                "x": 10,
+                "y": 5
+              },
+              {
+                "x": 10,
+                "y": 6
+              },
+              {
+                "x": 11,
+                "y": 6
+              },
+              {
+                "x": 11,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-12",
+            "path": [
+              {
+                "x": 0,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 5
+              },
+              {
+                "x": 0,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "r15-13",
+            "path": [
+              {
+                "x": 5,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 6
+              },
+              {
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 2,
+                "y": 7
+              },
+              {
+                "x": 1,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-14",
+            "path": [
+              {
+                "x": 0,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-15",
+            "path": [
+              {
+                "x": 3,
+                "y": 8
+              },
+              {
+                "x": 3,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-16",
+            "path": [
+              {
+                "x": 7,
+                "y": 8
+              },
+              {
+                "x": 7,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 8
+              },
+              {
+                "x": 8,
+                "y": 7
+              },
+              {
+                "x": 7,
+                "y": 7
+              },
+              {
+                "x": 7,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 8
+              },
+              {
+                "x": 5,
+                "y": 8
+              },
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-17",
+            "path": [
+              {
+                "x": 9,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-18",
+            "path": [
+              {
+                "x": 11,
+                "y": 8
+              },
+              {
+                "x": 10,
+                "y": 8
+              },
+              {
+                "x": 10,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-19",
+            "path": [
+              {
+                "x": 12,
+                "y": 7
+              },
+              {
+                "x": 12,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-20",
+            "path": [
+              {
+                "x": 2,
+                "y": 8
+              },
+              {
+                "x": 1,
+                "y": 8
+              },
+              {
+                "x": 1,
+                "y": 9
+              },
+              {
+                "x": 0,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-21",
+            "path": [
+              {
+                "x": 3,
+                "y": 9
+              },
+              {
+                "x": 2,
+                "y": 9
+              },
+              {
+                "x": 2,
+                "y": 10
+              },
+              {
+                "x": 1,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-22",
+            "path": [
+              {
+                "x": 6,
+                "y": 9
+              },
+              {
+                "x": 6,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-23",
+            "path": [
+              {
+                "x": 8,
+                "y": 10
+              },
+              {
+                "x": 7,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-24",
+            "path": [
+              {
+                "x": 3,
+                "y": 12
+              },
+              {
+                "x": 4,
+                "y": 12
+              },
+              {
+                "x": 4,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-25",
+            "path": [
+              {
+                "x": 9,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 10
+              },
+              {
+                "x": 10,
+                "y": 10
+              },
+              {
+                "x": 10,
+                "y": 9
+              },
+              {
+                "x": 9,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-26",
+            "path": [
+              {
+                "x": 12,
+                "y": 12
+              },
+              {
+                "x": 11,
+                "y": 12
+              },
+              {
+                "x": 11,
+                "y": 11
+              },
+              {
+                "x": 12,
+                "y": 11
+              },
+              {
+                "x": 12,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 9
+              },
+              {
+                "x": 12,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-27",
+            "path": [
+              {
+                "x": 0,
+                "y": 10
+              },
+              {
+                "x": 0,
+                "y": 11
+              },
+              {
+                "x": 1,
+                "y": 11
+              },
+              {
+                "x": 1,
+                "y": 12
+              },
+              {
+                "x": 0,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-28",
+            "path": [
+              {
+                "x": 2,
+                "y": 12
+              },
+              {
+                "x": 2,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-29",
+            "path": [
+              {
+                "x": 5,
+                "y": 11
+              },
+              {
+                "x": 5,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-30",
+            "path": [
+              {
+                "x": 8,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 12
+              }
+            ]
+          }
+        ]
+      },
+      "devices": [
+        {
+          "at": {
+            "x": 1,
+            "y": 0
+          },
+          "id": "count-5",
+          "kind": "countdown",
+          "initialCount": 5
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 4
+          },
+          "id": "count-12",
+          "kind": "countdown",
+          "initialCount": 12
+        }
+      ],
+      "mechanicWitness": [
+        "r15-02",
+        "r15-05",
+        "r15-06",
+        "r15-07",
+        "r15-12",
+        "r15-01",
+        "r15-20",
+        "r15-26",
+        "r15-19",
+        "r15-11",
+        "r15-08",
+        "r15-04",
+        "r15-03",
+        "r15-10",
+        "r15-17",
+        "r15-18",
+        "r15-27",
+        "r15-14",
+        "r15-09",
+        "r15-13",
+        "r15-15",
+        "r15-21",
+        "r15-28",
+        "r15-29",
+        "r15-24",
+        "r15-16",
+        "r15-30",
+        "r15-22",
+        "r15-23",
+        "r15-25"
+      ],
+      "contentVersion": 2
+    },
+    {
+      "level": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "seed": 163143,
+      "style": "variable-c",
+      "reservedRouteIndexes": [
+        13,
+        15
+      ],
+      "orientationAttempts": 1,
+      "score": {
+        "visual": 7.794,
+        "logical": 6.601,
+        "sequenceVariety": 6.633,
+        "mechanicDistribution": 1.4,
+        "overall": 22.428
+      },
+      "dimensions": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometry": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "totalRouteLength": 135,
+        "routeLengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          7,
+          9,
+          10,
+          11,
+          11,
+          11,
+          12,
+          13,
+          15
+        ],
+        "routeLengthBands": {
+          "short": 20,
+          "medium": 9,
+          "long": 1
+        },
+        "averageRouteLength": 4.5,
+        "medianRouteLength": 1,
+        "shortestRoute": 1,
+        "longestRoute": 15,
+        "turns": {
+          "total": 97,
+          "average": 3.233,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            5,
+            5,
+            7,
+            8,
+            9,
+            10,
+            10,
+            10,
+            11,
+            12
+          ]
+        },
+        "segmentCount": 135,
+        "segmentDirections": {
+          "E": 33,
+          "SE": 0,
+          "S": 26,
+          "SW": 0,
+          "W": 39,
+          "NW": 0,
+          "N": 37,
+          "NE": 0
+        },
+        "exitDirections": {
+          "E": 10,
+          "N": 4,
+          "W": 11,
+          "S": 5
+        },
+        "segmentDirectionEntropy": 1.984,
+        "segmentDirectionUniformity": 0.661,
+        "occupiedIntersections": 165,
+        "intersectionCoverage": 0.9763,
+        "sampledOccupiedCells": 142,
+        "cellCoverage": 0.9861,
+        "spatiallyCoveredRegions3x3": 9,
+        "emptyRegions4x4": 0,
+        "routesCrossingRegionCounts": {
+          "r15-01": 1,
+          "r15-02": 1,
+          "r15-03": 2,
+          "r15-04": 1,
+          "r15-05": 2,
+          "r15-06": 1,
+          "r15-07": 1,
+          "r15-08": 2,
+          "r15-09": 2,
+          "r15-10": 2,
+          "r15-11": 2,
+          "r15-12": 2,
+          "r15-13": 3,
+          "r15-14": 1,
+          "r15-15": 2,
+          "r15-16": 3,
+          "r15-17": 1,
+          "r15-18": 1,
+          "r15-19": 1,
+          "r15-20": 1,
+          "r15-21": 1,
+          "r15-22": 2,
+          "r15-23": 1,
+          "r15-24": 1,
+          "r15-25": 1,
+          "r15-26": 2,
+          "r15-27": 1,
+          "r15-28": 1,
+          "r15-29": 2,
+          "r15-30": 1
+        },
+        "interleavedPairs": 15,
+        "interleavedPairsPerArrow": 0.5,
+        "distinctNeighborPairs": 68,
+        "meanDistinctNeighborsPerArrow": 4.533,
+        "closeSegmentContacts": 407,
+        "parallelContacts": 204,
+        "bendAssociatedContacts": 357,
+        "neighborIdsByArrow": {
+          "r15-01": [
+            "r15-05",
+            "r15-08",
+            "r15-13"
+          ],
+          "r15-02": [
+            "r15-03",
+            "r15-10"
+          ],
+          "r15-03": [
+            "r15-02",
+            "r15-04",
+            "r15-07",
+            "r15-08",
+            "r15-09",
+            "r15-10"
+          ],
+          "r15-04": [
+            "r15-03",
+            "r15-07",
+            "r15-09"
+          ],
+          "r15-05": [
+            "r15-01",
+            "r15-11",
+            "r15-13"
+          ],
+          "r15-06": [
+            "r15-08",
+            "r15-13"
+          ],
+          "r15-07": [
+            "r15-03",
+            "r15-04",
+            "r15-09",
+            "r15-10",
+            "r15-12"
+          ],
+          "r15-08": [
+            "r15-01",
+            "r15-03",
+            "r15-06",
+            "r15-09",
+            "r15-12",
+            "r15-13",
+            "r15-15",
+            "r15-16"
+          ],
+          "r15-09": [
+            "r15-03",
+            "r15-04",
+            "r15-07",
+            "r15-08",
+            "r15-10",
+            "r15-12"
+          ],
+          "r15-10": [
+            "r15-02",
+            "r15-03",
+            "r15-07",
+            "r15-09",
+            "r15-12",
+            "r15-14"
+          ],
+          "r15-11": [
+            "r15-05",
+            "r15-13"
+          ],
+          "r15-12": [
+            "r15-07",
+            "r15-08",
+            "r15-09",
+            "r15-10",
+            "r15-14",
+            "r15-16"
+          ],
+          "r15-13": [
+            "r15-01",
+            "r15-05",
+            "r15-06",
+            "r15-08",
+            "r15-11",
+            "r15-15",
+            "r15-17",
+            "r15-22"
+          ],
+          "r15-14": [
+            "r15-10",
+            "r15-12",
+            "r15-16",
+            "r15-18"
+          ],
+          "r15-15": [
+            "r15-08",
+            "r15-13",
+            "r15-16",
+            "r15-20",
+            "r15-22",
+            "r15-24"
+          ],
+          "r15-16": [
+            "r15-08",
+            "r15-12",
+            "r15-14",
+            "r15-15",
+            "r15-18",
+            "r15-20",
+            "r15-25",
+            "r15-26"
+          ],
+          "r15-17": [
+            "r15-13",
+            "r15-19",
+            "r15-22"
+          ],
+          "r15-18": [
+            "r15-14",
+            "r15-16",
+            "r15-21",
+            "r15-25"
+          ],
+          "r15-19": [
+            "r15-17",
+            "r15-22"
+          ],
+          "r15-20": [
+            "r15-15",
+            "r15-16",
+            "r15-24",
+            "r15-26"
+          ],
+          "r15-21": [
+            "r15-18",
+            "r15-25",
+            "r15-27"
+          ],
+          "r15-22": [
+            "r15-13",
+            "r15-15",
+            "r15-17",
+            "r15-19",
+            "r15-23",
+            "r15-24",
+            "r15-28",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-23": [
+            "r15-22",
+            "r15-28",
+            "r15-29"
+          ],
+          "r15-24": [
+            "r15-15",
+            "r15-20",
+            "r15-22",
+            "r15-26",
+            "r15-29",
+            "r15-30"
+          ],
+          "r15-25": [
+            "r15-16",
+            "r15-18",
+            "r15-21",
+            "r15-26",
+            "r15-27"
+          ],
+          "r15-26": [
+            "r15-16",
+            "r15-20",
+            "r15-24",
+            "r15-25",
+            "r15-30"
+          ],
+          "r15-27": [
+            "r15-21",
+            "r15-25"
+          ],
+          "r15-28": [
+            "r15-22",
+            "r15-23",
+            "r15-29"
+          ],
+          "r15-29": [
+            "r15-22",
+            "r15-23",
+            "r15-24",
+            "r15-28",
+            "r15-30"
+          ],
+          "r15-30": [
+            "r15-22",
+            "r15-24",
+            "r15-26",
+            "r15-29"
+          ]
+        },
+        "existingMetricBlockerLinks": 42,
+        "existingMetricDependencyDepth": 8,
+        "occupancyRatio": 0.9375,
+        "adjacentGridPathRatio": 0
+      },
+      "dependencies": {
+        "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+        "edgeCount": 42,
+        "edges": [
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-01",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-04",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-06",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-07",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-02"
+          },
+          {
+            "blockedArrow": "r15-08",
+            "blockingArrow": "r15-03"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-05"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-06"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-08"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-11"
+          },
+          {
+            "blockedArrow": "r15-09",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-01"
+          },
+          {
+            "blockedArrow": "r15-11",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-12",
+            "blockingArrow": "r15-10"
+          },
+          {
+            "blockedArrow": "r15-12",
+            "blockingArrow": "r15-14"
+          },
+          {
+            "blockedArrow": "r15-15",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-13"
+          },
+          {
+            "blockedArrow": "r15-16",
+            "blockingArrow": "r15-15"
+          },
+          {
+            "blockedArrow": "r15-19",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-20",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-21",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-23",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-25"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-26"
+          },
+          {
+            "blockedArrow": "r15-24",
+            "blockingArrow": "r15-27"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-15"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-16"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-19"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-20"
+          },
+          {
+            "blockedArrow": "r15-25",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-29"
+          },
+          {
+            "blockedArrow": "r15-26",
+            "blockingArrow": "r15-30"
+          },
+          {
+            "blockedArrow": "r15-28",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-29",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-29",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-22"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-28"
+          },
+          {
+            "blockedArrow": "r15-30",
+            "blockingArrow": "r15-29"
+          }
+        ],
+        "fanIn": {
+          "0": 10,
+          "1": 9,
+          "2": 5,
+          "3": 3,
+          "4": 1,
+          "5": 2
+        },
+        "fanOut": {
+          "0": 9,
+          "1": 10,
+          "2": 6,
+          "3": 2,
+          "4": 2,
+          "6": 1
+        },
+        "arrowsWithMultipleBlockers": 11,
+        "arrowsUnlockingMultiple": 11,
+        "dependencyDepth": 7,
+        "dependencyDepthFraction": 0.233,
+        "crossRegionDependencyLinks": 27,
+        "components": [
+          24,
+          4,
+          1,
+          1
+        ],
+        "componentCount": 4,
+        "perArrow": {
+          "r15-01": {
+            "blockers": [
+              "r15-02",
+              "r15-03",
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-11"
+            ],
+            "depth": 2
+          },
+          "r15-02": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-08"
+            ],
+            "depth": 0
+          },
+          "r15-03": {
+            "blockers": [],
+            "unlocks": [
+              "r15-01",
+              "r15-04",
+              "r15-08"
+            ],
+            "depth": 0
+          },
+          "r15-04": {
+            "blockers": [
+              "r15-03"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-05": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 0
+          },
+          "r15-06": {
+            "blockers": [
+              "r15-08"
+            ],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 2
+          },
+          "r15-07": {
+            "blockers": [
+              "r15-10"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-08": {
+            "blockers": [
+              "r15-02",
+              "r15-03"
+            ],
+            "unlocks": [
+              "r15-01",
+              "r15-06",
+              "r15-09"
+            ],
+            "depth": 1
+          },
+          "r15-09": {
+            "blockers": [
+              "r15-05",
+              "r15-06",
+              "r15-08",
+              "r15-11",
+              "r15-13"
+            ],
+            "unlocks": [],
+            "depth": 4
+          },
+          "r15-10": {
+            "blockers": [],
+            "unlocks": [
+              "r15-07",
+              "r15-12"
+            ],
+            "depth": 0
+          },
+          "r15-11": {
+            "blockers": [
+              "r15-01",
+              "r15-13"
+            ],
+            "unlocks": [
+              "r15-09"
+            ],
+            "depth": 3
+          },
+          "r15-12": {
+            "blockers": [
+              "r15-10",
+              "r15-14"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-13": {
+            "blockers": [],
+            "unlocks": [
+              "r15-09",
+              "r15-11",
+              "r15-15",
+              "r15-16"
+            ],
+            "depth": 0
+          },
+          "r15-14": {
+            "blockers": [],
+            "unlocks": [
+              "r15-12"
+            ],
+            "depth": 0
+          },
+          "r15-15": {
+            "blockers": [
+              "r15-13"
+            ],
+            "unlocks": [
+              "r15-16",
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-16": {
+            "blockers": [
+              "r15-13",
+              "r15-15"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 2
+          },
+          "r15-17": {
+            "blockers": [],
+            "unlocks": [],
+            "depth": 0
+          },
+          "r15-18": {
+            "blockers": [],
+            "unlocks": [],
+            "depth": 0
+          },
+          "r15-19": {
+            "blockers": [
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 1
+          },
+          "r15-20": {
+            "blockers": [
+              "r15-26"
+            ],
+            "unlocks": [
+              "r15-25"
+            ],
+            "depth": 5
+          },
+          "r15-21": {
+            "blockers": [
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 1
+          },
+          "r15-22": {
+            "blockers": [],
+            "unlocks": [
+              "r15-19",
+              "r15-25",
+              "r15-26",
+              "r15-28",
+              "r15-29",
+              "r15-30"
+            ],
+            "depth": 0
+          },
+          "r15-23": {
+            "blockers": [
+              "r15-28"
+            ],
+            "unlocks": [],
+            "depth": 2
+          },
+          "r15-24": {
+            "blockers": [
+              "r15-25",
+              "r15-26",
+              "r15-27"
+            ],
+            "unlocks": [],
+            "depth": 7
+          },
+          "r15-25": {
+            "blockers": [
+              "r15-15",
+              "r15-16",
+              "r15-19",
+              "r15-20",
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-24"
+            ],
+            "depth": 6
+          },
+          "r15-26": {
+            "blockers": [
+              "r15-22",
+              "r15-28",
+              "r15-29",
+              "r15-30"
+            ],
+            "unlocks": [
+              "r15-20",
+              "r15-24"
+            ],
+            "depth": 4
+          },
+          "r15-27": {
+            "blockers": [],
+            "unlocks": [
+              "r15-21",
+              "r15-24"
+            ],
+            "depth": 0
+          },
+          "r15-28": {
+            "blockers": [
+              "r15-22"
+            ],
+            "unlocks": [
+              "r15-23",
+              "r15-26",
+              "r15-29",
+              "r15-30"
+            ],
+            "depth": 1
+          },
+          "r15-29": {
+            "blockers": [
+              "r15-22",
+              "r15-28"
+            ],
+            "unlocks": [
+              "r15-26",
+              "r15-30"
+            ],
+            "depth": 2
+          },
+          "r15-30": {
+            "blockers": [
+              "r15-22",
+              "r15-28",
+              "r15-29"
+            ],
+            "unlocks": [
+              "r15-26"
+            ],
+            "depth": 3
+          }
+        }
+      },
+      "deviceReport": {
+        "count": 2,
+        "devices": [
+          {
+            "id": "count-12",
+            "kind": "countdown",
+            "at": {
+              "x": 0,
+              "y": 6
+            },
+            "normalized": [
+              0,
+              0.5
+            ],
+            "initialCount": 12
+          },
+          {
+            "id": "count-5",
+            "kind": "countdown",
+            "at": {
+              "x": 12,
+              "y": 8
+            },
+            "normalized": [
+              1,
+              0.667
+            ],
+            "initialCount": 5
+          }
+        ],
+        "minimumSeparation": 12.166,
+        "meanSeparation": 12.166,
+        "maximumRowConcentration": 1,
+        "maximumColumnConcentration": 1,
+        "collinearDeviceTriples": [],
+        "routeInteractionCounts": {
+          "portalRoutes": 0,
+          "uniquePortalArrows": 0,
+          "portalEntries": [],
+          "portalDirections": [],
+          "absorptionRoutes": 0
+        },
+        "portalRoutes": [],
+        "countdownObstructions": [
+          {
+            "id": "count-12",
+            "blockedArrowIdsAtStart": [
+              "r15-15"
+            ]
+          },
+          {
+            "id": "count-5",
+            "blockedArrowIdsAtStart": [
+              "r15-18"
+            ]
+          }
+        ]
+      },
+      "trajectorySamples": [
+        {
+          "policy": "uppermost",
+          "forcedMoveRate": 0.2333,
+          "longestForcedRun": 6,
+          "meanChoices": 4.8,
+          "regionChanges": 21
+        },
+        {
+          "policy": "leftmost",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 1,
+          "meanChoices": 5.167,
+          "regionChanges": 18
+        },
+        {
+          "policy": "seeded-random",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 2,
+          "meanChoices": 4.833,
+          "regionChanges": 26
+        },
+        {
+          "policy": "region-change",
+          "forcedMoveRate": 0.0667,
+          "longestForcedRun": 1,
+          "meanChoices": 6,
+          "regionChanges": 27
+        }
+      ],
+      "warnings": [
+        "dependency-components:4",
+        "sampled-forced-run:6"
+      ],
+      "completeGuarantee": true,
+      "witness": [
+        {
+          "arrowId": "r15-02",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-03",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-04",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-05",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-08",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-01",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-06",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-10",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-07",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-13",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-11",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-09",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-14",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-12",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-15",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-16",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-17",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-18",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-22",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-19",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-27",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-21",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-28",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-23",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-29",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-30",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-26",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-20",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-25",
+          "outcome": "exit",
+          "portals": []
+        },
+        {
+          "arrowId": "r15-24",
+          "outcome": "exit",
+          "portals": []
+        }
+      ],
+      "puzzle": {
+        "number": 15,
+        "width": 12,
+        "height": 12,
+        "grid": {
+          "spacing": 1,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "pathOffset": 0,
+          "includeOuterBoundary": true
+        },
+        "arrows": [
+          {
+            "id": "r15-01",
+            "path": [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 3,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-02",
+            "path": [
+              {
+                "x": 11,
+                "y": 0
+              },
+              {
+                "x": 12,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-03",
+            "path": [
+              {
+                "x": 6,
+                "y": 2
+              },
+              {
+                "x": 7,
+                "y": 2
+              },
+              {
+                "x": 7,
+                "y": 1
+              },
+              {
+                "x": 6,
+                "y": 1
+              },
+              {
+                "x": 6,
+                "y": 0
+              },
+              {
+                "x": 7,
+                "y": 0
+              },
+              {
+                "x": 8,
+                "y": 0
+              },
+              {
+                "x": 9,
+                "y": 0
+              },
+              {
+                "x": 9,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 1
+              },
+              {
+                "x": 10,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-04",
+            "path": [
+              {
+                "x": 8,
+                "y": 2
+              },
+              {
+                "x": 8,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "r15-05",
+            "path": [
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 1,
+                "y": 5
+              },
+              {
+                "x": 1,
+                "y": 4
+              },
+              {
+                "x": 0,
+                "y": 4
+              },
+              {
+                "x": 0,
+                "y": 3
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 1,
+                "y": 2
+              },
+              {
+                "x": 0,
+                "y": 2
+              },
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-06",
+            "path": [
+              {
+                "x": 4,
+                "y": 3
+              },
+              {
+                "x": 4,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-07",
+            "path": [
+              {
+                "x": 10,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 3
+              },
+              {
+                "x": 9,
+                "y": 2
+              },
+              {
+                "x": 10,
+                "y": 2
+              }
+            ]
+          },
+          {
+            "id": "r15-08",
+            "path": [
+              {
+                "x": 6,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 5
+              },
+              {
+                "x": 5,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 4
+              },
+              {
+                "x": 6,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 3
+              },
+              {
+                "x": 5,
+                "y": 2
+              },
+              {
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 0
+              },
+              {
+                "x": 5,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "r15-09",
+            "path": [
+              {
+                "x": 8,
+                "y": 3
+              },
+              {
+                "x": 7,
+                "y": 3
+              }
+            ]
+          },
+          {
+            "id": "r15-10",
+            "path": [
+              {
+                "x": 9,
+                "y": 4
+              },
+              {
+                "x": 10,
+                "y": 4
+              },
+              {
+                "x": 10,
+                "y": 5
+              },
+              {
+                "x": 11,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 5
+              },
+              {
+                "x": 12,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 4
+              },
+              {
+                "x": 11,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 3
+              },
+              {
+                "x": 12,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 2
+              },
+              {
+                "x": 11,
+                "y": 1
+              },
+              {
+                "x": 12,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "r15-11",
+            "path": [
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 2,
+                "y": 3
+              }
+            ]
+          },
+          {
+            "id": "r15-12",
+            "path": [
+              {
+                "x": 8,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 5
+              },
+              {
+                "x": 8,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "r15-13",
+            "path": [
+              {
+                "x": 3,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 1
+              },
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 3
+              },
+              {
+                "x": 3,
+                "y": 4
+              },
+              {
+                "x": 4,
+                "y": 4
+              },
+              {
+                "x": 4,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 6
+              },
+              {
+                "x": 3,
+                "y": 7
+              },
+              {
+                "x": 2,
+                "y": 7
+              },
+              {
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-14",
+            "path": [
+              {
+                "x": 9,
+                "y": 5
+              },
+              {
+                "x": 9,
+                "y": 6
+              },
+              {
+                "x": 10,
+                "y": 6
+              },
+              {
+                "x": 10,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 7
+              },
+              {
+                "x": 11,
+                "y": 6
+              },
+              {
+                "x": 12,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-15",
+            "path": [
+              {
+                "x": 7,
+                "y": 8
+              },
+              {
+                "x": 6,
+                "y": 8
+              },
+              {
+                "x": 6,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 9
+              },
+              {
+                "x": 5,
+                "y": 8
+              },
+              {
+                "x": 4,
+                "y": 8
+              },
+              {
+                "x": 4,
+                "y": 7
+              },
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 5,
+                "y": 6
+              },
+              {
+                "x": 4,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "r15-16",
+            "path": [
+              {
+                "x": 8,
+                "y": 10
+              },
+              {
+                "x": 9,
+                "y": 10
+              },
+              {
+                "x": 9,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 9
+              },
+              {
+                "x": 8,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 8
+              },
+              {
+                "x": 9,
+                "y": 7
+              },
+              {
+                "x": 8,
+                "y": 7
+              },
+              {
+                "x": 8,
+                "y": 6
+              },
+              {
+                "x": 7,
+                "y": 6
+              },
+              {
+                "x": 7,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "r15-17",
+            "path": [
+              {
+                "x": 1,
+                "y": 8
+              },
+              {
+                "x": 0,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-18",
+            "path": [
+              {
+                "x": 10,
+                "y": 8
+              },
+              {
+                "x": 11,
+                "y": 8
+              }
+            ]
+          },
+          {
+            "id": "r15-19",
+            "path": [
+              {
+                "x": 0,
+                "y": 9
+              },
+              {
+                "x": 0,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-20",
+            "path": [
+              {
+                "x": 7,
+                "y": 9
+              },
+              {
+                "x": 7,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-21",
+            "path": [
+              {
+                "x": 12,
+                "y": 9
+              },
+              {
+                "x": 12,
+                "y": 10
+              }
+            ]
+          },
+          {
+            "id": "r15-22",
+            "path": [
+              {
+                "x": 4,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 11
+              },
+              {
+                "x": 3,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 10
+              },
+              {
+                "x": 4,
+                "y": 9
+              },
+              {
+                "x": 3,
+                "y": 9
+              },
+              {
+                "x": 3,
+                "y": 8
+              },
+              {
+                "x": 2,
+                "y": 8
+              },
+              {
+                "x": 2,
+                "y": 9
+              },
+              {
+                "x": 1,
+                "y": 9
+              },
+              {
+                "x": 1,
+                "y": 10
+              },
+              {
+                "x": 1,
+                "y": 11
+              },
+              {
+                "x": 0,
+                "y": 11
+              },
+              {
+                "x": 0,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-23",
+            "path": [
+              {
+                "x": 2,
+                "y": 10
+              },
+              {
+                "x": 2,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-24",
+            "path": [
+              {
+                "x": 6,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 11
+              }
+            ]
+          },
+          {
+            "id": "r15-25",
+            "path": [
+              {
+                "x": 9,
+                "y": 11
+              },
+              {
+                "x": 9,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 12
+              },
+              {
+                "x": 10,
+                "y": 11
+              },
+              {
+                "x": 10,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 10
+              },
+              {
+                "x": 11,
+                "y": 9
+              },
+              {
+                "x": 10,
+                "y": 9
+              }
+            ]
+          },
+          {
+            "id": "r15-26",
+            "path": [
+              {
+                "x": 7,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 11
+              },
+              {
+                "x": 8,
+                "y": 12
+              },
+              {
+                "x": 7,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-27",
+            "path": [
+              {
+                "x": 12,
+                "y": 11
+              },
+              {
+                "x": 11,
+                "y": 11
+              },
+              {
+                "x": 11,
+                "y": 12
+              },
+              {
+                "x": 12,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-28",
+            "path": [
+              {
+                "x": 2,
+                "y": 12
+              },
+              {
+                "x": 1,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-29",
+            "path": [
+              {
+                "x": 4,
+                "y": 12
+              },
+              {
+                "x": 3,
+                "y": 12
+              }
+            ]
+          },
+          {
+            "id": "r15-30",
+            "path": [
+              {
+                "x": 6,
+                "y": 12
+              },
+              {
+                "x": 5,
+                "y": 12
+              }
+            ]
+          }
+        ]
+      },
+      "devices": [
+        {
+          "at": {
+            "x": 0,
+            "y": 6
+          },
+          "id": "count-12",
+          "kind": "countdown",
+          "initialCount": 12
+        },
+        {
+          "at": {
+            "x": 12,
+            "y": 8
+          },
+          "id": "count-5",
+          "kind": "countdown",
+          "initialCount": 5
+        }
+      ],
+      "mechanicWitness": [
+        "r15-02",
+        "r15-03",
+        "r15-04",
+        "r15-05",
+        "r15-08",
+        "r15-01",
+        "r15-06",
+        "r15-10",
+        "r15-07",
+        "r15-13",
+        "r15-11",
+        "r15-09",
+        "r15-14",
+        "r15-12",
+        "r15-15",
+        "r15-16",
+        "r15-17",
+        "r15-18",
+        "r15-22",
+        "r15-19",
+        "r15-27",
+        "r15-21",
+        "r15-28",
+        "r15-23",
+        "r15-29",
+        "r15-30",
+        "r15-26",
+        "r15-20",
+        "r15-25",
+        "r15-24"
+      ],
+      "contentVersion": 2
+    }
+  ]
+}
