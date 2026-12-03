@@ -1,5 +1,7 @@
 # Round 17 — Countdown Blocker Collision Correction
 
+> **Superseded by Round 17A:** the original Round 17 release intentionally left countdown-blocked arrows unmarked. The approved Round 17A policy now marks the obstructed arrow red while preserving hearts and countdown values. The implementation details below document the original release behavior; see [Round 17A condensed tangles](ROUND_17A_CONDENSED_TANGLES.md) for the current rule.
+
 ## Rule change
 
 An active countdown blocker is a temporary restriction, not an arrow mistake. When the swept movement reaches one first, the arrow animates to the collision boundary and returns. The attempt does not cost a heart, mark the arrow red, change a countdown value, or remove an arrow. A briefly emphasized blocker number and a short notice explain the result. A red mark already earned from an ordinary arrow collision remains until the arrow is successfully removed or the board is restarted.

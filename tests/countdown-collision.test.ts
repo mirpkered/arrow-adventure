@@ -81,15 +81,54 @@ it('a blocker retry at one heart preserves the heart, red feedback, counters, an
   await vi.advanceTimersByTimeAsync(1300);
   expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('1 of 3 hearts remaining');
   expect(host.querySelector('[role="dialog"]')).toBeNull();
-  expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).not.toContain('var(--danger)');
+  expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).toContain('var(--danger)');
   expect(host.querySelector('[data-lab-arrow="mistake"]')?.innerHTML).toContain('var(--danger)');
   expect(host.textContent).toContain('countdown blocker count: 1');
-  expect(host.textContent).toContain('No heart was lost.');
+  expect(host.textContent).toContain('The arrow is red; no heart was lost.');
   press(host, 'locked');
   await vi.advanceTimersByTimeAsync(1300);
   expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('1 of 3 hearts remaining');
   expect(host.querySelector('[role="dialog"]')).toBeNull();
   expect(host.textContent).toContain('countdown blocker count: 1');
+  dispose();
+});
+
+it('keeps the same arrow red through blocker contact and blocker disappearance until it is removed', async () => {
+  vi.useFakeTimers();
+  Object.defineProperty(window, 'matchMedia', { configurable: true, value: () => ({ matches: true, addEventListener: vi.fn() }) });
+  document.body.innerHTML = '<div id="lab"></div>';
+  const host = document.querySelector<HTMLElement>('#lab')!;
+  const fixture = level(
+    [{ id: 'count', kind: 'countdown', at: { x: 7, y: 3 }, initialCount: 2 }],
+    [
+      { id: 'locked', path: [{ x: 1, y: 3 }, { x: 2, y: 3 }] },
+      { id: 'wall', path: [{ x: 4, y: 3 }, { x: 4, y: 4 }] },
+      { id: 'clear', path: [{ x: 10, y: 6 }, { x: 11, y: 6 }] },
+    ],
+  );
+  expect(simulateLabMove(fixture, initialLabState(fixture), 'locked').collision).toEqual({ kind: 'arrow', id: 'wall' });
+  const dispose = mountExperimentLab(host, { title: 'Test Lab', intro: '', levels: [fixture], groups: ['Combined Mechanics'], completeTitle: 'Done', restartLabel: 'Restart', chooseLabel: 'Choose' }, vi.fn(), vi.fn(), (resume) => resume());
+  host.querySelector<HTMLButtonElement>('[data-lab-id="collision-fixture"]')!.click();
+  press(host, 'locked');
+  await vi.advanceTimersByTimeAsync(1300);
+  expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).toContain('var(--danger)');
+  expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('2 of 3 hearts remaining');
+  press(host, 'wall');
+  await vi.advanceTimersByTimeAsync(1300);
+  expect(host.textContent).toContain('countdown blocker count: 1');
+  expect(simulateLabMove(fixture, { remaining: ['locked', 'clear'] }, 'locked').collision).toEqual({ kind: 'countdown', id: 'count' });
+  press(host, 'locked');
+  await vi.advanceTimersByTimeAsync(1300);
+  expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).toContain('var(--danger)');
+  expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('2 of 3 hearts remaining');
+  press(host, 'clear');
+  await vi.advanceTimersByTimeAsync(1300);
+  expect(host.querySelector('[data-device="count"]')).toBeNull();
+  expect(host.querySelector('[data-lab-arrow="locked"]')?.innerHTML).toContain('var(--danger)');
+  press(host, 'locked');
+  await vi.advanceTimersByTimeAsync(1300);
+  expect(host.querySelector('[data-lab-arrow="locked"]')).toBeNull();
+  expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('2 of 3 hearts remaining');
   dispose();
 });
 
@@ -110,7 +149,7 @@ it('keeps every Mechanics Lab and Design Lab countdown attempt outside the heart
     press(host, blocked.id);
     await vi.advanceTimersByTimeAsync(1300);
     expect(host.querySelector('.hearts')?.getAttribute('aria-label'), entry.id).toBe('3 of 3 hearts remaining');
-    expect(host.querySelector(`[data-lab-arrow="${blocked.id}"]`)?.innerHTML).not.toContain('var(--danger)');
+    expect(host.querySelector(`[data-lab-arrow="${blocked.id}"]`)?.innerHTML).toContain('var(--danger)');
     dispose();
   }
 });

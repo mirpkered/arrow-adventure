@@ -1,5 +1,7 @@
 # Round 17 — Campaign Reconstruction and Countdown Blocker Correction
 
+> **Historical behavior note:** this report describes the original Round 17 blocker feedback, which did not add red feedback after a countdown collision. Round 17A supersedes that policy: countdown-blocked arrows now turn red without losing a heart. See [Round 17A countdown feedback](ROUND_17A_COUNTDOWN_FEEDBACK.md).
+
 ## Outcome
 
 Round 17 delivered two independently recoverable changes. The countdown-blocker collision correction was deployed first at source `761454228c41e6302d4545b34dc048ed5c183811`. Campaign reconstruction is partially released from `round-17/campaign-reconstruction`: Levels 5–9 have new, completely validated independent-route definitions; Levels 1–4 and 10–20 are retained unchanged. This is a partial reconstruction, not completion of the twenty-level campaign overhaul. The revised catalog is live for physical review.

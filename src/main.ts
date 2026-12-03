@@ -115,7 +115,7 @@ function mechanicLevelForEntry(entry: typeof catalogEntry): LabLevel | null {
     : kinds.has('portal') ? 'Portals' : kinds.has('hole') ? 'Black Holes' : 'Countdown Blockers';
   const authoredPurpose = entry.mechanicIntroduction ?? entry.designNote;
   const purpose = entry.devices.some(({ kind }) => kind === 'countdown')
-    ? `Numbered blocks disappear after enough arrows are cleared. Hitting a numbered block does not cost a heart. ${authoredPurpose}`
+    ? `An arrow turns red when its path is blocked. Numbered blocks do not cost hearts. ${authoredPurpose}`
     : authoredPurpose;
   return { id: entry.id, title: entry.title, group, purpose, puzzle: entry.puzzle, devices: entry.devices };
 }
@@ -486,7 +486,7 @@ function attemptMechanicMove(arrow: Arrow, group: SVGGElement): void {
       hearts = loseHeart(hearts);
       notice = `Blocked by another arrow. ${hearts} ${hearts === 1 ? 'heart' : 'hearts'} left.`;
       updateHearts();
-    } else if (move.collision?.kind === 'countdown') notice = 'Blocked by a numbered block. No heart was lost.';
+    } else if (move.collision?.kind === 'countdown') notice = 'Blocked by a numbered block. The arrow is red; no heart was lost.';
     else notice = 'This route is obstructed.';
     const noticeNode = app.querySelector<HTMLElement>('.prompt-row');
     if (noticeNode) noticeNode.textContent = notice;
@@ -497,7 +497,12 @@ function attemptMechanicMove(arrow: Arrow, group: SVGGElement): void {
         group.classList.add('is-red', 'at-impact');
         window.setTimeout(() => group.classList.remove('at-impact'), 120);
         audio.play('blocked');
-      } else if (move.collision?.kind === 'countdown') highlightCountdownBlocker(app, move.collision.id);
+      } else if (move.collision?.kind === 'countdown') {
+        redArrowIds.add(arrow.id);
+        group.classList.add('is-red', 'at-impact');
+        window.setTimeout(() => group.classList.remove('at-impact'), 120);
+        highlightCountdownBlocker(app, move.collision.id);
+      }
       animateMechanicDistance(arrow, group, move, move.distance, 0, RETURN_MOVE_SPEED * speedMultiplier, token, () => {
         if (token !== animationToken) return;
         arrow.path = level.arrows.find(({ id }) => id === arrow.id)?.path ?? arrow.path;

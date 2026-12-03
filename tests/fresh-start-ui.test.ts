@@ -67,11 +67,11 @@ it('campaign countdown contact is non-penalizing, leaves the counter alone, and 
  const initial=initialLabState(lab);
  const target=entry.puzzle.arrows.find((arrow)=>simulateLabMove(lab,initial,arrow.id).collision?.kind==='countdown');
  expect(target,'Level 14 must have a countdown-obstructed arrow').toBeDefined();
- expect(document.querySelector('.prompt-row')?.textContent).toContain('Hitting a numbered block does not cost a heart.');
+ expect(document.querySelector('.prompt-row')?.textContent).toContain('Numbered blocks do not cost hearts.');
  document.querySelector(`[data-arrow="${target!.id}"]`)!.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));
  await new Promise(resolve=>setTimeout(resolve,1800));
  expect(document.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');
- expect(document.querySelector(`[data-arrow="${target!.id}"]`)!.classList.contains('is-red')).toBe(false);
- expect(document.querySelector('.prompt-row')?.textContent).toContain('No heart was lost.');
+ expect(document.querySelector(`[data-arrow="${target!.id}"]`)!.classList.contains('is-red')).toBe(true);
+ expect(document.querySelector('.prompt-row')?.textContent).toContain('The arrow is red; no heart was lost.');
  expect(document.querySelectorAll('[data-arrow]')).toHaveLength(entry.puzzle.arrows.length);
 });
