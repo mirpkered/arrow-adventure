@@ -42,13 +42,13 @@ Levels 14 and 16 are intentionally simpler introductions, but their measured spa
 
 ### Not promoted
 
-- **Level 13 — The Hungry Weave:** the 10×10 candidate had 8 arrows, two successful absorption routes, 5 dependency edges, 31% cell coverage, and a largest empty region of 57 cells. It passed its monotonic-mechanics certificate but was rejected after the rendered preview showed excessive open space. The original 20-arrow definition remains active.
+- **Level 13 — The Hungry Weave:** the first 10×10 candidate had 8 arrows, two successful absorption routes, 5 dependency edges, 31% cell coverage, and a largest empty region of 57 cells. It passed its monotonic-mechanics certificate but was rejected after the rendered preview showed excessive open space. A later bounded local-repack candidate preserved those 8 core routes and added 2 short routes; it passed the full catalog gate and complete mechanics certificate, raising coverage to 37% and dependency edges to 7, while reducing the largest empty region to 51 cells. This modest gain remains an offline candidate because the remaining gap is large and that variant has not had visual review. Larger 15-route and 12-route whole-board packs and a subsequent two-route local addition failed bounded witness-preserving construction. The original 20-arrow definition remains active.
 - **Level 15 — Locked Paths:** the 12×12 candidate had 18 arrows, countdown stages at 3 and 4 removals, 11 dependency edges, and a complete monotonic certificate. Its rendered layout still looked scattered with a largest empty region of 74 cells, so the original 30-arrow definition with stages 5 and 12 remains active.
 - **Level 11 — The Labyrinth:** a bounded hybrid attempt started from three manual winding backbones and attempted to pack 17 witness-preserving routes. It did not yield a candidate; the current 75-arrow version remains active.
 - **Level 17 — Crossroads:** the existing arrows were visually reviewed with the approved portal positions retained. The 30-arrow board has 63.2% measured cell coverage, 69 dependency links, depth 9, and 14 interleaved pairs. The static phone render still has a rectilinear texture worth revisiting, but no superior fully validated alternative was produced, so the approved device placement and current geometry remain intact.
 - **Levels 18–20:** no new device-first compositions were completed. Their existing complete proofs and definitions remain intact.
 
-The Level 13 and Level 15 candidates and their proofs/previews are preserved under `docs/round17d-candidates/` and `docs/previews/round-17d-campaign-completion/`; they are not active campaign content or new lab entries.
+The Level 13 and Level 15 candidates and their proofs/previews are preserved under `docs/round17d-candidates/` and `docs/previews/round-17d-campaign-completion/`; they are not active campaign content or new lab entries. The validated 10-arrow Level 13 local-repack candidate is also archived there, with its bounded attempt log and reproducible offline authoring script. It has not been visually reviewed or published.
 
 ## Campaign status
 

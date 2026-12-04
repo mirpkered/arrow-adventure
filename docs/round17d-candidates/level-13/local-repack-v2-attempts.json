@@ -1,0 +1,19 @@
+{
+  "schema": "round17d-level13-local-repack-attempts-v1",
+  "routeAdditions": [
+    3,
+    3
+  ],
+  "attempts": [
+    {
+      "seed": 17213132,
+      "result": "bounded-local-gap-pack-failed",
+      "elapsedMs": 2268.3
+    },
+    {
+      "seed": 17213133,
+      "result": "bounded-local-gap-pack-failed",
+      "elapsedMs": 2347
+    }
+  ]
+}
