@@ -4,6 +4,7 @@ import { measureComposition } from '../density';
 import { simulateLabMove } from '../mechanicsLab/engine';
 import { initialLabState, type LabLevel, type LabState } from '../mechanicsLab/types';
 import type { Arrow, CuratedLevel, Level, Point } from '../types';
+import { analyzeSpaceFirstComposition } from './spaceFirstQuality';
 
 export type RemovalPolicy = 'uppermost' | 'leftmost' | 'nearest' | 'exit-sweep' | 'seeded-random' | 'unlock-most' | 'region-change';
 export type RemovalTrace = {
@@ -115,6 +116,7 @@ export function routeMetrics(level: Level) {
   for (const arrow of level.arrows) { const exit = exitDirection(arrow); const name = directionOf(Math.sign(exit.x), Math.sign(exit.y)); exitDirections[name] = (exitDirections[name] ?? 0) + 1; }
   return {
     board: [level.width, level.height], arrowCount: level.arrows.length,
+    spaceUse: analyzeSpaceFirstComposition(level),
     totalRouteLength: +metrics.pathLengths.reduce((sum, length) => sum + length, 0).toFixed(3),
     routeLengths: metrics.pathLengths.map((n) => +n.toFixed(3)).sort((a, b) => a - b),
     routeLengthBands: { short: lengths.filter((n) => n <= 4).length, medium: lengths.filter((n) => n > 4 && n <= 14).length, long: lengths.filter((n) => n > 14).length },

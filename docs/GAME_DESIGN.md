@@ -2,6 +2,8 @@
 
 > **Round 17A status:** The active catalog remains twenty levels. Levels 6–9 received local route additions and Level 10 was rebuilt with independent winding routes; Level 5 preserves its physically approved Round 17 definition, and Levels 1–4 and 11–20 are unchanged. A countdown-blocked arrow turns red without losing a heart; ordinary arrow collisions still cost one heart. Schema v5, completion credit, the ten Mechanics Lab boards, and the six approved Design Lab boards are preserved. Permanent mechanics work with temporary flags disabled. QA Pages and temporary synchronization remain paused. See [Round 17A](ROUND_17A_CONDENSED_TANGLES.md), [Round 17](ROUND_17_CAMPAIGN_RECONSTRUCTION.md), [mechanic proof assumptions](MECHANICS_SOLVABILITY.md), and [Roadmap](ROADMAP.md).
 
+> **Round 17B update:** Levels 5–7 remain unchanged, with Levels 6–7 physically approved as “Just right.” Levels 8–10 now use a balanced space-first candidate composition. No arrow direction is preferred: fit straight, hooked, diagonal, and winding shapes to the shared space. Levels 8–10 pass complete validation but await physical review. This supersedes Round 17A's active Level 8–10 geometry; see [Round 17B](ROUND_17B_BALANCED_SPACE_FILLING.md).
+
 ## Active prototype rules
 
 Each arrow is an ordered polyline from tail to head. New Adventure levels use an explicit visible-cell grid: an `W×H` board draws `W+1` by `H+1` intersections at integer coordinates, with `pathOffset: 0`. There are no hidden half-cell routes. Historical content and older QA prototypes without that explicit spec retain the legacy 0.5-unit grid and 0.5 offset. Every level's grid spec is applied consistently to SVG rendering, zoom, pan, touch coordinates, movement, collision, solver and fit bounds. Segments are one grid unit and may be horizontal, vertical, or exact 45° diagonals; Round 10 uses orthogonal routes. A path cannot revisit a point, leave the board, disconnect, or self-intersect.
@@ -65,3 +67,7 @@ The app reuses `public/branding/mirpworks-logo.jpg` and timing adapted from Word
 ## Branding and delivery
 
 The approved logo master remains at `public/branding/arrow-adventure-official-logo.png`; icon derivatives are in `public/icons/` and PWA metadata is in `public/site.webmanifest`. QA Pages and its deployment workflow are paused; QA code and repository history are retained for a later restoration. Production Pages deploys from validated commits on `main` and does not wait for QA.
+
+## Round 17B puzzle composition
+
+The authoring standard is space first. Individual winding routes establish the tangle; straight, hooked, diagonal, and mixed-direction arrows are fitted to useful gaps and neighboring relationships. No direction or turn count is inherently preferred, and the campaign has no horizontal, vertical, or diagonal ratio requirement. Compare actual occupied intersections and connected open regions separately from Euclidean route length. Automated occupancy and dependency measures are screening evidence; the rendered whole-board composition and physical play review remain decisive. Round 17B changes Levels 8–10 only; Levels 5–7 and both approved labs remain frozen.

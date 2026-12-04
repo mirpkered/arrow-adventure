@@ -28,7 +28,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
       'first-flight-017', 'first-flight-018', 'first-flight-019', 'first-flight-020',
     ]);
     expect(CURATED_LEVELS.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
-      [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 14], [10, 10, 19], [12, 12, 23], [14, 14, 26], [16, 16, 33], [18, 18, 33], [20, 20, 75],
+      [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 14], [10, 10, 19], [12, 12, 23], [14, 14, 32], [16, 16, 39], [18, 18, 39], [20, 20, 75],
       [7, 7, 10], [10, 10, 20], [8, 8, 12], [12, 12, 30], [8, 8, 12], [12, 12, 30], [14, 14, 40], [16, 16, 50], [20, 20, 70],
     ]);
     for (const { puzzle } of CURATED_LEVELS) {
@@ -68,7 +68,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[9])?.id).toBe('first-flight-011');
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 3, 3, 2, 1]);
+    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 4, 4, 3, 1]);
     expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 20 ? 2 : 1))).toBe(true);
     expect(getNextCuratedLevel(CURATED_LEVELS[18])?.id).toBe('first-flight-020');
     expect(getNextCuratedLevel(CURATED_LEVELS[19])).toBeUndefined();

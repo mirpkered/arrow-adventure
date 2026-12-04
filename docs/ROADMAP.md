@@ -1,6 +1,10 @@
 # Arrow Adventure Roadmap
 
-## Round 17A: condensed tangle refinement
+## Round 17B: balanced space-filling composition
+
+Round 17B converts the developer's clarification into the space-first authoring standard: fit straight, hooked, diagonal, and winding arrows to the shared composition without directional quotas. It removes turn and exit-direction preferences from offline ranking, measures occupied intersections separately from route length, and uses connected empty-region data to find broad gaps. Levels 8–10 are the current reconstruction targets; Levels 5–7 and the six approved Design Lab references stay frozen. The new geometry remains pending physical review. See [Round 17B](ROUND_17B_BALANCED_SPACE_FILLING.md), [candidate decisions](round17b-candidate-decisions.json), and [comparison previews](previews/round-17b-balanced-space-filling/).
+
+## Round 17A: condensed tangle refinement (historical)
 
 The countdown collision feedback now matches the approved policy: an arrow turns red on an active numbered block but loses no heart; ordinary arrow collisions still turn red and cost one heart. Levels 6–9 received locally packed additions, and Level 10 was rebuilt from independently composed backbones and local hooks. Level 5 and Levels 1–4 and 11–20 remain unchanged. This is partial campaign reconstruction; the new Level 6–10 geometry still needs physical iPhone review. The approved baseline and candidate inputs are archived, and each active change has a fresh geometry/proof audit. See [Round 17A](ROUND_17A_CONDENSED_TANGLES.md), [baseline density](round17a-baseline-density.json), [final quality audit](round17a-final-density.json), and [previews](previews/round-17a-condensed-tangles/final/preview-index.json).
 

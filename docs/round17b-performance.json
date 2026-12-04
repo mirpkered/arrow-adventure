@@ -1,0 +1,128 @@
+{
+  "schema": "round17b-campaign-performance-v1",
+  "environment": {
+    "node": "v24.20.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "note": "Desktop Node, cold audit and warmed simulator microbenchmarks. Camera/session data initialization excludes browser DOM painting and is not a physical-device latency estimate.",
+  "levels": [
+    {
+      "number": 8,
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "arrows": 32,
+      "geometryValidationMs": {
+        "samples": 2,
+        "medianMs": 16.5307,
+        "p95Ms": 73.0729,
+        "p99Ms": 73.0729,
+        "maxMs": 73.0729
+      },
+      "completeBlockerDagCertificateMs": 790.894,
+      "sessionAndCameraInitializationMs": {
+        "samples": 500,
+        "medianMs": 0.0018,
+        "p95Ms": 0.0089,
+        "p99Ms": 0.0354,
+        "maxMs": 0.2888
+      },
+      "successfulMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 35.9844,
+        "p95Ms": 56.0204,
+        "p99Ms": 62.1832,
+        "maxMs": 71.9237
+      },
+      "blockedMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 5.1099,
+        "p95Ms": 10.8011,
+        "p99Ms": 12.2243,
+        "maxMs": 17.4018
+      },
+      "proofComplete": true
+    },
+    {
+      "number": 9,
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "arrows": 39,
+      "geometryValidationMs": {
+        "samples": 2,
+        "medianMs": 15.1015,
+        "p95Ms": 88.0943,
+        "p99Ms": 88.0943,
+        "maxMs": 88.0943
+      },
+      "completeBlockerDagCertificateMs": 926.33,
+      "sessionAndCameraInitializationMs": {
+        "samples": 500,
+        "medianMs": 0.0046,
+        "p95Ms": 0.0067,
+        "p99Ms": 0.0313,
+        "maxMs": 0.1101
+      },
+      "successfulMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 0.8191,
+        "p95Ms": 1.3286,
+        "p99Ms": 2.1362,
+        "maxMs": 2.7799
+      },
+      "blockedMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 2.9598,
+        "p95Ms": 5.7353,
+        "p99Ms": 7.8091,
+        "maxMs": 10.982
+      },
+      "proofComplete": true
+    },
+    {
+      "number": 10,
+      "title": "The Great Tangle",
+      "grid": [
+        18,
+        18
+      ],
+      "arrows": 39,
+      "geometryValidationMs": {
+        "samples": 2,
+        "medianMs": 10.3503,
+        "p95Ms": 68.0168,
+        "p99Ms": 68.0168,
+        "maxMs": 68.0168
+      },
+      "completeBlockerDagCertificateMs": 1482.14,
+      "sessionAndCameraInitializationMs": {
+        "samples": 500,
+        "medianMs": 0.0013,
+        "p95Ms": 0.0017,
+        "p99Ms": 0.0137,
+        "maxMs": 0.0394
+      },
+      "successfulMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 21.7473,
+        "p95Ms": 37.9732,
+        "p99Ms": 49.1354,
+        "maxMs": 58.1986
+      },
+      "blockedMoveSimulationMs": {
+        "samples": 1000,
+        "medianMs": 8.2532,
+        "p95Ms": 12.1173,
+        "p99Ms": 15.2398,
+        "maxMs": 20.2326
+      },
+      "proofComplete": true
+    }
+  ]
+}

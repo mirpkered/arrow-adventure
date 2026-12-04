@@ -115,13 +115,9 @@ function proposeRoute(width: number, height: number, edgeCount: number, random: 
         .map((step) => ({ x: current.x + step.x, y: current.y + step.y }))
         .filter((point) => point.x >= 0 && point.x <= width && point.y >= 0 && point.y <= height && !visited.has(pointKey(point)));
       if (!choices.length) break;
-      // Favor a turn occasionally so paths have distinct hooks instead of
-      // inheriting one globally repeated serpentine rhythm.
-      const previous = backwards.at(-2)!;
-      const priorDirection = { x: current.x - previous.x, y: current.y - previous.y };
-      const turns = choices.filter((point) => point.x - current.x !== priorDirection.x || point.y - current.y !== priorDirection.y);
-      const pool = turns.length && random() < 0.66 ? turns : choices;
-      const next = pool[Math.floor(random() * pool.length)];
+      // Space-first proposals do not prefer extra turns or any compass
+      // direction. The candidate is scored in context with the board.
+      const next = choices[Math.floor(random() * choices.length)];
       backwards.push(next); visited.add(pointKey(next));
     }
     if (backwards.length - 1 === edgeCount) return backwards.reverse();
@@ -142,12 +138,8 @@ function routeContactScore(candidate: Arrow, existing: Arrow[], width: number, h
     nearPairs += Math.min(near, 4);
   }
   const occupiedRegions = new Set(candidate.path.map((point) => region(point, width, height)));
-  const turns = candidate.path.slice(2).reduce((sum, point, i) => {
-    const prior = candidate.path[i]; const at = candidate.path[i + 1];
-    return sum + Number((at.x - prior.x) !== (point.x - at.x) || (at.y - prior.y) !== (point.y - at.y));
-  }, 0);
   const regionBonus = occupiedRegions.size * (index < openingCount ? 0.2 : 0.6);
-  return neighborSet.size * 2 + nearPairs * 0.18 + bendPairs * 0.035 + Math.min(turns, 6) * 0.08 + regionBonus;
+  return neighborSet.size * 2 + nearPairs * 0.18 + bendPairs * 0.035 + regionBonus;
 }
 
 function openingRegion(index: number, count: number): string | undefined {

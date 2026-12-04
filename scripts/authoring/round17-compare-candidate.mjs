@@ -7,7 +7,11 @@ if (!levelNumberText || !candidatePath) throw new Error('Usage: node scripts/aut
 const levelNumber = Number(levelNumberText);
 const source = JSON.parse(readFileSync(candidatePath, 'utf8'));
 const selectedRecord = source.records?.find((record) => record.puzzle);
-const rawPuzzle = source.level ?? source.puzzle ?? source.accepted?.level?.puzzle ?? selectedRecord?.puzzle;
+const rawPuzzle = source.candidateEntry?.puzzle
+  ?? (source.level?.arrows ? source.level : undefined)
+  ?? source.puzzle
+  ?? source.accepted?.level?.puzzle
+  ?? selectedRecord?.puzzle;
 if (!rawPuzzle) throw new Error(`No puzzle found in ${candidatePath}`);
 
 const server = await createServer({ configFile: './vite.config.ts', server: { middlewareMode: true }, optimizeDeps: { noDiscovery: true, include: [] }, appType: 'custom', logLevel: 'silent' });
@@ -32,7 +36,7 @@ try {
     grid: rawPuzzle.grid ?? original.puzzle.grid,
     arrows: rawPuzzle.arrows.map((arrow, index) => ({ ...arrow, id: `${original.puzzle.arrows[0]?.id?.replace(/-\d+$/, '') ?? `r${levelNumber}`}-${String(index + 1).padStart(2, '0')}` })),
   };
-  const candidate = { ...original, puzzle: candidatePuzzle, devices: source.devices ?? original.devices ?? [] };
+  const candidate = { ...original, ...(source.candidateEntry ?? {}), puzzle: candidatePuzzle, devices: source.candidateEntry?.devices ?? source.devices ?? original.devices ?? [] };
   const oldLab = asLab(original);
   const newLab = asLab(candidate);
   const oldMetrics = analyze(oldLab, original, { quality, audit, engine, labTypes, rules });

@@ -6,6 +6,8 @@ import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit'
 import type { CuratedLevel } from '../src/game/types';
 import approvedBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 import decisions from '../docs/round17a-candidate-decisions.json';
+import round17bBaseline from '../docs/archive/round-17b-baseline/adventure-catalog.json';
+import round17bDecisions from '../docs/round17b-candidate-decisions.json';
 import round17Level5Before from '../docs/archive/round-17/level-05-before.json';
 import round17Level6Before from '../docs/archive/round-17/level-06-before.json';
 import round17Level7Before from '../docs/archive/round-17/level-07-before.json';
@@ -14,7 +16,9 @@ import round17Level9Before from '../docs/archive/round-17/level-09-before.json';
 
 const sha = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const baseline = approvedBaseline.levels as CuratedLevel[];
-const changed = [6, 7, 8, 9, 10] as const;
+const round17aBaseline = round17bBaseline.levels as CuratedLevel[];
+const round17aChanged = [6, 7, 8, 9, 10] as const;
+const changed = [8, 9, 10] as const;
 
 describe('Round 17A condensed campaign compositions', () => {
   it('retains the original pre-Round-17 campaign geometry archive', () => {
@@ -28,37 +32,48 @@ describe('Round 17A condensed campaign compositions', () => {
     ]);
   });
 
-  it('preserves recoverable Round 17-approved geometry and pins every intentional replacement', () => {
+  it('preserves recoverable Round 17A geometry and pins every intentional replacement', () => {
     expect(baseline).toHaveLength(20);
-    expect(changed.map((number) => baseline[number - 1].id)).toEqual(changed.map((number) => CURATED_LEVELS[number - 1].id));
+    expect(round17aBaseline).toHaveLength(20);
     expect(decisions.decisions.map(({ level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter }) =>
       [level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter])).toEqual([
       [6, 18, 19, 2, 3], [7, 20, 23, 3, 4], [8, 25, 26, 2, 3], [9, 30, 33, 2, 3], [10, 62, 33, 1, 2],
     ]);
-    for (const number of changed) {
+    for (const number of round17aChanged) {
       const decision = decisions.decisions.find((entry) => entry.level === number)!;
       expect(sha(baseline[number - 1].puzzle), `Level ${number} archived puzzle`).toBe(decision.previousPuzzleFingerprint);
-      const active = CURATED_LEVELS[number - 1];
-      expect(active.id).toBe(baseline[number - 1].id);
-      expect(active.number).toBe(number);
-      expect(active.contentVersion).toBe(decision.contentVersionAfter);
-      expect(sha(active.puzzle), `Level ${number} replacement puzzle`).toBe(decision.replacementPuzzleFingerprint);
-      expect(active.puzzle.arrows).toHaveLength(decision.arrowsAfter);
+      const archived = round17aBaseline[number - 1];
+      expect(archived.id).toBe(baseline[number - 1].id);
+      expect(archived.number).toBe(number);
+      expect(archived.contentVersion).toBe(decision.contentVersionAfter);
+      expect(sha(archived.puzzle), `Level ${number} Round 17A puzzle`).toBe(decision.replacementPuzzleFingerprint);
+      expect(archived.puzzle.arrows).toHaveLength(decision.arrowsAfter);
     }
   });
 
-  it('changes only Levels 6–10 while keeping all campaign identities and the approved labs outside this catalog', () => {
+  it('pins the Round 17B replacements while retaining all other Round 17A campaign definitions', () => {
+    expect(round17bDecisions.decisions.map(({ level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter }) =>
+      [level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter])).toEqual([
+      [8, 26, 32, 3, 4], [9, 33, 39, 3, 4], [10, 33, 39, 2, 3],
+    ]);
     expect(CURATED_LEVELS).toHaveLength(20);
-    expect(CURATED_LEVELS.map(({ id }) => id)).toEqual(baseline.map(({ id }) => id));
-    expect(CURATED_LEVELS.map(({ number }) => number)).toEqual(baseline.map(({ number }) => number));
+    expect(CURATED_LEVELS.map(({ id }) => id)).toEqual(round17aBaseline.map(({ id }) => id));
+    expect(CURATED_LEVELS.map(({ number }) => number)).toEqual(round17aBaseline.map(({ number }) => number));
+    for (const decision of round17bDecisions.decisions) {
+      const active = CURATED_LEVELS[decision.level - 1];
+      expect(active.id).toBe(decision.id);
+      expect(active.contentVersion).toBe(decision.contentVersionAfter);
+      expect(sha(active.puzzle), `Level ${decision.level} Round 17B puzzle`).toBe(decision.replacementPuzzleFingerprint);
+      expect(active.puzzle.arrows).toHaveLength(decision.arrowsAfter);
+    }
     for (let number = 1; number <= 20; number += 1) {
       if (changed.includes(number as (typeof changed)[number])) continue;
       expect(catalogContentSignature(CURATED_LEVELS[number - 1]), `Level ${number} catalog content`)
-        .toEqual(catalogContentSignature(baseline[number - 1]));
+        .toEqual(catalogContentSignature(round17aBaseline[number - 1]));
     }
   });
 
-  it('validates geometry, exact and DAG audits, and complete simulator witnesses for every changed level', () => {
+  it('validates geometry, DAG certificates, and complete simulator witnesses for changed Levels 8–10', () => {
     for (const number of changed) {
       const entry = CURATED_LEVELS[number - 1];
       expect(() => validateLevel(entry.puzzle), entry.id).not.toThrow();
@@ -66,10 +81,7 @@ describe('Round 17A condensed campaign compositions', () => {
       expect(graph).toMatchObject({ method: 'static-blocker-dag', stateEnumeration: false, completeGuarantee: true, dependencyCycles: [] });
       expect(graph.arrowCount).toBe(entry.puzzle.arrows.length);
       expect(graph.removalSequence).toHaveLength(entry.puzzle.arrows.length);
-      if (number === 6) expect(auditReachableStates(entry.puzzle)).toMatchObject({
-        exact: true, reachableStates: 1323, legalTransitions: 5449, terminalStates: 1, deadlocks: [], dependencyCycles: [],
-      });
-      else expect(() => auditReachableStates(entry.puzzle)).toThrow(/bounded to 20 arrows/i);
+      expect(() => auditReachableStates(entry.puzzle)).toThrow(/bounded to 20 arrows/i);
 
       const witness = solveLevel(entry.puzzle);
       expect(witness).toHaveLength(entry.puzzle.arrows.length);

@@ -119,12 +119,11 @@ function dependencyMetrics(arrows: Arrow[], masks: Array<Array<bigint | undefine
 }
 
 function scoreMetrics(metrics: OrientationQualityCandidate['metrics'], count: number, targetInitial: number): number {
-  const directionCounts = Object.values(metrics.exitDirectionCounts);
-  const entropy = directionCounts.length ? -directionCounts.reduce((sum, n) => sum + (n / count) * Math.log2(n / count), 0) : 0;
+  // Exit directions remain available as descriptive diagnostics, but there is
+  // no preferred distribution. A candidate is ranked on its dependency graph.
   return metrics.crossRegionLinks / count * 3
     + metrics.arrowsWithMultipleBlockers / count * 2
     + metrics.arrowsUnlockingMultiple / count * 2
-    + entropy
     - metrics.maximumDepthFraction * 4
     - Math.abs(metrics.initialMoves - targetInitial) / count * 5
     - Math.max(0, metrics.componentCount - 2) * 0.5;
