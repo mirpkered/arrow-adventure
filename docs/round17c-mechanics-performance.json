@@ -1,0 +1,533 @@
+{
+  "schema": "round17c-mechanics-simulator-benchmark-v1",
+  "environment": {
+    "node": "v24.20.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "note": "Desktop Node single-process simulator measurements on frozen Adventure campaign definitions. Replayed move categories have different route lengths and are not controlled same-input before/after comparisons; results do not estimate mobile latency.",
+  "levels": [
+    {
+      "number": 12,
+      "title": "Into the Void",
+      "grid": [
+        7,
+        7
+      ],
+      "arrows": 10,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0012,
+        "p95Ms": 0.0052,
+        "maxMs": 0.0835
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 30,
+        "medianMs": 4.7172,
+        "p95Ms": 15.8322,
+        "maxMs": 20.8727
+      },
+      "blockedByArrowMs": {
+        "samples": 9,
+        "medianMs": 1.7908,
+        "p95Ms": 2.8069,
+        "maxMs": 2.8069
+      },
+      "blockedByCountdownMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "portalTraversalMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 6,
+        "medianMs": 1.3555,
+        "p95Ms": 15.8322,
+        "maxMs": 15.8322
+      },
+      "countdownTransitionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownValueReadMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "witnessReplayMoves": 10
+    },
+    {
+      "number": 13,
+      "title": "The Hungry Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrows": 20,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0006,
+        "p95Ms": 0.0011,
+        "maxMs": 0.0317
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 60,
+        "medianMs": 2.2125,
+        "p95Ms": 10.0815,
+        "maxMs": 18.873
+      },
+      "blockedByArrowMs": {
+        "samples": 22,
+        "medianMs": 0.5279,
+        "p95Ms": 2.006,
+        "maxMs": 3.5809
+      },
+      "blockedByCountdownMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "portalTraversalMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 9,
+        "medianMs": 1.9812,
+        "p95Ms": 5.611,
+        "maxMs": 5.611
+      },
+      "countdownTransitionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownValueReadMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "witnessReplayMoves": 20
+    },
+    {
+      "number": 14,
+      "title": "Against the Count",
+      "grid": [
+        8,
+        8
+      ],
+      "arrows": 12,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0005,
+        "p95Ms": 0.0006,
+        "maxMs": 0.0029
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 36,
+        "medianMs": 2.4791,
+        "p95Ms": 14.8709,
+        "maxMs": 20.2478
+      },
+      "blockedByArrowMs": {
+        "samples": 10,
+        "medianMs": 1.044,
+        "p95Ms": 3.1061,
+        "maxMs": 3.1061
+      },
+      "blockedByCountdownMs": {
+        "samples": 1,
+        "medianMs": 1.305,
+        "p95Ms": 1.305,
+        "maxMs": 1.305
+      },
+      "portalTraversalMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownTransitionMs": {
+        "samples": 12,
+        "medianMs": 0.003,
+        "p95Ms": 0.0092,
+        "maxMs": 0.0092
+      },
+      "countdownValueReadMs": {
+        "samples": 12,
+        "medianMs": 0.0081,
+        "p95Ms": 0.173,
+        "maxMs": 0.173
+      },
+      "witnessReplayMoves": 12
+    },
+    {
+      "number": 15,
+      "title": "Locked Paths",
+      "grid": [
+        12,
+        12
+      ],
+      "arrows": 30,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0009,
+        "p95Ms": 0.0017,
+        "maxMs": 0.0085
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 90,
+        "medianMs": 2.2893,
+        "p95Ms": 12.2951,
+        "maxMs": 16.6464
+      },
+      "blockedByArrowMs": {
+        "samples": 40,
+        "medianMs": 0.6918,
+        "p95Ms": 1.4234,
+        "maxMs": 1.557
+      },
+      "blockedByCountdownMs": {
+        "samples": 1,
+        "medianMs": 0.2932,
+        "p95Ms": 0.2932,
+        "maxMs": 0.2932
+      },
+      "portalTraversalMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownTransitionMs": {
+        "samples": 30,
+        "medianMs": 0.003,
+        "p95Ms": 0.0123,
+        "maxMs": 0.0981
+      },
+      "countdownValueReadMs": {
+        "samples": 60,
+        "medianMs": 0.0015,
+        "p95Ms": 0.0081,
+        "maxMs": 0.0096
+      },
+      "witnessReplayMoves": 30
+    },
+    {
+      "number": 16,
+      "title": "The Other Side",
+      "grid": [
+        8,
+        8
+      ],
+      "arrows": 12,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0005,
+        "p95Ms": 0.0008,
+        "maxMs": 0.0032
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 36,
+        "medianMs": 2.4397,
+        "p95Ms": 10.7044,
+        "maxMs": 13.369
+      },
+      "blockedByArrowMs": {
+        "samples": 11,
+        "medianMs": 0.7069,
+        "p95Ms": 9.4376,
+        "maxMs": 9.4376
+      },
+      "blockedByCountdownMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "portalTraversalMs": {
+        "samples": 6,
+        "medianMs": 2.3751,
+        "p95Ms": 13.369,
+        "maxMs": 13.369
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownTransitionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownValueReadMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "witnessReplayMoves": 12
+    },
+    {
+      "number": 17,
+      "title": "Crossroads",
+      "grid": [
+        12,
+        12
+      ],
+      "arrows": 30,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0018,
+        "p95Ms": 0.0038,
+        "maxMs": 0.1052
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 90,
+        "medianMs": 1.5287,
+        "p95Ms": 6.0273,
+        "maxMs": 9.7342
+      },
+      "blockedByArrowMs": {
+        "samples": 42,
+        "medianMs": 0.6873,
+        "p95Ms": 2.579,
+        "maxMs": 4.327
+      },
+      "blockedByCountdownMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "portalTraversalMs": {
+        "samples": 9,
+        "medianMs": 1.8734,
+        "p95Ms": 6.0273,
+        "maxMs": 6.0273
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownTransitionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownValueReadMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "witnessReplayMoves": 30
+    },
+    {
+      "number": 18,
+      "title": "The Gathering",
+      "grid": [
+        14,
+        14
+      ],
+      "arrows": 40,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0019,
+        "p95Ms": 0.0033,
+        "maxMs": 0.1393
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 120,
+        "medianMs": 1.9101,
+        "p95Ms": 7.8316,
+        "maxMs": 13.3487
+      },
+      "blockedByArrowMs": {
+        "samples": 49,
+        "medianMs": 0.5801,
+        "p95Ms": 2.2985,
+        "maxMs": 3.2762
+      },
+      "blockedByCountdownMs": {
+        "samples": 1,
+        "medianMs": 1.2918,
+        "p95Ms": 1.2918,
+        "maxMs": 1.2918
+      },
+      "portalTraversalMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 9,
+        "medianMs": 1.3256,
+        "p95Ms": 5.0368,
+        "maxMs": 5.0368
+      },
+      "countdownTransitionMs": {
+        "samples": 40,
+        "medianMs": 0.0025,
+        "p95Ms": 0.0076,
+        "maxMs": 0.0143
+      },
+      "countdownValueReadMs": {
+        "samples": 80,
+        "medianMs": 0.0011,
+        "p95Ms": 0.0061,
+        "maxMs": 0.0081
+      },
+      "witnessReplayMoves": 40
+    },
+    {
+      "number": 19,
+      "title": "Through the Void",
+      "grid": [
+        16,
+        16
+      ],
+      "arrows": 50,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.002,
+        "p95Ms": 0.0027,
+        "maxMs": 0.0107
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 150,
+        "medianMs": 1.9191,
+        "p95Ms": 11.0146,
+        "maxMs": 15.6558
+      },
+      "blockedByArrowMs": {
+        "samples": 70,
+        "medianMs": 0.9038,
+        "p95Ms": 3.6428,
+        "maxMs": 13.5714
+      },
+      "blockedByCountdownMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "portalTraversalMs": {
+        "samples": 18,
+        "medianMs": 2.8832,
+        "p95Ms": 11.9207,
+        "maxMs": 11.9207
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 18,
+        "medianMs": 4.0334,
+        "p95Ms": 11.9207,
+        "maxMs": 11.9207
+      },
+      "countdownTransitionMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "countdownValueReadMs": {
+        "samples": 0,
+        "medianMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "witnessReplayMoves": 50
+    },
+    {
+      "number": 20,
+      "title": "The Grand Escape",
+      "grid": [
+        20,
+        20
+      ],
+      "arrows": 70,
+      "initializationMs": {
+        "samples": 100,
+        "medianMs": 0.0019,
+        "p95Ms": 0.0027,
+        "maxMs": 0.0052
+      },
+      "successfulWitnessMoveMs": {
+        "samples": 210,
+        "medianMs": 2.6056,
+        "p95Ms": 10.2628,
+        "maxMs": 43.7204
+      },
+      "blockedByArrowMs": {
+        "samples": 107,
+        "medianMs": 0.3918,
+        "p95Ms": 1.5679,
+        "maxMs": 2.3772
+      },
+      "blockedByCountdownMs": {
+        "samples": 2,
+        "medianMs": 0.448,
+        "p95Ms": 1.795,
+        "maxMs": 1.795
+      },
+      "portalTraversalMs": {
+        "samples": 6,
+        "medianMs": 2.4415,
+        "p95Ms": 10.7727,
+        "maxMs": 10.7727
+      },
+      "blackHoleAbsorptionMs": {
+        "samples": 6,
+        "medianMs": 7.933,
+        "p95Ms": 10.7727,
+        "maxMs": 10.7727
+      },
+      "countdownTransitionMs": {
+        "samples": 70,
+        "medianMs": 0.0036,
+        "p95Ms": 0.0095,
+        "maxMs": 0.0102
+      },
+      "countdownValueReadMs": {
+        "samples": 210,
+        "medianMs": 0.0005,
+        "p95Ms": 0.0064,
+        "maxMs": 0.0089
+      },
+      "witnessReplayMoves": 70
+    }
+  ]
+}
