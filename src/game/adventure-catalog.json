@@ -8201,14 +8201,14 @@
       "id": "first-flight-012",
       "number": 12,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 1,
+      "contentVersion": 2,
       "chapterId": "first-flight",
       "title": "Into the Void",
       "difficulty": "easy-medium",
       "composition": "abstract",
-      "designNote": "7×7 true-grid weave with hole integrated into the interlocking routes; frozen from deterministic authoring seed 16012.",
+      "designNote": "Round 17D manual-hybrid study: a hand-authored absorption backbone was designed against a reserved black-hole position, then short independent routes were packed around its local clearances and reviewed as a shared composition.",
       "mechanicIntroduction": "Arrows that reach a black hole head-first are absorbed. Clear the nearby route, then send an arrow into the void.",
-      "authoringSeed": 16012,
+      "authoringSeed": 1721201,
       "footprint": [
         [
           {
@@ -8244,11 +8244,182 @@
         },
         "arrows": [
           {
-            "id": "r12-01",
+            "id": "h12-backbone-a",
+            "path": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 2,
+                "y": 0
+              }
+            ]
+          },
+          {
+            "id": "h12-02",
+            "path": [
+              {
+                "x": 1,
+                "y": 2
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 2,
+                "y": 3
+              },
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 2,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "h12-03",
+            "path": [
+              {
+                "x": 3,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 1
+              },
+              {
+                "x": 4,
+                "y": 2
+              },
+              {
+                "x": 5,
+                "y": 3
+              },
+              {
+                "x": 6,
+                "y": 4
+              },
+              {
+                "x": 7,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "h12-04",
             "path": [
               {
                 "x": 7,
+                "y": 6
+              },
+              {
+                "x": 7,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 6
+              },
+              {
+                "x": 5,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "h12-05",
+            "path": [
+              {
+                "x": 4,
+                "y": 7
+              },
+              {
+                "x": 3,
+                "y": 7
+              },
+              {
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 1,
+                "y": 4
+              }
+            ]
+          },
+          {
+            "id": "h12-06",
+            "path": [
+              {
+                "x": 5,
+                "y": 0
+              },
+              {
+                "x": 5,
                 "y": 1
+              },
+              {
+                "x": 6,
+                "y": 2
+              },
+              {
+                "x": 7,
+                "y": 1
+              }
+            ]
+          },
+          {
+            "id": "h12-07",
+            "path": [
+              {
+                "x": 4,
+                "y": 3
+              },
+              {
+                "x": 3,
+                "y": 4
+              },
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 3,
+                "y": 5
+              }
+            ]
+          },
+          {
+            "id": "h12-08",
+            "path": [
+              {
+                "x": 6,
+                "y": 0
               },
               {
                 "x": 7,
@@ -8256,275 +8427,23 @@
               },
               {
                 "x": 6,
-                "y": 0
-              }
-            ]
-          },
-          {
-            "id": "r12-02",
-            "path": [
-              {
-                "x": 0,
-                "y": 3
-              },
-              {
-                "x": 0,
-                "y": 2
-              },
-              {
-                "x": 1,
-                "y": 2
-              },
-              {
-                "x": 1,
-                "y": 1
-              },
-              {
-                "x": 0,
-                "y": 1
-              },
-              {
-                "x": 0,
-                "y": 0
-              }
-            ]
-          },
-          {
-            "id": "r12-03",
-            "path": [
-              {
-                "x": 7,
-                "y": 4
-              },
-              {
-                "x": 7,
-                "y": 3
-              },
-              {
-                "x": 7,
-                "y": 2
-              },
-              {
-                "x": 6,
-                "y": 2
-              },
-              {
-                "x": 6,
-                "y": 1
-              },
-              {
-                "x": 5,
-                "y": 1
-              },
-              {
-                "x": 5,
-                "y": 0
-              },
-              {
-                "x": 4,
-                "y": 0
-              }
-            ]
-          },
-          {
-            "id": "r12-04",
-            "path": [
-              {
-                "x": 5,
-                "y": 4
-              },
-              {
-                "x": 6,
-                "y": 4
-              },
-              {
-                "x": 6,
-                "y": 3
-              },
-              {
-                "x": 5,
-                "y": 3
-              },
-              {
-                "x": 5,
-                "y": 2
-              },
-              {
-                "x": 4,
-                "y": 2
-              },
-              {
-                "x": 4,
                 "y": 1
               }
             ]
           },
           {
-            "id": "r12-05",
+            "id": "h12-09",
             "path": [
-              {
-                "x": 2,
-                "y": 5
-              },
-              {
-                "x": 2,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 3
-              },
-              {
-                "x": 2,
-                "y": 3
-              },
-              {
-                "x": 2,
-                "y": 2
-              },
-              {
-                "x": 3,
-                "y": 2
-              }
-            ]
-          },
-          {
-            "id": "r12-06",
-            "path": [
-              {
-                "x": 4,
-                "y": 4
-              },
-              {
-                "x": 4,
-                "y": 3
-              },
-              {
-                "x": 3,
-                "y": 3
-              },
-              {
-                "x": 3,
-                "y": 4
-              }
-            ]
-          },
-          {
-            "id": "r12-07",
-            "path": [
-              {
-                "x": 3,
-                "y": 7
-              },
-              {
-                "x": 2,
-                "y": 7
-              },
-              {
-                "x": 2,
-                "y": 6
-              },
-              {
-                "x": 1,
-                "y": 6
-              },
-              {
-                "x": 1,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 4
-              }
-            ]
-          },
-          {
-            "id": "r12-08",
-            "path": [
-              {
-                "x": 6,
-                "y": 7
-              },
-              {
-                "x": 7,
-                "y": 7
-              },
-              {
-                "x": 7,
-                "y": 6
-              },
-              {
-                "x": 7,
-                "y": 5
-              },
-              {
-                "x": 6,
-                "y": 5
-              },
-              {
-                "x": 6,
-                "y": 6
-              },
-              {
-                "x": 5,
-                "y": 6
-              },
-              {
-                "x": 5,
-                "y": 5
-              }
-            ]
-          },
-          {
-            "id": "r12-09",
-            "path": [
-              {
-                "x": 4,
-                "y": 5
-              },
-              {
-                "x": 3,
-                "y": 5
-              },
               {
                 "x": 3,
                 "y": 6
               },
               {
                 "x": 4,
-                "y": 6
+                "y": 5
               },
               {
                 "x": 4,
-                "y": 7
-              },
-              {
-                "x": 5,
-                "y": 7
-              }
-            ]
-          },
-          {
-            "id": "r12-10",
-            "path": [
-              {
-                "x": 1,
-                "y": 7
-              },
-              {
-                "x": 0,
-                "y": 7
-              },
-              {
-                "x": 0,
                 "y": 6
               }
             ]
@@ -8533,7 +8452,7 @@
       },
       "devices": [
         {
-          "id": "void-1",
+          "id": "void-17d",
           "kind": "hole",
           "at": {
             "x": 3,
@@ -8542,16 +8461,15 @@
         }
       ],
       "mechanicWitness": [
-        "r12-02",
-        "r12-03",
-        "r12-01",
-        "r12-04",
-        "r12-05",
-        "r12-07",
-        "r12-08",
-        "r12-09",
-        "r12-06",
-        "r12-10"
+        "h12-03",
+        "h12-04",
+        "h12-05",
+        "h12-06",
+        "h12-09",
+        "h12-07",
+        "h12-08",
+        "h12-backbone-a",
+        "h12-02"
       ]
     },
     {
@@ -9171,14 +9089,14 @@
       "id": "first-flight-014",
       "number": 14,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 1,
+      "contentVersion": 2,
       "chapterId": "first-flight",
       "title": "Against the Count",
-      "difficulty": "medium",
+      "difficulty": "easy-medium",
       "composition": "abstract",
-      "designNote": "8×8 true-grid weave with countdown integrated into the interlocking routes; frozen from deterministic authoring seed 16111.",
-      "mechanicIntroduction": "This solid blocker counts down after successful removals. Failed attempts do not advance it.",
-      "authoringSeed": 16111,
+      "designNote": "Round 17D manual-hybrid device-first composition: the three-removal countdown route were fixed before witness-preserving independent routes were packed around them.",
+      "mechanicIntroduction": "Numbered blocks disappear after enough arrows are cleared. A blocked arrow turns red, but hitting the number costs no heart.",
+      "authoringSeed": 1721410,
       "footprint": [
         [
           {
@@ -9217,28 +9135,28 @@
             "id": "r14-01",
             "path": [
               {
-                "x": 3,
-                "y": 0
-              },
-              {
-                "x": 4,
-                "y": 0
-              },
-              {
-                "x": 4,
-                "y": 1
-              },
-              {
-                "x": 3,
-                "y": 1
-              },
-              {
-                "x": 3,
-                "y": 2
-              },
-              {
                 "x": 2,
+                "y": 3
+              },
+              {
+                "x": 3,
+                "y": 3
+              },
+              {
+                "x": 3,
                 "y": 2
+              },
+              {
+                "x": 4,
+                "y": 2
+              },
+              {
+                "x": 5,
+                "y": 2
+              },
+              {
+                "x": 6,
+                "y": 1
               }
             ]
           },
@@ -9246,28 +9164,24 @@
             "id": "r14-02",
             "path": [
               {
-                "x": 6,
-                "y": 2
+                "x": 5,
+                "y": 5
               },
               {
-                "x": 7,
-                "y": 2
+                "x": 4,
+                "y": 4
               },
               {
-                "x": 7,
-                "y": 1
-              },
-              {
-                "x": 6,
-                "y": 1
-              },
-              {
-                "x": 6,
-                "y": 0
+                "x": 4,
+                "y": 3
               },
               {
                 "x": 5,
-                "y": 0
+                "y": 3
+              },
+              {
+                "x": 6,
+                "y": 3
               }
             ]
           },
@@ -9275,20 +9189,24 @@
             "id": "r14-03",
             "path": [
               {
-                "x": 5,
-                "y": 1
+                "x": 2,
+                "y": 5
               },
               {
-                "x": 5,
-                "y": 2
+                "x": 2,
+                "y": 6
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 4
               },
               {
                 "x": 4,
-                "y": 2
-              },
-              {
-                "x": 4,
-                "y": 3
+                "y": 5
               }
             ]
           },
@@ -9296,36 +9214,20 @@
             "id": "r14-04",
             "path": [
               {
-                "x": 7,
-                "y": 0
-              },
-              {
-                "x": 8,
-                "y": 0
-              },
-              {
-                "x": 8,
-                "y": 1
-              },
-              {
-                "x": 8,
+                "x": 2,
                 "y": 2
               },
               {
-                "x": 8,
+                "x": 1,
+                "y": 2
+              },
+              {
+                "x": 1,
                 "y": 3
               },
               {
-                "x": 8,
+                "x": 1,
                 "y": 4
-              },
-              {
-                "x": 7,
-                "y": 4
-              },
-              {
-                "x": 7,
-                "y": 3
               }
             ]
           },
@@ -9333,40 +9235,16 @@
             "id": "r14-05",
             "path": [
               {
-                "x": 4,
-                "y": 4
-              },
-              {
                 "x": 3,
-                "y": 4
-              },
-              {
-                "x": 3,
-                "y": 3
+                "y": 0
               },
               {
                 "x": 2,
-                "y": 3
+                "y": 1
               },
               {
-                "x": 2,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 3
-              },
-              {
-                "x": 0,
-                "y": 3
-              },
-              {
-                "x": 0,
-                "y": 4
+                "x": 3,
+                "y": 1
               }
             ]
           },
@@ -9375,31 +9253,15 @@
             "path": [
               {
                 "x": 5,
-                "y": 3
-              },
-              {
-                "x": 6,
-                "y": 3
+                "y": 4
               },
               {
                 "x": 6,
                 "y": 4
               },
               {
-                "x": 5,
-                "y": 4
-              },
-              {
-                "x": 5,
+                "x": 6,
                 "y": 5
-              },
-              {
-                "x": 4,
-                "y": 5
-              },
-              {
-                "x": 4,
-                "y": 6
               }
             ]
           },
@@ -9407,161 +9269,29 @@
             "id": "r14-07",
             "path": [
               {
-                "x": 3,
-                "y": 5
-              },
-              {
-                "x": 2,
-                "y": 5
-              },
-              {
-                "x": 2,
-                "y": 6
-              },
-              {
-                "x": 3,
-                "y": 6
-              }
-            ]
-          },
-          {
-            "id": "r14-08",
-            "path": [
-              {
-                "x": 5,
-                "y": 6
-              },
-              {
-                "x": 6,
-                "y": 6
-              },
-              {
-                "x": 6,
-                "y": 5
-              },
-              {
-                "x": 7,
-                "y": 5
-              },
-              {
-                "x": 7,
-                "y": 6
-              },
-              {
-                "x": 8,
-                "y": 6
-              },
-              {
-                "x": 8,
-                "y": 5
-              }
-            ]
-          },
-          {
-            "id": "r14-09",
-            "path": [
-              {
-                "x": 1,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 6
-              },
-              {
-                "x": 1,
-                "y": 6
-              },
-              {
-                "x": 1,
-                "y": 7
-              },
-              {
-                "x": 2,
-                "y": 7
-              },
-              {
-                "x": 2,
-                "y": 8
-              },
-              {
-                "x": 1,
-                "y": 8
-              }
-            ]
-          },
-          {
-            "id": "r14-10",
-            "path": [
-              {
-                "x": 0,
-                "y": 7
-              },
-              {
-                "x": 0,
-                "y": 8
-              }
-            ]
-          },
-          {
-            "id": "r14-11",
-            "path": [
-              {
-                "x": 3,
-                "y": 7
-              },
-              {
-                "x": 3,
-                "y": 8
-              },
-              {
                 "x": 4,
-                "y": 8
+                "y": 6
               },
               {
                 "x": 4,
                 "y": 7
               },
               {
-                "x": 5,
-                "y": 7
-              },
-              {
-                "x": 5,
-                "y": 8
+                "x": 3,
+                "y": 6
               }
             ]
           },
           {
-            "id": "r14-12",
+            "id": "h14-blocked-route",
             "path": [
               {
-                "x": 6,
-                "y": 7
+                "x": 2,
+                "y": 0
               },
               {
-                "x": 6,
-                "y": 8
-              },
-              {
-                "x": 7,
-                "y": 8
-              },
-              {
-                "x": 7,
-                "y": 7
-              },
-              {
-                "x": 8,
-                "y": 7
-              },
-              {
-                "x": 8,
-                "y": 8
+                "x": 1,
+                "y": 0
               }
             ]
           }
@@ -9569,28 +9299,24 @@
       },
       "devices": [
         {
-          "id": "count-3",
+          "id": "count-17d",
           "kind": "countdown",
           "at": {
-            "x": 1,
-            "y": 2
+            "x": 0,
+            "y": 0
           },
           "initialCount": 3
         }
       ],
       "mechanicWitness": [
-        "r14-10",
-        "r14-09",
-        "r14-05",
         "r14-01",
         "r14-02",
-        "r14-04",
-        "r14-08",
-        "r14-11",
-        "r14-06",
         "r14-03",
-        "r14-07",
-        "r14-12"
+        "h14-blocked-route",
+        "r14-04",
+        "r14-05",
+        "r14-06",
+        "r14-07"
       ]
     },
     {
@@ -10488,14 +10214,14 @@
       "id": "first-flight-016",
       "number": 16,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 1,
+      "contentVersion": 2,
       "chapterId": "first-flight",
       "title": "The Other Side",
-      "difficulty": "medium",
+      "difficulty": "easy-medium",
       "composition": "abstract",
-      "designNote": "8×8 true-grid weave with portal integrated into the interlocking routes; frozen from deterministic authoring seed 16113.",
+      "designNote": "Round 17D manual-hybrid device-first composition: the separated reciprocal portal pair and portal-seeking backbone were fixed before witness-preserving independent routes were packed around them.",
       "mechanicIntroduction": "Enter either linked portal. You emerge at its partner moving in the same direction.",
-      "authoringSeed": 16113,
+      "authoringSeed": 1721614,
       "footprint": [
         [
           {
@@ -10534,36 +10260,28 @@
             "id": "r16-01",
             "path": [
               {
-                "x": 0,
-                "y": 1
-              },
-              {
-                "x": 0,
-                "y": 2
-              },
-              {
                 "x": 1,
-                "y": 2
-              },
-              {
-                "x": 1,
-                "y": 1
+                "y": 6
               },
               {
                 "x": 2,
-                "y": 1
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 5
+              },
+              {
+                "x": 4,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 6
               },
               {
                 "x": 2,
-                "y": 0
-              },
-              {
-                "x": 1,
-                "y": 0
-              },
-              {
-                "x": 0,
-                "y": 0
+                "y": 7
               }
             ]
           },
@@ -10572,19 +10290,27 @@
             "path": [
               {
                 "x": 6,
-                "y": 1
+                "y": 4
               },
               {
                 "x": 6,
-                "y": 2
+                "y": 5
               },
               {
                 "x": 5,
-                "y": 2
+                "y": 5
+              },
+              {
+                "x": 4,
+                "y": 6
               },
               {
                 "x": 5,
-                "y": 1
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 7
               }
             ]
           },
@@ -10592,19 +10318,23 @@
             "id": "r16-03",
             "path": [
               {
-                "x": 8,
+                "x": 4,
+                "y": 2
+              },
+              {
+                "x": 3,
                 "y": 3
               },
               {
-                "x": 8,
-                "y": 2
+                "x": 2,
+                "y": 3
               },
               {
-                "x": 7,
-                "y": 2
+                "x": 2,
+                "y": 4
               },
               {
-                "x": 7,
+                "x": 1,
                 "y": 3
               }
             ]
@@ -10613,32 +10343,24 @@
             "id": "r16-04",
             "path": [
               {
-                "x": 3,
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 6,
                 "y": 2
               },
               {
-                "x": 2,
-                "y": 2
-              },
-              {
-                "x": 2,
+                "x": 5,
                 "y": 3
               },
               {
-                "x": 3,
-                "y": 3
-              },
-              {
-                "x": 3,
+                "x": 4,
                 "y": 4
               },
               {
-                "x": 2,
+                "x": 5,
                 "y": 4
-              },
-              {
-                "x": 2,
-                "y": 5
               }
             ]
           },
@@ -10646,32 +10368,20 @@
             "id": "r16-05",
             "path": [
               {
-                "x": 8,
-                "y": 4
-              },
-              {
-                "x": 8,
-                "y": 5
-              },
-              {
-                "x": 7,
-                "y": 5
-              },
-              {
-                "x": 7,
-                "y": 4
-              },
-              {
                 "x": 6,
-                "y": 4
-              },
-              {
-                "x": 6,
-                "y": 3
+                "y": 8
               },
               {
                 "x": 5,
-                "y": 3
+                "y": 8
+              },
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 7
               }
             ]
           },
@@ -10679,36 +10389,16 @@
             "id": "r16-06",
             "path": [
               {
-                "x": 1,
+                "x": 7,
+                "y": 1
+              },
+              {
+                "x": 7,
+                "y": 2
+              },
+              {
+                "x": 7,
                 "y": 3
-              },
-              {
-                "x": 0,
-                "y": 3
-              },
-              {
-                "x": 0,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 4
-              },
-              {
-                "x": 1,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 5
-              },
-              {
-                "x": 0,
-                "y": 6
-              },
-              {
-                "x": 0,
-                "y": 7
               }
             ]
           },
@@ -10716,153 +10406,33 @@
             "id": "r16-07",
             "path": [
               {
-                "x": 6,
-                "y": 5
-              },
-              {
-                "x": 6,
-                "y": 6
-              },
-              {
-                "x": 5,
-                "y": 6
-              },
-              {
-                "x": 4,
-                "y": 6
-              },
-              {
-                "x": 4,
-                "y": 5
-              },
-              {
-                "x": 5,
-                "y": 5
-              },
-              {
-                "x": 5,
-                "y": 4
-              },
-              {
-                "x": 4,
-                "y": 4
-              }
-            ]
-          },
-          {
-            "id": "r16-08",
-            "path": [
-              {
-                "x": 3,
-                "y": 5
-              },
-              {
-                "x": 3,
-                "y": 6
-              }
-            ]
-          },
-          {
-            "id": "r16-09",
-            "path": [
-              {
-                "x": 1,
-                "y": 6
-              },
-              {
-                "x": 2,
-                "y": 6
-              },
-              {
-                "x": 2,
-                "y": 7
-              },
-              {
-                "x": 1,
-                "y": 7
-              },
-              {
-                "x": 1,
-                "y": 8
+                "x": 0,
+                "y": 3
               },
               {
                 "x": 0,
-                "y": 8
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 4
               }
             ]
           },
           {
-            "id": "r16-10",
+            "id": "h16-portal-route",
             "path": [
               {
-                "x": 8,
-                "y": 7
+                "x": 1,
+                "y": 2
               },
               {
-                "x": 8,
-                "y": 8
-              },
-              {
-                "x": 7,
-                "y": 8
-              },
-              {
-                "x": 6,
-                "y": 8
-              },
-              {
-                "x": 6,
-                "y": 7
-              },
-              {
-                "x": 7,
-                "y": 7
-              },
-              {
-                "x": 7,
-                "y": 6
-              },
-              {
-                "x": 8,
-                "y": 6
-              }
-            ]
-          },
-          {
-            "id": "r16-11",
-            "path": [
-              {
-                "x": 5,
-                "y": 7
-              },
-              {
-                "x": 4,
-                "y": 7
-              },
-              {
-                "x": 4,
-                "y": 8
-              },
-              {
-                "x": 5,
-                "y": 8
-              }
-            ]
-          },
-          {
-            "id": "r16-12",
-            "path": [
-              {
-                "x": 3,
-                "y": 7
-              },
-              {
-                "x": 3,
-                "y": 8
+                "x": 1,
+                "y": 1
               },
               {
                 "x": 2,
-                "y": 8
+                "y": 1
               }
             ]
           }
@@ -10870,37 +10440,33 @@
       },
       "devices": [
         {
-          "id": "P",
+          "id": "P-17d",
           "kind": "portal",
           "at": {
-            "x": 5,
-            "y": 0
+            "x": 3,
+            "y": 1
           },
-          "partner": "Q"
+          "partner": "Q-17d"
         },
         {
-          "id": "Q",
+          "id": "Q-17d",
           "kind": "portal",
           "at": {
-            "x": 4,
-            "y": 3
+            "x": 6,
+            "y": 6
           },
-          "partner": "P"
+          "partner": "P-17d"
         }
       ],
       "mechanicWitness": [
-        "r16-02",
         "r16-01",
-        "r16-05",
-        "r16-09",
-        "r16-06",
-        "r16-10",
+        "r16-02",
         "r16-03",
-        "r16-11",
-        "r16-12",
         "r16-04",
+        "r16-05",
+        "r16-06",
         "r16-07",
-        "r16-08"
+        "h16-portal-route"
       ]
     },
     {

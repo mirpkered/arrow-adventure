@@ -1,0 +1,15 @@
+{
+  "schema": "round17d-level11-attempts-v1",
+  "attempts": [
+    {
+      "seed": 1721711,
+      "result": "bounded-hybrid-packing-failed",
+      "elapsedMs": 10644.61
+    },
+    {
+      "seed": 1721712,
+      "result": "bounded-hybrid-packing-failed",
+      "elapsedMs": 11414.12
+    }
+  ]
+}

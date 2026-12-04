@@ -1,0 +1,2968 @@
+{
+  "schema": "round17d-candidate-decisions-v1",
+  "sourceRevision": "6aa2fa4043e9c8c46845bcb30720a5f911b2d6b8",
+  "status": "three mechanic-introduction geometries integrated; full 20-level proof audit passed; production release verified by the main commit and Pages workflow record",
+  "changedLevels": [
+    {
+      "level": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "source": "docs/round17d-candidates/level-12/level-12-manual-hybrid.json",
+      "constructionMethod": "Manually authored black-hole backbone followed by independently packed local routes.",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowsBefore": 10,
+      "arrowsAfter": 9,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousGeometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "finalGeometryFingerprint": "80f87c83594d3c89fc548f206f505dc20441a6e55e0c3fc5aed61ff2e778c5ac",
+      "previousCatalogContentFingerprint": "01336aaf061fc20b010bb2c64fe36020f18fcf09cdb6be0013fd4af55f26eac5",
+      "finalCatalogContentFingerprint": "b778ecd1eb3c13996b4cc1fed5864367f367c63c2eb7642345d909cb0cd6383e",
+      "devicesBefore": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "devicesAfter": [
+        {
+          "id": "void-17d",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "proofMethod": "exact-reachable-state-enumeration-and-monotonic-witness-replay",
+      "witness": [
+        "h12-03",
+        "h12-04",
+        "h12-05",
+        "h12-06",
+        "h12-09",
+        "h12-07",
+        "h12-08",
+        "h12-backbone-a",
+        "h12-02"
+      ],
+      "changedRoutes": {
+        "unchanged": [],
+        "modified": [],
+        "added": [
+          "h12-backbone-a",
+          "h12-02",
+          "h12-03",
+          "h12-04",
+          "h12-05",
+          "h12-06",
+          "h12-07",
+          "h12-08",
+          "h12-09"
+        ],
+        "removed": [
+          "r12-01",
+          "r12-02",
+          "r12-03",
+          "r12-04",
+          "r12-05",
+          "r12-06",
+          "r12-07",
+          "r12-08",
+          "r12-09",
+          "r12-10"
+        ]
+      },
+      "authoringQuality": {
+        "routeMetrics": {
+          "board": [
+            7,
+            7
+          ],
+          "arrowCount": 9,
+          "spaceUse": {
+            "board": [
+              7,
+              7
+            ],
+            "arrowCount": 9,
+            "totalSegments": 31,
+            "totalRouteLength": 36.385,
+            "routeLengthDistribution": [
+              2.414,
+              2.414,
+              3,
+              3.828,
+              3.828,
+              4.414,
+              4.828,
+              5.414,
+              6.243
+            ],
+            "routeLengthBands": {
+              "short": 5,
+              "medium": 4,
+              "long": 0
+            },
+            "turnDistribution": {
+              "two-to-three-turns": 6,
+              "four-plus-turns": 1,
+              "one-turn": 2
+            },
+            "segmentsByDirection": {
+              "horizontal": 9,
+              "vertical": 9,
+              "diagonal": 13
+            },
+            "straightArrowCount": 0,
+            "occupiedIntersections": 40,
+            "usableIntersections": 64,
+            "occupiedUsableIntersections": 40,
+            "unoccupiedUsableIntersections": 24,
+            "unoccupiedIntersectionComponents": 4,
+            "intersectionOccupancy": 0.625,
+            "occupiedCells": 25,
+            "availableCells": 49,
+            "cellCoverage": 0.5102,
+            "usableCellCoverage": 0.5102,
+            "adjacentEmptyCellCoverage": 0.9167,
+            "emptyCellCount": 24,
+            "emptyComponentCount": 9,
+            "emptyComponentSizes": [
+              7,
+              6,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "emptyRegions": [
+              {
+                "size": 1,
+                "cells": [
+                  "0:0"
+                ],
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-backbone-a"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-backbone-a"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              },
+              {
+                "size": 3,
+                "cells": [
+                  "2:0",
+                  "3:0",
+                  "4:0"
+                ],
+                "bounds": {
+                  "x": 2,
+                  "y": 0,
+                  "width": 3,
+                  "height": 1
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": true,
+                "adjacentArrowIds": [
+                  "h12-02",
+                  "h12-03",
+                  "h12-06",
+                  "h12-backbone-a"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-03",
+                  "h12-06"
+                ],
+                "exitRayArrowIds": [
+                  "h12-backbone-a",
+                  "h12-backbone-a",
+                  "h12-backbone-a"
+                ],
+                "exitRayCells": [
+                  "2:0",
+                  "3:0",
+                  "4:0"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "1:1"
+                ],
+                "bounds": {
+                  "x": 1,
+                  "y": 1,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-02",
+                  "h12-backbone-a"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-02",
+                  "h12-backbone-a"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              },
+              {
+                "size": 7,
+                "cells": [
+                  "0:2",
+                  "0:3",
+                  "0:4",
+                  "0:5",
+                  "0:6",
+                  "1:5",
+                  "1:6"
+                ],
+                "bounds": {
+                  "x": 0,
+                  "y": 2,
+                  "width": 2,
+                  "height": 5
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-02",
+                  "h12-05",
+                  "h12-backbone-a"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-02",
+                  "h12-05"
+                ],
+                "exitRayArrowIds": [
+                  "h12-05",
+                  "h12-08",
+                  "h12-08"
+                ],
+                "exitRayCells": [
+                  "0:3",
+                  "0:6",
+                  "1:5"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "3:2"
+                ],
+                "bounds": {
+                  "x": 3,
+                  "y": 2,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-02",
+                  "h12-03",
+                  "h12-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-02",
+                  "h12-03"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              },
+              {
+                "size": 3,
+                "cells": [
+                  "5:2",
+                  "6:2",
+                  "6:3"
+                ],
+                "bounds": {
+                  "x": 5,
+                  "y": 2,
+                  "width": 2,
+                  "height": 2
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-03",
+                  "h12-06"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-06"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "2:3"
+                ],
+                "bounds": {
+                  "x": 2,
+                  "y": 3,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-02",
+                  "h12-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-02",
+                  "h12-07"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              },
+              {
+                "size": 6,
+                "cells": [
+                  "3:4",
+                  "4:3",
+                  "4:4",
+                  "5:4",
+                  "5:5",
+                  "6:5"
+                ],
+                "bounds": {
+                  "x": 3,
+                  "y": 3,
+                  "width": 4,
+                  "height": 3
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-03",
+                  "h12-04",
+                  "h12-07",
+                  "h12-09"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h12-04",
+                  "h12-07",
+                  "h12-09"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "4:6"
+                ],
+                "bounds": {
+                  "x": 4,
+                  "y": 6,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h12-04",
+                  "h12-05",
+                  "h12-09"
+                ],
+                "bendAdjacentArrowIds": [],
+                "exitRayArrowIds": [
+                  "h12-07",
+                  "h12-09"
+                ],
+                "exitRayCells": [
+                  "4:6"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": false
+              }
+            ],
+            "interiorEmptyRegionCount": 3,
+            "narrowEmptyRegionCount": 1,
+            "recoverableGapRegionCount": 4,
+            "recoverableGapCells": 19,
+            "emptyCellsCrossedByExitRays": 7,
+            "largestEmptyComponent": 7,
+            "largeGapCellCount": 13,
+            "largeGapThreshold": 4,
+            "maximumInteriorEmptyRegion": 1,
+            "deviceCount": 0,
+            "deviceReservedCells": 0,
+            "deviceReservedIntersections": 0
+          },
+          "totalRouteLength": 36.385,
+          "routeLengths": [
+            2.414,
+            2.414,
+            3,
+            3.828,
+            3.828,
+            4.414,
+            4.828,
+            5.414,
+            6.243
+          ],
+          "routeLengthBands": {
+            "short": 5,
+            "medium": 4,
+            "long": 0
+          },
+          "averageRouteLength": 4.043,
+          "medianRouteLength": 3.828,
+          "shortestRoute": 2.414213562373095,
+          "longestRoute": 6.242640687119285,
+          "turns": {
+            "total": 20,
+            "average": 2.222,
+            "distribution": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3,
+              3,
+              4
+            ]
+          },
+          "segmentCount": 31,
+          "segmentDirections": {
+            "E": 6,
+            "SE": 5,
+            "S": 5,
+            "SW": 3,
+            "W": 3,
+            "NW": 3,
+            "N": 4,
+            "NE": 2
+          },
+          "exitDirections": {
+            "E": 1,
+            "NW": 2,
+            "SE": 2,
+            "SW": 2,
+            "NE": 1,
+            "S": 1
+          },
+          "segmentDirectionEntropy": 2.922,
+          "segmentDirectionUniformity": 0.974,
+          "tailRegions": {
+            "0:0": 2,
+            "1:0": 1,
+            "1:1": 1,
+            "1:2": 2,
+            "2:0": 2,
+            "2:2": 1
+          },
+          "headRegions": {
+            "0:0": 2,
+            "0:1": 1,
+            "1:2": 2,
+            "2:0": 2,
+            "2:2": 2
+          },
+          "occupiedIntersections": 40,
+          "intersectionCoverage": 0.625,
+          "sampledOccupiedCells": 34,
+          "cellCoverage": 0.6939,
+          "spatiallyCoveredRegions3x3": 9,
+          "emptyRegions4x4": 1,
+          "routesCrossingRegionCounts": {
+            "h12-backbone-a": 1,
+            "h12-02": 3,
+            "h12-03": 4,
+            "h12-04": 1,
+            "h12-05": 3,
+            "h12-06": 1,
+            "h12-07": 3,
+            "h12-08": 1,
+            "h12-09": 1
+          },
+          "interleavedPairs": 5,
+          "interleavedPairsPerArrow": 0.556,
+          "distinctNeighborPairs": 14,
+          "meanDistinctNeighborsPerArrow": 3.111,
+          "closeSegmentContacts": 72,
+          "parallelContacts": 14,
+          "bendAssociatedContacts": 65,
+          "neighborIdsByArrow": {
+            "h12-backbone-a": [
+              "h12-02",
+              "h12-03"
+            ],
+            "h12-02": [
+              "h12-03",
+              "h12-05",
+              "h12-07",
+              "h12-backbone-a"
+            ],
+            "h12-03": [
+              "h12-02",
+              "h12-04",
+              "h12-06",
+              "h12-07",
+              "h12-backbone-a"
+            ],
+            "h12-04": [
+              "h12-03",
+              "h12-05",
+              "h12-09"
+            ],
+            "h12-05": [
+              "h12-02",
+              "h12-04",
+              "h12-07",
+              "h12-09"
+            ],
+            "h12-06": [
+              "h12-03",
+              "h12-08"
+            ],
+            "h12-07": [
+              "h12-02",
+              "h12-03",
+              "h12-05",
+              "h12-09"
+            ],
+            "h12-08": [
+              "h12-06"
+            ],
+            "h12-09": [
+              "h12-04",
+              "h12-05",
+              "h12-07"
+            ]
+          },
+          "existingMetricBlockerLinks": 10,
+          "existingMetricDependencyDepth": 6,
+          "occupancyRatio": 0.7425,
+          "adjacentGridPathRatio": 0.4711
+        },
+        "spaceUse": {
+          "board": [
+            7,
+            7
+          ],
+          "arrowCount": 9,
+          "totalSegments": 31,
+          "totalRouteLength": 36.385,
+          "routeLengthDistribution": [
+            2.414,
+            2.414,
+            3,
+            3.828,
+            3.828,
+            4.414,
+            4.828,
+            5.414,
+            6.243
+          ],
+          "routeLengthBands": {
+            "short": 5,
+            "medium": 4,
+            "long": 0
+          },
+          "turnDistribution": {
+            "two-to-three-turns": 6,
+            "four-plus-turns": 1,
+            "one-turn": 2
+          },
+          "segmentsByDirection": {
+            "horizontal": 9,
+            "vertical": 9,
+            "diagonal": 13
+          },
+          "straightArrowCount": 0,
+          "occupiedIntersections": 40,
+          "usableIntersections": 64,
+          "occupiedUsableIntersections": 40,
+          "unoccupiedUsableIntersections": 24,
+          "unoccupiedIntersectionComponents": 4,
+          "intersectionOccupancy": 0.625,
+          "occupiedCells": 25,
+          "availableCells": 49,
+          "cellCoverage": 0.5102,
+          "usableCellCoverage": 0.5102,
+          "adjacentEmptyCellCoverage": 0.9167,
+          "emptyCellCount": 24,
+          "emptyComponentCount": 9,
+          "emptyComponentSizes": [
+            7,
+            6,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "emptyRegions": [
+            {
+              "size": 1,
+              "cells": [
+                "0:0"
+              ],
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-backbone-a"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-backbone-a"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            },
+            {
+              "size": 3,
+              "cells": [
+                "2:0",
+                "3:0",
+                "4:0"
+              ],
+              "bounds": {
+                "x": 2,
+                "y": 0,
+                "width": 3,
+                "height": 1
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": true,
+              "adjacentArrowIds": [
+                "h12-02",
+                "h12-03",
+                "h12-06",
+                "h12-backbone-a"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-03",
+                "h12-06"
+              ],
+              "exitRayArrowIds": [
+                "h12-backbone-a",
+                "h12-backbone-a",
+                "h12-backbone-a"
+              ],
+              "exitRayCells": [
+                "2:0",
+                "3:0",
+                "4:0"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 1,
+              "cells": [
+                "1:1"
+              ],
+              "bounds": {
+                "x": 1,
+                "y": 1,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-02",
+                "h12-backbone-a"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-02",
+                "h12-backbone-a"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            },
+            {
+              "size": 7,
+              "cells": [
+                "0:2",
+                "0:3",
+                "0:4",
+                "0:5",
+                "0:6",
+                "1:5",
+                "1:6"
+              ],
+              "bounds": {
+                "x": 0,
+                "y": 2,
+                "width": 2,
+                "height": 5
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-02",
+                "h12-05",
+                "h12-backbone-a"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-02",
+                "h12-05"
+              ],
+              "exitRayArrowIds": [
+                "h12-05",
+                "h12-08",
+                "h12-08"
+              ],
+              "exitRayCells": [
+                "0:3",
+                "0:6",
+                "1:5"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 1,
+              "cells": [
+                "3:2"
+              ],
+              "bounds": {
+                "x": 3,
+                "y": 2,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-02",
+                "h12-03",
+                "h12-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-02",
+                "h12-03"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            },
+            {
+              "size": 3,
+              "cells": [
+                "5:2",
+                "6:2",
+                "6:3"
+              ],
+              "bounds": {
+                "x": 5,
+                "y": 2,
+                "width": 2,
+                "height": 2
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-03",
+                "h12-06"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-06"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 1,
+              "cells": [
+                "2:3"
+              ],
+              "bounds": {
+                "x": 2,
+                "y": 3,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-02",
+                "h12-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-02",
+                "h12-07"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            },
+            {
+              "size": 6,
+              "cells": [
+                "3:4",
+                "4:3",
+                "4:4",
+                "5:4",
+                "5:5",
+                "6:5"
+              ],
+              "bounds": {
+                "x": 3,
+                "y": 3,
+                "width": 4,
+                "height": 3
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-03",
+                "h12-04",
+                "h12-07",
+                "h12-09"
+              ],
+              "bendAdjacentArrowIds": [
+                "h12-04",
+                "h12-07",
+                "h12-09"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 1,
+              "cells": [
+                "4:6"
+              ],
+              "bounds": {
+                "x": 4,
+                "y": 6,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h12-04",
+                "h12-05",
+                "h12-09"
+              ],
+              "bendAdjacentArrowIds": [],
+              "exitRayArrowIds": [
+                "h12-07",
+                "h12-09"
+              ],
+              "exitRayCells": [
+                "4:6"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": false
+            }
+          ],
+          "interiorEmptyRegionCount": 3,
+          "narrowEmptyRegionCount": 1,
+          "recoverableGapRegionCount": 4,
+          "recoverableGapCells": 19,
+          "emptyCellsCrossedByExitRays": 7,
+          "largestEmptyComponent": 7,
+          "largeGapCellCount": 13,
+          "largeGapThreshold": 4,
+          "maximumInteriorEmptyRegion": 1,
+          "deviceCount": 0,
+          "deviceReservedCells": 0,
+          "deviceReservedIntersections": 0
+        },
+        "dependency": {
+          "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+          "edgeCount": 8,
+          "edges": [
+            {
+              "blockedArrow": "h12-02",
+              "blockingArrow": "h12-backbone-a"
+            },
+            {
+              "blockedArrow": "h12-07",
+              "blockingArrow": "h12-04"
+            },
+            {
+              "blockedArrow": "h12-07",
+              "blockingArrow": "h12-09"
+            },
+            {
+              "blockedArrow": "h12-08",
+              "blockingArrow": "h12-03"
+            },
+            {
+              "blockedArrow": "h12-08",
+              "blockingArrow": "h12-05"
+            },
+            {
+              "blockedArrow": "h12-08",
+              "blockingArrow": "h12-06"
+            },
+            {
+              "blockedArrow": "h12-08",
+              "blockingArrow": "h12-07"
+            },
+            {
+              "blockedArrow": "h12-09",
+              "blockingArrow": "h12-05"
+            }
+          ],
+          "fanIn": {
+            "0": 5,
+            "1": 2,
+            "2": 1,
+            "4": 1
+          },
+          "fanOut": {
+            "0": 2,
+            "1": 6,
+            "2": 1
+          },
+          "arrowsWithMultipleBlockers": 2,
+          "arrowsUnlockingMultiple": 1,
+          "dependencyDepth": 3,
+          "hasCycle": false,
+          "topologicallyOrderedArrowCount": 9,
+          "dependencyDepthFraction": 0.333,
+          "crossRegionDependencyLinks": 5,
+          "components": [
+            2,
+            7
+          ],
+          "componentCount": 2,
+          "perArrow": {
+            "h12-backbone-a": {
+              "blockers": [],
+              "unlocks": [
+                "h12-02"
+              ],
+              "depth": 1
+            },
+            "h12-02": {
+              "blockers": [
+                "h12-backbone-a"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "h12-03": {
+              "blockers": [],
+              "unlocks": [
+                "h12-08"
+              ],
+              "depth": 1
+            },
+            "h12-04": {
+              "blockers": [],
+              "unlocks": [
+                "h12-07"
+              ],
+              "depth": 2
+            },
+            "h12-05": {
+              "blockers": [],
+              "unlocks": [
+                "h12-08",
+                "h12-09"
+              ],
+              "depth": 3
+            },
+            "h12-06": {
+              "blockers": [],
+              "unlocks": [
+                "h12-08"
+              ],
+              "depth": 1
+            },
+            "h12-07": {
+              "blockers": [
+                "h12-04",
+                "h12-09"
+              ],
+              "unlocks": [
+                "h12-08"
+              ],
+              "depth": 1
+            },
+            "h12-08": {
+              "blockers": [
+                "h12-03",
+                "h12-05",
+                "h12-06",
+                "h12-07"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "h12-09": {
+              "blockers": [
+                "h12-05"
+              ],
+              "unlocks": [
+                "h12-07"
+              ],
+              "depth": 2
+            }
+          }
+        }
+      },
+      "authoringProof": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "arrowCount": 9,
+        "initialLegalMoves": [
+          "h12-backbone-a",
+          "h12-03",
+          "h12-04",
+          "h12-05",
+          "h12-06"
+        ],
+        "witness": [
+          {
+            "arrowId": "h12-03",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 1
+          },
+          {
+            "arrowId": "h12-04",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 2
+          },
+          {
+            "arrowId": "h12-05",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 3
+          },
+          {
+            "arrowId": "h12-06",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 4
+          },
+          {
+            "arrowId": "h12-09",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 5
+          },
+          {
+            "arrowId": "h12-07",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 6
+          },
+          {
+            "arrowId": "h12-08",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 7
+          },
+          {
+            "arrowId": "h12-backbone-a",
+            "outcome": "absorbed",
+            "portals": [],
+            "removalsAfter": 8
+          },
+          {
+            "arrowId": "h12-02",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 9
+          }
+        ],
+        "countdownUnlocks": [],
+        "portalInteractions": [],
+        "absorptionArrows": [
+          "h12-backbone-a"
+        ],
+        "assumptions": [
+          "Each successful action removes exactly one complete arrow.",
+          "Remaining arrows and active countdown blockers are the only removable solid obstacles.",
+          "Arrow routes, holes, and reciprocal portal endpoints are static and deterministic.",
+          "Removing arrows cannot redirect travel or introduce an obstacle; countdown values only decrease.",
+          "Every witness step was replayed through simulateLabMove and transitionLab.",
+          "The simulator constructs each arrow route from frozen puzzle geometry and static device definitions before checking removable obstacles."
+        ]
+      }
+    },
+    {
+      "level": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "source": "docs/round17d-candidates/level-14/device-first-weave.json",
+      "constructionMethod": "Countdown position and route reserved first; a witness-preserving multi-region route field was packed around it.",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowsBefore": 12,
+      "arrowsAfter": 8,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousGeometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "finalGeometryFingerprint": "642789920b52bbcc52c5ffc6938f6318618a3d6cca01961e2562160746eb5775",
+      "previousCatalogContentFingerprint": "07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3",
+      "finalCatalogContentFingerprint": "3a07ec6ea18b13cea19ae95e7c72e74cd2c995a2f84c614359defb2cf6ce9e11",
+      "devicesBefore": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "devicesAfter": [
+        {
+          "id": "count-17d",
+          "kind": "countdown",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "initialCount": 3
+        }
+      ],
+      "proofMethod": "exact-reachable-state-enumeration-and-monotonic-witness-replay",
+      "witness": [
+        "r14-01",
+        "r14-02",
+        "r14-03",
+        "h14-blocked-route",
+        "r14-04",
+        "r14-05",
+        "r14-06",
+        "r14-07"
+      ],
+      "changedRoutes": {
+        "unchanged": [],
+        "modified": [
+          "r14-01",
+          "r14-02",
+          "r14-03",
+          "r14-04",
+          "r14-05",
+          "r14-06",
+          "r14-07"
+        ],
+        "added": [
+          "h14-blocked-route"
+        ],
+        "removed": [
+          "r14-08",
+          "r14-09",
+          "r14-10",
+          "r14-11",
+          "r14-12"
+        ]
+      },
+      "authoringQuality": {
+        "routeMetrics": {
+          "board": [
+            8,
+            8
+          ],
+          "arrowCount": 8,
+          "spaceUse": {
+            "board": [
+              8,
+              8
+            ],
+            "arrowCount": 8,
+            "totalSegments": 23,
+            "totalRouteLength": 25.485,
+            "routeLengthDistribution": [
+              1,
+              2,
+              2.414,
+              2.414,
+              3,
+              4.414,
+              4.828,
+              5.414
+            ],
+            "routeLengthBands": {
+              "short": 5,
+              "medium": 3,
+              "long": 0
+            },
+            "turnDistribution": {
+              "two-to-three-turns": 3,
+              "one-turn": 4,
+              "straight": 1
+            },
+            "segmentsByDirection": {
+              "horizontal": 9,
+              "vertical": 8,
+              "diagonal": 6
+            },
+            "straightArrowCount": 1,
+            "occupiedIntersections": 31,
+            "usableIntersections": 81,
+            "occupiedUsableIntersections": 31,
+            "unoccupiedUsableIntersections": 50,
+            "unoccupiedIntersectionComponents": 1,
+            "intersectionOccupancy": 0.3827,
+            "occupiedCells": 18,
+            "availableCells": 64,
+            "cellCoverage": 0.2813,
+            "usableCellCoverage": 0.2813,
+            "adjacentEmptyCellCoverage": 0.5435,
+            "emptyCellCount": 46,
+            "emptyComponentCount": 3,
+            "emptyComponentSizes": [
+              44,
+              1,
+              1
+            ],
+            "emptyRegions": [
+              {
+                "size": 44,
+                "cells": [
+                  "0:0",
+                  "0:1",
+                  "0:2",
+                  "0:3",
+                  "0:4",
+                  "0:5",
+                  "0:6",
+                  "0:7",
+                  "1:1",
+                  "1:4",
+                  "1:5",
+                  "1:6",
+                  "1:7",
+                  "2:4",
+                  "2:6",
+                  "2:7",
+                  "3:0",
+                  "3:1",
+                  "3:5",
+                  "3:7",
+                  "4:0",
+                  "4:1",
+                  "4:5",
+                  "4:7",
+                  "5:0",
+                  "5:2",
+                  "5:5",
+                  "5:6",
+                  "5:7",
+                  "6:0",
+                  "6:1",
+                  "6:2",
+                  "6:3",
+                  "6:5",
+                  "6:6",
+                  "6:7",
+                  "7:0",
+                  "7:1",
+                  "7:2",
+                  "7:3",
+                  "7:4",
+                  "7:5",
+                  "7:6",
+                  "7:7"
+                ],
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 8,
+                  "height": 8
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h14-blocked-route",
+                  "r14-01",
+                  "r14-02",
+                  "r14-03",
+                  "r14-04",
+                  "r14-05",
+                  "r14-06",
+                  "r14-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "r14-01",
+                  "r14-03",
+                  "r14-04",
+                  "r14-05",
+                  "r14-06",
+                  "r14-07"
+                ],
+                "exitRayArrowIds": [
+                  "h14-blocked-route",
+                  "r14-01",
+                  "r14-02",
+                  "r14-02",
+                  "r14-03",
+                  "r14-03",
+                  "r14-03",
+                  "r14-04",
+                  "r14-04",
+                  "r14-04",
+                  "r14-04",
+                  "r14-05",
+                  "r14-05",
+                  "r14-05",
+                  "r14-05",
+                  "r14-06",
+                  "r14-06",
+                  "r14-06",
+                  "r14-07",
+                  "r14-07"
+                ],
+                "exitRayCells": [
+                  "0:0",
+                  "0:3",
+                  "1:4",
+                  "1:5",
+                  "1:6",
+                  "1:7",
+                  "3:1",
+                  "4:1",
+                  "4:5",
+                  "5:6",
+                  "6:0",
+                  "6:1",
+                  "6:3",
+                  "6:5",
+                  "6:6",
+                  "6:7",
+                  "7:1",
+                  "7:3"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "2:2"
+                ],
+                "bounds": {
+                  "x": 2,
+                  "y": 2,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "r14-01",
+                  "r14-04",
+                  "r14-05"
+                ],
+                "bendAdjacentArrowIds": [
+                  "r14-01"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              },
+              {
+                "size": 1,
+                "cells": [
+                  "3:3"
+                ],
+                "bounds": {
+                  "x": 3,
+                  "y": 3,
+                  "width": 1,
+                  "height": 1
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "r14-01",
+                  "r14-02",
+                  "r14-03"
+                ],
+                "bendAdjacentArrowIds": [
+                  "r14-01",
+                  "r14-02",
+                  "r14-03"
+                ],
+                "exitRayArrowIds": [],
+                "exitRayCells": [],
+                "intersectsDynamicExitRay": false,
+                "recoverableOpportunity": false
+              }
+            ],
+            "interiorEmptyRegionCount": 2,
+            "narrowEmptyRegionCount": 0,
+            "recoverableGapRegionCount": 1,
+            "recoverableGapCells": 44,
+            "emptyCellsCrossedByExitRays": 18,
+            "largestEmptyComponent": 44,
+            "largeGapCellCount": 44,
+            "largeGapThreshold": 4,
+            "maximumInteriorEmptyRegion": 1,
+            "deviceCount": 0,
+            "deviceReservedCells": 0,
+            "deviceReservedIntersections": 0
+          },
+          "totalRouteLength": 25.485,
+          "routeLengths": [
+            1,
+            2,
+            2.414,
+            2.414,
+            3,
+            4.414,
+            4.828,
+            5.414
+          ],
+          "routeLengthBands": {
+            "short": 5,
+            "medium": 3,
+            "long": 0
+          },
+          "averageRouteLength": 3.186,
+          "medianRouteLength": 2.414,
+          "shortestRoute": 1,
+          "longestRoute": 5.414213562373095,
+          "turns": {
+            "total": 12,
+            "average": 1.5,
+            "distribution": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              2,
+              3,
+              3
+            ]
+          },
+          "segmentCount": 23,
+          "segmentDirections": {
+            "E": 7,
+            "SE": 1,
+            "S": 5,
+            "SW": 1,
+            "W": 2,
+            "NW": 2,
+            "N": 3,
+            "NE": 2
+          },
+          "exitDirections": {
+            "NE": 1,
+            "E": 2,
+            "SE": 1,
+            "S": 2,
+            "NW": 1,
+            "W": 1
+          },
+          "segmentDirectionEntropy": 2.697,
+          "segmentDirectionUniformity": 0.899,
+          "tailRegions": {
+            "0:0": 2,
+            "0:1": 2,
+            "1:0": 1,
+            "1:1": 2,
+            "1:2": 1
+          },
+          "headRegions": {
+            "0:0": 1,
+            "0:1": 1,
+            "1:0": 1,
+            "1:1": 1,
+            "1:2": 1,
+            "2:0": 1,
+            "2:1": 2
+          },
+          "occupiedIntersections": 31,
+          "intersectionCoverage": 0.3827,
+          "sampledOccupiedCells": 32,
+          "cellCoverage": 0.5,
+          "spatiallyCoveredRegions3x3": 8,
+          "emptyRegions4x4": 2,
+          "routesCrossingRegionCounts": {
+            "r14-01": 4,
+            "r14-02": 2,
+            "r14-03": 4,
+            "r14-04": 2,
+            "r14-05": 2,
+            "r14-06": 2,
+            "r14-07": 1,
+            "h14-blocked-route": 1
+          },
+          "interleavedPairs": 3,
+          "interleavedPairsPerArrow": 0.375,
+          "distinctNeighborPairs": 12,
+          "meanDistinctNeighborsPerArrow": 3,
+          "closeSegmentContacts": 60,
+          "parallelContacts": 20,
+          "bendAssociatedContacts": 50,
+          "neighborIdsByArrow": {
+            "r14-01": [
+              "r14-02",
+              "r14-03",
+              "r14-04",
+              "r14-05"
+            ],
+            "r14-02": [
+              "r14-01",
+              "r14-03",
+              "r14-06",
+              "r14-07"
+            ],
+            "r14-03": [
+              "r14-01",
+              "r14-02",
+              "r14-04",
+              "r14-06",
+              "r14-07"
+            ],
+            "r14-04": [
+              "r14-01",
+              "r14-03",
+              "r14-05"
+            ],
+            "r14-05": [
+              "h14-blocked-route",
+              "r14-01",
+              "r14-04"
+            ],
+            "r14-06": [
+              "r14-02",
+              "r14-03"
+            ],
+            "r14-07": [
+              "r14-02",
+              "r14-03"
+            ],
+            "h14-blocked-route": [
+              "r14-05"
+            ]
+          },
+          "existingMetricBlockerLinks": 3,
+          "existingMetricDependencyDepth": 2,
+          "occupancyRatio": 0.3982,
+          "adjacentGridPathRatio": 0.3952
+        },
+        "spaceUse": {
+          "board": [
+            8,
+            8
+          ],
+          "arrowCount": 8,
+          "totalSegments": 23,
+          "totalRouteLength": 25.485,
+          "routeLengthDistribution": [
+            1,
+            2,
+            2.414,
+            2.414,
+            3,
+            4.414,
+            4.828,
+            5.414
+          ],
+          "routeLengthBands": {
+            "short": 5,
+            "medium": 3,
+            "long": 0
+          },
+          "turnDistribution": {
+            "two-to-three-turns": 3,
+            "one-turn": 4,
+            "straight": 1
+          },
+          "segmentsByDirection": {
+            "horizontal": 9,
+            "vertical": 8,
+            "diagonal": 6
+          },
+          "straightArrowCount": 1,
+          "occupiedIntersections": 31,
+          "usableIntersections": 81,
+          "occupiedUsableIntersections": 31,
+          "unoccupiedUsableIntersections": 50,
+          "unoccupiedIntersectionComponents": 1,
+          "intersectionOccupancy": 0.3827,
+          "occupiedCells": 18,
+          "availableCells": 64,
+          "cellCoverage": 0.2813,
+          "usableCellCoverage": 0.2813,
+          "adjacentEmptyCellCoverage": 0.5435,
+          "emptyCellCount": 46,
+          "emptyComponentCount": 3,
+          "emptyComponentSizes": [
+            44,
+            1,
+            1
+          ],
+          "emptyRegions": [
+            {
+              "size": 44,
+              "cells": [
+                "0:0",
+                "0:1",
+                "0:2",
+                "0:3",
+                "0:4",
+                "0:5",
+                "0:6",
+                "0:7",
+                "1:1",
+                "1:4",
+                "1:5",
+                "1:6",
+                "1:7",
+                "2:4",
+                "2:6",
+                "2:7",
+                "3:0",
+                "3:1",
+                "3:5",
+                "3:7",
+                "4:0",
+                "4:1",
+                "4:5",
+                "4:7",
+                "5:0",
+                "5:2",
+                "5:5",
+                "5:6",
+                "5:7",
+                "6:0",
+                "6:1",
+                "6:2",
+                "6:3",
+                "6:5",
+                "6:6",
+                "6:7",
+                "7:0",
+                "7:1",
+                "7:2",
+                "7:3",
+                "7:4",
+                "7:5",
+                "7:6",
+                "7:7"
+              ],
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 8,
+                "height": 8
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h14-blocked-route",
+                "r14-01",
+                "r14-02",
+                "r14-03",
+                "r14-04",
+                "r14-05",
+                "r14-06",
+                "r14-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "r14-01",
+                "r14-03",
+                "r14-04",
+                "r14-05",
+                "r14-06",
+                "r14-07"
+              ],
+              "exitRayArrowIds": [
+                "h14-blocked-route",
+                "r14-01",
+                "r14-02",
+                "r14-02",
+                "r14-03",
+                "r14-03",
+                "r14-03",
+                "r14-04",
+                "r14-04",
+                "r14-04",
+                "r14-04",
+                "r14-05",
+                "r14-05",
+                "r14-05",
+                "r14-05",
+                "r14-06",
+                "r14-06",
+                "r14-06",
+                "r14-07",
+                "r14-07"
+              ],
+              "exitRayCells": [
+                "0:0",
+                "0:3",
+                "1:4",
+                "1:5",
+                "1:6",
+                "1:7",
+                "3:1",
+                "4:1",
+                "4:5",
+                "5:6",
+                "6:0",
+                "6:1",
+                "6:3",
+                "6:5",
+                "6:6",
+                "6:7",
+                "7:1",
+                "7:3"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 1,
+              "cells": [
+                "2:2"
+              ],
+              "bounds": {
+                "x": 2,
+                "y": 2,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "r14-01",
+                "r14-04",
+                "r14-05"
+              ],
+              "bendAdjacentArrowIds": [
+                "r14-01"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            },
+            {
+              "size": 1,
+              "cells": [
+                "3:3"
+              ],
+              "bounds": {
+                "x": 3,
+                "y": 3,
+                "width": 1,
+                "height": 1
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "r14-01",
+                "r14-02",
+                "r14-03"
+              ],
+              "bendAdjacentArrowIds": [
+                "r14-01",
+                "r14-02",
+                "r14-03"
+              ],
+              "exitRayArrowIds": [],
+              "exitRayCells": [],
+              "intersectsDynamicExitRay": false,
+              "recoverableOpportunity": false
+            }
+          ],
+          "interiorEmptyRegionCount": 2,
+          "narrowEmptyRegionCount": 0,
+          "recoverableGapRegionCount": 1,
+          "recoverableGapCells": 44,
+          "emptyCellsCrossedByExitRays": 18,
+          "largestEmptyComponent": 44,
+          "largeGapCellCount": 44,
+          "largeGapThreshold": 4,
+          "maximumInteriorEmptyRegion": 1,
+          "deviceCount": 0,
+          "deviceReservedCells": 0,
+          "deviceReservedIntersections": 0
+        },
+        "dependency": {
+          "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+          "edgeCount": 3,
+          "edges": [
+            {
+              "blockedArrow": "r14-05",
+              "blockingArrow": "r14-01"
+            },
+            {
+              "blockedArrow": "r14-07",
+              "blockingArrow": "r14-03"
+            },
+            {
+              "blockedArrow": "r14-07",
+              "blockingArrow": "r14-04"
+            }
+          ],
+          "fanIn": {
+            "0": 6,
+            "1": 1,
+            "2": 1
+          },
+          "fanOut": {
+            "0": 5,
+            "1": 3
+          },
+          "arrowsWithMultipleBlockers": 1,
+          "arrowsUnlockingMultiple": 0,
+          "dependencyDepth": 1,
+          "hasCycle": false,
+          "topologicallyOrderedArrowCount": 8,
+          "dependencyDepthFraction": 0.125,
+          "crossRegionDependencyLinks": 2,
+          "components": [
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "componentCount": 5,
+          "perArrow": {
+            "r14-01": {
+              "blockers": [],
+              "unlocks": [
+                "r14-05"
+              ],
+              "depth": 1
+            },
+            "r14-02": {
+              "blockers": [],
+              "unlocks": [],
+              "depth": 0
+            },
+            "r14-03": {
+              "blockers": [],
+              "unlocks": [
+                "r14-07"
+              ],
+              "depth": 1
+            },
+            "r14-04": {
+              "blockers": [],
+              "unlocks": [
+                "r14-07"
+              ],
+              "depth": 1
+            },
+            "r14-05": {
+              "blockers": [
+                "r14-01"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "r14-06": {
+              "blockers": [],
+              "unlocks": [],
+              "depth": 0
+            },
+            "r14-07": {
+              "blockers": [
+                "r14-03",
+                "r14-04"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "h14-blocked-route": {
+              "blockers": [],
+              "unlocks": [],
+              "depth": 0
+            }
+          }
+        }
+      },
+      "authoringProof": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "arrowCount": 8,
+        "initialLegalMoves": [
+          "r14-01",
+          "r14-02",
+          "r14-03",
+          "r14-04",
+          "r14-06"
+        ],
+        "witness": [
+          {
+            "arrowId": "r14-01",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 1
+          },
+          {
+            "arrowId": "r14-02",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 2
+          },
+          {
+            "arrowId": "r14-03",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 3
+          },
+          {
+            "arrowId": "h14-blocked-route",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 4
+          },
+          {
+            "arrowId": "r14-04",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 5
+          },
+          {
+            "arrowId": "r14-05",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 6
+          },
+          {
+            "arrowId": "r14-06",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 7
+          },
+          {
+            "arrowId": "r14-07",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 8
+          }
+        ],
+        "countdownUnlocks": [
+          {
+            "id": "count-17d",
+            "initial": 3,
+            "afterSuccessfulRemovals": 3
+          }
+        ],
+        "portalInteractions": [],
+        "absorptionArrows": [],
+        "assumptions": [
+          "Each successful action removes exactly one complete arrow.",
+          "Remaining arrows and active countdown blockers are the only removable solid obstacles.",
+          "Arrow routes, holes, and reciprocal portal endpoints are static and deterministic.",
+          "Removing arrows cannot redirect travel or introduce an obstacle; countdown values only decrease.",
+          "Every witness step was replayed through simulateLabMove and transitionLab.",
+          "The simulator constructs each arrow route from frozen puzzle geometry and static device definitions before checking removable obstacles."
+        ]
+      }
+    },
+    {
+      "level": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "source": "docs/round17d-candidates/level-16/device-first-weave.json",
+      "constructionMethod": "Reciprocal portal pair and portal-seeking backbone fixed first; a witness-preserving multi-region route field was packed around it.",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowsBefore": 12,
+      "arrowsAfter": 8,
+      "contentVersionBefore": 1,
+      "contentVersionAfter": 2,
+      "previousGeometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "finalGeometryFingerprint": "93c163d2273604f75ccd484aa9dca174247eac3efa55e5049e9f2c0a4653a32f",
+      "previousCatalogContentFingerprint": "a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745",
+      "finalCatalogContentFingerprint": "308a902193894813f30ebe27bf9ffcb98074c10c894742dd0c0e36d65f692164",
+      "devicesBefore": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "devicesAfter": [
+        {
+          "id": "P-17d",
+          "kind": "portal",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "partner": "Q-17d"
+        },
+        {
+          "id": "Q-17d",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 6
+          },
+          "partner": "P-17d"
+        }
+      ],
+      "proofMethod": "exact-reachable-state-enumeration-and-monotonic-witness-replay",
+      "witness": [
+        "r16-01",
+        "r16-02",
+        "r16-03",
+        "r16-04",
+        "r16-05",
+        "r16-06",
+        "r16-07",
+        "h16-portal-route"
+      ],
+      "changedRoutes": {
+        "unchanged": [],
+        "modified": [
+          "r16-01",
+          "r16-02",
+          "r16-03",
+          "r16-04",
+          "r16-05",
+          "r16-06",
+          "r16-07"
+        ],
+        "added": [
+          "h16-portal-route"
+        ],
+        "removed": [
+          "r16-08",
+          "r16-09",
+          "r16-10",
+          "r16-11",
+          "r16-12"
+        ]
+      },
+      "authoringQuality": {
+        "routeMetrics": {
+          "board": [
+            8,
+            8
+          ],
+          "arrowCount": 8,
+          "spaceUse": {
+            "board": [
+              8,
+              8
+            ],
+            "arrowCount": 8,
+            "totalSegments": 27,
+            "totalRouteLength": 31.142,
+            "routeLengthDistribution": [
+              2,
+              2,
+              2,
+              3,
+              4.828,
+              5.243,
+              5.828,
+              6.243
+            ],
+            "routeLengthBands": {
+              "short": 4,
+              "medium": 4,
+              "long": 0
+            },
+            "turnDistribution": {
+              "two-to-three-turns": 4,
+              "four-plus-turns": 1,
+              "straight": 1,
+              "one-turn": 2
+            },
+            "segmentsByDirection": {
+              "horizontal": 10,
+              "vertical": 7,
+              "diagonal": 10
+            },
+            "straightArrowCount": 1,
+            "occupiedIntersections": 35,
+            "usableIntersections": 81,
+            "occupiedUsableIntersections": 35,
+            "unoccupiedUsableIntersections": 46,
+            "unoccupiedIntersectionComponents": 2,
+            "intersectionOccupancy": 0.4321,
+            "occupiedCells": 23,
+            "availableCells": 64,
+            "cellCoverage": 0.3594,
+            "usableCellCoverage": 0.3594,
+            "adjacentEmptyCellCoverage": 0.7317,
+            "emptyCellCount": 41,
+            "emptyComponentCount": 3,
+            "emptyComponentSizes": [
+              29,
+              8,
+              4
+            ],
+            "emptyRegions": [
+              {
+                "size": 29,
+                "cells": [
+                  "0:0",
+                  "0:1",
+                  "0:2",
+                  "1:0",
+                  "1:2",
+                  "2:0",
+                  "2:1",
+                  "2:2",
+                  "3:0",
+                  "3:1",
+                  "4:0",
+                  "4:1",
+                  "4:2",
+                  "5:0",
+                  "5:3",
+                  "5:4",
+                  "6:0",
+                  "6:1",
+                  "6:2",
+                  "6:3",
+                  "6:5",
+                  "6:6",
+                  "6:7",
+                  "7:0",
+                  "7:3",
+                  "7:4",
+                  "7:5",
+                  "7:6",
+                  "7:7"
+                ],
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 8,
+                  "height": 8
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "h16-portal-route",
+                  "r16-02",
+                  "r16-03",
+                  "r16-04",
+                  "r16-05",
+                  "r16-06",
+                  "r16-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "h16-portal-route",
+                  "r16-02",
+                  "r16-03",
+                  "r16-04"
+                ],
+                "exitRayArrowIds": [
+                  "h16-portal-route",
+                  "h16-portal-route",
+                  "h16-portal-route",
+                  "h16-portal-route",
+                  "r16-02",
+                  "r16-03",
+                  "r16-04",
+                  "r16-04",
+                  "r16-06",
+                  "r16-06",
+                  "r16-06",
+                  "r16-06",
+                  "r16-06",
+                  "r16-07",
+                  "r16-07"
+                ],
+                "exitRayCells": [
+                  "0:2",
+                  "2:1",
+                  "3:1",
+                  "4:1",
+                  "5:4",
+                  "6:1",
+                  "6:7",
+                  "7:3",
+                  "7:4",
+                  "7:5",
+                  "7:6",
+                  "7:7"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 4,
+                "cells": [
+                  "1:4",
+                  "2:4",
+                  "3:3",
+                  "3:4"
+                ],
+                "bounds": {
+                  "x": 1,
+                  "y": 3,
+                  "width": 3,
+                  "height": 2
+                },
+                "touchesBoundary": false,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "r16-01",
+                  "r16-03",
+                  "r16-04",
+                  "r16-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "r16-01",
+                  "r16-03",
+                  "r16-04"
+                ],
+                "exitRayArrowIds": [
+                  "r16-07",
+                  "r16-07",
+                  "r16-07"
+                ],
+                "exitRayCells": [
+                  "1:4",
+                  "2:4",
+                  "3:4"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              },
+              {
+                "size": 8,
+                "cells": [
+                  "0:5",
+                  "0:6",
+                  "0:7",
+                  "1:6",
+                  "1:7",
+                  "2:7",
+                  "3:6",
+                  "3:7"
+                ],
+                "bounds": {
+                  "x": 0,
+                  "y": 5,
+                  "width": 4,
+                  "height": 3
+                },
+                "touchesBoundary": true,
+                "narrowCorridor": false,
+                "adjacentArrowIds": [
+                  "r16-01",
+                  "r16-02",
+                  "r16-05",
+                  "r16-07"
+                ],
+                "bendAdjacentArrowIds": [
+                  "r16-02"
+                ],
+                "exitRayArrowIds": [
+                  "r16-01",
+                  "r16-05",
+                  "r16-05",
+                  "r16-05",
+                  "r16-05"
+                ],
+                "exitRayCells": [
+                  "0:7",
+                  "1:7",
+                  "2:7",
+                  "3:7"
+                ],
+                "intersectsDynamicExitRay": true,
+                "recoverableOpportunity": true
+              }
+            ],
+            "interiorEmptyRegionCount": 1,
+            "narrowEmptyRegionCount": 0,
+            "recoverableGapRegionCount": 3,
+            "recoverableGapCells": 41,
+            "emptyCellsCrossedByExitRays": 19,
+            "largestEmptyComponent": 29,
+            "largeGapCellCount": 41,
+            "largeGapThreshold": 4,
+            "maximumInteriorEmptyRegion": 4,
+            "deviceCount": 0,
+            "deviceReservedCells": 0,
+            "deviceReservedIntersections": 0
+          },
+          "totalRouteLength": 31.142,
+          "routeLengths": [
+            2,
+            2,
+            2,
+            3,
+            4.828,
+            5.243,
+            5.828,
+            6.243
+          ],
+          "routeLengthBands": {
+            "short": 4,
+            "medium": 4,
+            "long": 0
+          },
+          "averageRouteLength": 3.893,
+          "medianRouteLength": 3,
+          "shortestRoute": 2,
+          "longestRoute": 6.242640687119285,
+          "turns": {
+            "total": 15,
+            "average": 1.875,
+            "distribution": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              2,
+              3,
+              4
+            ]
+          },
+          "segmentCount": 27,
+          "segmentDirections": {
+            "E": 6,
+            "SE": 2,
+            "S": 5,
+            "SW": 6,
+            "W": 4,
+            "NW": 1,
+            "N": 2,
+            "NE": 1
+          },
+          "exitDirections": {
+            "SW": 1,
+            "SE": 1,
+            "NW": 1,
+            "E": 3,
+            "W": 1,
+            "S": 1
+          },
+          "segmentDirectionEntropy": 2.732,
+          "segmentDirectionUniformity": 0.911,
+          "tailRegions": {
+            "0:0": 1,
+            "0:1": 1,
+            "0:2": 1,
+            "1:0": 2,
+            "2:0": 1,
+            "2:1": 1,
+            "2:2": 1
+          },
+          "headRegions": {
+            "0:0": 1,
+            "0:1": 2,
+            "0:2": 1,
+            "1:1": 1,
+            "1:2": 1,
+            "2:1": 1,
+            "2:2": 1
+          },
+          "occupiedIntersections": 35,
+          "intersectionCoverage": 0.4321,
+          "sampledOccupiedCells": 38,
+          "cellCoverage": 0.5938,
+          "spatiallyCoveredRegions3x3": 9,
+          "emptyRegions4x4": 0,
+          "routesCrossingRegionCounts": {
+            "r16-01": 4,
+            "r16-02": 4,
+            "r16-03": 3,
+            "r16-04": 4,
+            "r16-05": 2,
+            "r16-06": 2,
+            "r16-07": 1,
+            "h16-portal-route": 1
+          },
+          "interleavedPairs": 3,
+          "interleavedPairsPerArrow": 0.375,
+          "distinctNeighborPairs": 13,
+          "meanDistinctNeighborsPerArrow": 3.25,
+          "closeSegmentContacts": 61,
+          "parallelContacts": 19,
+          "bendAssociatedContacts": 53,
+          "neighborIdsByArrow": {
+            "r16-01": [
+              "r16-02",
+              "r16-03",
+              "r16-04",
+              "r16-05",
+              "r16-07"
+            ],
+            "r16-02": [
+              "r16-01",
+              "r16-04",
+              "r16-05",
+              "r16-06"
+            ],
+            "r16-03": [
+              "h16-portal-route",
+              "r16-01",
+              "r16-04",
+              "r16-07"
+            ],
+            "r16-04": [
+              "r16-01",
+              "r16-02",
+              "r16-03",
+              "r16-06"
+            ],
+            "r16-05": [
+              "r16-01",
+              "r16-02"
+            ],
+            "r16-06": [
+              "r16-02",
+              "r16-04"
+            ],
+            "r16-07": [
+              "h16-portal-route",
+              "r16-01",
+              "r16-03"
+            ],
+            "h16-portal-route": [
+              "r16-03",
+              "r16-07"
+            ]
+          },
+          "existingMetricBlockerLinks": 7,
+          "existingMetricDependencyDepth": 3,
+          "occupancyRatio": 0.4866,
+          "adjacentGridPathRatio": 0.3422
+        },
+        "spaceUse": {
+          "board": [
+            8,
+            8
+          ],
+          "arrowCount": 8,
+          "totalSegments": 27,
+          "totalRouteLength": 31.142,
+          "routeLengthDistribution": [
+            2,
+            2,
+            2,
+            3,
+            4.828,
+            5.243,
+            5.828,
+            6.243
+          ],
+          "routeLengthBands": {
+            "short": 4,
+            "medium": 4,
+            "long": 0
+          },
+          "turnDistribution": {
+            "two-to-three-turns": 4,
+            "four-plus-turns": 1,
+            "straight": 1,
+            "one-turn": 2
+          },
+          "segmentsByDirection": {
+            "horizontal": 10,
+            "vertical": 7,
+            "diagonal": 10
+          },
+          "straightArrowCount": 1,
+          "occupiedIntersections": 35,
+          "usableIntersections": 81,
+          "occupiedUsableIntersections": 35,
+          "unoccupiedUsableIntersections": 46,
+          "unoccupiedIntersectionComponents": 2,
+          "intersectionOccupancy": 0.4321,
+          "occupiedCells": 23,
+          "availableCells": 64,
+          "cellCoverage": 0.3594,
+          "usableCellCoverage": 0.3594,
+          "adjacentEmptyCellCoverage": 0.7317,
+          "emptyCellCount": 41,
+          "emptyComponentCount": 3,
+          "emptyComponentSizes": [
+            29,
+            8,
+            4
+          ],
+          "emptyRegions": [
+            {
+              "size": 29,
+              "cells": [
+                "0:0",
+                "0:1",
+                "0:2",
+                "1:0",
+                "1:2",
+                "2:0",
+                "2:1",
+                "2:2",
+                "3:0",
+                "3:1",
+                "4:0",
+                "4:1",
+                "4:2",
+                "5:0",
+                "5:3",
+                "5:4",
+                "6:0",
+                "6:1",
+                "6:2",
+                "6:3",
+                "6:5",
+                "6:6",
+                "6:7",
+                "7:0",
+                "7:3",
+                "7:4",
+                "7:5",
+                "7:6",
+                "7:7"
+              ],
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 8,
+                "height": 8
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "h16-portal-route",
+                "r16-02",
+                "r16-03",
+                "r16-04",
+                "r16-05",
+                "r16-06",
+                "r16-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "h16-portal-route",
+                "r16-02",
+                "r16-03",
+                "r16-04"
+              ],
+              "exitRayArrowIds": [
+                "h16-portal-route",
+                "h16-portal-route",
+                "h16-portal-route",
+                "h16-portal-route",
+                "r16-02",
+                "r16-03",
+                "r16-04",
+                "r16-04",
+                "r16-06",
+                "r16-06",
+                "r16-06",
+                "r16-06",
+                "r16-06",
+                "r16-07",
+                "r16-07"
+              ],
+              "exitRayCells": [
+                "0:2",
+                "2:1",
+                "3:1",
+                "4:1",
+                "5:4",
+                "6:1",
+                "6:7",
+                "7:3",
+                "7:4",
+                "7:5",
+                "7:6",
+                "7:7"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 4,
+              "cells": [
+                "1:4",
+                "2:4",
+                "3:3",
+                "3:4"
+              ],
+              "bounds": {
+                "x": 1,
+                "y": 3,
+                "width": 3,
+                "height": 2
+              },
+              "touchesBoundary": false,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "r16-01",
+                "r16-03",
+                "r16-04",
+                "r16-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "r16-01",
+                "r16-03",
+                "r16-04"
+              ],
+              "exitRayArrowIds": [
+                "r16-07",
+                "r16-07",
+                "r16-07"
+              ],
+              "exitRayCells": [
+                "1:4",
+                "2:4",
+                "3:4"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            },
+            {
+              "size": 8,
+              "cells": [
+                "0:5",
+                "0:6",
+                "0:7",
+                "1:6",
+                "1:7",
+                "2:7",
+                "3:6",
+                "3:7"
+              ],
+              "bounds": {
+                "x": 0,
+                "y": 5,
+                "width": 4,
+                "height": 3
+              },
+              "touchesBoundary": true,
+              "narrowCorridor": false,
+              "adjacentArrowIds": [
+                "r16-01",
+                "r16-02",
+                "r16-05",
+                "r16-07"
+              ],
+              "bendAdjacentArrowIds": [
+                "r16-02"
+              ],
+              "exitRayArrowIds": [
+                "r16-01",
+                "r16-05",
+                "r16-05",
+                "r16-05",
+                "r16-05"
+              ],
+              "exitRayCells": [
+                "0:7",
+                "1:7",
+                "2:7",
+                "3:7"
+              ],
+              "intersectsDynamicExitRay": true,
+              "recoverableOpportunity": true
+            }
+          ],
+          "interiorEmptyRegionCount": 1,
+          "narrowEmptyRegionCount": 0,
+          "recoverableGapRegionCount": 3,
+          "recoverableGapCells": 41,
+          "emptyCellsCrossedByExitRays": 19,
+          "largestEmptyComponent": 29,
+          "largeGapCellCount": 41,
+          "largeGapThreshold": 4,
+          "maximumInteriorEmptyRegion": 4,
+          "deviceCount": 0,
+          "deviceReservedCells": 0,
+          "deviceReservedIntersections": 0
+        },
+        "dependency": {
+          "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+          "edgeCount": 5,
+          "edges": [
+            {
+              "blockedArrow": "r16-04",
+              "blockingArrow": "r16-02"
+            },
+            {
+              "blockedArrow": "r16-05",
+              "blockingArrow": "r16-01"
+            },
+            {
+              "blockedArrow": "r16-07",
+              "blockingArrow": "r16-02"
+            },
+            {
+              "blockedArrow": "r16-07",
+              "blockingArrow": "r16-03"
+            },
+            {
+              "blockedArrow": "r16-07",
+              "blockingArrow": "r16-04"
+            }
+          ],
+          "fanIn": {
+            "0": 5,
+            "1": 2,
+            "3": 1
+          },
+          "fanOut": {
+            "0": 4,
+            "1": 3,
+            "2": 1
+          },
+          "arrowsWithMultipleBlockers": 1,
+          "arrowsUnlockingMultiple": 1,
+          "dependencyDepth": 2,
+          "hasCycle": false,
+          "topologicallyOrderedArrowCount": 8,
+          "dependencyDepthFraction": 0.25,
+          "crossRegionDependencyLinks": 4,
+          "components": [
+            2,
+            4,
+            1,
+            1
+          ],
+          "componentCount": 4,
+          "perArrow": {
+            "r16-01": {
+              "blockers": [],
+              "unlocks": [
+                "r16-05"
+              ],
+              "depth": 1
+            },
+            "r16-02": {
+              "blockers": [],
+              "unlocks": [
+                "r16-04",
+                "r16-07"
+              ],
+              "depth": 2
+            },
+            "r16-03": {
+              "blockers": [],
+              "unlocks": [
+                "r16-07"
+              ],
+              "depth": 1
+            },
+            "r16-04": {
+              "blockers": [
+                "r16-02"
+              ],
+              "unlocks": [
+                "r16-07"
+              ],
+              "depth": 1
+            },
+            "r16-05": {
+              "blockers": [
+                "r16-01"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "r16-06": {
+              "blockers": [],
+              "unlocks": [],
+              "depth": 0
+            },
+            "r16-07": {
+              "blockers": [
+                "r16-02",
+                "r16-03",
+                "r16-04"
+              ],
+              "unlocks": [],
+              "depth": 0
+            },
+            "h16-portal-route": {
+              "blockers": [],
+              "unlocks": [],
+              "depth": 0
+            }
+          }
+        }
+      },
+      "authoringProof": {
+        "method": "monotonic-mechanics-certificate",
+        "completeGuarantee": true,
+        "arrowCount": 8,
+        "initialLegalMoves": [
+          "r16-01",
+          "r16-02",
+          "r16-03",
+          "r16-06",
+          "h16-portal-route"
+        ],
+        "witness": [
+          {
+            "arrowId": "r16-01",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 1
+          },
+          {
+            "arrowId": "r16-02",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 2
+          },
+          {
+            "arrowId": "r16-03",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 3
+          },
+          {
+            "arrowId": "r16-04",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 4
+          },
+          {
+            "arrowId": "r16-05",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 5
+          },
+          {
+            "arrowId": "r16-06",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 6
+          },
+          {
+            "arrowId": "r16-07",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 7
+          },
+          {
+            "arrowId": "h16-portal-route",
+            "outcome": "exit",
+            "portals": [
+              "P-17d"
+            ],
+            "removalsAfter": 8
+          }
+        ],
+        "countdownUnlocks": [],
+        "portalInteractions": [
+          {
+            "arrowId": "h16-portal-route",
+            "portals": [
+              "P-17d"
+            ],
+            "direction": "east"
+          }
+        ],
+        "absorptionArrows": [],
+        "assumptions": [
+          "Each successful action removes exactly one complete arrow.",
+          "Remaining arrows and active countdown blockers are the only removable solid obstacles.",
+          "Arrow routes, holes, and reciprocal portal endpoints are static and deterministic.",
+          "Removing arrows cannot redirect travel or introduce an obstacle; countdown values only decrease.",
+          "Every witness step was replayed through simulateLabMove and transitionLab.",
+          "The simulator constructs each arrow route from frozen puzzle geometry and static device definitions before checking removable obstacles."
+        ]
+      }
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "level": 13,
+      "fingerprint": "7213c18d00eeeb3a74c17b6978f3a67fa91d884542ff774cd4ceba9b51df07ef",
+      "arrows": 8,
+      "proof": "monotonic-mechanics-certificate",
+      "disposition": "not-promoted-after-visual-review",
+      "reason": "The 10×10 preview retained a 57-cell connected empty region and only 31% cell coverage."
+    },
+    {
+      "level": 15,
+      "fingerprint": "1428ae1e7f205139fcf528997b3634aa34d098714b0036b2435d15b452631694",
+      "arrows": 18,
+      "proof": "monotonic-mechanics-certificate",
+      "disposition": "not-promoted-after-visual-review",
+      "reason": "The 12×12 preview remained visually scattered with conspicuous empty space despite valid proof and 11 dependency edges."
+    }
+  ]
+}

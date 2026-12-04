@@ -6,6 +6,7 @@ import { generateMultiRegionWeave } from '../src/game/authoring/multiRegionWeave
 import { auditBlockerGraph } from '../src/game/stateAudit';
 import { analyzeDependencies, analyzeDevices, asQualityLab, qualityWarnings, removalOrderDiversity, routeMetrics, sampleRemovalTrace } from '../src/game/authoring/puzzleQuality';
 import { rankAcyclicOrientations } from '../src/game/authoring/orientationQuality';
+import { pointToPolylineDistance } from '../src/game/geometry';
 
 describe('Round 16A puzzle-quality diagnostics', () => {
   it('keeps route measures stable and separates physical composition from dependency structure', () => {
@@ -125,6 +126,24 @@ describe('Round 16A puzzle-quality diagnostics', () => {
     expect(first!.witness).toEqual(level.arrows.map(({ id }) => id));
     expect(first!.openingMoves).toHaveLength(2);
     expect(auditBlockerGraph(level).completeGuarantee).toBe(true);
+  });
+
+  it('keeps manually fixed routes at their witness positions and reserves device clearance', () => {
+    const options = { routeLengths: [2, 3, 2, 4, 3, 3], openingMoveCount: 2, proposalsPerRoute: 100, packRestarts: 5, spreadOpeningMoves: false };
+    const baseline = generateMultiRegionWeave(6, 6, 16, 129, options)!;
+    const deviceAt = Array.from({ length: 7 }, (_, y) => Array.from({ length: 7 }, (_, x) => ({ x, y }))).flat()
+      .map((point) => ({ point, clearance: Math.min(...baseline.level.arrows.map(({ path }) => pointToPolylineDistance(point, path, 0))) }))
+      .sort((a, b) => b.clearance - a.clearance)[0].point;
+    const fixedArrow = { ...baseline.level.arrows[5], id: 'manual-backbone' };
+    const reserved = { ...options, reservedDevicePoints: [deviceAt], fixedRoutes: [{ index: 5, arrow: fixedArrow }] };
+    const first = generateMultiRegionWeave(6, 6, 16, 129, reserved);
+    const second = generateMultiRegionWeave(6, 6, 16, 129, reserved);
+    expect(first).toBeDefined();
+    expect(first).toEqual(second);
+    expect(first!.level.arrows[5]).toEqual(fixedArrow);
+    expect(first!.witness[5]).toBe('manual-backbone');
+    expect(first!.level.arrows.every(({ path }) => pointToPolylineDistance(deviceAt, path, 0) >= 0.65)).toBe(true);
+    expect(auditBlockerGraph(first!.level).completeGuarantee).toBe(true);
   });
 
   it('distinguishes repeated parallel contacts from bend-based visual interweaving', () => {

@@ -1,0 +1,382 @@
+{
+  "schema": "round17d-campaign-status-v1",
+  "startingProductionSha": "6aa2fa4043e9c8c46845bcb30720a5f911b2d6b8",
+  "permanentLevels": 20,
+  "changedThisRound": [
+    12,
+    14,
+    16
+  ],
+  "frozenApprovedLevels": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "reviewedAndRetainedIntroductoryLevels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewedAndRetainedLevels": [
+    13,
+    15,
+    17
+  ],
+  "notReconstructedThisRound": [
+    11,
+    13,
+    15,
+    17,
+    18,
+    19,
+    20
+  ],
+  "levels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "grid": [
+        5,
+        5
+      ],
+      "arrows": 5,
+      "contentVersion": 2,
+      "fingerprint": "37cbe680ff4584bb62ce00e0b339cccfcba84b684e2067e9c785f9cc3f2d9faa",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "grid": [
+        6,
+        6
+      ],
+      "arrows": 8,
+      "contentVersion": 2,
+      "fingerprint": "9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "grid": [
+        7,
+        7
+      ],
+      "arrows": 10,
+      "contentVersion": 3,
+      "fingerprint": "fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "grid": [
+        7,
+        8
+      ],
+      "arrows": 12,
+      "contentVersion": 2,
+      "fingerprint": "80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "grid": [
+        8,
+        8
+      ],
+      "arrows": 14,
+      "contentVersion": 3,
+      "fingerprint": "feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrows": 19,
+      "contentVersion": 3,
+      "fingerprint": "3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "grid": [
+        12,
+        12
+      ],
+      "arrows": 23,
+      "contentVersion": 4,
+      "fingerprint": "44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "arrows": 34,
+      "contentVersion": 5,
+      "fingerprint": "ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "arrows": 41,
+      "contentVersion": 5,
+      "fingerprint": "0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "grid": [
+        18,
+        18
+      ],
+      "arrows": 41,
+      "contentVersion": 4,
+      "fingerprint": "ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 11,
+      "id": "first-flight-011",
+      "title": "The Labyrinth",
+      "grid": [
+        20,
+        20
+      ],
+      "arrows": 75,
+      "contentVersion": 1,
+      "fingerprint": "c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036",
+      "mechanicTypes": [],
+      "proofMethod": "static-blocker-dag",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "grid": [
+        7,
+        7
+      ],
+      "arrows": 9,
+      "contentVersion": 2,
+      "fingerprint": "80f87c83594d3c89fc548f206f505dc20441a6e55e0c3fc5aed61ff2e778c5ac",
+      "mechanicTypes": [
+        "hole"
+      ],
+      "proofMethod": "exact-reachable-state-audit",
+      "complete": true,
+      "changedThisRound": true
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrows": 20,
+      "contentVersion": 1,
+      "fingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+      "mechanicTypes": [
+        "hole"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "grid": [
+        8,
+        8
+      ],
+      "arrows": 8,
+      "contentVersion": 2,
+      "fingerprint": "642789920b52bbcc52c5ffc6938f6318618a3d6cca01961e2562160746eb5775",
+      "mechanicTypes": [
+        "countdown"
+      ],
+      "proofMethod": "exact-reachable-state-audit",
+      "complete": true,
+      "changedThisRound": true
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "grid": [
+        12,
+        12
+      ],
+      "arrows": 30,
+      "contentVersion": 1,
+      "fingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+      "mechanicTypes": [
+        "countdown"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "grid": [
+        8,
+        8
+      ],
+      "arrows": 8,
+      "contentVersion": 2,
+      "fingerprint": "93c163d2273604f75ccd484aa9dca174247eac3efa55e5049e9f2c0a4653a32f",
+      "mechanicTypes": [
+        "portal"
+      ],
+      "proofMethod": "exact-reachable-state-audit",
+      "complete": true,
+      "changedThisRound": true
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "grid": [
+        12,
+        12
+      ],
+      "arrows": 30,
+      "contentVersion": 2,
+      "fingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "mechanicTypes": [
+        "portal"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 18,
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "grid": [
+        14,
+        14
+      ],
+      "arrows": 40,
+      "contentVersion": 1,
+      "fingerprint": "e0a6b5976d9b0d6efa586f308cafcd9132d4a5d9b367725bafe0a94b2728f933",
+      "mechanicTypes": [
+        "countdown",
+        "hole"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 19,
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "grid": [
+        16,
+        16
+      ],
+      "arrows": 50,
+      "contentVersion": 1,
+      "fingerprint": "6f00f3e8770a16ed4a0b59bf5de41d5ee6bd361bab62949071e45fa79d6b1336",
+      "mechanicTypes": [
+        "portal",
+        "hole"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    },
+    {
+      "number": 20,
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "grid": [
+        20,
+        20
+      ],
+      "arrows": 70,
+      "contentVersion": 2,
+      "fingerprint": "c2a2915407848a994ff0305ccd16496f342186473828e21c6b8f2df954fe3c51",
+      "mechanicTypes": [
+        "countdown",
+        "portal",
+        "hole"
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "complete": true,
+      "changedThisRound": false
+    }
+  ]
+}

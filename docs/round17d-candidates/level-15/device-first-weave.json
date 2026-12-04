@@ -1,0 +1,2403 @@
+{
+  "schema": "round17d-device-first-weave-v1",
+  "sourceRevision": "6aa2fa4043e9c8c46845bcb30720a5f911b2d6b8",
+  "status": "mechanic-witness-and-local-design-gates-passed; full-catalog-gate-pending",
+  "number": 15,
+  "seed": 1721511,
+  "construction": {
+    "method": "manual-hybrid-device-first-and-witness-preserving-gap-pack",
+    "reservedDevices": [
+      {
+        "id": "count-west-17d",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 3
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-east-17d",
+        "kind": "countdown",
+        "at": {
+          "x": 12,
+          "y": 9
+        },
+        "initialCount": 4
+      }
+    ],
+    "manualBackbones": [
+      {
+        "id": "h15-west-blocked-route",
+        "path": [
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 1,
+            "y": 3
+          }
+        ]
+      },
+      {
+        "id": "h15-east-blocked-route",
+        "path": [
+          {
+            "x": 8,
+            "y": 9
+          },
+          {
+            "x": 9,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 11,
+            "y": 9
+          }
+        ]
+      }
+    ],
+    "baseWitness": [
+      "r15-01",
+      "r15-02",
+      "r15-03",
+      "h15-west-blocked-route",
+      "h15-east-blocked-route",
+      "r15-06",
+      "r15-07",
+      "r15-08",
+      "r15-09",
+      "r15-10",
+      "r15-11",
+      "r15-12",
+      "r15-13",
+      "r15-14",
+      "r15-15",
+      "r15-16",
+      "r15-17",
+      "r15-18"
+    ],
+    "finalWitness": [
+      "r15-01",
+      "r15-02",
+      "r15-03",
+      "h15-west-blocked-route",
+      "h15-east-blocked-route",
+      "r15-06",
+      "r15-07",
+      "r15-08",
+      "r15-09",
+      "r15-10",
+      "r15-11",
+      "r15-12",
+      "r15-13",
+      "r15-14",
+      "r15-15",
+      "r15-16",
+      "r15-17",
+      "r15-18"
+    ],
+    "routeLengths": [
+      6,
+      6,
+      5,
+      3,
+      3,
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "candidateProposals": 1154
+  },
+  "definition": {
+    "id": "first-flight-015",
+    "number": 15,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 2,
+    "chapterId": "first-flight",
+    "title": "Locked Paths",
+    "difficulty": "medium-hard",
+    "composition": "abstract",
+    "designNote": "Round 17D manual-hybrid device-first composition: the separated reciprocal portal pair and portal-seeking backbone were fixed before witness-preserving independent routes were packed around them.",
+    "mechanicIntroduction": "Two countdown blockers open at different milestones. Every completed exit or absorption advances both.",
+    "authoringSeed": 1721511,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 12,
+          "y": 0
+        },
+        {
+          "x": 12,
+          "y": 12
+        },
+        {
+          "x": 0,
+          "y": 12
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 15,
+      "width": 12,
+      "height": 12,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "r15-01",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "r15-02",
+          "path": [
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 11,
+              "y": 3
+            },
+            {
+              "x": 12,
+              "y": 4
+            },
+            {
+              "x": 11,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "r15-03",
+          "path": [
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "h15-west-blocked-route",
+          "path": [
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "h15-east-blocked-route",
+          "path": [
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 11,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "r15-06",
+          "path": [
+            {
+              "x": 8,
+              "y": 11
+            },
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 9
+            },
+            {
+              "x": 6,
+              "y": 10
+            },
+            {
+              "x": 5,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "r15-07",
+          "path": [
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "r15-08",
+          "path": [
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "r15-09",
+          "path": [
+            {
+              "x": 12,
+              "y": 1
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 11,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "r15-10",
+          "path": [
+            {
+              "x": 11,
+              "y": 12
+            },
+            {
+              "x": 10,
+              "y": 11
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "r15-11",
+          "path": [
+            {
+              "x": 6,
+              "y": 11
+            },
+            {
+              "x": 7,
+              "y": 11
+            },
+            {
+              "x": 8,
+              "y": 12
+            },
+            {
+              "x": 9,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "r15-12",
+          "path": [
+            {
+              "x": 12,
+              "y": 11
+            },
+            {
+              "x": 12,
+              "y": 10
+            },
+            {
+              "x": 11,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "r15-13",
+          "path": [
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 3,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "r15-14",
+          "path": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r15-15",
+          "path": [
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 11,
+              "y": 8
+            },
+            {
+              "x": 11,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r15-16",
+          "path": [
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "r15-17",
+          "path": [
+            {
+              "x": 2,
+              "y": 11
+            },
+            {
+              "x": 2,
+              "y": 12
+            },
+            {
+              "x": 1,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "r15-18",
+          "path": [
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            }
+          ]
+        }
+      ]
+    },
+    "devices": [
+      {
+        "id": "count-west-17d",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 3
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-east-17d",
+        "kind": "countdown",
+        "at": {
+          "x": 12,
+          "y": 9
+        },
+        "initialCount": 4
+      }
+    ],
+    "mechanicWitness": [
+      "r15-01",
+      "r15-02",
+      "r15-03",
+      "h15-west-blocked-route",
+      "h15-east-blocked-route",
+      "r15-06",
+      "r15-07",
+      "r15-08",
+      "r15-09",
+      "r15-10",
+      "r15-11",
+      "r15-12",
+      "r15-13",
+      "r15-14",
+      "r15-15",
+      "r15-16",
+      "r15-17",
+      "r15-18"
+    ]
+  },
+  "proof": {
+    "method": "monotonic-mechanics-certificate",
+    "completeGuarantee": true,
+    "arrowCount": 18,
+    "initialLegalMoves": [
+      "r15-01",
+      "r15-02",
+      "r15-03",
+      "r15-07",
+      "r15-09",
+      "r15-14",
+      "r15-16",
+      "r15-17"
+    ],
+    "witness": [
+      {
+        "arrowId": "r15-01",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 1
+      },
+      {
+        "arrowId": "r15-02",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 2
+      },
+      {
+        "arrowId": "r15-03",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 3
+      },
+      {
+        "arrowId": "h15-west-blocked-route",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 4
+      },
+      {
+        "arrowId": "h15-east-blocked-route",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 5
+      },
+      {
+        "arrowId": "r15-06",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 6
+      },
+      {
+        "arrowId": "r15-07",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 7
+      },
+      {
+        "arrowId": "r15-08",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 8
+      },
+      {
+        "arrowId": "r15-09",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 9
+      },
+      {
+        "arrowId": "r15-10",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 10
+      },
+      {
+        "arrowId": "r15-11",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 11
+      },
+      {
+        "arrowId": "r15-12",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 12
+      },
+      {
+        "arrowId": "r15-13",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 13
+      },
+      {
+        "arrowId": "r15-14",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 14
+      },
+      {
+        "arrowId": "r15-15",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 15
+      },
+      {
+        "arrowId": "r15-16",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 16
+      },
+      {
+        "arrowId": "r15-17",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 17
+      },
+      {
+        "arrowId": "r15-18",
+        "outcome": "exit",
+        "portals": [],
+        "removalsAfter": 18
+      }
+    ],
+    "countdownUnlocks": [
+      {
+        "id": "count-west-17d",
+        "initial": 3,
+        "afterSuccessfulRemovals": 3
+      },
+      {
+        "id": "count-east-17d",
+        "initial": 4,
+        "afterSuccessfulRemovals": 4
+      }
+    ],
+    "portalInteractions": [],
+    "absorptionArrows": [],
+    "assumptions": [
+      "Each successful action removes exactly one complete arrow.",
+      "Remaining arrows and active countdown blockers are the only removable solid obstacles.",
+      "Arrow routes, holes, and reciprocal portal endpoints are static and deterministic.",
+      "Removing arrows cannot redirect travel or introduce an obstacle; countdown values only decrease.",
+      "Every witness step was replayed through simulateLabMove and transitionLab.",
+      "The simulator constructs each arrow route from frozen puzzle geometry and static device definitions before checking removable obstacles."
+    ]
+  },
+  "designChecks": {
+    "spacing": true,
+    "footprint": true,
+    "interleaving": true,
+    "cohesion": true,
+    "routeVariety": true
+  },
+  "quality": {
+    "routeMetrics": {
+      "board": [
+        12,
+        12
+      ],
+      "arrowCount": 18,
+      "spaceUse": {
+        "board": [
+          12,
+          12
+        ],
+        "arrowCount": 18,
+        "totalSegments": 58,
+        "totalRouteLength": 67.941,
+        "routeLengthDistribution": [
+          2,
+          2,
+          2,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          3,
+          3,
+          3.414,
+          3.828,
+          3.828,
+          4.414,
+          4.828,
+          5.243,
+          5.828,
+          7.243,
+          8.071
+        ],
+        "routeLengthBands": {
+          "short": 12,
+          "medium": 6,
+          "long": 0
+        },
+        "turnDistribution": {
+          "four-plus-turns": 3,
+          "straight": 4,
+          "two-to-three-turns": 6,
+          "one-turn": 5
+        },
+        "segmentsByDirection": {
+          "horizontal": 24,
+          "vertical": 10,
+          "diagonal": 24
+        },
+        "straightArrowCount": 4,
+        "occupiedIntersections": 76,
+        "usableIntersections": 169,
+        "occupiedUsableIntersections": 76,
+        "unoccupiedUsableIntersections": 93,
+        "unoccupiedIntersectionComponents": 3,
+        "intersectionOccupancy": 0.4497,
+        "occupiedCells": 52,
+        "availableCells": 144,
+        "cellCoverage": 0.3611,
+        "usableCellCoverage": 0.3611,
+        "adjacentEmptyCellCoverage": 0.6087,
+        "emptyCellCount": 92,
+        "emptyComponentCount": 11,
+        "emptyComponentSizes": [
+          74,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "emptyRegions": [
+          {
+            "size": 74,
+            "cells": [
+              "0:0",
+              "0:1",
+              "0:10",
+              "0:11",
+              "0:2",
+              "0:3",
+              "0:4",
+              "0:5",
+              "0:6",
+              "0:7",
+              "0:8",
+              "0:9",
+              "1:0",
+              "1:1",
+              "1:10",
+              "1:2",
+              "1:5",
+              "1:6",
+              "1:7",
+              "1:8",
+              "2:0",
+              "2:1",
+              "2:10",
+              "2:2",
+              "2:5",
+              "2:6",
+              "2:7",
+              "2:8",
+              "3:0",
+              "3:1",
+              "3:10",
+              "3:11",
+              "3:2",
+              "3:4",
+              "3:5",
+              "3:6",
+              "3:7",
+              "3:8",
+              "3:9",
+              "4:0",
+              "4:1",
+              "4:10",
+              "4:11",
+              "4:2",
+              "4:3",
+              "4:4",
+              "4:5",
+              "4:6",
+              "4:7",
+              "4:8",
+              "4:9",
+              "5:0",
+              "5:1",
+              "5:10",
+              "5:11",
+              "5:3",
+              "5:4",
+              "5:5",
+              "5:6",
+              "5:8",
+              "6:0",
+              "6:1",
+              "6:10",
+              "6:3",
+              "6:4",
+              "6:5",
+              "6:7",
+              "6:8",
+              "7:0",
+              "7:10",
+              "7:3",
+              "7:4",
+              "8:0",
+              "9:0"
+            ],
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "width": 10,
+              "height": 12
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "h15-west-blocked-route",
+              "r15-01",
+              "r15-03",
+              "r15-06",
+              "r15-07",
+              "r15-09",
+              "r15-11",
+              "r15-13",
+              "r15-14",
+              "r15-16",
+              "r15-17",
+              "r15-18"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-01",
+              "r15-06",
+              "r15-07",
+              "r15-09",
+              "r15-11",
+              "r15-14",
+              "r15-18"
+            ],
+            "exitRayArrowIds": [
+              "h15-west-blocked-route",
+              "r15-01",
+              "r15-01",
+              "r15-01",
+              "r15-01",
+              "r15-01",
+              "r15-01",
+              "r15-01",
+              "r15-03",
+              "r15-03",
+              "r15-03",
+              "r15-03",
+              "r15-03",
+              "r15-03",
+              "r15-03",
+              "r15-06",
+              "r15-06",
+              "r15-06",
+              "r15-06",
+              "r15-06",
+              "r15-07",
+              "r15-07",
+              "r15-07",
+              "r15-07",
+              "r15-07",
+              "r15-07",
+              "r15-07",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-10",
+              "r15-13",
+              "r15-13",
+              "r15-14",
+              "r15-14",
+              "r15-14",
+              "r15-14",
+              "r15-14",
+              "r15-16",
+              "r15-17",
+              "r15-18",
+              "r15-18",
+              "r15-18",
+              "r15-18",
+              "r15-18",
+              "r15-18",
+              "r15-18"
+            ],
+            "exitRayCells": [
+              "0:1",
+              "0:10",
+              "0:3",
+              "0:4",
+              "0:5",
+              "0:7",
+              "0:8",
+              "1:1",
+              "1:10",
+              "1:5",
+              "1:7",
+              "1:8",
+              "2:1",
+              "2:10",
+              "2:5",
+              "2:6",
+              "2:7",
+              "2:8",
+              "3:1",
+              "3:10",
+              "3:5",
+              "3:7",
+              "3:8",
+              "3:9",
+              "4:1",
+              "4:10",
+              "4:5",
+              "4:7",
+              "4:8",
+              "4:9",
+              "5:1",
+              "5:10",
+              "5:11",
+              "5:3",
+              "5:4",
+              "5:5",
+              "5:6",
+              "5:8",
+              "6:1",
+              "6:10",
+              "6:5",
+              "6:8",
+              "7:10"
+            ],
+            "intersectsDynamicExitRay": true,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 3,
+            "cells": [
+              "10:2",
+              "11:1",
+              "11:2"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 1,
+              "width": 2,
+              "height": 2
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-02",
+              "r15-07",
+              "r15-09"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-02"
+            ],
+            "exitRayArrowIds": [
+              "r15-09",
+              "r15-15",
+              "r15-15"
+            ],
+            "exitRayCells": [
+              "11:1",
+              "11:2"
+            ],
+            "intersectsDynamicExitRay": true,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "9:3"
+            ],
+            "bounds": {
+              "x": 9,
+              "y": 3,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-01",
+              "r15-02",
+              "r15-07"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-01"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "10:4"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 4,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-02"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-02"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "8:5",
+              "9:5"
+            ],
+            "bounds": {
+              "x": 8,
+              "y": 5,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "r15-01",
+              "r15-02",
+              "r15-03",
+              "r15-08"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-01",
+              "r15-02",
+              "r15-03",
+              "r15-08"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 4,
+            "cells": [
+              "10:6",
+              "10:7",
+              "11:5",
+              "11:6"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 5,
+              "width": 2,
+              "height": 3
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-02",
+              "r15-08",
+              "r15-15"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-02",
+              "r15-08",
+              "r15-15"
+            ],
+            "exitRayArrowIds": [
+              "r15-02",
+              "r15-08",
+              "r15-08",
+              "r15-15",
+              "r15-15"
+            ],
+            "exitRayCells": [
+              "10:6",
+              "11:5",
+              "11:6"
+            ],
+            "intersectsDynamicExitRay": true,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "7:6"
+            ],
+            "bounds": {
+              "x": 7,
+              "y": 6,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-01",
+              "r15-03",
+              "r15-14"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-03"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "8:8",
+              "9:8"
+            ],
+            "bounds": {
+              "x": 8,
+              "y": 8,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "h15-east-blocked-route",
+              "r15-03",
+              "r15-08",
+              "r15-15"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-03"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 2,
+            "cells": [
+              "11:8",
+              "11:9"
+            ],
+            "bounds": {
+              "x": 11,
+              "y": 8,
+              "width": 1,
+              "height": 2
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "h15-east-blocked-route",
+              "r15-12",
+              "r15-15"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-12",
+              "r15-15"
+            ],
+            "exitRayArrowIds": [
+              "h15-east-blocked-route",
+              "r15-11",
+              "r15-13"
+            ],
+            "exitRayCells": [
+              "11:8",
+              "11:9"
+            ],
+            "intersectsDynamicExitRay": true,
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "9:11"
+            ],
+            "bounds": {
+              "x": 9,
+              "y": 11,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-10",
+              "r15-11"
+            ],
+            "bendAdjacentArrowIds": [
+              "r15-10"
+            ],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "11:11"
+            ],
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "r15-10",
+              "r15-12"
+            ],
+            "bendAdjacentArrowIds": [],
+            "exitRayArrowIds": [],
+            "exitRayCells": [],
+            "intersectsDynamicExitRay": false,
+            "recoverableOpportunity": false
+          }
+        ],
+        "interiorEmptyRegionCount": 5,
+        "narrowEmptyRegionCount": 3,
+        "recoverableGapRegionCount": 6,
+        "recoverableGapCells": 87,
+        "emptyCellsCrossedByExitRays": 50,
+        "largestEmptyComponent": 74,
+        "largeGapCellCount": 74,
+        "largeGapThreshold": 5,
+        "maximumInteriorEmptyRegion": 2,
+        "deviceCount": 0,
+        "deviceReservedCells": 0,
+        "deviceReservedIntersections": 0
+      },
+      "totalRouteLength": 67.941,
+      "routeLengths": [
+        2,
+        2,
+        2,
+        2,
+        2.414,
+        2.414,
+        2.414,
+        3,
+        3,
+        3.414,
+        3.828,
+        3.828,
+        4.414,
+        4.828,
+        5.243,
+        5.828,
+        7.243,
+        8.071
+      ],
+      "routeLengthBands": {
+        "short": 12,
+        "medium": 6,
+        "long": 0
+      },
+      "averageRouteLength": 3.775,
+      "medianRouteLength": 3,
+      "shortestRoute": 2,
+      "longestRoute": 8.071067811865476,
+      "turns": {
+        "total": 32,
+        "average": 1.778,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      "segmentCount": 58,
+      "segmentDirections": {
+        "E": 10,
+        "SE": 6,
+        "S": 3,
+        "SW": 7,
+        "W": 14,
+        "NW": 6,
+        "N": 7,
+        "NE": 5
+      },
+      "exitDirections": {
+        "W": 7,
+        "SE": 2,
+        "E": 3,
+        "NW": 2,
+        "NE": 1,
+        "SW": 1,
+        "N": 1,
+        "S": 1
+      },
+      "segmentDirectionEntropy": 2.872,
+      "segmentDirectionUniformity": 0.957,
+      "tailRegions": {
+        "0:1": 1,
+        "0:2": 2,
+        "1:0": 3,
+        "1:1": 2,
+        "1:2": 1,
+        "2:0": 2,
+        "2:1": 1,
+        "2:2": 6
+      },
+      "headRegions": {
+        "0:0": 1,
+        "0:1": 1,
+        "0:2": 2,
+        "1:0": 2,
+        "1:1": 2,
+        "1:2": 2,
+        "2:0": 1,
+        "2:1": 3,
+        "2:2": 4
+      },
+      "occupiedIntersections": 76,
+      "intersectionCoverage": 0.4497,
+      "sampledOccupiedCells": 75,
+      "cellCoverage": 0.5208,
+      "spatiallyCoveredRegions3x3": 9,
+      "emptyRegions4x4": 2,
+      "routesCrossingRegionCounts": {
+        "r15-01": 4,
+        "r15-02": 2,
+        "r15-03": 4,
+        "h15-west-blocked-route": 2,
+        "h15-east-blocked-route": 1,
+        "r15-06": 2,
+        "r15-07": 2,
+        "r15-08": 2,
+        "r15-09": 1,
+        "r15-10": 1,
+        "r15-11": 2,
+        "r15-12": 1,
+        "r15-13": 1,
+        "r15-14": 1,
+        "r15-15": 2,
+        "r15-16": 1,
+        "r15-17": 1,
+        "r15-18": 1
+      },
+      "interleavedPairs": 5,
+      "interleavedPairsPerArrow": 0.278,
+      "distinctNeighborPairs": 30,
+      "meanDistinctNeighborsPerArrow": 3.333,
+      "closeSegmentContacts": 140,
+      "parallelContacts": 39,
+      "bendAssociatedContacts": 114,
+      "neighborIdsByArrow": {
+        "r15-01": [
+          "r15-02",
+          "r15-03",
+          "r15-07",
+          "r15-08",
+          "r15-14",
+          "r15-18"
+        ],
+        "r15-02": [
+          "r15-01",
+          "r15-03",
+          "r15-07",
+          "r15-08",
+          "r15-09",
+          "r15-15"
+        ],
+        "r15-03": [
+          "h15-east-blocked-route",
+          "r15-01",
+          "r15-02",
+          "r15-06",
+          "r15-08",
+          "r15-14",
+          "r15-15"
+        ],
+        "h15-west-blocked-route": [
+          "r15-16",
+          "r15-18"
+        ],
+        "h15-east-blocked-route": [
+          "r15-03",
+          "r15-06",
+          "r15-08",
+          "r15-10",
+          "r15-12",
+          "r15-15"
+        ],
+        "r15-06": [
+          "h15-east-blocked-route",
+          "r15-03",
+          "r15-10",
+          "r15-11"
+        ],
+        "r15-07": [
+          "r15-01",
+          "r15-02",
+          "r15-09",
+          "r15-18"
+        ],
+        "r15-08": [
+          "h15-east-blocked-route",
+          "r15-01",
+          "r15-02",
+          "r15-03",
+          "r15-15"
+        ],
+        "r15-09": [
+          "r15-02",
+          "r15-07"
+        ],
+        "r15-10": [
+          "h15-east-blocked-route",
+          "r15-06",
+          "r15-11",
+          "r15-12"
+        ],
+        "r15-11": [
+          "r15-06",
+          "r15-10"
+        ],
+        "r15-12": [
+          "h15-east-blocked-route",
+          "r15-10"
+        ],
+        "r15-13": [],
+        "r15-14": [
+          "r15-01",
+          "r15-03"
+        ],
+        "r15-15": [
+          "h15-east-blocked-route",
+          "r15-02",
+          "r15-03",
+          "r15-08"
+        ],
+        "r15-16": [
+          "h15-west-blocked-route"
+        ],
+        "r15-17": [],
+        "r15-18": [
+          "h15-west-blocked-route",
+          "r15-01",
+          "r15-07"
+        ]
+      },
+      "existingMetricBlockerLinks": 11,
+      "existingMetricDependencyDepth": 3,
+      "occupancyRatio": 0.4718,
+      "adjacentGridPathRatio": 0.4422
+    },
+    "spaceUse": {
+      "board": [
+        12,
+        12
+      ],
+      "arrowCount": 18,
+      "totalSegments": 58,
+      "totalRouteLength": 67.941,
+      "routeLengthDistribution": [
+        2,
+        2,
+        2,
+        2,
+        2.414,
+        2.414,
+        2.414,
+        3,
+        3,
+        3.414,
+        3.828,
+        3.828,
+        4.414,
+        4.828,
+        5.243,
+        5.828,
+        7.243,
+        8.071
+      ],
+      "routeLengthBands": {
+        "short": 12,
+        "medium": 6,
+        "long": 0
+      },
+      "turnDistribution": {
+        "four-plus-turns": 3,
+        "straight": 4,
+        "two-to-three-turns": 6,
+        "one-turn": 5
+      },
+      "segmentsByDirection": {
+        "horizontal": 24,
+        "vertical": 10,
+        "diagonal": 24
+      },
+      "straightArrowCount": 4,
+      "occupiedIntersections": 76,
+      "usableIntersections": 169,
+      "occupiedUsableIntersections": 76,
+      "unoccupiedUsableIntersections": 93,
+      "unoccupiedIntersectionComponents": 3,
+      "intersectionOccupancy": 0.4497,
+      "occupiedCells": 52,
+      "availableCells": 144,
+      "cellCoverage": 0.3611,
+      "usableCellCoverage": 0.3611,
+      "adjacentEmptyCellCoverage": 0.6087,
+      "emptyCellCount": 92,
+      "emptyComponentCount": 11,
+      "emptyComponentSizes": [
+        74,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "emptyRegions": [
+        {
+          "size": 74,
+          "cells": [
+            "0:0",
+            "0:1",
+            "0:10",
+            "0:11",
+            "0:2",
+            "0:3",
+            "0:4",
+            "0:5",
+            "0:6",
+            "0:7",
+            "0:8",
+            "0:9",
+            "1:0",
+            "1:1",
+            "1:10",
+            "1:2",
+            "1:5",
+            "1:6",
+            "1:7",
+            "1:8",
+            "2:0",
+            "2:1",
+            "2:10",
+            "2:2",
+            "2:5",
+            "2:6",
+            "2:7",
+            "2:8",
+            "3:0",
+            "3:1",
+            "3:10",
+            "3:11",
+            "3:2",
+            "3:4",
+            "3:5",
+            "3:6",
+            "3:7",
+            "3:8",
+            "3:9",
+            "4:0",
+            "4:1",
+            "4:10",
+            "4:11",
+            "4:2",
+            "4:3",
+            "4:4",
+            "4:5",
+            "4:6",
+            "4:7",
+            "4:8",
+            "4:9",
+            "5:0",
+            "5:1",
+            "5:10",
+            "5:11",
+            "5:3",
+            "5:4",
+            "5:5",
+            "5:6",
+            "5:8",
+            "6:0",
+            "6:1",
+            "6:10",
+            "6:3",
+            "6:4",
+            "6:5",
+            "6:7",
+            "6:8",
+            "7:0",
+            "7:10",
+            "7:3",
+            "7:4",
+            "8:0",
+            "9:0"
+          ],
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 10,
+            "height": 12
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "h15-west-blocked-route",
+            "r15-01",
+            "r15-03",
+            "r15-06",
+            "r15-07",
+            "r15-09",
+            "r15-11",
+            "r15-13",
+            "r15-14",
+            "r15-16",
+            "r15-17",
+            "r15-18"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-01",
+            "r15-06",
+            "r15-07",
+            "r15-09",
+            "r15-11",
+            "r15-14",
+            "r15-18"
+          ],
+          "exitRayArrowIds": [
+            "h15-west-blocked-route",
+            "r15-01",
+            "r15-01",
+            "r15-01",
+            "r15-01",
+            "r15-01",
+            "r15-01",
+            "r15-01",
+            "r15-03",
+            "r15-03",
+            "r15-03",
+            "r15-03",
+            "r15-03",
+            "r15-03",
+            "r15-03",
+            "r15-06",
+            "r15-06",
+            "r15-06",
+            "r15-06",
+            "r15-06",
+            "r15-07",
+            "r15-07",
+            "r15-07",
+            "r15-07",
+            "r15-07",
+            "r15-07",
+            "r15-07",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-10",
+            "r15-13",
+            "r15-13",
+            "r15-14",
+            "r15-14",
+            "r15-14",
+            "r15-14",
+            "r15-14",
+            "r15-16",
+            "r15-17",
+            "r15-18",
+            "r15-18",
+            "r15-18",
+            "r15-18",
+            "r15-18",
+            "r15-18",
+            "r15-18"
+          ],
+          "exitRayCells": [
+            "0:1",
+            "0:10",
+            "0:3",
+            "0:4",
+            "0:5",
+            "0:7",
+            "0:8",
+            "1:1",
+            "1:10",
+            "1:5",
+            "1:7",
+            "1:8",
+            "2:1",
+            "2:10",
+            "2:5",
+            "2:6",
+            "2:7",
+            "2:8",
+            "3:1",
+            "3:10",
+            "3:5",
+            "3:7",
+            "3:8",
+            "3:9",
+            "4:1",
+            "4:10",
+            "4:5",
+            "4:7",
+            "4:8",
+            "4:9",
+            "5:1",
+            "5:10",
+            "5:11",
+            "5:3",
+            "5:4",
+            "5:5",
+            "5:6",
+            "5:8",
+            "6:1",
+            "6:10",
+            "6:5",
+            "6:8",
+            "7:10"
+          ],
+          "intersectsDynamicExitRay": true,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 3,
+          "cells": [
+            "10:2",
+            "11:1",
+            "11:2"
+          ],
+          "bounds": {
+            "x": 10,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-02",
+            "r15-07",
+            "r15-09"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-02"
+          ],
+          "exitRayArrowIds": [
+            "r15-09",
+            "r15-15",
+            "r15-15"
+          ],
+          "exitRayCells": [
+            "11:1",
+            "11:2"
+          ],
+          "intersectsDynamicExitRay": true,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 1,
+          "cells": [
+            "9:3"
+          ],
+          "bounds": {
+            "x": 9,
+            "y": 3,
+            "width": 1,
+            "height": 1
+          },
+          "touchesBoundary": false,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-01",
+            "r15-02",
+            "r15-07"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-01"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": false
+        },
+        {
+          "size": 1,
+          "cells": [
+            "10:4"
+          ],
+          "bounds": {
+            "x": 10,
+            "y": 4,
+            "width": 1,
+            "height": 1
+          },
+          "touchesBoundary": false,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-02"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-02"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": false
+        },
+        {
+          "size": 2,
+          "cells": [
+            "8:5",
+            "9:5"
+          ],
+          "bounds": {
+            "x": 8,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          },
+          "touchesBoundary": false,
+          "narrowCorridor": true,
+          "adjacentArrowIds": [
+            "r15-01",
+            "r15-02",
+            "r15-03",
+            "r15-08"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-01",
+            "r15-02",
+            "r15-03",
+            "r15-08"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 4,
+          "cells": [
+            "10:6",
+            "10:7",
+            "11:5",
+            "11:6"
+          ],
+          "bounds": {
+            "x": 10,
+            "y": 5,
+            "width": 2,
+            "height": 3
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-02",
+            "r15-08",
+            "r15-15"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-02",
+            "r15-08",
+            "r15-15"
+          ],
+          "exitRayArrowIds": [
+            "r15-02",
+            "r15-08",
+            "r15-08",
+            "r15-15",
+            "r15-15"
+          ],
+          "exitRayCells": [
+            "10:6",
+            "11:5",
+            "11:6"
+          ],
+          "intersectsDynamicExitRay": true,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 1,
+          "cells": [
+            "7:6"
+          ],
+          "bounds": {
+            "x": 7,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          },
+          "touchesBoundary": false,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-01",
+            "r15-03",
+            "r15-14"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-03"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": false
+        },
+        {
+          "size": 2,
+          "cells": [
+            "8:8",
+            "9:8"
+          ],
+          "bounds": {
+            "x": 8,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          },
+          "touchesBoundary": false,
+          "narrowCorridor": true,
+          "adjacentArrowIds": [
+            "h15-east-blocked-route",
+            "r15-03",
+            "r15-08",
+            "r15-15"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-03"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 2,
+          "cells": [
+            "11:8",
+            "11:9"
+          ],
+          "bounds": {
+            "x": 11,
+            "y": 8,
+            "width": 1,
+            "height": 2
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": true,
+          "adjacentArrowIds": [
+            "h15-east-blocked-route",
+            "r15-12",
+            "r15-15"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-12",
+            "r15-15"
+          ],
+          "exitRayArrowIds": [
+            "h15-east-blocked-route",
+            "r15-11",
+            "r15-13"
+          ],
+          "exitRayCells": [
+            "11:8",
+            "11:9"
+          ],
+          "intersectsDynamicExitRay": true,
+          "recoverableOpportunity": true
+        },
+        {
+          "size": 1,
+          "cells": [
+            "9:11"
+          ],
+          "bounds": {
+            "x": 9,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-10",
+            "r15-11"
+          ],
+          "bendAdjacentArrowIds": [
+            "r15-10"
+          ],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": false
+        },
+        {
+          "size": 1,
+          "cells": [
+            "11:11"
+          ],
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          },
+          "touchesBoundary": true,
+          "narrowCorridor": false,
+          "adjacentArrowIds": [
+            "r15-10",
+            "r15-12"
+          ],
+          "bendAdjacentArrowIds": [],
+          "exitRayArrowIds": [],
+          "exitRayCells": [],
+          "intersectsDynamicExitRay": false,
+          "recoverableOpportunity": false
+        }
+      ],
+      "interiorEmptyRegionCount": 5,
+      "narrowEmptyRegionCount": 3,
+      "recoverableGapRegionCount": 6,
+      "recoverableGapCells": 87,
+      "emptyCellsCrossedByExitRays": 50,
+      "largestEmptyComponent": 74,
+      "largeGapCellCount": 74,
+      "largeGapThreshold": 5,
+      "maximumInteriorEmptyRegion": 2,
+      "deviceCount": 0,
+      "deviceReservedCells": 0,
+      "deviceReservedIntersections": 0
+    },
+    "dependency": {
+      "edgeDirection": "blockedArrow → blockingArrow (the blocked arrow needs the other arrow removed first)",
+      "edgeCount": 11,
+      "edges": [
+        {
+          "blockedArrow": "r15-08",
+          "blockingArrow": "r15-02"
+        },
+        {
+          "blockedArrow": "r15-10",
+          "blockingArrow": "r15-06"
+        },
+        {
+          "blockedArrow": "r15-11",
+          "blockingArrow": "h15-east-blocked-route"
+        },
+        {
+          "blockedArrow": "r15-11",
+          "blockingArrow": "r15-10"
+        },
+        {
+          "blockedArrow": "r15-12",
+          "blockingArrow": "r15-10"
+        },
+        {
+          "blockedArrow": "r15-13",
+          "blockingArrow": "h15-east-blocked-route"
+        },
+        {
+          "blockedArrow": "r15-13",
+          "blockingArrow": "r15-06"
+        },
+        {
+          "blockedArrow": "r15-15",
+          "blockingArrow": "r15-02"
+        },
+        {
+          "blockedArrow": "r15-15",
+          "blockingArrow": "r15-09"
+        },
+        {
+          "blockedArrow": "r15-18",
+          "blockingArrow": "r15-06"
+        },
+        {
+          "blockedArrow": "r15-18",
+          "blockingArrow": "r15-14"
+        }
+      ],
+      "fanIn": {
+        "0": 11,
+        "1": 3,
+        "2": 4
+      },
+      "fanOut": {
+        "0": 12,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      "arrowsWithMultipleBlockers": 4,
+      "arrowsUnlockingMultiple": 4,
+      "dependencyDepth": 2,
+      "hasCycle": false,
+      "topologicallyOrderedArrowCount": 18,
+      "dependencyDepthFraction": 0.111,
+      "crossRegionDependencyLinks": 8,
+      "components": [
+        1,
+        4,
+        1,
+        1,
+        8,
+        1,
+        1,
+        1
+      ],
+      "componentCount": 8,
+      "perArrow": {
+        "r15-01": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-02": {
+          "blockers": [],
+          "unlocks": [
+            "r15-08",
+            "r15-15"
+          ],
+          "depth": 1
+        },
+        "r15-03": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "h15-west-blocked-route": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "h15-east-blocked-route": {
+          "blockers": [],
+          "unlocks": [
+            "r15-11",
+            "r15-13"
+          ],
+          "depth": 1
+        },
+        "r15-06": {
+          "blockers": [],
+          "unlocks": [
+            "r15-10",
+            "r15-13",
+            "r15-18"
+          ],
+          "depth": 2
+        },
+        "r15-07": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-08": {
+          "blockers": [
+            "r15-02"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-09": {
+          "blockers": [],
+          "unlocks": [
+            "r15-15"
+          ],
+          "depth": 1
+        },
+        "r15-10": {
+          "blockers": [
+            "r15-06"
+          ],
+          "unlocks": [
+            "r15-11",
+            "r15-12"
+          ],
+          "depth": 1
+        },
+        "r15-11": {
+          "blockers": [
+            "h15-east-blocked-route",
+            "r15-10"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-12": {
+          "blockers": [
+            "r15-10"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-13": {
+          "blockers": [
+            "h15-east-blocked-route",
+            "r15-06"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-14": {
+          "blockers": [],
+          "unlocks": [
+            "r15-18"
+          ],
+          "depth": 1
+        },
+        "r15-15": {
+          "blockers": [
+            "r15-02",
+            "r15-09"
+          ],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-16": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-17": {
+          "blockers": [],
+          "unlocks": [],
+          "depth": 0
+        },
+        "r15-18": {
+          "blockers": [
+            "r15-06",
+            "r15-14"
+          ],
+          "unlocks": [],
+          "depth": 0
+        }
+      }
+    }
+  },
+  "fingerprints": {
+    "geometry": "1428ae1e7f205139fcf528997b3634aa34d098714b0036b2435d15b452631694",
+    "catalogContent": "1fb22bf4cc8f3688ad5b601d1b2ffab4011a4c3ef1b129b34232f3e7bf2df613"
+  },
+  "elapsedMs": 14410.31
+}

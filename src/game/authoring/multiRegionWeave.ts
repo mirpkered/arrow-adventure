@@ -1,4 +1,4 @@
-import { arrowsCollide, segmentDistance } from '../geometry';
+import { arrowsCollide, pointToPolylineDistance, segmentDistance } from '../geometry';
 import { simulateMove, validateArrow } from '../rules';
 import type { Arrow, GridSpecification, Level, Point } from '../types';
 
@@ -17,6 +17,10 @@ export type MultiRegionWeaveOptions = {
   allowDiagonals?: boolean;
   /** Keep non-opening additions from being forced into an artificial queue. */
   requireLaterRoutesBlocked?: boolean;
+  /** Reserve device positions before generated routes are packed. */
+  reservedDevicePoints?: Point[];
+  /** Insert manually authored routes at fixed witness positions. */
+  fixedRoutes?: Array<{ index: number; arrow: Arrow }>;
 };
 
 export type MultiRegionWeaveResult = {
@@ -49,6 +53,13 @@ export function generateMultiRegionWeave(width: number, height: number, number: 
     throw new Error('Multi-region route-composition options are invalid');
   }
 
+  const fixedRoutes = new Map<number, Arrow>();
+  for (const fixed of options.fixedRoutes ?? []) {
+    if (!Number.isInteger(fixed.index) || fixed.index < 0 || fixed.index >= routeLengths.length || fixedRoutes.has(fixed.index)
+      || routeLengths[fixed.index] !== fixed.arrow.path.length - 1) throw new Error('Fixed route index or authored length is invalid');
+    fixedRoutes.set(fixed.index, fixed.arrow);
+  }
+
   let proposals = 0;
   for (let restart = 0; restart < packRestarts; restart += 1) {
     const random = seededRandom(seed + Math.imul(restart, 0x9e3779b9));
@@ -57,17 +68,19 @@ export function generateMultiRegionWeave(width: number, height: number, number: 
     for (let index = 0; index < routeLengths.length; index += 1) {
       const desiredLength = routeLengths[index];
       let best: { arrow: Arrow; score: number } | undefined;
-      for (let attempt = 0; attempt < proposalsPerRoute; attempt += 1) {
+      const fixed = fixedRoutes.get(index);
+      for (let attempt = 0; attempt < (fixed ? 1 : proposalsPerRoute); attempt += 1) {
         proposals += 1;
-        const path = proposeRoute(width, height, desiredLength, random, index, openingMoveCount, options.spreadOpeningMoves ?? true, options.allowDiagonals ?? false);
+        const path = fixed?.path ?? proposeRoute(width, height, desiredLength, random, index, openingMoveCount, options.spreadOpeningMoves ?? true, options.allowDiagonals ?? false);
         if (!path) continue;
-        const arrow = { id: `r${number}-${String(index + 1).padStart(2, '0')}`, path };
+        const arrow = fixed ? { ...fixed, path } : { id: `r${number}-${String(index + 1).padStart(2, '0')}`, path };
         try { validateArrow(arrow, width, height, number, grid); } catch { continue; }
+        if ((options.reservedDevicePoints ?? []).some((point) => pointToPolylineDistance(point, arrow.path, 0) < 0.65)) continue;
         if (arrows.some((other) => arrowsCollide(arrow, other, 0, grid.pathOffset))) continue;
 
         const initialMove = simulateMove(arrow, arrows, width, height, grid);
         if (index < openingMoveCount && !initialMove.ok) continue;
-        if (index >= openingMoveCount && (options.requireLaterRoutesBlocked ?? true) && initialMove.ok) continue;
+        if (!fixed && index >= openingMoveCount && (options.requireLaterRoutesBlocked ?? true) && initialMove.ok) continue;
         if (!simulateMove(arrow, [], width, height, grid).ok) continue;
 
         // Before arrow `prior` is selected, only routes later in the authored

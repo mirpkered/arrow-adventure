@@ -1,0 +1,40 @@
+{
+  "schema": "round17d-device-first-attempts-v1",
+  "number": 16,
+  "attempts": [
+    {
+      "seed": 1721610,
+      "result": "design-screen-failed",
+      "designChecks": {
+        "spacing": true,
+        "footprint": true,
+        "interleaving": false,
+        "cohesion": true,
+        "routeVariety": true
+      },
+      "elapsedMs": 2458.78
+    },
+    {
+      "seed": 1721611,
+      "result": "bounded-witness-preserving-pack-failed",
+      "elapsedMs": 4033.69
+    },
+    {
+      "seed": 1721612,
+      "result": "bounded-witness-preserving-pack-failed",
+      "elapsedMs": 3963.86
+    },
+    {
+      "seed": 1721613,
+      "result": "bounded-witness-preserving-pack-failed",
+      "elapsedMs": 4229.6
+    },
+    {
+      "seed": 1721614,
+      "result": "accepted-for-full-catalog-gate",
+      "arrows": 8,
+      "fingerprint": "93c163d2273604f75ccd484aa9dca174247eac3efa55e5049e9f2c0a4653a32f",
+      "elapsedMs": 3359.93
+    }
+  ]
+}

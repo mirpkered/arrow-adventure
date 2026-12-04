@@ -3,6 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { CURATED_LEVELS, catalogContentSignature, validateCuratedLevels } from '../src/game/catalog';
 import { simulateMove, solveLevel, validateLevel } from '../src/game/rules';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
+import { certifyMonotonicMechanics, simulateLabMove, transitionLab } from '../src/game/mechanicsLab/engine';
+import type { LabLevel } from '../src/game/mechanicsLab/types';
 import type { CuratedLevel } from '../src/game/types';
 import approvedBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 import decisions from '../docs/round17a-candidate-decisions.json';
@@ -15,12 +17,18 @@ import round17Level6Before from '../docs/archive/round-17/level-06-before.json';
 import round17Level7Before from '../docs/archive/round-17/level-07-before.json';
 import round17Level8Before from '../docs/archive/round-17/level-08-before.json';
 import round17Level9Before from '../docs/archive/round-17/level-09-before.json';
+import round17dDecisions from '../docs/round17d-candidate-decisions.json';
 
 const sha = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const asLab = (entry: (typeof CURATED_LEVELS)[number]): LabLevel => ({
+  id: entry.id, title: entry.title, group: 'Campaign', purpose: entry.mechanicIntroduction ?? entry.designNote,
+  puzzle: entry.puzzle, devices: entry.devices ?? [],
+});
 const baseline = approvedBaseline.levels as CuratedLevel[];
 const round17aBaseline = round17bBaseline.levels as CuratedLevel[];
 const round17aChanged = [6, 7, 8, 9, 10] as const;
 const changed = [8, 9, 10] as const;
+const round17dChanged = [12, 14, 16] as const;
 
 describe('Round 17A condensed campaign compositions', () => {
   it('retains the original pre-Round-17 campaign geometry archive', () => {
@@ -70,7 +78,7 @@ describe('Round 17A condensed campaign compositions', () => {
       expect(active.puzzle.arrows).toHaveLength(round17c.final.arrowCount);
     }
     for (let number = 1; number <= 20; number += 1) {
-      if (changed.includes(number as (typeof changed)[number]) || number === 17) continue;
+      if (changed.includes(number as (typeof changed)[number]) || number === 17 || round17dChanged.includes(number as (typeof round17dChanged)[number])) continue;
       expect(catalogContentSignature(CURATED_LEVELS[number - 1]), `Level ${number} catalog content`)
         .toEqual(catalogContentSignature(round17aBaseline[number - 1]));
     }
@@ -85,6 +93,40 @@ describe('Round 17A condensed campaign compositions', () => {
     expect(active.puzzle).toEqual(source.puzzle);
     expect(active.devices?.map(({ at }) => at)).toEqual([{ x: 2, y: 6 }, { x: 10, y: 12 }]);
     expect(active.mechanicWitness).toHaveLength(active.puzzle.arrows.length);
+  });
+
+  it('freezes the Round 17D device-first campaign candidates and their complete proofs', () => {
+    expect(round17dDecisions.changedLevels.map(({ level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter }) =>
+      [level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter])).toEqual([
+      [12, 10, 9, 1, 2], [14, 12, 8, 1, 2], [16, 12, 8, 1, 2],
+    ]);
+    for (const decision of round17dDecisions.changedLevels) {
+      const active = CURATED_LEVELS[decision.level - 1];
+      expect(active.id).toBe(decision.id);
+      expect(active.contentVersion).toBe(decision.contentVersionAfter);
+      expect(sha(active.puzzle)).toBe(decision.finalGeometryFingerprint);
+      expect(active.puzzle.arrows).toHaveLength(decision.arrowsAfter);
+      expect(active.mechanicWitness).toHaveLength(active.puzzle.arrows.length);
+      expect(() => validateLevel(active.puzzle)).not.toThrow();
+    }
+    const introduction = CURATED_LEVELS[13];
+    const countdown = introduction.devices!.find((device) => device.kind === 'countdown')!;
+    expect(countdown).toMatchObject({ id: 'count-17d', initialCount: 3, at: { x: 0, y: 0 } });
+    const target = introduction.puzzle.arrows.find(({ id }) => id === 'h14-blocked-route')!;
+    const targetLab = asLab(introduction);
+    const initial = { remaining: introduction.puzzle.arrows.map(({ id }) => id) };
+    expect(simulateLabMove(targetLab, initial, target.id)).toMatchObject({ kind: 'blocked', blockedBy: 'count-17d' });
+    let state = initial;
+    for (const id of introduction.mechanicWitness!.slice(0, 3)) {
+      const move = simulateLabMove(targetLab, state, id);
+      expect(move.kind).not.toBe('blocked');
+      state = transitionLab(state, id, move);
+    }
+    expect(simulateLabMove(targetLab, state, target.id).kind).not.toBe('blocked');
+    const portal = CURATED_LEVELS[15];
+    const portalProof = certifyMonotonicMechanics(asLab(portal), portal.mechanicWitness);
+    expect(portalProof.completeGuarantee).toBe(true);
+    expect(portalProof.portalInteractions.some(({ arrowId }) => arrowId === 'h16-portal-route')).toBe(true);
   });
 
   it('validates geometry, DAG certificates, and complete simulator witnesses for changed Levels 8–10', () => {

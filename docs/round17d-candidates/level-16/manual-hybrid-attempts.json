@@ -1,0 +1,28 @@
+{
+  "schema": "round17d-manual-hybrid-attempts-v1",
+  "number": 16,
+  "attempts": [
+    {
+      "seed": 1721601,
+      "result": "no-complete-certified-orientation",
+      "routeCount": 9,
+      "rejected": {
+        "geometry": 77,
+        "mechanicsProof": 51,
+        "firstMechanicsError": "Error: Monotonic certificate found no legal continuation; remaining: h16-portal-route, h16-02, h16-03, h16-04, h16-05, h16-06, h16-07, h16-08, h16-09",
+        "absorption": 0,
+        "portalUse": 0,
+        "countdown": 0,
+        "design": 0,
+        "designReasons": {
+          "spacing": 0,
+          "footprint": 0,
+          "interleaving": 0,
+          "cohesion": 0,
+          "routeVariety": 0
+        }
+      },
+      "elapsedMs": 2650.5
+    }
+  ]
+}

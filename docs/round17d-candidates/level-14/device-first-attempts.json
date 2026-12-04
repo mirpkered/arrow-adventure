@@ -1,0 +1,13 @@
+{
+  "schema": "round17d-device-first-attempts-v1",
+  "number": 14,
+  "attempts": [
+    {
+      "seed": 1721410,
+      "result": "accepted-for-full-catalog-gate",
+      "arrows": 8,
+      "fingerprint": "642789920b52bbcc52c5ffc6938f6318618a3d6cca01961e2562160746eb5775",
+      "elapsedMs": 3647.87
+    }
+  ]
+}

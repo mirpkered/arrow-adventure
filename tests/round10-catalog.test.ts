@@ -29,7 +29,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     ]);
     expect(CURATED_LEVELS.map(({ puzzle }) => [puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual([
       [5, 5, 5], [6, 6, 8], [7, 7, 10], [7, 8, 12], [8, 8, 14], [10, 10, 19], [12, 12, 23], [14, 14, 34], [16, 16, 41], [18, 18, 41], [20, 20, 75],
-      [7, 7, 10], [10, 10, 20], [8, 8, 12], [12, 12, 30], [8, 8, 12], [12, 12, 30], [14, 14, 40], [16, 16, 50], [20, 20, 70],
+      [7, 7, 9], [10, 10, 20], [8, 8, 8], [12, 12, 30], [8, 8, 8], [12, 12, 30], [14, 14, 40], [16, 16, 50], [20, 20, 70],
     ]);
     for (const { puzzle } of CURATED_LEVELS) {
       expect(puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
@@ -38,7 +38,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
       expect(commands).toHaveLength(puzzle.width + puzzle.height + 2);
       expect(markup).toContain(`M ${puzzle.width} 0 V ${puzzle.height}`);
       expect(markup).toContain(`M 0 ${puzzle.height} H ${puzzle.width}`);
-      expect(measureNeighborSpacing(puzzle).minimum).toBeGreaterThanOrEqual([5, 6, 7, 8, 9, 10].includes(puzzle.number) ? Math.SQRT1_2 - 1e-8 : 1);
+      expect(measureNeighborSpacing(puzzle).minimum).toBeGreaterThanOrEqual([5, 6, 7, 8, 9, 10, 12, 14, 16].includes(puzzle.number) ? Math.SQRT1_2 - 1e-8 : 1);
       expect(() => validateLevel(puzzle)).not.toThrow();
       for (const arrow of puzzle.arrows) {
         for (let index = 0; index < arrow.path.length; index += 1) {
@@ -69,7 +69,7 @@ describe('Round 11 active catalog and preserved Round 10 content', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
     expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 5, 5, 4, 1]);
-    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 17 || number === 20 ? 2 : 1))).toBe(true);
+    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === ([12, 14, 16, 17, 20].includes(number) ? 2 : 1))).toBe(true);
     expect(getNextCuratedLevel(CURATED_LEVELS[18])?.id).toBe('first-flight-020');
     expect(getNextCuratedLevel(CURATED_LEVELS[19])).toBeUndefined();
   });

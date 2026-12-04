@@ -1,0 +1,106 @@
+{
+  "schema": "round17d-stage-attempts-v1",
+  "number": 12,
+  "attempts": [
+    {
+      "seed": 171201,
+      "result": "route-packing-failed",
+      "elapsedMs": 1523.49
+    },
+    {
+      "seed": 171202,
+      "result": "route-packing-failed",
+      "elapsedMs": 1357.87
+    },
+    {
+      "seed": 171203,
+      "result": "route-packing-failed",
+      "elapsedMs": 1126.4
+    },
+    {
+      "seed": 171204,
+      "result": "route-packing-failed",
+      "elapsedMs": 1380.29
+    },
+    {
+      "seed": 171205,
+      "result": "route-packing-failed",
+      "elapsedMs": 1382.78
+    },
+    {
+      "seed": 171206,
+      "result": "route-packing-failed",
+      "elapsedMs": 1746.56
+    },
+    {
+      "seed": 171207,
+      "result": "route-packing-failed",
+      "elapsedMs": 1483.66
+    },
+    {
+      "seed": 171208,
+      "result": "route-packing-failed",
+      "elapsedMs": 1848.12
+    },
+    {
+      "seed": 171209,
+      "result": "route-packing-failed",
+      "elapsedMs": 1054.95
+    },
+    {
+      "seed": 171210,
+      "result": "route-packing-failed",
+      "elapsedMs": 1776.69
+    },
+    {
+      "seed": 171211,
+      "result": "route-packing-failed",
+      "elapsedMs": 3283.1
+    },
+    {
+      "seed": 171212,
+      "result": "route-packing-failed",
+      "elapsedMs": 2832.21
+    },
+    {
+      "seed": 171213,
+      "result": "route-packing-failed",
+      "elapsedMs": 1842.91
+    },
+    {
+      "seed": 171214,
+      "result": "route-packing-failed",
+      "elapsedMs": 1889.56
+    },
+    {
+      "seed": 171215,
+      "result": "route-packing-failed",
+      "elapsedMs": 1580.54
+    },
+    {
+      "seed": 171216,
+      "result": "route-packing-failed",
+      "elapsedMs": 1600.16
+    },
+    {
+      "seed": 171217,
+      "result": "route-packing-failed",
+      "elapsedMs": 2486.93
+    },
+    {
+      "seed": 171218,
+      "result": "route-packing-failed",
+      "elapsedMs": 1322.27
+    },
+    {
+      "seed": 171219,
+      "result": "route-packing-failed",
+      "elapsedMs": 3406.27
+    },
+    {
+      "seed": 171220,
+      "result": "route-packing-failed",
+      "elapsedMs": 1447.26
+    }
+  ]
+}

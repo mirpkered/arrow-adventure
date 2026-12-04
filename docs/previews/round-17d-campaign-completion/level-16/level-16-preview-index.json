@@ -1,0 +1,13 @@
+{
+  "source": "docs/round17d-candidates/level-16/render-source.json",
+  "level": 16,
+  "staticActualRendererPreviews": [
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-before-after.svg",
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-before-full.svg",
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-after-full.svg",
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-before-phone-390x844.svg",
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-after-phone-390x844.svg",
+    "docs/previews/round-17d-campaign-completion/level-16/level-16-arrow-ids.svg"
+  ],
+  "note": "Generated from frozen route coordinates using the production board grid and arrow/device renderer. These are static previews, not physical-device tests."
+}

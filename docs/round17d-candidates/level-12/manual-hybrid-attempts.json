@@ -1,0 +1,12 @@
+{
+  "schema": "round17d-manual-hybrid-attempts-v1",
+  "number": 12,
+  "attempts": [
+    {
+      "seed": 1721201,
+      "result": "accepted",
+      "fingerprint": "80f87c83594d3c89fc548f206f505dc20441a6e55e0c3fc5aed61ff2e778c5ac",
+      "elapsedMs": 18296.74
+    }
+  ]
+}
