@@ -1,0 +1,626 @@
+{
+  "schema": "round17c-campaign-status-v1",
+  "sourceRevision": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "campaignCount": 20,
+  "saveSchema": 5,
+  "levelStatusCounts": {
+    "reviewed-retained": 4,
+    "approved-frozen-unchanged": 3,
+    "refined-awaiting-incremental-physical-review": 4,
+    "reviewed-retained-reconstruction-unresolved": 1,
+    "reviewed-retained-no-proven-improvement": 8
+  },
+  "fullyReconstructed": false,
+  "levels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "grid": [
+        5,
+        5
+      ],
+      "arrowCount": 5,
+      "contentVersion": 2,
+      "fingerprint": "37cbe680ff4584bb62ce00e0b339cccfcba84b684e2067e9c785f9cc3f2d9faa",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 8,
+        "transitions": 9,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.0762,
+      "currentDependencyLinks": 4,
+      "previousFingerprint": "37cbe680ff4584bb62ce00e0b339cccfcba84b684e2067e9c785f9cc3f2d9faa",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained",
+      "physicalReview": "no new physical review",
+      "reason": "Existing introductory definition retained after geometry, proof, metric, and render review; a simpler Level 1 study was weaker."
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "grid": [
+        6,
+        6
+      ],
+      "arrowCount": 8,
+      "contentVersion": 2,
+      "fingerprint": "9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 21,
+        "transitions": 35,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.1803,
+      "currentDependencyLinks": 9,
+      "previousFingerprint": "9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained",
+      "physicalReview": "no new physical review",
+      "reason": "Existing introductory definition retained after geometry, proof, metric, and render review; a simpler Level 1 study was weaker."
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "contentVersion": 3,
+      "fingerprint": "fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 84,
+        "transitions": 212,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.2984,
+      "currentDependencyLinks": 12,
+      "previousFingerprint": "fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained",
+      "physicalReview": "no new physical review",
+      "reason": "Existing introductory definition retained after geometry, proof, metric, and render review; a simpler Level 1 study was weaker."
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "grid": [
+        7,
+        8
+      ],
+      "arrowCount": 12,
+      "contentVersion": 2,
+      "fingerprint": "80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 56,
+        "transitions": 124,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.1385,
+      "currentDependencyLinks": 16,
+      "previousFingerprint": "80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained",
+      "physicalReview": "no new physical review",
+      "reason": "Existing introductory definition retained after geometry, proof, metric, and render review; a simpler Level 1 study was weaker."
+    },
+    {
+      "number": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 14,
+      "contentVersion": 3,
+      "fingerprint": "feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 84,
+        "transitions": 199,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.1601,
+      "currentDependencyLinks": 29,
+      "previousFingerprint": "feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "approved-frozen-unchanged",
+      "physicalReview": "approved in Round 17 / Round 17A",
+      "reason": "Physically approved style and density reference; protected by fingerprint regression."
+    },
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 19,
+      "contentVersion": 3,
+      "fingerprint": "3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 1323,
+        "transitions": 5449,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.2868,
+      "currentDependencyLinks": 38,
+      "previousFingerprint": "3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "approved-frozen-unchanged",
+      "physicalReview": "approved in Round 17 / Round 17A",
+      "reason": "Physically approved style and density reference; protected by fingerprint regression."
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 23,
+      "contentVersion": 4,
+      "fingerprint": "44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 23
+      },
+      "sampledRemovalOrderDiversity": 0.1385,
+      "currentDependencyLinks": 52,
+      "previousFingerprint": "44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "approved-frozen-unchanged",
+      "physicalReview": "approved in Round 17 / Round 17A",
+      "reason": "Physically approved style and density reference; protected by fingerprint regression."
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 34,
+      "contentVersion": 5,
+      "fingerprint": "ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 34
+      },
+      "sampledRemovalOrderDiversity": 0.2037,
+      "currentDependencyLinks": 90,
+      "previousFingerprint": "7f4458ce2da0b32744b5dbee62faf0003250ef38812be29d8284e332a74de374",
+      "previousGeometryFingerprint": "75e861cc1014c039cef4bc74ad52d3e08867b02a358c0cf6ae19fce6cd8b6406",
+      "finalGeometryFingerprint": "ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d",
+      "geometryChanged": true,
+      "devicePlacementChanged": false,
+      "disposition": "refined-awaiting-incremental-physical-review",
+      "physicalReview": "pending for Round 17C geometry change",
+      "reason": "Two compact routes added and one local hook extension applied."
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 41,
+      "contentVersion": 5,
+      "fingerprint": "0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 41
+      },
+      "sampledRemovalOrderDiversity": 0.3243,
+      "currentDependencyLinks": 92,
+      "previousFingerprint": "b1cec2edc6eab2d0c0c13156185feac3d01ad778f8be02e262cde4f33046aff7",
+      "previousGeometryFingerprint": "cf95b6c3f5f7cdc6ca2fb4067df6c6b87cdfa1bb43f71d3a2cfbbda3c8916cbd",
+      "finalGeometryFingerprint": "0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017",
+      "geometryChanged": true,
+      "devicePlacementChanged": false,
+      "disposition": "refined-awaiting-incremental-physical-review",
+      "physicalReview": "pending for Round 17C geometry change",
+      "reason": "Two compact routes added and one local hook extension applied."
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "grid": [
+        18,
+        18
+      ],
+      "arrowCount": 41,
+      "contentVersion": 4,
+      "fingerprint": "ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 41
+      },
+      "sampledRemovalOrderDiversity": 0.1503,
+      "currentDependencyLinks": 144,
+      "previousFingerprint": "0f7a6b2bf49f5fb468fc7e5e310529ec6268d5fd1e105975258e252a4c5af274",
+      "previousGeometryFingerprint": "8dcf6c3e3bc68afd0a5a0e88c93976f33b10596ff65fd3d33e8622f0f22186e4",
+      "finalGeometryFingerprint": "ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013",
+      "geometryChanged": true,
+      "devicePlacementChanged": false,
+      "disposition": "refined-awaiting-incremental-physical-review",
+      "physicalReview": "pending for Round 17C geometry change",
+      "reason": "Two compact routes added and one local hook extension applied."
+    },
+    {
+      "number": 11,
+      "id": "first-flight-011",
+      "title": "The Labyrinth",
+      "grid": [
+        20,
+        20
+      ],
+      "arrowCount": 75,
+      "contentVersion": 1,
+      "fingerprint": "c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036",
+      "mechanics": [],
+      "completeSolvability": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 75
+      },
+      "sampledRemovalOrderDiversity": 0.0881,
+      "currentDependencyLinks": 325,
+      "previousFingerprint": "c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-reconstruction-unresolved",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete board retained after two bounded independent-route constructions failed; candidate attempts and design concern are recorded."
+    },
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "contentVersion": 1,
+      "fingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "mechanics": [
+        "hole"
+      ],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 68,
+        "transitions": 161,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.2413,
+      "currentDependencyLinks": 12,
+      "previousFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 20,
+      "contentVersion": 1,
+      "fingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+      "mechanics": [
+        "hole",
+        "hole"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 20
+      },
+      "sampledRemovalOrderDiversity": 0.1509,
+      "currentDependencyLinks": 38,
+      "previousFingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "contentVersion": 1,
+      "fingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "mechanics": [
+        "countdown"
+      ],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 103,
+        "transitions": 241,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.2525,
+      "currentDependencyLinks": 12,
+      "previousFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "contentVersion": 1,
+      "fingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+      "mechanics": [
+        "countdown",
+        "countdown"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 30
+      },
+      "sampledRemovalOrderDiversity": 0.1141,
+      "currentDependencyLinks": 65,
+      "previousFingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "contentVersion": 1,
+      "fingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "mechanics": [
+        "portal",
+        "portal"
+      ],
+      "completeSolvability": {
+        "method": "exact-reachable-state-enumeration",
+        "complete": true,
+        "states": 286,
+        "transitions": 951,
+        "deadlocks": 0
+      },
+      "sampledRemovalOrderDiversity": 0.3579,
+      "currentDependencyLinks": 11,
+      "previousFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "contentVersion": 2,
+      "fingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "mechanics": [
+        "portal",
+        "portal"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 30
+      },
+      "sampledRemovalOrderDiversity": 0.1843,
+      "currentDependencyLinks": 69,
+      "previousFingerprint": "5feb26bdaa2d722eb79c759a78a4ba85804db6bc6ad5280b105c49f41d43fb1f",
+      "previousGeometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "finalGeometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "geometryChanged": false,
+      "devicePlacementChanged": true,
+      "disposition": "refined-awaiting-incremental-physical-review",
+      "physicalReview": "pending for Round 17C geometry change",
+      "reason": "Portal endpoint Q relocated; arrow geometry unchanged."
+    },
+    {
+      "number": 18,
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 40,
+      "contentVersion": 1,
+      "fingerprint": "e0a6b5976d9b0d6efa586f308cafcd9132d4a5d9b367725bafe0a94b2728f933",
+      "mechanics": [
+        "countdown",
+        "countdown",
+        "hole",
+        "hole"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 40
+      },
+      "sampledRemovalOrderDiversity": 0.1683,
+      "currentDependencyLinks": 79,
+      "previousFingerprint": "e0a6b5976d9b0d6efa586f308cafcd9132d4a5d9b367725bafe0a94b2728f933",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 19,
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 50,
+      "contentVersion": 1,
+      "fingerprint": "6f00f3e8770a16ed4a0b59bf5de41d5ee6bd361bab62949071e45fa79d6b1336",
+      "mechanics": [
+        "portal",
+        "portal",
+        "hole"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 50
+      },
+      "sampledRemovalOrderDiversity": 0.294,
+      "currentDependencyLinks": 120,
+      "previousFingerprint": "6f00f3e8770a16ed4a0b59bf5de41d5ee6bd361bab62949071e45fa79d6b1336",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    },
+    {
+      "number": 20,
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "grid": [
+        20,
+        20
+      ],
+      "arrowCount": 70,
+      "contentVersion": 2,
+      "fingerprint": "c2a2915407848a994ff0305ccd16496f342186473828e21c6b8f2df954fe3c51",
+      "mechanics": [
+        "countdown",
+        "countdown",
+        "countdown",
+        "portal",
+        "portal",
+        "hole"
+      ],
+      "completeSolvability": {
+        "method": "monotonic-mechanics-certificate",
+        "complete": true,
+        "witnessLength": 70
+      },
+      "sampledRemovalOrderDiversity": 0.0864,
+      "currentDependencyLinks": 267,
+      "previousFingerprint": "c2a2915407848a994ff0305ccd16496f342186473828e21c6b8f2df954fe3c51",
+      "previousGeometryFingerprint": null,
+      "finalGeometryFingerprint": null,
+      "geometryChanged": false,
+      "devicePlacementChanged": false,
+      "disposition": "reviewed-retained-no-proven-improvement",
+      "physicalReview": "no new physical review",
+      "reason": "Existing complete puzzle retained; tested replacements were weaker or device-placement candidates failed complete proof."
+    }
+  ]
+}

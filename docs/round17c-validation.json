@@ -1,0 +1,55 @@
+{
+  "schema": "round17c-validation-v1",
+  "startingProductionSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "campaign": {
+    "levelCount": 20,
+    "completeProofs": 20,
+    "proofMethods": {
+      "exactReachableStateEnumeration": 9,
+      "staticBlockerDagCertificate": 5,
+      "monotonicMechanicsCertificate": 6
+    },
+    "changedEntries": [8, 9, 10, 17],
+    "levels5to7Unchanged": true
+  },
+  "regression": {
+    "testsPassed": 260,
+    "testFilesPassed": 35,
+    "typescript": "passed",
+    "focusedDeadSpaceSuite": {
+      "testsPassed": 27,
+      "testFilesPassed": 4
+    }
+  },
+  "featureFlagBuilds": {
+    "selectorMechanicsDesignEnabled": "passed",
+    "mechanicsDisabledDesignEnabled": "passed",
+    "designDisabledMechanicsEnabled": "passed",
+    "allTemporaryFeaturesDisabled": "passed; permanent 20-level campaign mechanics retained; QA modules absent",
+    "labsRequestedWithoutSelector": "passed; both labs fail closed"
+  },
+  "dependencies": {
+    "npmCi": "passed in production workflow",
+    "npmAudit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
+    }
+  },
+  "workflowMaintenanceMilestone": {
+    "commit": "cc8dee268711c1258e19a49f2992aedee643330c",
+    "workflowRun": "https://github.com/mirpkered/arrow-adventure/actions/runs/47270624034",
+    "conclusion": "success",
+    "deployedSourceSha": "cc8dee268711c1258e19a49f2992aedee643330c"
+  },
+  "qa": {
+    "paused": true,
+    "temporaryQaToProductionSyncEnabled": false
+  },
+  "physicalReview": {
+    "newGeometryApproved": false,
+    "changedContent": [8, 9, 10, 17]
+  }
+}

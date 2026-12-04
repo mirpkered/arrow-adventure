@@ -22,8 +22,8 @@ describe('Round 11 compactness refinement', () => {
     ]);
     expect(CURATED_LEVELS).toHaveLength(20);
     expect(CURATED_LEVELS.every(({ catalogVersion }) => catalogVersion === 'first-flight-r4-large-grid')).toBe(true);
-    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 4, 4, 3, 1]);
-    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 20 ? 2 : 1))).toBe(true);
+    expect(CURATED_LEVELS.slice(0, 11).map(({ contentVersion }) => contentVersion)).toEqual([2, 2, 3, 2, 3, 3, 4, 5, 5, 4, 1]);
+    expect(CURATED_LEVELS.slice(11).every(({ devices, contentVersion, number }) => !!devices?.length && contentVersion === (number === 17 || number === 20 ? 2 : 1))).toBe(true);
     expect(fingerprint(round10)).toBe('ec345f51cdf681be57f044c9bd62c88600715ff0efd65c55c05979a48a6ba8c0');
     for (const entry of CURATED_LEVELS.slice(0, 11)) {
       const { puzzle } = entry;

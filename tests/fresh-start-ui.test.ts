@@ -14,19 +14,19 @@ beforeEach(async()=>{
  localStorage.setItem('arrow-adventure.production.game.v4',JSON.stringify({version:4,currentLevelId:'first-flight-010',completedLevelIds:['first-flight-001'],remainingArrowIds:['g01'],hearts:1,redArrowIds:['g01']}));
  await import('../src/main');
 });
-it('Continue creates a fresh 39-arrow board and pause/settings retain that board without progress writes',()=>{
+it('Continue creates a fresh 41-arrow board and pause/settings retain that board without progress writes',()=>{
  const stored=localStorage.getItem('arrow-adventure.production.game.v5');
  click('continue');
- expect(document.querySelectorAll('[data-arrow]')).toHaveLength(39);
+ expect(document.querySelectorAll('[data-arrow]')).toHaveLength(41);
  const afterStart=localStorage.getItem('arrow-adventure.production.game.v5');
  expect(afterStart).toBe(stored);
  click('pause'); click('settings'); click('back'); click('resume');
- expect(document.querySelectorAll('[data-arrow]')).toHaveLength(39);
+ expect(document.querySelectorAll('[data-arrow]')).toHaveLength(41);
  expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe(afterStart);
  click('pause'); click('title');
  expect(document.querySelector('[data-action="continue"]')).not.toBeNull();
  click('continue');
- expect(document.querySelectorAll('[data-arrow]')).toHaveLength(39);
+ expect(document.querySelectorAll('[data-arrow]')).toHaveLength(41);
 });
 it('Level Select starts fresh and exits without altering campaign progress',()=>{
  const stored=localStorage.getItem('arrow-adventure.production.game.v5');
@@ -36,7 +36,7 @@ it('Level Select starts fresh and exits without altering campaign progress',()=>
  click('pause'); click('title');
  expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe(stored);
  click('continue');
- expect(document.querySelectorAll('[data-arrow]')).toHaveLength(39);
+ expect(document.querySelectorAll('[data-arrow]')).toHaveLength(41);
 });
 it('confirms leaving a progressed board, cancel preserves it, and leaving restores a fresh Continue',async()=>{
  click('continue');
@@ -54,7 +54,7 @@ it('confirms leaving a progressed board, cancel preserves it, and leaving restor
  click('keep-playing'); click('resume');
  expect(document.querySelector(`[data-arrow="${blocked.id}"]`)!.classList.contains('is-red')).toBe(true);
  click('pause'); click('title'); click('leave-level'); click('continue');
- expect(document.querySelectorAll('[data-arrow]')).toHaveLength(39);
+ expect(document.querySelectorAll('[data-arrow]')).toHaveLength(41);
  expect(document.querySelectorAll('.is-red')).toHaveLength(0);
  expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe(progress);
 });

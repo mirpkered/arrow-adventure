@@ -1,0 +1,145 @@
+{
+  "campaignCatalogValidation": "PASS",
+  "geometryValidation": "PASS",
+  "completeProofs": "PASS",
+  "simulatorWitnessReplays": "PASS",
+  "levels": [
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "method": "complete-monotonic-mechanics-certificate",
+      "arrows": 19,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "id": "hole-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 10
+          }
+        }
+      ],
+      "initialActions": 4,
+      "absorptions": [
+        "r13-01",
+        "r13-04"
+      ],
+      "portalInteractions": 0
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "method": "exact-reachable-state-enumeration",
+      "arrows": 14,
+      "devices": [
+        {
+          "id": "count-1",
+          "kind": "countdown",
+          "at": {
+            "x": 8,
+            "y": 1
+          },
+          "initialCount": 4
+        }
+      ],
+      "initialActions": 4,
+      "absorptions": [],
+      "portalInteractions": 0
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "method": "complete-monotonic-mechanics-certificate",
+      "arrows": 23,
+      "devices": [
+        {
+          "id": "count-1",
+          "kind": "countdown",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "initialCount": 4
+        },
+        {
+          "id": "count-2",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 12
+          },
+          "initialCount": 9
+        }
+      ],
+      "initialActions": 3,
+      "absorptions": [],
+      "portalInteractions": 0
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "method": "exact-reachable-state-enumeration",
+      "arrows": 14,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 1,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 8
+          },
+          "partner": "P"
+        }
+      ],
+      "initialActions": 5,
+      "absorptions": [],
+      "portalInteractions": 2
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "method": "complete-monotonic-mechanics-certificate",
+      "arrows": 23,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 12,
+            "y": 8
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 1
+          },
+          "partner": "P"
+        }
+      ],
+      "initialActions": 4,
+      "absorptions": [],
+      "portalInteractions": 2
+    }
+  ]
+}

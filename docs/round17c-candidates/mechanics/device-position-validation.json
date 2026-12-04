@@ -1,0 +1,95 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "campaignCatalogValidation": "PASS",
+  "proofMethod": "complete-monotonic-mechanics-certificate",
+  "completeProof": true,
+  "simulatorWitnessReplayed": true,
+  "level": 17,
+  "id": "first-flight-017",
+  "title": "Crossroads",
+  "sourceContentVersion": 1,
+  "recommendedContentVersion": 2,
+  "devices": [
+    {
+      "id": "P",
+      "kind": "portal",
+      "at": {
+        "x": 2,
+        "y": 6
+      },
+      "partner": "Q"
+    },
+    {
+      "id": "Q",
+      "kind": "portal",
+      "at": {
+        "x": 10,
+        "y": 12
+      },
+      "partner": "P"
+    }
+  ],
+  "geometryFingerprintUnchanged": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+  "contentFingerprint": "f5221b24a8965c669ff72b575b1f3b88d7cdbd5d7b03cbd4c0c6465b8deac720",
+  "arrowPathsUnchanged": true,
+  "distribution": {
+    "before": {
+      "pairDistance": 4.123,
+      "nearestPairDistance": 4.123,
+      "distinctBoardRegions": 2
+    },
+    "after": {
+      "pairDistance": 10,
+      "nearestPairDistance": 10,
+      "distinctBoardRegions": 2
+    },
+    "distanceGain": 5.877
+  },
+  "portalInteractions": [
+    {
+      "arrowId": "r17-28",
+      "portal": "Q"
+    },
+    {
+      "arrowId": "r17-09",
+      "portal": "Q"
+    },
+    {
+      "arrowId": "r17-01",
+      "portal": "P"
+    }
+  ],
+  "countdownUnlocks": [],
+  "mechanicWitness": [
+    "r17-03",
+    "r17-10",
+    "r17-22",
+    "r17-26",
+    "r17-19",
+    "r17-14",
+    "r17-15",
+    "r17-12",
+    "r17-17",
+    "r17-18",
+    "r17-16",
+    "r17-29",
+    "r17-21",
+    "r17-27",
+    "r17-24",
+    "r17-28",
+    "r17-30",
+    "r17-25",
+    "r17-23",
+    "r17-09",
+    "r17-08",
+    "r17-20",
+    "r17-13",
+    "r17-05",
+    "r17-11",
+    "r17-02",
+    "r17-01",
+    "r17-04",
+    "r17-07",
+    "r17-06"
+  ]
+}

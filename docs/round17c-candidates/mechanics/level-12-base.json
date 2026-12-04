@@ -1,0 +1,14 @@
+{
+  "schema": "round16b-independent-route-candidates-v1",
+  "generator": "multiRegionWeave-v1",
+  "routeFamily": "orthogonal-and-exact-45",
+  "requireLaterRoutesBlocked": false,
+  "seed": 17312,
+  "tries": 1,
+  "records": [
+    {
+      "seed": 17312,
+      "rejected": "packing-failed"
+    }
+  ]
+}

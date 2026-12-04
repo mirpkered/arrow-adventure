@@ -68,3 +68,6 @@ Production is the current playtest environment, not permission to bypass validat
 ## Historical and deferred direction
 
 Round 10 established the true-grid foundation; Round 11 refined compactness and corrected Level 3 c05. Earlier catalogs and prototypes remain preserved in history and archives. Round 12's heart remains isolated from Adventure Mode. Mechanics Lab is still prelaunch-only; its three approved mechanics are now also implemented in permanent campaign content. Gates and switches remain retired. Silhouette authoring, image uploads, Free Play, monetization, and advertising remain deferred.
+# Round 17C update
+
+Round 17C's modest refinements to Levels 8–10 and Level 17 portal placement are complete, mathematically validated, and pending incremental physical review. Levels 1–4, 11–16, and 18–20 were reviewed; the existing definitions were retained where tested alternatives were weaker or failed complete proof. The twenty-level campaign is therefore not fully reconstructed. Level 11 and combined-mechanic levels 18–20 remain the largest authoring challenges. Detailed status and the candidate decisions are in [Round 17C](ROUND_17C_DEAD_SPACE_RECONCILIATION.md).

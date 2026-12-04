@@ -1,0 +1,3503 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "schema": "round17c-mechanics-candidate-v1",
+  "entries": [
+    {
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "number": 12,
+      "contentVersion": 2,
+      "sourceDesign": "design-nested-tangle-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 8,
+        "height": 8
+      },
+      "arrowCount": 9,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "geometry": {
+        "routeUnits": 41.87,
+        "totalSegments": 34,
+        "occupiedIntersections": 43,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.5375,
+        "rawCellCoverage": 0.4375,
+        "usableCellCoverage": 0.4286,
+        "occupiedCells": 28,
+        "availableCells": 63,
+        "largestEmptyComponent": 13,
+        "emptyComponentCount": 6,
+        "interiorEmptyRegionCount": 1,
+        "largeGapCellCount": 32,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 7,
+          "vertical": 8,
+          "diagonal": 19
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          3.414,
+          3.828,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ]
+      },
+      "dependencies": {
+        "edges": 13,
+        "depth": 2,
+        "arrowsWithMultipleBlockers": 5,
+        "arrowsUnlockingMultiple": 4
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 49,
+        "transitions": 116,
+        "initialActions": 3,
+        "witness": [
+          {
+            "id": "r12-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r12-08",
+            "kind": "absorbed",
+            "portals": []
+          },
+          {
+            "id": "r12-09",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [
+          "r12-08"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "e422773a89854b5c8c7dd4d8f21d10fde84869dfb7dac7afbeabebe6bda2a82b",
+      "contentFingerprint": "7f84f19122c27a4a73b757d30616faae1d6c70f80a82a0a3744d767b26c6636d",
+      "definition": {
+        "id": "first-flight-012",
+        "number": 12,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Into the Void",
+        "difficulty": "easy-medium",
+        "designNote": "Round 17C device-first candidate adapted from design-nested-tangle-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        ],
+        "authoringSeed": 17312,
+        "puzzle": {
+          "number": 12,
+          "width": 8,
+          "height": 8,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r12-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r12-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r12-03",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r12-04",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r12-05",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r12-06",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r12-07",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r12-08",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 2
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r12-09",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 3,
+              "y": 0
+            }
+          }
+        ],
+        "mechanicIntroduction": "Arrows that reach a black hole head-first are absorbed. Clear the nearby route, then send an arrow into the void.",
+        "mechanicWitness": [
+          "r12-01",
+          "r12-02",
+          "r12-03",
+          "r12-04",
+          "r12-05",
+          "r12-06",
+          "r12-07",
+          "r12-08",
+          "r12-09"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "number": 13,
+      "contentVersion": 2,
+      "sourceDesign": "design-interlocking-maze-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 10,
+        "height": 10
+      },
+      "arrowCount": 15,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "id": "hole-2",
+          "kind": "hole",
+          "at": {
+            "x": 6,
+            "y": 0
+          }
+        }
+      ],
+      "geometry": {
+        "routeUnits": 58.527,
+        "totalSegments": 49,
+        "occupiedIntersections": 64,
+        "usableIntersections": 119,
+        "intersectionCoverage": 0.5378,
+        "rawCellCoverage": 0.4,
+        "usableCellCoverage": 0.4082,
+        "occupiedCells": 40,
+        "availableCells": 98,
+        "largestEmptyComponent": 20,
+        "emptyComponentCount": 12,
+        "interiorEmptyRegionCount": 5,
+        "largeGapCellCount": 48,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 13,
+          "vertical": 13,
+          "diagonal": 23
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2,
+          2,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          4.828,
+          5.243,
+          5.243,
+          5.414,
+          6.243,
+          7.657
+        ]
+      },
+      "dependencies": {
+        "edges": 26,
+        "depth": 5,
+        "arrowsWithMultipleBlockers": 7,
+        "arrowsUnlockingMultiple": 7
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 174,
+        "transitions": 473,
+        "initialActions": 4,
+        "witness": [
+          {
+            "id": "r13-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-08",
+            "kind": "absorbed",
+            "portals": []
+          },
+          {
+            "id": "r13-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-13",
+            "kind": "absorbed",
+            "portals": []
+          },
+          {
+            "id": "r13-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r13-15",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [
+          "r13-08",
+          "r13-13"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "39b5fcbc6b3700073d506cc67f6705649e3f6319c53d07ef1520cf248208cac6",
+      "contentFingerprint": "f997b0dbe00f637145e856f7253a615ecdd62b432d71ea3ee8c3e86697982db3",
+      "definition": {
+        "id": "first-flight-013",
+        "number": 13,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "The Hungry Weave",
+        "difficulty": "medium",
+        "designNote": "Round 17C device-first candidate adapted from design-interlocking-maze-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 0,
+              "y": 10
+            }
+          ]
+        ],
+        "authoringSeed": 17313,
+        "puzzle": {
+          "number": 13,
+          "width": 10,
+          "height": 10,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r13-01",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 7
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r13-02",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r13-03",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-04",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                },
+                {
+                  "x": 6,
+                  "y": 7
+                },
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-05",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 10
+                },
+                {
+                  "x": 4,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                },
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r13-06",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 1
+                },
+                {
+                  "x": 10,
+                  "y": 0
+                },
+                {
+                  "x": 9,
+                  "y": 0
+                },
+                {
+                  "x": 8,
+                  "y": 1
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r13-07",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 4,
+                  "y": 1
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r13-08",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 9
+                },
+                {
+                  "x": 7,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                },
+                {
+                  "x": 6,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r13-09",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r13-10",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 7
+                },
+                {
+                  "x": 10,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r13-11",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 10
+                },
+                {
+                  "x": 8,
+                  "y": 10
+                },
+                {
+                  "x": 8,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r13-12",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 8
+                },
+                {
+                  "x": 9,
+                  "y": 9
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r13-13",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 7
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r13-14",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r13-15",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 1
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 1,
+              "y": 0
+            }
+          },
+          {
+            "id": "hole-2",
+            "kind": "hole",
+            "at": {
+              "x": 6,
+              "y": 0
+            }
+          }
+        ],
+        "mechanicIntroduction": "Both black holes remain in place after an absorption. Clear the woven routes and choose each hole as a destination.",
+        "mechanicWitness": [
+          "r13-01",
+          "r13-02",
+          "r13-03",
+          "r13-04",
+          "r13-05",
+          "r13-06",
+          "r13-07",
+          "r13-08",
+          "r13-09",
+          "r13-10",
+          "r13-11",
+          "r13-12",
+          "r13-13",
+          "r13-14",
+          "r13-15"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "number": 14,
+      "contentVersion": 2,
+      "sourceDesign": "design-nested-tangle-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 8,
+        "height": 8
+      },
+      "arrowCount": 10,
+      "devices": [
+        {
+          "id": "count-4",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 0
+          },
+          "initialCount": 4
+        }
+      ],
+      "geometry": {
+        "routeUnits": 45.87,
+        "totalSegments": 38,
+        "occupiedIntersections": 48,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.6,
+        "rawCellCoverage": 0.4688,
+        "usableCellCoverage": 0.4762,
+        "occupiedCells": 30,
+        "availableCells": 63,
+        "largestEmptyComponent": 12,
+        "emptyComponentCount": 5,
+        "interiorEmptyRegionCount": 1,
+        "largeGapCellCount": 30,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 8,
+          "vertical": 11,
+          "diagonal": 19
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          3.414,
+          3.828,
+          4,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ]
+      },
+      "dependencies": {
+        "edges": 20,
+        "depth": 4,
+        "arrowsWithMultipleBlockers": 6,
+        "arrowsUnlockingMultiple": 5
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 28,
+        "transitions": 51,
+        "initialActions": 3,
+        "witness": [
+          {
+            "id": "r14-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r14-09",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-4",
+            "initial": 4,
+            "afterSuccessfulRemovals": 4
+          }
+        ]
+      },
+      "geometryFingerprint": "6e59f7979b26201a768cf4f031ea0fa14f05704269735662649b1ece9bc2bc6b",
+      "contentFingerprint": "19810e8cf58d409bd4cdce8b6d907a48b58f4427a589ddb4f50485619d3ce598",
+      "definition": {
+        "id": "first-flight-014",
+        "number": 14,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Against the Count",
+        "difficulty": "medium",
+        "designNote": "Round 17C device-first candidate adapted from design-nested-tangle-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        ],
+        "authoringSeed": 17314,
+        "puzzle": {
+          "number": 14,
+          "width": 8,
+          "height": 8,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r14-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r14-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r14-03",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r14-04",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r14-05",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r14-06",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r14-07",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r14-08",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 2
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r14-09",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r14-10",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "count-4",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 0
+            },
+            "initialCount": 4
+          }
+        ],
+        "mechanicIntroduction": "This solid blocker counts down after successful removals. Failed attempts do not advance it.",
+        "mechanicWitness": [
+          "r14-01",
+          "r14-02",
+          "r14-03",
+          "r14-04",
+          "r14-05",
+          "r14-08",
+          "r14-10",
+          "r14-06",
+          "r14-07",
+          "r14-09"
+        ]
+      },
+      "constructionOperation": {
+        "kind": "local-space-first-route-insertion",
+        "family": "hook",
+        "path": [
+          {
+            "x": 8,
+            "y": 5
+          },
+          {
+            "x": 8,
+            "y": 4
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "number": 15,
+      "contentVersion": 2,
+      "sourceDesign": "design-locked-tangle-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 12,
+        "height": 12
+      },
+      "arrowCount": 20,
+      "devices": [
+        {
+          "id": "countdown-1",
+          "kind": "countdown",
+          "at": {
+            "x": 8,
+            "y": 2
+          },
+          "initialCount": 4
+        },
+        {
+          "id": "countdown-2",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 10
+          },
+          "initialCount": 9
+        }
+      ],
+      "geometry": {
+        "routeUnits": 88.497,
+        "totalSegments": 74,
+        "occupiedIntersections": 94,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.5629,
+        "rawCellCoverage": 0.4375,
+        "usableCellCoverage": 0.4437,
+        "occupiedCells": 63,
+        "availableCells": 142,
+        "largestEmptyComponent": 49,
+        "emptyComponentCount": 9,
+        "interiorEmptyRegionCount": 5,
+        "largeGapCellCount": 72,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 17,
+          "vertical": 22,
+          "diagonal": 35
+        },
+        "straightArrows": 2,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          3.828,
+          4.414,
+          4.828,
+          5.243,
+          5.828,
+          5.828,
+          6.657,
+          7.657,
+          8.243,
+          9.243
+        ]
+      },
+      "dependencies": {
+        "edges": 30,
+        "depth": 8,
+        "arrowsWithMultipleBlockers": 8,
+        "arrowsUnlockingMultiple": 8
+      },
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "initialActions": 7,
+        "witness": [
+          {
+            "id": "r15-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-16",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-17",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-18",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-19",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-20",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r15-15",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "countdown-1",
+            "initial": 4,
+            "afterSuccessfulRemovals": 4
+          },
+          {
+            "id": "countdown-2",
+            "initial": 9,
+            "afterSuccessfulRemovals": 9
+          }
+        ]
+      },
+      "geometryFingerprint": "e30defa8e870c6bf9b225617d3c79be447dfe2326d474b74ee6617bec113c39f",
+      "contentFingerprint": "5ab468d70471e112209b47ffbd0f8f9c7ddc710aefa5e34605c1b3baae2203c6",
+      "definition": {
+        "id": "first-flight-015",
+        "number": 15,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Locked Paths",
+        "difficulty": "medium-hard",
+        "designNote": "Round 17C device-first candidate adapted from design-locked-tangle-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 0,
+              "y": 12
+            }
+          ]
+        ],
+        "authoringSeed": 17315,
+        "puzzle": {
+          "number": 15,
+          "width": 12,
+          "height": 12,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r15-01",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r15-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r15-03",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 5,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 3,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r15-04",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 6,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                },
+                {
+                  "x": 7,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r15-05",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 11
+                },
+                {
+                  "x": 6,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                },
+                {
+                  "x": 4,
+                  "y": 10
+                },
+                {
+                  "x": 4,
+                  "y": 11
+                },
+                {
+                  "x": 3,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r15-06",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 12
+                },
+                {
+                  "x": 7,
+                  "y": 12
+                },
+                {
+                  "x": 6,
+                  "y": 11
+                },
+                {
+                  "x": 7,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r15-07",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 3
+                },
+                {
+                  "x": 9,
+                  "y": 2
+                },
+                {
+                  "x": 10,
+                  "y": 3
+                },
+                {
+                  "x": 11,
+                  "y": 3
+                },
+                {
+                  "x": 11,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r15-08",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 9
+                },
+                {
+                  "x": 8,
+                  "y": 10
+                },
+                {
+                  "x": 7,
+                  "y": 9
+                },
+                {
+                  "x": 7,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r15-09",
+              "path": [
+                {
+                  "x": 11,
+                  "y": 9
+                },
+                {
+                  "x": 10,
+                  "y": 10
+                },
+                {
+                  "x": 9,
+                  "y": 10
+                },
+                {
+                  "x": 9,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r15-10",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 6
+                },
+                {
+                  "x": 8,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r15-11",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 9,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r15-12",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 2
+                },
+                {
+                  "x": 12,
+                  "y": 3
+                },
+                {
+                  "x": 11,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r15-13",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r15-14",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 3
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r15-15",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r15-16",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 11
+                },
+                {
+                  "x": 2,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r15-17",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 9
+                },
+                {
+                  "x": 10,
+                  "y": 8
+                },
+                {
+                  "x": 11,
+                  "y": 8
+                },
+                {
+                  "x": 12,
+                  "y": 9
+                },
+                {
+                  "x": 11,
+                  "y": 10
+                },
+                {
+                  "x": 11,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r15-18",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 4
+                },
+                {
+                  "x": 10,
+                  "y": 4
+                },
+                {
+                  "x": 11,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 6
+                },
+                {
+                  "x": 10,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r15-19",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 8
+                },
+                {
+                  "x": 11,
+                  "y": 7
+                },
+                {
+                  "x": 12,
+                  "y": 7
+                },
+                {
+                  "x": 11,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r15-20",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "countdown-1",
+            "kind": "countdown",
+            "at": {
+              "x": 8,
+              "y": 2
+            },
+            "initialCount": 4
+          },
+          {
+            "id": "countdown-2",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 10
+            },
+            "initialCount": 9
+          }
+        ],
+        "mechanicIntroduction": "Two countdown blockers open at different milestones. Every completed exit or absorption advances both.",
+        "mechanicWitness": [
+          "r15-01",
+          "r15-03",
+          "r15-07",
+          "r15-09",
+          "r15-02",
+          "r15-13",
+          "r15-16",
+          "r15-17",
+          "r15-18",
+          "r15-05",
+          "r15-11",
+          "r15-19",
+          "r15-04",
+          "r15-08",
+          "r15-20",
+          "r15-06",
+          "r15-10",
+          "r15-12",
+          "r15-14",
+          "r15-15"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "number": 16,
+      "contentVersion": 2,
+      "sourceDesign": "design-nested-tangle-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 8,
+        "height": 8
+      },
+      "arrowCount": 10,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ],
+      "geometry": {
+        "routeUnits": 44.698,
+        "totalSegments": 36,
+        "occupiedIntersections": 46,
+        "usableIntersections": 79,
+        "intersectionCoverage": 0.5823,
+        "rawCellCoverage": 0.4688,
+        "usableCellCoverage": 0.4839,
+        "occupiedCells": 30,
+        "availableCells": 62,
+        "largestEmptyComponent": 12,
+        "emptyComponentCount": 8,
+        "interiorEmptyRegionCount": 2,
+        "largeGapCellCount": 26,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 7,
+          "vertical": 8,
+          "diagonal": 21
+        },
+        "straightArrows": 2,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          2.828,
+          3.414,
+          3.828,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ]
+      },
+      "dependencies": {
+        "edges": 16,
+        "depth": 3,
+        "arrowsWithMultipleBlockers": 5,
+        "arrowsUnlockingMultiple": 4
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 37,
+        "transitions": 72,
+        "initialActions": 4,
+        "witness": [
+          {
+            "id": "r16-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r16-04",
+            "kind": "exit",
+            "portals": [
+              "P"
+            ]
+          },
+          {
+            "id": "r16-05",
+            "kind": "exit",
+            "portals": [
+              "Q"
+            ]
+          },
+          {
+            "id": "r16-08",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r16-04",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r16-05",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "5bbd8cb26cc92c5e72c40099f0f58de95bb90d374e9e51ebd055d0ecea73c2dd",
+      "contentFingerprint": "4caeae7cb6d92e8da4e4339acf6dbad4ccc8874d1293d977d260aee6674216ec",
+      "definition": {
+        "id": "first-flight-016",
+        "number": 16,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "The Other Side",
+        "difficulty": "easy-medium",
+        "designNote": "Round 17C device-first candidate adapted from design-interlocking-maze-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        ],
+        "authoringSeed": 17316,
+        "puzzle": {
+          "number": 16,
+          "width": 8,
+          "height": 8,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r16-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r16-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r16-03",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r16-04",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r16-05",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r16-06",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r16-07",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r16-08",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 2
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r16-09",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r16-10",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 1
+                },
+                {
+                  "x": 8,
+                  "y": 2
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 8,
+              "y": 7
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 4
+            },
+            "partner": "P"
+          }
+        ],
+        "mechanicIntroduction": "Enter either linked portal. You emerge at its partner moving in the same direction.",
+        "mechanicWitness": [
+          "r16-01",
+          "r16-02",
+          "r16-03",
+          "r16-07",
+          "r16-09",
+          "r16-10",
+          "r16-06",
+          "r16-04",
+          "r16-05",
+          "r16-08"
+        ]
+      },
+      "constructionOperation": {
+        "kind": "local-space-first-route-insertion-plus-device-first-portal-reservation",
+        "family": "straight",
+        "path": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 2
+          }
+        ],
+        "portalApproachArrows": [
+          "r16-04",
+          "r16-05"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "number": 17,
+      "contentVersion": 2,
+      "sourceDesign": "design-branching-tangle-001",
+      "method": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+      "grid": {
+        "width": 12,
+        "height": 12
+      },
+      "arrowCount": 20,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 11,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 12
+          },
+          "partner": "P"
+        }
+      ],
+      "geometry": {
+        "routeUnits": 88.497,
+        "totalSegments": 74,
+        "occupiedIntersections": 94,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.5629,
+        "rawCellCoverage": 0.4028,
+        "usableCellCoverage": 0.4014,
+        "occupiedCells": 58,
+        "availableCells": 142,
+        "largestEmptyComponent": 36,
+        "emptyComponentCount": 9,
+        "interiorEmptyRegionCount": 4,
+        "largeGapCellCount": 77,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 16,
+          "vertical": 23,
+          "diagonal": 35
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          3.828,
+          4.828,
+          4.828,
+          4.828,
+          5.414,
+          6.243,
+          6.243,
+          7.243,
+          8.243,
+          10.071
+        ]
+      },
+      "dependencies": {
+        "edges": 44,
+        "depth": 9,
+        "arrowsWithMultipleBlockers": 10,
+        "arrowsUnlockingMultiple": 12
+      },
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "witness": [
+          {
+            "id": "r17-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-20",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-18",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-17",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-08",
+            "kind": "exit",
+            "portals": [
+              "P"
+            ]
+          },
+          {
+            "id": "r17-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-15",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-19",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-10",
+            "kind": "exit",
+            "portals": [
+              "Q"
+            ]
+          },
+          {
+            "id": "r17-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "id": "r17-16",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r17-08",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r17-10",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "073d5d44cd820811359b0809fa0ce3c3d2c65cd5097e70a6aaf15b33086a0138",
+      "contentFingerprint": "7aad6f8019cb7f94ed465c23a6967de120ec1a54eaa9e8b80be83cd41b8d464b",
+      "definition": {
+        "id": "first-flight-017",
+        "number": 17,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Crossroads",
+        "difficulty": "medium-hard",
+        "designNote": "Round 17C device-first candidate adapted from design-branching-tangle-001; independently shaped route families are preserved and devices are placed as composition anchors.",
+        "composition": "abstract",
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 0,
+              "y": 12
+            }
+          ]
+        ],
+        "authoringSeed": 17317,
+        "puzzle": {
+          "number": 17,
+          "width": 12,
+          "height": 12,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r17-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r17-02",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                },
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 8,
+                  "y": 1
+                },
+                {
+                  "x": 9,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r17-03",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 7
+                },
+                {
+                  "x": 6,
+                  "y": 7
+                },
+                {
+                  "x": 6,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                },
+                {
+                  "x": 4,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 3,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r17-04",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 11
+                },
+                {
+                  "x": 5,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                },
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-05",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r17-06",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 0
+                },
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 6,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r17-07",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 12
+                },
+                {
+                  "x": 5,
+                  "y": 11
+                },
+                {
+                  "x": 5,
+                  "y": 12
+                },
+                {
+                  "x": 4,
+                  "y": 11
+                },
+                {
+                  "x": 4,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r17-08",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 4
+                },
+                {
+                  "x": 10,
+                  "y": 4
+                },
+                {
+                  "x": 11,
+                  "y": 3
+                },
+                {
+                  "x": 11,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r17-09",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 7
+                },
+                {
+                  "x": 10,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r17-10",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 6
+                },
+                {
+                  "x": 12,
+                  "y": 5
+                },
+                {
+                  "x": 11,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-11",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 3
+                },
+                {
+                  "x": 12,
+                  "y": 4
+                },
+                {
+                  "x": 11,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r17-12",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 7
+                },
+                {
+                  "x": 0,
+                  "y": 8
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r17-13",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 9
+                },
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 1,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-14",
+              "path": [
+                {
+                  "x": 11,
+                  "y": 7
+                },
+                {
+                  "x": 10,
+                  "y": 7
+                },
+                {
+                  "x": 11,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-15",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-16",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r17-17",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 12
+                },
+                {
+                  "x": 2,
+                  "y": 12
+                },
+                {
+                  "x": 2,
+                  "y": 11
+                },
+                {
+                  "x": 1,
+                  "y": 10
+                },
+                {
+                  "x": 2,
+                  "y": 10
+                },
+                {
+                  "x": 2,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-18",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 0
+                },
+                {
+                  "x": 2,
+                  "y": 0
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r17-19",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 11
+                },
+                {
+                  "x": 7,
+                  "y": 10
+                },
+                {
+                  "x": 8,
+                  "y": 10
+                },
+                {
+                  "x": 7,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-20",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 9
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                },
+                {
+                  "x": 10,
+                  "y": 9
+                },
+                {
+                  "x": 9,
+                  "y": 10
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 11,
+              "y": 0
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 4,
+              "y": 12
+            },
+            "partner": "P"
+          }
+        ],
+        "mechanicIntroduction": "The portal pair accepts approaches from every compass direction and preserves the travel direction.",
+        "mechanicWitness": [
+          "r17-02",
+          "r17-09",
+          "r17-13",
+          "r17-20",
+          "r17-04",
+          "r17-05",
+          "r17-18",
+          "r17-01",
+          "r17-06",
+          "r17-12",
+          "r17-17",
+          "r17-03",
+          "r17-07",
+          "r17-08",
+          "r17-11",
+          "r17-15",
+          "r17-19",
+          "r17-10",
+          "r17-14",
+          "r17-16"
+        ]
+      }
+    }
+  ],
+  "campaignCatalogValidation": "PASS"
+}

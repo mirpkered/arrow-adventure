@@ -46,9 +46,9 @@ it('routes title menu controls through Settings, Credits, Play, and saved Contin
   activate('level-select');
   expect(app.querySelectorAll('[data-action="select-level"]')).toHaveLength(CURATED_LEVELS.length);
   app.querySelector<HTMLButtonElement>('[data-level-number="9"]')!.click();
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('39 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('41 arrows remaining');
   activate('restart');
-  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('39 arrows remaining');
+  expect(app.querySelector('.board')?.getAttribute('aria-label')).toContain('41 arrows remaining');
   activate('pause');
   activate('level-select');
   app.querySelector<HTMLButtonElement>('[data-level-number="1"]')!.click();

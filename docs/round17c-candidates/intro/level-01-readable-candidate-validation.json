@@ -1,0 +1,156 @@
+{
+  "schema": "round17c-intro-candidate-validation-v1",
+  "candidatePath": "docs/round17c-candidates/intro/level-01-readable-candidate.json",
+  "puzzleFingerprint": "3beec7187806e4356da2c3cd1cadd19676fc7ebb48a94ecad072b05c8e33318a",
+  "arrowCount": 6,
+  "exactEnumeration": {
+    "reachableStates": 21,
+    "legalTransitions": 38,
+    "terminalStates": 1,
+    "deadlocks": 0,
+    "complete": true
+  },
+  "witness": {
+    "length": 6,
+    "ids": [
+      "a02",
+      "a01",
+      "a03",
+      "a04",
+      "a05",
+      "a06"
+    ],
+    "simulatorReplay": true
+  },
+  "blockerDag": {
+    "initialMoves": [
+      "a02",
+      "a04"
+    ],
+    "complete": true
+  },
+  "spaceUse": {
+    "board": [
+      5,
+      5
+    ],
+    "arrowCount": 6,
+    "totalSegments": 13,
+    "totalRouteLength": 13,
+    "routeLengthDistribution": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "routeLengthBands": {
+      "short": 6,
+      "medium": 0,
+      "long": 0
+    },
+    "turnDistribution": {
+      "straight": 4,
+      "one-turn": 2
+    },
+    "segmentsByDirection": {
+      "horizontal": 6,
+      "vertical": 7,
+      "diagonal": 0
+    },
+    "straightArrowCount": 4,
+    "occupiedIntersections": 19,
+    "usableIntersections": 36,
+    "occupiedUsableIntersections": 19,
+    "unoccupiedUsableIntersections": 17,
+    "unoccupiedIntersectionComponents": 5,
+    "intersectionOccupancy": 0.5278,
+    "occupiedCells": 12,
+    "availableCells": 25,
+    "cellCoverage": 0.48,
+    "usableCellCoverage": 0.48,
+    "adjacentEmptyCellCoverage": 1,
+    "emptyCellCount": 13,
+    "emptyComponentCount": 2,
+    "emptyComponentSizes": [
+      12,
+      1
+    ],
+    "emptyRegions": [
+      {
+        "size": 12,
+        "cells": [
+          "0:0",
+          "0:2",
+          "0:3",
+          "1:0",
+          "1:2",
+          "1:3",
+          "2:0",
+          "2:1",
+          "2:2",
+          "3:2",
+          "4:1",
+          "4:2"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 5,
+          "height": 4
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "a01",
+          "a02",
+          "a03",
+          "a04",
+          "a05",
+          "a06"
+        ],
+        "bendAdjacentArrowIds": [
+          "a03",
+          "a06"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "2:4"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 4,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "a03",
+          "a06"
+        ],
+        "bendAdjacentArrowIds": [
+          "a03"
+        ],
+        "recoverableOpportunity": false
+      }
+    ],
+    "interiorEmptyRegionCount": 0,
+    "narrowEmptyRegionCount": 0,
+    "recoverableGapRegionCount": 0,
+    "recoverableGapCells": 0,
+    "largestEmptyComponent": 12,
+    "largeGapCellCount": 12,
+    "largeGapThreshold": 4,
+    "maximumInteriorEmptyRegion": 0,
+    "deviceCount": 0,
+    "deviceReservedCells": 0,
+    "deviceReservedIntersections": 0
+  },
+  "decision": "rejected-after-review; original First Steps retained",
+  "reason": "Candidate is a deliberate readability experiment, but its two regular dependency chains and larger open regions reduce the shared-board tangle. It is not an improvement over the dense original as a complete puzzle composition; the active Level 1 is retained."
+}

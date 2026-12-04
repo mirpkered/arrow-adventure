@@ -1,0 +1,6762 @@
+{
+  "schema": "round17c-dead-space-candidate-v1",
+  "level": 8,
+  "sourceFingerprint": "75e861cc1014c039cef4bc74ad52d3e08867b02a358c0cf6ae19fce6cd8b6406",
+  "candidateFingerprint": "7fe97e45ddf84464a4ee37df400dfc983edf847cb7d037631e0129f822002687",
+  "seed": 1718131,
+  "proposalCount": 3008,
+  "candidatesCertifiedPerAddition": 180,
+  "validation": "Incremental pairwise screening during search; final geometry, full static blocker-DAG certificate, complete witness replay, and full catalog validation on the frozen result.",
+  "constructionTimeMs": 35734,
+  "baseline": {
+    "board": [
+      14,
+      14
+    ],
+    "arrowCount": 32,
+    "totalSegments": 132,
+    "totalRouteLength": 156.439,
+    "routeLengthDistribution": [
+      1.414,
+      1.414,
+      2,
+      2,
+      2,
+      2,
+      2.414,
+      2.414,
+      2.414,
+      2.828,
+      3,
+      3.414,
+      3.414,
+      3.828,
+      3.828,
+      3.828,
+      4.828,
+      4.828,
+      4.828,
+      5.243,
+      5.414,
+      5.828,
+      5.828,
+      6.243,
+      6.414,
+      7.243,
+      7.657,
+      8.414,
+      8.657,
+      10.243,
+      10.485,
+      12.071
+    ],
+    "routeLengthBands": {
+      "short": 16,
+      "medium": 16,
+      "long": 0
+    },
+    "turnDistribution": {
+      "four-plus-turns": 10,
+      "two-to-three-turns": 10,
+      "one-turn": 7,
+      "straight": 5
+    },
+    "segmentsByDirection": {
+      "horizontal": 38,
+      "vertical": 35,
+      "diagonal": 59
+    },
+    "straightArrowCount": 5,
+    "occupiedIntersections": 164,
+    "usableIntersections": 225,
+    "occupiedUsableIntersections": 164,
+    "unoccupiedUsableIntersections": 61,
+    "unoccupiedIntersectionComponents": 18,
+    "intersectionOccupancy": 0.7289,
+    "occupiedCells": 110,
+    "availableCells": 196,
+    "cellCoverage": 0.5612,
+    "usableCellCoverage": 0.5612,
+    "adjacentEmptyCellCoverage": 0.9302,
+    "emptyCellCount": 86,
+    "emptyComponentCount": 33,
+    "emptyComponentSizes": [
+      10,
+      7,
+      7,
+      6,
+      5,
+      5,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "emptyRegions": [
+      {
+        "size": 10,
+        "cells": [
+          "0:0",
+          "0:1",
+          "0:2",
+          "0:3",
+          "1:1",
+          "1:2",
+          "1:3",
+          "1:4",
+          "2:1",
+          "2:2"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 3,
+          "height": 5
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-16",
+          "g01-18"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-05"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "3:0",
+          "4:0"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-05",
+          "g01-15"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-05",
+          "g01-15"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:1",
+          "6:1"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-05",
+          "g01-07",
+          "g01-15",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 3,
+        "cells": [
+          "10:1",
+          "9:1",
+          "9:2"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-06",
+          "g01-24",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-06",
+          "g01-24"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "11:2",
+          "12:2",
+          "12:3",
+          "13:1",
+          "13:2"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 1,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-20",
+          "g01-23",
+          "g01-24",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-23",
+          "g01-24"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:2"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-07"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-07"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "7:2",
+          "7:3"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 2,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-06",
+          "g01-07",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02",
+          "g01-06",
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:3",
+          "5:4"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-07",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 7,
+        "cells": [
+          "2:5",
+          "2:6",
+          "2:7",
+          "3:4",
+          "3:5",
+          "3:6",
+          "4:6"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 4,
+          "width": 3,
+          "height": 4
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-08",
+          "g01-16"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-08"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "10:4",
+          "11:4",
+          "11:5",
+          "12:5",
+          "12:6"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 4,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-11",
+          "g01-14",
+          "g01-20",
+          "g01-23"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-11",
+          "g01-14"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:5"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 5,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "8:5",
+          "8:6",
+          "9:5"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-09",
+          "g01-14",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02",
+          "g01-14"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 3,
+        "cells": [
+          "0:6",
+          "0:7",
+          "0:8"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 6,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-08",
+          "g01-13",
+          "g01-16",
+          "g01-18"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-08",
+          "g01-13",
+          "g01-16"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "10:6"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-14"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-09",
+          "g01-14"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:7",
+          "6:7"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-03",
+          "g01-08"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-03"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "9:7",
+          "9:8"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 7,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-09",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-09",
+          "g01-31"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:7"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-11",
+          "g01-14"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-09",
+          "g01-11"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "12:8",
+          "13:7",
+          "13:8"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 7,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-10",
+          "g01-11"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-10",
+          "g01-11"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "3:8",
+          "4:8"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-08",
+          "g01-19"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-08"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:8"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-03",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:9"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-22"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 7,
+        "cells": [
+          "11:10",
+          "11:11",
+          "11:12",
+          "11:9",
+          "12:10",
+          "13:10",
+          "13:11"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 9,
+          "width": 3,
+          "height": 4
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-09",
+          "g01-10",
+          "g01-26"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-04",
+          "g01-10",
+          "g01-26"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:10"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-13"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-12"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:10"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-19",
+          "g01-21",
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:10"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-22"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "8:10",
+          "8:11",
+          "9:10"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-17",
+          "g01-22",
+          "g01-25"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-17"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 6,
+        "cells": [
+          "0:11",
+          "0:12",
+          "0:13",
+          "1:12",
+          "1:13",
+          "2:13"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 11,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-13",
+          "g01-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "2:11"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-12",
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "4:11",
+          "4:12",
+          "4:13"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 11,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-21",
+          "g01-22",
+          "g01-30"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:12"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-17",
+          "g01-25",
+          "g01-28"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-25"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "9:12"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-17",
+          "g01-32"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-17",
+          "g01-32"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:13"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-25",
+          "g01-28",
+          "g01-30"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "10:13"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-26",
+          "g01-32"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      }
+    ],
+    "interiorEmptyRegionCount": 23,
+    "narrowEmptyRegionCount": 9,
+    "recoverableGapRegionCount": 11,
+    "recoverableGapCells": 33,
+    "largestEmptyComponent": 10,
+    "largeGapCellCount": 30,
+    "largeGapThreshold": 6,
+    "maximumInteriorEmptyRegion": 7,
+    "deviceCount": 0,
+    "deviceReservedCells": 0,
+    "deviceReservedIntersections": 0
+  },
+  "final": {
+    "board": [
+      14,
+      14
+    ],
+    "arrowCount": 33,
+    "totalSegments": 134,
+    "totalRouteLength": 159.267,
+    "routeLengthDistribution": [
+      1.414,
+      1.414,
+      2,
+      2,
+      2,
+      2,
+      2.414,
+      2.414,
+      2.414,
+      2.828,
+      2.828,
+      3,
+      3.414,
+      3.414,
+      3.828,
+      3.828,
+      3.828,
+      4.828,
+      4.828,
+      4.828,
+      5.243,
+      5.414,
+      5.828,
+      5.828,
+      6.243,
+      6.414,
+      7.243,
+      7.657,
+      8.414,
+      8.657,
+      10.243,
+      10.485,
+      12.071
+    ],
+    "routeLengthBands": {
+      "short": 17,
+      "medium": 16,
+      "long": 0
+    },
+    "turnDistribution": {
+      "four-plus-turns": 10,
+      "two-to-three-turns": 10,
+      "one-turn": 8,
+      "straight": 5
+    },
+    "segmentsByDirection": {
+      "horizontal": 38,
+      "vertical": 35,
+      "diagonal": 61
+    },
+    "straightArrowCount": 5,
+    "occupiedIntersections": 167,
+    "usableIntersections": 225,
+    "occupiedUsableIntersections": 167,
+    "unoccupiedUsableIntersections": 58,
+    "unoccupiedIntersectionComponents": 18,
+    "intersectionOccupancy": 0.7422,
+    "occupiedCells": 112,
+    "availableCells": 196,
+    "cellCoverage": 0.5714,
+    "usableCellCoverage": 0.5714,
+    "adjacentEmptyCellCoverage": 0.9286,
+    "emptyCellCount": 84,
+    "emptyComponentCount": 33,
+    "emptyComponentSizes": [
+      10,
+      7,
+      6,
+      5,
+      5,
+      5,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "emptyRegions": [
+      {
+        "size": 10,
+        "cells": [
+          "0:0",
+          "0:1",
+          "0:2",
+          "0:3",
+          "1:1",
+          "1:2",
+          "1:3",
+          "1:4",
+          "2:1",
+          "2:2"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 3,
+          "height": 5
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-16",
+          "g01-18"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-05"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "3:0",
+          "4:0"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-05",
+          "g01-15"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-05",
+          "g01-15"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:1",
+          "6:1"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-05",
+          "g01-07",
+          "g01-15",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 3,
+        "cells": [
+          "10:1",
+          "9:1",
+          "9:2"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-06",
+          "g01-24",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-06",
+          "g01-24"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "11:2",
+          "12:2",
+          "12:3",
+          "13:1",
+          "13:2"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 1,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-20",
+          "g01-23",
+          "g01-24",
+          "g01-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-23",
+          "g01-24"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:2"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-07"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-05",
+          "g01-07"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "7:2",
+          "7:3"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 2,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-06",
+          "g01-07",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02",
+          "g01-06",
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:3",
+          "5:4"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-07",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-07"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "10:4",
+          "11:4",
+          "11:5",
+          "12:5",
+          "12:6"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 4,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-11",
+          "g01-14",
+          "g01-20",
+          "g01-23"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-11",
+          "g01-14"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "2:5",
+          "2:6",
+          "2:7",
+          "3:6",
+          "4:6"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 5,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-08",
+          "g01-16",
+          "g01-33"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-08",
+          "g01-33"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:5"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 5,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-29"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "8:5",
+          "8:6",
+          "9:5"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-09",
+          "g01-14",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-02",
+          "g01-14"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 3,
+        "cells": [
+          "0:6",
+          "0:7",
+          "0:8"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 6,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-08",
+          "g01-13",
+          "g01-16",
+          "g01-18"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-08",
+          "g01-13",
+          "g01-16"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "10:6"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-14"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-09",
+          "g01-14"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "5:7",
+          "6:7"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-03",
+          "g01-08"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-01",
+          "g01-02",
+          "g01-03"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "9:7",
+          "9:8"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 7,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-09",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-09",
+          "g01-31"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:7"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-11",
+          "g01-14"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-09",
+          "g01-11"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "12:8",
+          "13:7",
+          "13:8"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 7,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-09",
+          "g01-10",
+          "g01-11"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-10",
+          "g01-11"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "3:8",
+          "4:8"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-08",
+          "g01-19"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-08"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:8"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-02",
+          "g01-03",
+          "g01-31"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:9"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-22"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 7,
+        "cells": [
+          "11:10",
+          "11:11",
+          "11:12",
+          "11:9",
+          "12:10",
+          "13:10",
+          "13:11"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 9,
+          "width": 3,
+          "height": 4
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-09",
+          "g01-10",
+          "g01-26"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-04",
+          "g01-10",
+          "g01-26"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:10"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-13"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-12"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:10"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-19",
+          "g01-21",
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:10"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-22"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-22"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "8:10",
+          "8:11",
+          "9:10"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-17",
+          "g01-22",
+          "g01-25"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-03",
+          "g01-04",
+          "g01-17"
+        ],
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 6,
+        "cells": [
+          "0:11",
+          "0:12",
+          "0:13",
+          "1:12",
+          "1:13",
+          "2:13"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 11,
+          "width": 3,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-13",
+          "g01-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "2:11"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-12",
+          "g01-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-12",
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "4:11",
+          "4:12",
+          "4:13"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 11,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "g01-21",
+          "g01-22",
+          "g01-30"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-21"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:12"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-17",
+          "g01-25",
+          "g01-28"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-25"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "9:12"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-17",
+          "g01-32"
+        ],
+        "bendAdjacentArrowIds": [
+          "g01-17",
+          "g01-32"
+        ],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:13"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-25",
+          "g01-28",
+          "g01-30"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "10:13"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "g01-04",
+          "g01-26",
+          "g01-32"
+        ],
+        "bendAdjacentArrowIds": [],
+        "recoverableOpportunity": false
+      }
+    ],
+    "interiorEmptyRegionCount": 23,
+    "narrowEmptyRegionCount": 9,
+    "recoverableGapRegionCount": 11,
+    "recoverableGapCells": 31,
+    "largestEmptyComponent": 10,
+    "largeGapCellCount": 23,
+    "largeGapThreshold": 6,
+    "maximumInteriorEmptyRegion": 5,
+    "deviceCount": 0,
+    "deviceReservedCells": 0,
+    "deviceReservedIntersections": 0
+  },
+  "additions": [
+    {
+      "id": "g01-33",
+      "family": "mixed",
+      "path": [
+        {
+          "x": 4,
+          "y": 6
+        },
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 4
+        }
+      ],
+      "newNeighborIds": [
+        "g01-01",
+        "g01-07",
+        "g01-08",
+        "g01-16"
+      ],
+      "spaceFirstScore": 1.2768,
+      "geometry": {
+        "board": [
+          14,
+          14
+        ],
+        "arrowCount": 33,
+        "totalSegments": 134,
+        "totalRouteLength": 159.267,
+        "routeLengthDistribution": [
+          1.414,
+          1.414,
+          2,
+          2,
+          2,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          2.828,
+          3,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          3.828,
+          4.828,
+          4.828,
+          4.828,
+          5.243,
+          5.414,
+          5.828,
+          5.828,
+          6.243,
+          6.414,
+          7.243,
+          7.657,
+          8.414,
+          8.657,
+          10.243,
+          10.485,
+          12.071
+        ],
+        "routeLengthBands": {
+          "short": 17,
+          "medium": 16,
+          "long": 0
+        },
+        "turnDistribution": {
+          "four-plus-turns": 10,
+          "two-to-three-turns": 10,
+          "one-turn": 8,
+          "straight": 5
+        },
+        "segmentsByDirection": {
+          "horizontal": 38,
+          "vertical": 35,
+          "diagonal": 61
+        },
+        "straightArrowCount": 5,
+        "occupiedIntersections": 167,
+        "usableIntersections": 225,
+        "occupiedUsableIntersections": 167,
+        "unoccupiedUsableIntersections": 58,
+        "unoccupiedIntersectionComponents": 18,
+        "intersectionOccupancy": 0.7422,
+        "occupiedCells": 112,
+        "availableCells": 196,
+        "cellCoverage": 0.5714,
+        "usableCellCoverage": 0.5714,
+        "adjacentEmptyCellCoverage": 0.9286,
+        "emptyCellCount": 84,
+        "emptyComponentCount": 33,
+        "emptyComponentSizes": [
+          10,
+          7,
+          6,
+          5,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "emptyRegions": [
+          {
+            "size": 10,
+            "cells": [
+              "0:0",
+              "0:1",
+              "0:2",
+              "0:3",
+              "1:1",
+              "1:2",
+              "1:3",
+              "1:4",
+              "2:1",
+              "2:2"
+            ],
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "width": 3,
+              "height": 5
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-05",
+              "g01-16",
+              "g01-18"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-01",
+              "g01-05"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "3:0",
+              "4:0"
+            ],
+            "bounds": {
+              "x": 3,
+              "y": 0,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-05",
+              "g01-15"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-05",
+              "g01-15"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "5:1",
+              "6:1"
+            ],
+            "bounds": {
+              "x": 5,
+              "y": 1,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-05",
+              "g01-07",
+              "g01-15",
+              "g01-27"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-07"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 3,
+            "cells": [
+              "10:1",
+              "9:1",
+              "9:2"
+            ],
+            "bounds": {
+              "x": 9,
+              "y": 1,
+              "width": 2,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-06",
+              "g01-24",
+              "g01-27"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-06",
+              "g01-24"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 5,
+            "cells": [
+              "11:2",
+              "12:2",
+              "12:3",
+              "13:1",
+              "13:2"
+            ],
+            "bounds": {
+              "x": 11,
+              "y": 1,
+              "width": 3,
+              "height": 3
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-20",
+              "g01-23",
+              "g01-24",
+              "g01-27"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-23",
+              "g01-24"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "4:2"
+            ],
+            "bounds": {
+              "x": 4,
+              "y": 2,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-05",
+              "g01-07"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-01",
+              "g01-05",
+              "g01-07"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "7:2",
+              "7:3"
+            ],
+            "bounds": {
+              "x": 7,
+              "y": 2,
+              "width": 1,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-02",
+              "g01-06",
+              "g01-07",
+              "g01-29"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-02",
+              "g01-06",
+              "g01-07"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 2,
+            "cells": [
+              "5:3",
+              "5:4"
+            ],
+            "bounds": {
+              "x": 5,
+              "y": 3,
+              "width": 1,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-07",
+              "g01-29"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-01",
+              "g01-07"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 5,
+            "cells": [
+              "10:4",
+              "11:4",
+              "11:5",
+              "12:5",
+              "12:6"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 4,
+              "width": 3,
+              "height": 3
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-02",
+              "g01-11",
+              "g01-14",
+              "g01-20",
+              "g01-23"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-11",
+              "g01-14"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 5,
+            "cells": [
+              "2:5",
+              "2:6",
+              "2:7",
+              "3:6",
+              "4:6"
+            ],
+            "bounds": {
+              "x": 2,
+              "y": 5,
+              "width": 3,
+              "height": 3
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-08",
+              "g01-16",
+              "g01-33"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-01",
+              "g01-08",
+              "g01-33"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "6:5"
+            ],
+            "bounds": {
+              "x": 6,
+              "y": 5,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-02",
+              "g01-29"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-02"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 3,
+            "cells": [
+              "8:5",
+              "8:6",
+              "9:5"
+            ],
+            "bounds": {
+              "x": 8,
+              "y": 5,
+              "width": 2,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-02",
+              "g01-09",
+              "g01-14",
+              "g01-31"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-02",
+              "g01-14"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 3,
+            "cells": [
+              "0:6",
+              "0:7",
+              "0:8"
+            ],
+            "bounds": {
+              "x": 0,
+              "y": 6,
+              "width": 1,
+              "height": 3
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-08",
+              "g01-13",
+              "g01-16",
+              "g01-18"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-08",
+              "g01-13",
+              "g01-16"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "10:6"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 6,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-09",
+              "g01-14"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-09",
+              "g01-14"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "5:7",
+              "6:7"
+            ],
+            "bounds": {
+              "x": 5,
+              "y": 7,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-01",
+              "g01-02",
+              "g01-03",
+              "g01-08"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-01",
+              "g01-02",
+              "g01-03"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 2,
+            "cells": [
+              "9:7",
+              "9:8"
+            ],
+            "bounds": {
+              "x": 9,
+              "y": 7,
+              "width": 1,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-03",
+              "g01-09",
+              "g01-31"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-03",
+              "g01-04",
+              "g01-09",
+              "g01-31"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "11:7"
+            ],
+            "bounds": {
+              "x": 11,
+              "y": 7,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-09",
+              "g01-11",
+              "g01-14"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-09",
+              "g01-11"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 3,
+            "cells": [
+              "12:8",
+              "13:7",
+              "13:8"
+            ],
+            "bounds": {
+              "x": 12,
+              "y": 7,
+              "width": 2,
+              "height": 2
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-09",
+              "g01-10",
+              "g01-11"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-10",
+              "g01-11"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 2,
+            "cells": [
+              "3:8",
+              "4:8"
+            ],
+            "bounds": {
+              "x": 3,
+              "y": 8,
+              "width": 2,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-03",
+              "g01-08",
+              "g01-19"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-03",
+              "g01-08"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 1,
+            "cells": [
+              "7:8"
+            ],
+            "bounds": {
+              "x": 7,
+              "y": 8,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-02",
+              "g01-03",
+              "g01-31"
+            ],
+            "bendAdjacentArrowIds": [],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "5:9"
+            ],
+            "bounds": {
+              "x": 5,
+              "y": 9,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-03",
+              "g01-22"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-03",
+              "g01-22"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 7,
+            "cells": [
+              "11:10",
+              "11:11",
+              "11:12",
+              "11:9",
+              "12:10",
+              "13:10",
+              "13:11"
+            ],
+            "bounds": {
+              "x": 11,
+              "y": 9,
+              "width": 3,
+              "height": 4
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-04",
+              "g01-09",
+              "g01-10",
+              "g01-26"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-04",
+              "g01-10",
+              "g01-26"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "1:10"
+            ],
+            "bounds": {
+              "x": 1,
+              "y": 10,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-12",
+              "g01-13"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-12"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "3:10"
+            ],
+            "bounds": {
+              "x": 3,
+              "y": 10,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-12",
+              "g01-19",
+              "g01-21",
+              "g01-22"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-21"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "6:10"
+            ],
+            "bounds": {
+              "x": 6,
+              "y": 10,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-22"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-22"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 3,
+            "cells": [
+              "8:10",
+              "8:11",
+              "9:10"
+            ],
+            "bounds": {
+              "x": 8,
+              "y": 10,
+              "width": 2,
+              "height": 2
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-03",
+              "g01-04",
+              "g01-17",
+              "g01-22",
+              "g01-25"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-03",
+              "g01-04",
+              "g01-17"
+            ],
+            "recoverableOpportunity": true
+          },
+          {
+            "size": 6,
+            "cells": [
+              "0:11",
+              "0:12",
+              "0:13",
+              "1:12",
+              "1:13",
+              "2:13"
+            ],
+            "bounds": {
+              "x": 0,
+              "y": 11,
+              "width": 3,
+              "height": 3
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-12",
+              "g01-13",
+              "g01-21"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-21"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "2:11"
+            ],
+            "bounds": {
+              "x": 2,
+              "y": 11,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-12",
+              "g01-21"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-12",
+              "g01-21"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 3,
+            "cells": [
+              "4:11",
+              "4:12",
+              "4:13"
+            ],
+            "bounds": {
+              "x": 4,
+              "y": 11,
+              "width": 1,
+              "height": 3
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": true,
+            "adjacentArrowIds": [
+              "g01-21",
+              "g01-22",
+              "g01-30"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-21"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "7:12"
+            ],
+            "bounds": {
+              "x": 7,
+              "y": 12,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-17",
+              "g01-25",
+              "g01-28"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-25"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "9:12"
+            ],
+            "bounds": {
+              "x": 9,
+              "y": 12,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": false,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-04",
+              "g01-17",
+              "g01-32"
+            ],
+            "bendAdjacentArrowIds": [
+              "g01-17",
+              "g01-32"
+            ],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "6:13"
+            ],
+            "bounds": {
+              "x": 6,
+              "y": 13,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-25",
+              "g01-28",
+              "g01-30"
+            ],
+            "bendAdjacentArrowIds": [],
+            "recoverableOpportunity": false
+          },
+          {
+            "size": 1,
+            "cells": [
+              "10:13"
+            ],
+            "bounds": {
+              "x": 10,
+              "y": 13,
+              "width": 1,
+              "height": 1
+            },
+            "touchesBoundary": true,
+            "narrowCorridor": false,
+            "adjacentArrowIds": [
+              "g01-04",
+              "g01-26",
+              "g01-32"
+            ],
+            "bendAdjacentArrowIds": [],
+            "recoverableOpportunity": false
+          }
+        ],
+        "interiorEmptyRegionCount": 23,
+        "narrowEmptyRegionCount": 9,
+        "recoverableGapRegionCount": 11,
+        "recoverableGapCells": 31,
+        "largestEmptyComponent": 10,
+        "largeGapCellCount": 23,
+        "largeGapThreshold": 6,
+        "maximumInteriorEmptyRegion": 5,
+        "deviceCount": 0,
+        "deviceReservedCells": 0,
+        "deviceReservedIntersections": 0
+      },
+      "certificate": {
+        "method": "incremental-static-blocker-DAG-screen",
+        "complete": true,
+        "edges": 91,
+        "initialLegalMoves": 6,
+        "witness": [
+          "g01-01",
+          "g01-05",
+          "g01-24",
+          "g01-27",
+          "g01-02",
+          "g01-06",
+          "g01-07",
+          "g01-23",
+          "g01-30",
+          "g01-21",
+          "g01-03",
+          "g01-19",
+          "g01-22",
+          "g01-28",
+          "g01-25",
+          "g01-29",
+          "g01-09",
+          "g01-32",
+          "g01-04",
+          "g01-10",
+          "g01-26",
+          "g01-11",
+          "g01-14",
+          "g01-33",
+          "g01-08",
+          "g01-12",
+          "g01-13",
+          "g01-15",
+          "g01-16",
+          "g01-18",
+          "g01-31",
+          "g01-17",
+          "g01-20"
+        ]
+      }
+    }
+  ],
+  "dependencyDiagnostics": {
+    "edgeCount": 91,
+    "depth": 8,
+    "initialMoves": 6,
+    "sampledOrderDisagreement": 0.2006,
+    "traces": [
+      {
+        "policy": "uppermost",
+        "sequence": [
+          "g01-05",
+          "g01-27",
+          "g01-24",
+          "g01-06",
+          "g01-07",
+          "g01-01",
+          "g01-02",
+          "g01-23",
+          "g01-33",
+          "g01-30",
+          "g01-21",
+          "g01-03",
+          "g01-19",
+          "g01-22",
+          "g01-32",
+          "g01-28",
+          "g01-04",
+          "g01-10",
+          "g01-25",
+          "g01-29",
+          "g01-09",
+          "g01-08",
+          "g01-15",
+          "g01-16",
+          "g01-31",
+          "g01-12",
+          "g01-13",
+          "g01-17",
+          "g01-26",
+          "g01-11",
+          "g01-14",
+          "g01-20",
+          "g01-18"
+        ],
+        "choiceCounts": [
+          6,
+          5,
+          4,
+          6,
+          6,
+          5,
+          5,
+          4,
+          3,
+          2,
+          2,
+          4,
+          4,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          4,
+          3,
+          4,
+          4,
+          3,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          0,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          1,
+          3,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [],
+          [],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [
+            "g01-07"
+          ],
+          [],
+          [
+            "g01-33"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-21"
+          ],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [
+            "g01-19"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-04",
+            "g01-25"
+          ],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-08",
+            "g01-09",
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-16"
+          ],
+          [],
+          [
+            "g01-17"
+          ],
+          [
+            "g01-13"
+          ],
+          [],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-18",
+            "g01-20"
+          ],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [],
+          [],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [],
+          [],
+          [
+            "1:2",
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:1",
+            "1:1",
+            "2:1"
+          ],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:1",
+            "2:0"
+          ],
+          []
+        ],
+        "regionChanges": 25,
+        "forcedMoves": 5,
+        "forcedMoveRate": 0.1515,
+        "longestForcedRun": 3,
+        "meanChoices": 3.091,
+        "medianChoices": 3
+      },
+      {
+        "policy": "leftmost",
+        "sequence": [
+          "g01-05",
+          "g01-01",
+          "g01-30",
+          "g01-21",
+          "g01-03",
+          "g01-22",
+          "g01-27",
+          "g01-28",
+          "g01-25",
+          "g01-29",
+          "g01-32",
+          "g01-24",
+          "g01-02",
+          "g01-06",
+          "g01-19",
+          "g01-07",
+          "g01-33",
+          "g01-08",
+          "g01-12",
+          "g01-13",
+          "g01-15",
+          "g01-16",
+          "g01-31",
+          "g01-09",
+          "g01-17",
+          "g01-04",
+          "g01-23",
+          "g01-10",
+          "g01-26",
+          "g01-11",
+          "g01-14",
+          "g01-18",
+          "g01-20"
+        ],
+        "choiceCounts": [
+          6,
+          5,
+          4,
+          4,
+          6,
+          5,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          4,
+          3,
+          4,
+          3,
+          4,
+          5,
+          6,
+          6,
+          5,
+          5,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          3,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [],
+          [],
+          [
+            "g01-21"
+          ],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-25"
+          ],
+          [
+            "g01-29"
+          ],
+          [],
+          [
+            "g01-04"
+          ],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [],
+          [
+            "g01-07",
+            "g01-19"
+          ],
+          [],
+          [
+            "g01-09",
+            "g01-33"
+          ],
+          [
+            "g01-08",
+            "g01-31"
+          ],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-13"
+          ],
+          [],
+          [
+            "g01-16"
+          ],
+          [],
+          [],
+          [
+            "g01-17"
+          ],
+          [],
+          [
+            "g01-10"
+          ],
+          [],
+          [
+            "g01-26"
+          ],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-18",
+            "g01-20"
+          ],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [],
+          [],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [],
+          [
+            "0:1",
+            "2:1"
+          ],
+          [
+            "0:1",
+            "1:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [],
+          [],
+          [
+            "1:2"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:1",
+            "2:0"
+          ],
+          []
+        ],
+        "regionChanges": 26,
+        "forcedMoves": 5,
+        "forcedMoveRate": 0.1515,
+        "longestForcedRun": 4,
+        "meanChoices": 3.424,
+        "medianChoices": 3
+      },
+      {
+        "policy": "nearest",
+        "sequence": [
+          "g01-01",
+          "g01-05",
+          "g01-27",
+          "g01-24",
+          "g01-06",
+          "g01-07",
+          "g01-02",
+          "g01-33",
+          "g01-30",
+          "g01-21",
+          "g01-22",
+          "g01-03",
+          "g01-19",
+          "g01-28",
+          "g01-32",
+          "g01-25",
+          "g01-04",
+          "g01-10",
+          "g01-26",
+          "g01-23",
+          "g01-29",
+          "g01-31",
+          "g01-09",
+          "g01-11",
+          "g01-14",
+          "g01-20",
+          "g01-17",
+          "g01-08",
+          "g01-12",
+          "g01-13",
+          "g01-15",
+          "g01-16",
+          "g01-18"
+        ],
+        "choiceCounts": [
+          6,
+          5,
+          4,
+          3,
+          5,
+          5,
+          5,
+          4,
+          3,
+          3,
+          5,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          0,
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          3,
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [
+            "g01-07"
+          ],
+          [
+            "g01-33"
+          ],
+          [],
+          [],
+          [
+            "g01-21"
+          ],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-19"
+          ],
+          [],
+          [
+            "g01-25"
+          ],
+          [
+            "g01-04"
+          ],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [],
+          [],
+          [
+            "g01-08",
+            "g01-09",
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-11",
+            "g01-17"
+          ],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-20"
+          ],
+          [],
+          [],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-13"
+          ],
+          [],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-18"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [],
+          [],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [],
+          [
+            "0:1",
+            "1:1",
+            "2:1"
+          ],
+          [],
+          [
+            "1:2",
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ]
+        ],
+        "regionChanges": 21,
+        "forcedMoves": 5,
+        "forcedMoveRate": 0.1515,
+        "longestForcedRun": 3,
+        "meanChoices": 3.061,
+        "medianChoices": 3
+      },
+      {
+        "policy": "exit-sweep",
+        "sequence": [
+          "g01-24",
+          "g01-27",
+          "g01-32",
+          "g01-30",
+          "g01-21",
+          "g01-03",
+          "g01-22",
+          "g01-01",
+          "g01-05",
+          "g01-28",
+          "g01-25",
+          "g01-29",
+          "g01-04",
+          "g01-10",
+          "g01-23",
+          "g01-02",
+          "g01-06",
+          "g01-07",
+          "g01-09",
+          "g01-19",
+          "g01-26",
+          "g01-11",
+          "g01-14",
+          "g01-33",
+          "g01-31",
+          "g01-20",
+          "g01-17",
+          "g01-08",
+          "g01-15",
+          "g01-12",
+          "g01-13",
+          "g01-16",
+          "g01-18"
+        ],
+        "choiceCounts": [
+          6,
+          5,
+          7,
+          6,
+          6,
+          8,
+          7,
+          6,
+          5,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          3,
+          2,
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          0,
+          3,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [],
+          [
+            "g01-21"
+          ],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-04",
+            "g01-25"
+          ],
+          [
+            "g01-29"
+          ],
+          [],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [],
+          [],
+          [
+            "g01-07",
+            "g01-19"
+          ],
+          [
+            "g01-09",
+            "g01-33"
+          ],
+          [],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-14"
+          ],
+          [],
+          [
+            "g01-08",
+            "g01-31"
+          ],
+          [
+            "g01-17",
+            "g01-20"
+          ],
+          [],
+          [],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-13"
+          ],
+          [],
+          [
+            "g01-18"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1:2",
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:1",
+            "2:1"
+          ],
+          [],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "0:1",
+            "1:1"
+          ],
+          [
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "0:1"
+          ]
+        ],
+        "regionChanges": 23,
+        "forcedMoves": 4,
+        "forcedMoveRate": 0.1212,
+        "longestForcedRun": 2,
+        "meanChoices": 3.636,
+        "medianChoices": 3
+      },
+      {
+        "policy": "seeded-random",
+        "seed": 1718135,
+        "sequence": [
+          "g01-30",
+          "g01-27",
+          "g01-05",
+          "g01-32",
+          "g01-21",
+          "g01-03",
+          "g01-28",
+          "g01-24",
+          "g01-22",
+          "g01-25",
+          "g01-02",
+          "g01-04",
+          "g01-10",
+          "g01-06",
+          "g01-23",
+          "g01-01",
+          "g01-07",
+          "g01-26",
+          "g01-29",
+          "g01-19",
+          "g01-33",
+          "g01-31",
+          "g01-09",
+          "g01-08",
+          "g01-17",
+          "g01-12",
+          "g01-11",
+          "g01-14",
+          "g01-20",
+          "g01-13",
+          "g01-15",
+          "g01-16",
+          "g01-18"
+        ],
+        "choiceCounts": [
+          6,
+          6,
+          5,
+          4,
+          3,
+          5,
+          4,
+          5,
+          7,
+          6,
+          5,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [
+            "g01-21"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [],
+          [
+            "g01-04",
+            "g01-25"
+          ],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [
+            "g01-07"
+          ],
+          [],
+          [
+            "g01-19",
+            "g01-29"
+          ],
+          [
+            "g01-33"
+          ],
+          [],
+          [
+            "g01-09"
+          ],
+          [],
+          [
+            "g01-08",
+            "g01-31"
+          ],
+          [],
+          [
+            "g01-11",
+            "g01-17"
+          ],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [],
+          [
+            "g01-13"
+          ],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-20"
+          ],
+          [],
+          [],
+          [
+            "g01-16"
+          ],
+          [
+            "g01-18"
+          ]
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [],
+          [],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [],
+          [
+            "1:2",
+            "2:2"
+          ],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [],
+          [],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [],
+          [
+            "0:1",
+            "1:1"
+          ],
+          [],
+          [
+            "1:2",
+            "2:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [],
+          [],
+          [
+            "0:1"
+          ],
+          [
+            "0:1"
+          ]
+        ],
+        "regionChanges": 28,
+        "forcedMoves": 3,
+        "forcedMoveRate": 0.0909,
+        "longestForcedRun": 3,
+        "meanChoices": 3.636,
+        "medianChoices": 4
+      },
+      {
+        "policy": "unlock-most",
+        "sequence": [
+          "g01-30",
+          "g01-21",
+          "g01-28",
+          "g01-32",
+          "g01-04",
+          "g01-10",
+          "g01-01",
+          "g01-03",
+          "g01-05",
+          "g01-22",
+          "g01-25",
+          "g01-24",
+          "g01-27",
+          "g01-06",
+          "g01-02",
+          "g01-07",
+          "g01-29",
+          "g01-33",
+          "g01-08",
+          "g01-12",
+          "g01-15",
+          "g01-09",
+          "g01-26",
+          "g01-31",
+          "g01-11",
+          "g01-23",
+          "g01-14",
+          "g01-16",
+          "g01-13",
+          "g01-17",
+          "g01-18",
+          "g01-19",
+          "g01-20"
+        ],
+        "choiceCounts": [
+          6,
+          6,
+          8,
+          8,
+          8,
+          8,
+          8,
+          7,
+          6,
+          5,
+          4,
+          4,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [
+            "g01-21"
+          ],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [
+            "g01-25"
+          ],
+          [
+            "g01-04"
+          ],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "g01-29"
+          ],
+          [],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [
+            "g01-07"
+          ],
+          [
+            "g01-19"
+          ],
+          [
+            "g01-33"
+          ],
+          [
+            "g01-09"
+          ],
+          [
+            "g01-08",
+            "g01-31"
+          ],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-13"
+          ],
+          [
+            "g01-16"
+          ],
+          [],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-17"
+          ],
+          [],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-20"
+          ],
+          [
+            "g01-18"
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [
+            "1:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1:0"
+          ],
+          [],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:1",
+            "1:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "1:2"
+          ],
+          [],
+          [
+            "2:1"
+          ],
+          [
+            "2:0"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "regionChanges": 26,
+        "forcedMoves": 1,
+        "forcedMoveRate": 0.0303,
+        "longestForcedRun": 1,
+        "meanChoices": 5.485,
+        "medianChoices": 5
+      },
+      {
+        "policy": "region-change",
+        "sequence": [
+          "g01-01",
+          "g01-30",
+          "g01-05",
+          "g01-21",
+          "g01-03",
+          "g01-22",
+          "g01-24",
+          "g01-28",
+          "g01-27",
+          "g01-06",
+          "g01-02",
+          "g01-19",
+          "g01-07",
+          "g01-33",
+          "g01-25",
+          "g01-29",
+          "g01-08",
+          "g01-12",
+          "g01-15",
+          "g01-16",
+          "g01-13",
+          "g01-31",
+          "g01-32",
+          "g01-23",
+          "g01-09",
+          "g01-17",
+          "g01-04",
+          "g01-10",
+          "g01-26",
+          "g01-11",
+          "g01-14",
+          "g01-18",
+          "g01-20"
+        ],
+        "choiceCounts": [
+          6,
+          5,
+          5,
+          4,
+          6,
+          5,
+          4,
+          3,
+          3,
+          5,
+          5,
+          5,
+          4,
+          4,
+          3,
+          3,
+          5,
+          6,
+          6,
+          6,
+          5,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "newlyLegalByStep": [
+          6,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0,
+          1,
+          3,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          3,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "newlyLegalArrowIdsByStep": [
+          [
+            "g01-01",
+            "g01-05",
+            "g01-24",
+            "g01-27",
+            "g01-30",
+            "g01-32"
+          ],
+          [],
+          [
+            "g01-21"
+          ],
+          [],
+          [
+            "g01-03",
+            "g01-22",
+            "g01-28"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-25"
+          ],
+          [
+            "g01-02",
+            "g01-06",
+            "g01-23"
+          ],
+          [
+            "g01-07"
+          ],
+          [
+            "g01-19"
+          ],
+          [],
+          [
+            "g01-33"
+          ],
+          [],
+          [
+            "g01-29"
+          ],
+          [
+            "g01-08",
+            "g01-09",
+            "g01-31"
+          ],
+          [
+            "g01-12",
+            "g01-15"
+          ],
+          [
+            "g01-13"
+          ],
+          [
+            "g01-16"
+          ],
+          [],
+          [],
+          [],
+          [
+            "g01-04"
+          ],
+          [],
+          [
+            "g01-17"
+          ],
+          [],
+          [
+            "g01-10"
+          ],
+          [
+            "g01-26"
+          ],
+          [
+            "g01-11"
+          ],
+          [
+            "g01-14"
+          ],
+          [
+            "g01-18",
+            "g01-20"
+          ],
+          []
+        ],
+        "newlyLegalRegionsByStep": [
+          [
+            "0:0",
+            "1:2",
+            "2:0"
+          ],
+          [],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "1:1",
+            "1:2"
+          ],
+          [],
+          [],
+          [],
+          [
+            "1:2"
+          ],
+          [
+            "1:0",
+            "1:1",
+            "2:0"
+          ],
+          [
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [],
+          [
+            "0:1"
+          ],
+          [],
+          [
+            "1:0"
+          ],
+          [
+            "0:1",
+            "1:1",
+            "2:1"
+          ],
+          [
+            "0:2",
+            "1:0"
+          ],
+          [
+            "0:2"
+          ],
+          [
+            "0:1"
+          ],
+          [],
+          [],
+          [],
+          [
+            "2:2"
+          ],
+          [],
+          [
+            "1:2"
+          ],
+          [],
+          [
+            "2:2"
+          ],
+          [
+            "2:2"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "2:1"
+          ],
+          [
+            "0:1",
+            "2:0"
+          ],
+          []
+        ],
+        "regionChanges": 29,
+        "forcedMoves": 6,
+        "forcedMoveRate": 0.1818,
+        "longestForcedRun": 5,
+        "meanChoices": 3.636,
+        "medianChoices": 4
+      }
+    ]
+  },
+  "solvability": {
+    "method": "static-blocker-dag",
+    "completeGuarantee": true,
+    "witnessLength": 33,
+    "witness": [
+      "g01-01",
+      "g01-05",
+      "g01-24",
+      "g01-27",
+      "g01-02",
+      "g01-06",
+      "g01-07",
+      "g01-23",
+      "g01-30",
+      "g01-21",
+      "g01-03",
+      "g01-19",
+      "g01-22",
+      "g01-28",
+      "g01-25",
+      "g01-29",
+      "g01-09",
+      "g01-32",
+      "g01-04",
+      "g01-10",
+      "g01-26",
+      "g01-11",
+      "g01-14",
+      "g01-33",
+      "g01-08",
+      "g01-12",
+      "g01-13",
+      "g01-15",
+      "g01-16",
+      "g01-18",
+      "g01-31",
+      "g01-17",
+      "g01-20"
+    ]
+  },
+  "fullCatalogValidation": true,
+  "accepted": true,
+  "sourceCatalogEntry": {
+    "id": "first-flight-008",
+    "number": 8,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 4,
+    "chapterId": "first-flight",
+    "title": "Grand Weave",
+    "difficulty": "hard",
+    "composition": "abstract",
+    "designNote": "Round 17B space-first local refinement; 3 route addition(s) screened by board occupancy, gap reduction, neighboring relationships, and the complete static blocker-DAG certificate.",
+    "authoringSeed": 171813,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 14,
+          "y": 0
+        },
+        {
+          "x": 14,
+          "y": 14
+        },
+        {
+          "x": 0,
+          "y": 14
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 8,
+      "width": 14,
+      "height": 14,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01-01",
+          "path": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-02",
+          "path": [
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 11,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-03",
+          "path": [
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 9
+            },
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-04",
+          "path": [
+            {
+              "x": 11,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 11,
+              "y": 11
+            },
+            {
+              "x": 10,
+              "y": 11
+            },
+            {
+              "x": 11,
+              "y": 12
+            },
+            {
+              "x": 10,
+              "y": 13
+            }
+          ]
+        },
+        {
+          "id": "g01-05",
+          "path": [
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g01-06",
+          "path": [
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-07",
+          "path": [
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-08",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g01-09",
+          "path": [
+            {
+              "x": 12,
+              "y": 9
+            },
+            {
+              "x": 11,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "g01-10",
+          "path": [
+            {
+              "x": 14,
+              "y": 10
+            },
+            {
+              "x": 14,
+              "y": 9
+            },
+            {
+              "x": 13,
+              "y": 10
+            },
+            {
+              "x": 13,
+              "y": 9
+            },
+            {
+              "x": 12,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-11",
+          "path": [
+            {
+              "x": 13,
+              "y": 5
+            },
+            {
+              "x": 14,
+              "y": 6
+            },
+            {
+              "x": 13,
+              "y": 7
+            },
+            {
+              "x": 12,
+              "y": 7
+            },
+            {
+              "x": 12,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "g01-12",
+          "path": [
+            {
+              "x": 1,
+              "y": 12
+            },
+            {
+              "x": 2,
+              "y": 11
+            },
+            {
+              "x": 2,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "g01-13",
+          "path": [
+            {
+              "x": 0,
+              "y": 11
+            },
+            {
+              "x": 0,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-14",
+          "path": [
+            {
+              "x": 11,
+              "y": 7
+            },
+            {
+              "x": 11,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-15",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-16",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-17",
+          "path": [
+            {
+              "x": 8,
+              "y": 12
+            },
+            {
+              "x": 9,
+              "y": 12
+            },
+            {
+              "x": 9,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-18",
+          "path": [
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-19",
+          "path": [
+            {
+              "x": 3,
+              "y": 10
+            },
+            {
+              "x": 4,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "g01-20",
+          "path": [
+            {
+              "x": 12,
+              "y": 3
+            },
+            {
+              "x": 11,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g01-21",
+          "path": [
+            {
+              "x": 2,
+              "y": 12
+            },
+            {
+              "x": 3,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 14
+            },
+            {
+              "x": 4,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 12
+            },
+            {
+              "x": 3,
+              "y": 11
+            },
+            {
+              "x": 4,
+              "y": 12
+            }
+          ]
+        },
+        {
+          "id": "g01-22",
+          "path": [
+            {
+              "x": 6,
+              "y": 9
+            },
+            {
+              "x": 7,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 11
+            },
+            {
+              "x": 6,
+              "y": 11
+            },
+            {
+              "x": 5,
+              "y": 10
+            },
+            {
+              "x": 4,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-23",
+          "path": [
+            {
+              "x": 12,
+              "y": 5
+            },
+            {
+              "x": 13,
+              "y": 4
+            },
+            {
+              "x": 14,
+              "y": 5
+            },
+            {
+              "x": 14,
+              "y": 4
+            },
+            {
+              "x": 13,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-24",
+          "path": [
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 11,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 1
+            },
+            {
+              "x": 13,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g01-25",
+          "path": [
+            {
+              "x": 8,
+              "y": 11
+            },
+            {
+              "x": 7,
+              "y": 12
+            },
+            {
+              "x": 6,
+              "y": 12
+            },
+            {
+              "x": 7,
+              "y": 13
+            }
+          ]
+        },
+        {
+          "id": "g01-26",
+          "path": [
+            {
+              "x": 11,
+              "y": 13
+            },
+            {
+              "x": 12,
+              "y": 14
+            },
+            {
+              "x": 12,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 12
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 13,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-27",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 13,
+              "y": 0
+            },
+            {
+              "x": 14,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-28",
+          "path": [
+            {
+              "x": 9,
+              "y": 14
+            },
+            {
+              "x": 8,
+              "y": 14
+            },
+            {
+              "x": 7,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "g01-29",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-30",
+          "path": [
+            {
+              "x": 5,
+              "y": 11
+            },
+            {
+              "x": 5,
+              "y": 12
+            },
+            {
+              "x": 5,
+              "y": 13
+            },
+            {
+              "x": 5,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "g01-31",
+          "path": [
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g01-32",
+          "path": [
+            {
+              "x": 8,
+              "y": 13
+            },
+            {
+              "x": 9,
+              "y": 13
+            },
+            {
+              "x": 10,
+              "y": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "candidateEntry": {
+    "id": "first-flight-008",
+    "number": 8,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 5,
+    "chapterId": "first-flight",
+    "title": "Grand Weave",
+    "difficulty": "hard",
+    "composition": "abstract",
+    "designNote": "Round 17C dead-space refinement; 1 local route addition(s) screened by board occupancy, gap reduction, neighboring relationships, and incremental static blocker-DAG checks.",
+    "authoringSeed": 1718131,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 14,
+          "y": 0
+        },
+        {
+          "x": 14,
+          "y": 14
+        },
+        {
+          "x": 0,
+          "y": 14
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 8,
+      "width": 14,
+      "height": 14,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01-01",
+          "path": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-02",
+          "path": [
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 11,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-03",
+          "path": [
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 9
+            },
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-04",
+          "path": [
+            {
+              "x": 11,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 11,
+              "y": 11
+            },
+            {
+              "x": 10,
+              "y": 11
+            },
+            {
+              "x": 11,
+              "y": 12
+            },
+            {
+              "x": 10,
+              "y": 13
+            }
+          ]
+        },
+        {
+          "id": "g01-05",
+          "path": [
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g01-06",
+          "path": [
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-07",
+          "path": [
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-08",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g01-09",
+          "path": [
+            {
+              "x": 12,
+              "y": 9
+            },
+            {
+              "x": 11,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "g01-10",
+          "path": [
+            {
+              "x": 14,
+              "y": 10
+            },
+            {
+              "x": 14,
+              "y": 9
+            },
+            {
+              "x": 13,
+              "y": 10
+            },
+            {
+              "x": 13,
+              "y": 9
+            },
+            {
+              "x": 12,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-11",
+          "path": [
+            {
+              "x": 13,
+              "y": 5
+            },
+            {
+              "x": 14,
+              "y": 6
+            },
+            {
+              "x": 13,
+              "y": 7
+            },
+            {
+              "x": 12,
+              "y": 7
+            },
+            {
+              "x": 12,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "g01-12",
+          "path": [
+            {
+              "x": 1,
+              "y": 12
+            },
+            {
+              "x": 2,
+              "y": 11
+            },
+            {
+              "x": 2,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "g01-13",
+          "path": [
+            {
+              "x": 0,
+              "y": 11
+            },
+            {
+              "x": 0,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "g01-14",
+          "path": [
+            {
+              "x": 11,
+              "y": 7
+            },
+            {
+              "x": 11,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-15",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-16",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-17",
+          "path": [
+            {
+              "x": 8,
+              "y": 12
+            },
+            {
+              "x": 9,
+              "y": 12
+            },
+            {
+              "x": 9,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-18",
+          "path": [
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-19",
+          "path": [
+            {
+              "x": 3,
+              "y": 10
+            },
+            {
+              "x": 4,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "id": "g01-20",
+          "path": [
+            {
+              "x": 12,
+              "y": 3
+            },
+            {
+              "x": 11,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g01-21",
+          "path": [
+            {
+              "x": 2,
+              "y": 12
+            },
+            {
+              "x": 3,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 14
+            },
+            {
+              "x": 4,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 12
+            },
+            {
+              "x": 3,
+              "y": 11
+            },
+            {
+              "x": 4,
+              "y": 12
+            }
+          ]
+        },
+        {
+          "id": "g01-22",
+          "path": [
+            {
+              "x": 6,
+              "y": 9
+            },
+            {
+              "x": 7,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 11
+            },
+            {
+              "x": 6,
+              "y": 11
+            },
+            {
+              "x": 5,
+              "y": 10
+            },
+            {
+              "x": 4,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-23",
+          "path": [
+            {
+              "x": 12,
+              "y": 5
+            },
+            {
+              "x": 13,
+              "y": 4
+            },
+            {
+              "x": 14,
+              "y": 5
+            },
+            {
+              "x": 14,
+              "y": 4
+            },
+            {
+              "x": 13,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g01-24",
+          "path": [
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 11,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 1
+            },
+            {
+              "x": 13,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g01-25",
+          "path": [
+            {
+              "x": 8,
+              "y": 11
+            },
+            {
+              "x": 7,
+              "y": 12
+            },
+            {
+              "x": 6,
+              "y": 12
+            },
+            {
+              "x": 7,
+              "y": 13
+            }
+          ]
+        },
+        {
+          "id": "g01-26",
+          "path": [
+            {
+              "x": 11,
+              "y": 13
+            },
+            {
+              "x": 12,
+              "y": 14
+            },
+            {
+              "x": 12,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 13
+            },
+            {
+              "x": 13,
+              "y": 12
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 13,
+              "y": 11
+            }
+          ]
+        },
+        {
+          "id": "g01-27",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 13,
+              "y": 0
+            },
+            {
+              "x": 14,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g01-28",
+          "path": [
+            {
+              "x": 9,
+              "y": 14
+            },
+            {
+              "x": 8,
+              "y": 14
+            },
+            {
+              "x": 7,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "g01-29",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g01-30",
+          "path": [
+            {
+              "x": 5,
+              "y": 11
+            },
+            {
+              "x": 5,
+              "y": 12
+            },
+            {
+              "x": 5,
+              "y": 13
+            },
+            {
+              "x": 5,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "g01-31",
+          "path": [
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g01-32",
+          "path": [
+            {
+              "x": 8,
+              "y": 13
+            },
+            {
+              "x": 9,
+              "y": 13
+            },
+            {
+              "x": 10,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "g01-33",
+          "path": [
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

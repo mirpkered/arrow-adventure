@@ -7,6 +7,8 @@ import type { CuratedLevel } from '../src/game/types';
 import approvedBaseline from '../docs/archive/round-17a-approved-baseline/adventure-catalog.json';
 import decisions from '../docs/round17a-candidate-decisions.json';
 import round17bBaseline from '../docs/archive/round-17b-baseline/adventure-catalog.json';
+import round17cBaseline from '../docs/archive/round-17c-before-dead-space/adventure-catalog.json';
+import round17cDecisions from '../docs/round17c-candidate-decisions.json';
 import round17bDecisions from '../docs/round17b-candidate-decisions.json';
 import round17Level5Before from '../docs/archive/round-17/level-05-before.json';
 import round17Level6Before from '../docs/archive/round-17/level-06-before.json';
@@ -61,16 +63,28 @@ describe('Round 17A condensed campaign compositions', () => {
     expect(CURATED_LEVELS.map(({ number }) => number)).toEqual(round17aBaseline.map(({ number }) => number));
     for (const decision of round17bDecisions.decisions) {
       const active = CURATED_LEVELS[decision.level - 1];
+      const round17c = round17cDecisions.acceptedLevels.find(({ number }) => number === decision.level)!;
       expect(active.id).toBe(decision.id);
-      expect(active.contentVersion).toBe(decision.contentVersionAfter);
-      expect(sha(active.puzzle), `Level ${decision.level} Round 17B puzzle`).toBe(decision.replacementPuzzleFingerprint);
-      expect(active.puzzle.arrows).toHaveLength(decision.arrowsAfter);
+      expect(active.contentVersion).toBe(round17c.final.contentVersion);
+      expect(sha(active.puzzle), `Level ${decision.level} Round 17C puzzle`).toBe(round17c.final.geometryFingerprint);
+      expect(active.puzzle.arrows).toHaveLength(round17c.final.arrowCount);
     }
     for (let number = 1; number <= 20; number += 1) {
-      if (changed.includes(number as (typeof changed)[number])) continue;
+      if (changed.includes(number as (typeof changed)[number]) || number === 17) continue;
       expect(catalogContentSignature(CURATED_LEVELS[number - 1]), `Level ${number} catalog content`)
         .toEqual(catalogContentSignature(round17aBaseline[number - 1]));
     }
+  });
+
+  it('pins Level 17 device redistribution while preserving its route geometry', () => {
+    const decision = round17cDecisions.acceptedLevels.find(({ number }) => number === 17)!;
+    const active = CURATED_LEVELS[16];
+    const source = (round17cBaseline.levels as CuratedLevel[])[16];
+    expect(active.contentVersion).toBe(source.contentVersion + 1);
+    expect(sha(active.puzzle)).toBe(decision.final.geometryFingerprint);
+    expect(active.puzzle).toEqual(source.puzzle);
+    expect(active.devices?.map(({ at }) => at)).toEqual([{ x: 2, y: 6 }, { x: 10, y: 12 }]);
+    expect(active.mechanicWitness).toHaveLength(active.puzzle.arrows.length);
   });
 
   it('validates geometry, DAG certificates, and complete simulator witnesses for changed Levels 8–10', () => {

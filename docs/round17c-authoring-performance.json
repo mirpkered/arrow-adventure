@@ -1,0 +1,31 @@
+{
+  "schema": "round17c-authoring-performance-v1",
+  "environment": {
+    "node": "v24.20.0",
+    "platform": "win32",
+    "arch": "x64",
+    "note": "Desktop authoring/runtime measurements only; these are not physical iPhone latency measurements. Candidate-generation timings include each bounded proposal run and should not be compared as controlled apples-to-apples benchmarks when the proposal schedule differs."
+  },
+  "fullCampaignCatalogValidationMs": 18546,
+  "fullCampaignPolicyAndProofAuditMs": 257630,
+  "localCandidateConstructionMs": {
+    "level8": {
+      "boundedAdditions": [43474, 35734],
+      "selectedTailExtension": 37038
+    },
+    "level9": {
+      "boundedAdditions": [48870, 51138],
+      "selectedTailExtension": 50807
+    },
+    "level10": {
+      "boundedAdditions": [74306, 43635],
+      "selectedTailExtension": 74025
+    }
+  },
+  "level11BoundedHybridAttempts": {
+    "elapsedMs": [9775, 16963],
+    "candidates": 0,
+    "reason": "Independent multi-region route schedules did not pack completely; attempts were bounded rather than extended indefinitely."
+  },
+  "comparisonCaveat": "Round 17B recorded a roughly 15.4 minute bounded Level 10 route-addition search. Round 17C local proposal passes took approximately 36–74 seconds for their own, smaller or differently constrained workloads. This demonstrates bounded local iteration, not a controlled same-task speedup."
+}

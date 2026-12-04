@@ -1,0 +1,734 @@
+{
+  "schema": "round17c-dead-space-report-v1",
+  "baselineSourceRevision": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "occupancyMethod": "Occupied cell and intersection counts derive from frozen route centerlines sampled at 8 samples per grid-unit segment. The board denominator is the full grid. Device-reserved cells are reported separately and excluded only from usable cell coverage; no unverified clearance region is silently removed.",
+  "gapMethod": "Empty-cell components use four-neighbor connectivity. A potential recovery flag requires at least two cells adjacent to multiple route families with either a nearby bend or three route families. It can mark interior and boundary regions; it is a manual-review prompt, not a judgment that the space must be filled.",
+  "limitations": [
+    "Device clearance is not represented as a broad reserved halo. The one cell containing each device is excluded from usable cell coverage. Dynamic arrow exit rays are traced and reported separately; they are not automatically treated as permanently reserved because earlier removals can open them.",
+    "Coverage and empty-component metrics are authoring prompts; they do not establish that every empty cell is undesirable or that the revised puzzle is more enjoyable."
+  ],
+  "levels": [
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "grid": [
+        14,
+        14
+      ],
+      "versions": {
+        "before": 4,
+        "final": 5
+      },
+      "fingerprints": {
+        "beforeGeometry": "75e861cc1014c039cef4bc74ad52d3e08867b02a358c0cf6ae19fce6cd8b6406",
+        "finalGeometry": "ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d",
+        "beforeCatalogContent": "7f4458ce2da0b32744b5dbee62faf0003250ef38812be29d8284e332a74de374",
+        "finalCatalogContent": "80dc1633254b722432053a5a48add454e5758a1be73b5dcb074fc186771ce27a"
+      },
+      "arrowChanges": {
+        "unchanged": [
+          "g01-01",
+          "g01-02",
+          "g01-03",
+          "g01-04",
+          "g01-05",
+          "g01-06",
+          "g01-07",
+          "g01-08",
+          "g01-09",
+          "g01-10",
+          "g01-11",
+          "g01-12",
+          "g01-13",
+          "g01-14",
+          "g01-15",
+          "g01-16",
+          "g01-17",
+          "g01-18",
+          "g01-19",
+          "g01-20",
+          "g01-22",
+          "g01-23",
+          "g01-24",
+          "g01-25",
+          "g01-26",
+          "g01-27",
+          "g01-28",
+          "g01-29",
+          "g01-30",
+          "g01-31",
+          "g01-32"
+        ],
+        "modified": [
+          "g01-21"
+        ],
+        "added": [
+          "g01-33",
+          "g01-34"
+        ],
+        "removed": []
+      },
+      "metrics": {
+        "arrowCount": {
+          "before": 32,
+          "final": 34
+        },
+        "totalRouteLength": {
+          "before": 156.439,
+          "final": 163.267,
+          "percentChange": 4.36
+        },
+        "totalSegments": {
+          "before": 132,
+          "final": 138
+        },
+        "occupiedIntersections": {
+          "before": 164,
+          "final": 172
+        },
+        "usableIntersectionOccupancy": {
+          "before": 0.7289,
+          "final": 0.7644
+        },
+        "cellCoverage": {
+          "before": 0.5612,
+          "final": 0.5918,
+          "percentagePointChange": 3.06
+        },
+        "largestEmptyRegion": {
+          "before": 10,
+          "final": 7
+        },
+        "emptyComponentSizes": {
+          "before": [
+            10,
+            7,
+            7,
+            6,
+            5,
+            5,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "final": [
+            7,
+            7,
+            5,
+            5,
+            5,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "straightArrows": {
+          "before": 5,
+          "final": 6
+        },
+        "segmentsByDirection": {
+          "before": {
+            "horizontal": 38,
+            "vertical": 35,
+            "diagonal": 59
+          },
+          "final": {
+            "horizontal": 39,
+            "vertical": 38,
+            "diagonal": 61
+          }
+        },
+        "dynamicExitRayCells": {
+          "before": 50,
+          "final": 49
+        }
+      },
+      "logical": {
+        "dependencyLinks": {
+          "before": 85,
+          "final": 90
+        },
+        "dependencyDepth": {
+          "before": 8,
+          "final": 9
+        },
+        "initialLegalMoves": {
+          "before": 6,
+          "final": 5
+        },
+        "sampledOrderDisagreement": {
+          "before": 0.197,
+          "final": 0.2037
+        },
+        "forcedMoveRateFinalSamples": [
+          0.1765,
+          0.1471,
+          0.2059,
+          0.1176,
+          0.1471,
+          0.0294,
+          0.1765
+        ],
+        "longestForcedRunFinalSamples": [
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          5
+        ]
+      },
+      "proof": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 34
+      },
+      "witnessReplayed": true,
+      "physicalReview": "pending"
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "grid": [
+        16,
+        16
+      ],
+      "versions": {
+        "before": 4,
+        "final": 5
+      },
+      "fingerprints": {
+        "beforeGeometry": "cf95b6c3f5f7cdc6ca2fb4067df6c6b87cdfa1bb43f71d3a2cfbbda3c8916cbd",
+        "finalGeometry": "0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017",
+        "beforeCatalogContent": "b1cec2edc6eab2d0c0c13156185feac3d01ad778f8be02e262cde4f33046aff7",
+        "finalCatalogContent": "8e6911558dff0450949d62a68a85f6ee818efd5310112ca5c31e781beb3fb793"
+      },
+      "arrowChanges": {
+        "unchanged": [
+          "h01-01",
+          "h01-02",
+          "h01-03",
+          "h01-04",
+          "h01-05",
+          "h01-06",
+          "h01-07",
+          "h01-08",
+          "h01-09",
+          "h01-10",
+          "h01-11",
+          "h01-12",
+          "h01-13",
+          "h01-14",
+          "h01-15",
+          "h01-16",
+          "h01-17",
+          "h01-18",
+          "h01-19",
+          "h01-20",
+          "h01-21",
+          "h01-22",
+          "h01-23",
+          "h01-24",
+          "h01-25",
+          "h01-26",
+          "h01-27",
+          "h01-29",
+          "h01-30",
+          "h01-31",
+          "h01-32",
+          "h01-33",
+          "h01-34",
+          "h01-35",
+          "h01-36",
+          "h01-37",
+          "h01-38",
+          "h01-39"
+        ],
+        "modified": [
+          "h01-28"
+        ],
+        "added": [
+          "h01-40",
+          "h01-41"
+        ],
+        "removed": []
+      },
+      "metrics": {
+        "arrowCount": {
+          "before": 39,
+          "final": 41
+        },
+        "totalRouteLength": {
+          "before": 192.238,
+          "final": 200.894,
+          "percentChange": 4.5
+        },
+        "totalSegments": {
+          "before": 162,
+          "final": 169
+        },
+        "occupiedIntersections": {
+          "before": 201,
+          "final": 210
+        },
+        "usableIntersectionOccupancy": {
+          "before": 0.6955,
+          "final": 0.7266
+        },
+        "cellCoverage": {
+          "before": 0.5508,
+          "final": 0.5781,
+          "percentagePointChange": 2.73
+        },
+        "largestEmptyRegion": {
+          "before": 15,
+          "final": 14
+        },
+        "emptyComponentSizes": {
+          "before": [
+            15,
+            14,
+            13,
+            11,
+            8,
+            7,
+            6,
+            5,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "final": [
+            14,
+            13,
+            11,
+            8,
+            7,
+            6,
+            5,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "straightArrows": {
+          "before": 4,
+          "final": 6
+        },
+        "segmentsByDirection": {
+          "before": {
+            "horizontal": 50,
+            "vertical": 39,
+            "diagonal": 73
+          },
+          "final": {
+            "horizontal": 50,
+            "vertical": 42,
+            "diagonal": 77
+          }
+        },
+        "dynamicExitRayCells": {
+          "before": 62,
+          "final": 57
+        }
+      },
+      "logical": {
+        "dependencyLinks": {
+          "before": 80,
+          "final": 92
+        },
+        "dependencyDepth": {
+          "before": 6,
+          "final": 6
+        },
+        "initialLegalMoves": {
+          "before": 7,
+          "final": 8
+        },
+        "sampledOrderDisagreement": {
+          "before": 0.3419,
+          "final": 0.3243
+        },
+        "forcedMoveRateFinalSamples": [
+          0.0976,
+          0.0244,
+          0.0488,
+          0.1463,
+          0.0488,
+          0.0244,
+          0.0976
+        ],
+        "longestForcedRunFinalSamples": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "proof": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 41
+      },
+      "witnessReplayed": true,
+      "physicalReview": "pending"
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "grid": [
+        18,
+        18
+      ],
+      "versions": {
+        "before": 3,
+        "final": 4
+      },
+      "fingerprints": {
+        "beforeGeometry": "8dcf6c3e3bc68afd0a5a0e88c93976f33b10596ff65fd3d33e8622f0f22186e4",
+        "finalGeometry": "ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013",
+        "beforeCatalogContent": "0f7a6b2bf49f5fb468fc7e5e310529ec6268d5fd1e105975258e252a4c5af274",
+        "finalCatalogContent": "a10fea01bdd2364bfe93a7cdc2c993e1be0572fc88fd525323635f8cd8028fc9"
+      },
+      "arrowChanges": {
+        "unchanged": [
+          "g01-01",
+          "g01-02",
+          "g01-03",
+          "g01-04",
+          "g01-05",
+          "g01-06",
+          "g01-07",
+          "g01-08",
+          "g01-09",
+          "g01-10",
+          "g01-11",
+          "g01-12",
+          "g01-14",
+          "g01-15",
+          "g01-16",
+          "g01-17",
+          "g01-18",
+          "g01-19",
+          "g01-20",
+          "g01-21",
+          "g01-22",
+          "g01-23",
+          "g01-24",
+          "g01-25",
+          "g01-26",
+          "g01-27",
+          "g01-28",
+          "g01-29",
+          "g01-30",
+          "g01-31",
+          "g01-32",
+          "g01-33",
+          "g01-34",
+          "g01-35",
+          "g01-36",
+          "g01-37",
+          "g01-38",
+          "g01-39"
+        ],
+        "modified": [
+          "g01-13"
+        ],
+        "added": [
+          "g01-40",
+          "g01-41"
+        ],
+        "removed": []
+      },
+      "metrics": {
+        "arrowCount": {
+          "before": 39,
+          "final": 41
+        },
+        "totalRouteLength": {
+          "before": 252.936,
+          "final": 261.593,
+          "percentChange": 3.42
+        },
+        "totalSegments": {
+          "before": 214,
+          "final": 221
+        },
+        "occupiedIntersections": {
+          "before": 253,
+          "final": 262
+        },
+        "usableIntersectionOccupancy": {
+          "before": 0.7008,
+          "final": 0.7258
+        },
+        "cellCoverage": {
+          "before": 0.5463,
+          "final": 0.5679,
+          "percentagePointChange": 2.16
+        },
+        "largestEmptyRegion": {
+          "before": 24,
+          "final": 20
+        },
+        "emptyComponentSizes": {
+          "before": [
+            24,
+            20,
+            9,
+            9,
+            8,
+            6,
+            5,
+            5,
+            5,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "final": [
+            20,
+            13,
+            9,
+            9,
+            8,
+            6,
+            5,
+            5,
+            5,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "straightArrows": {
+          "before": 1,
+          "final": 3
+        },
+        "segmentsByDirection": {
+          "before": {
+            "horizontal": 66,
+            "vertical": 54,
+            "diagonal": 94
+          },
+          "final": {
+            "horizontal": 67,
+            "vertical": 56,
+            "diagonal": 98
+          }
+        },
+        "dynamicExitRayCells": {
+          "before": 83,
+          "final": 89
+        }
+      },
+      "logical": {
+        "dependencyLinks": {
+          "before": 131,
+          "final": 144
+        },
+        "dependencyDepth": {
+          "before": 14,
+          "final": 15
+        },
+        "initialLegalMoves": {
+          "before": 8,
+          "final": 8
+        },
+        "sampledOrderDisagreement": {
+          "before": 0.1549,
+          "final": 0.1503
+        },
+        "forcedMoveRateFinalSamples": [
+          0.2439,
+          0.0488,
+          0.2683,
+          0.1463,
+          0.0976,
+          0.0244,
+          0.0244
+        ],
+        "longestForcedRunFinalSamples": [
+          3,
+          2,
+          3,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "proof": {
+        "method": "static-blocker-DAG-certificate",
+        "complete": true,
+        "witnessLength": 41
+      },
+      "witnessReplayed": true,
+      "physicalReview": "pending"
+    }
+  ]
+}

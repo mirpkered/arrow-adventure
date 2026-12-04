@@ -31,7 +31,7 @@ describe('Round 11 curated catalog', () => {
     expect(CURATED_LEVELS.every(({composition}) => composition === 'abstract')).toBe(true);
     for (const entry of CURATED_LEVELS) {
       expect(entry.catalogVersion).toBe('first-flight-r4-large-grid');
-      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : entry.number === 5 ? 3 : entry.number === 6 ? 3 : entry.number === 7 ? 4 : entry.number === 8 || entry.number === 9 ? 4 : entry.number === 10 ? 3 : entry.number <= 5 ? 2 : 1);
+      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : entry.number === 5 ? 3 : entry.number === 6 ? 3 : entry.number === 7 ? 4 : entry.number === 8 || entry.number === 9 ? 5 : entry.number === 10 ? 4 : entry.number === 17 ? 2 : entry.number <= 5 ? 2 : 1);
       expect(entry.puzzle.grid).toEqual({ spacing: 1, origin: { x: 0, y: 0 }, pathOffset: 0, includeOuterBoundary: true });
       expect(entry.puzzle.width).toBeGreaterThan(0);
       expect(entry.puzzle.height).toBeGreaterThan(0);
@@ -56,7 +56,7 @@ describe('Round 11 curated catalog', () => {
     let auditedArrows = 0;
     for (const entry of CURATED_LEVELS) {
       expect(entry.catalogVersion).toBe('first-flight-r4-large-grid');
-      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : entry.number === 5 ? 3 : entry.number === 6 ? 3 : entry.number === 7 ? 4 : entry.number === 8 || entry.number === 9 ? 4 : entry.number === 10 ? 3 : entry.number <= 5 ? 2 : 1);
+      expect(entry.contentVersion).toBe(entry.number === 3 ? 3 : entry.number === 20 ? 2 : entry.number === 5 ? 3 : entry.number === 6 ? 3 : entry.number === 7 ? 4 : entry.number === 8 || entry.number === 9 ? 5 : entry.number === 10 ? 4 : entry.number === 17 ? 2 : entry.number <= 5 ? 2 : 1);
       expect(() => validateLevel(entry.puzzle), entry.id).not.toThrow();
       if (entry.devices?.length) { auditedArrows += entry.puzzle.arrows.length; continue; }
       const solution = solveLevel(entry.puzzle);

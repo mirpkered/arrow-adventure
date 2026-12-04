@@ -1,0 +1,3652 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "candidateCount": 5,
+  "entries": [
+    {
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "number": 13,
+      "contentVersion": 2,
+      "sourceCampaignLevel": 6,
+      "method": "device-first alternative on a frozen, physically approved dense independent-route reference; full device placements were searched and runtime-proof screened",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 19,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "id": "hole-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 10
+          }
+        }
+      ],
+      "deviceSupports": [
+        {
+          "point": {
+            "x": 0,
+            "y": 1
+          },
+          "arrowId": "r13-01"
+        },
+        {
+          "point": {
+            "x": 10,
+            "y": 10
+          },
+          "arrowId": "r13-04"
+        }
+      ],
+      "geometry": {
+        "routeUnits": 70.113,
+        "totalSegments": 61,
+        "occupiedIntersections": 80,
+        "usableIntersections": 119,
+        "intersectionCoverage": 0.6723,
+        "rawCellCoverage": 0.49,
+        "usableCellCoverage": 0.5,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 17,
+          "vertical": 22,
+          "diagonal": 22
+        },
+        "routeLengths": [
+          1,
+          2,
+          2,
+          2,
+          2.414,
+          2.414,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          4.414,
+          4.414,
+          4.828,
+          4.828,
+          5.414,
+          6.243,
+          7.657
+        ]
+      },
+      "dependencies": {
+        "edges": 38,
+        "depth": 4,
+        "arrowsWithMultipleBlockers": 12,
+        "arrowsUnlockingMultiple": 10
+      },
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "witness": [
+          {
+            "arrowId": "r13-01",
+            "kind": "absorbed",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-17",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-18",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-04",
+            "kind": "absorbed",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-19",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-16",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r13-15",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [
+          "r13-01",
+          "r13-04"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "6ce6891be9c0954bfb7e9aaba61411727e85908c53ce17e290feb09a12377018",
+      "contentFingerprint": "1046074ee0c34fb9d0e72ae263db3ea2e42cd30076e90f36d41b3a1bf2c6b497",
+      "definition": {
+        "id": "first-flight-013",
+        "number": 13,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "The Hungry Weave",
+        "difficulty": "medium",
+        "composition": "abstract",
+        "designNote": "Round 17C dense reference-based alternative using the approved independent-route geometry of Level 6, with mechanic positions reserved and verified against that geometry.",
+        "mechanicIntroduction": "Both black holes remain in place after an absorption. Clear the woven routes and choose each hole as a destination.",
+        "authoringSeed": 17713,
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 0,
+              "y": 10
+            }
+          ]
+        ],
+        "puzzle": {
+          "number": 13,
+          "width": 10,
+          "height": 10,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r13-01",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 1
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r13-02",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 9,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r13-03",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-04",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 7,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-05",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r13-06",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-07",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 6
+                },
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                },
+                {
+                  "x": 7,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r13-08",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 7,
+                  "y": 9
+                },
+                {
+                  "x": 6,
+                  "y": 8
+                },
+                {
+                  "x": 6,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r13-09",
+              "path": [
+                {
+                  "x": 9,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r13-10",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                },
+                {
+                  "x": 6,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r13-11",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r13-12",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 7
+                },
+                {
+                  "x": 0,
+                  "y": 8
+                },
+                {
+                  "x": 1,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r13-13",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r13-14",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 1
+                },
+                {
+                  "x": 5,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r13-15",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 10
+                },
+                {
+                  "x": 3,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r13-16",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r13-17",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 7
+                },
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 2,
+                  "y": 9
+                },
+                {
+                  "x": 1,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r13-18",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r13-19",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 4
+                },
+                {
+                  "x": 10,
+                  "y": 3
+                },
+                {
+                  "x": 9,
+                  "y": 2
+                },
+                {
+                  "x": 9,
+                  "y": 1
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 0,
+              "y": 1
+            }
+          },
+          {
+            "id": "hole-2",
+            "kind": "hole",
+            "at": {
+              "x": 10,
+              "y": 10
+            }
+          }
+        ],
+        "mechanicWitness": [
+          "r13-01",
+          "r13-17",
+          "r13-03",
+          "r13-18",
+          "r13-04",
+          "r13-19",
+          "r13-02",
+          "r13-07",
+          "r13-08",
+          "r13-09",
+          "r13-10",
+          "r13-11",
+          "r13-14",
+          "r13-16",
+          "r13-05",
+          "r13-06",
+          "r13-12",
+          "r13-13",
+          "r13-15"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "number": 14,
+      "contentVersion": 2,
+      "sourceCampaignLevel": 5,
+      "method": "device-first alternative on a frozen, physically approved dense independent-route reference; full device placements were searched and runtime-proof screened",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 14,
+      "devices": [
+        {
+          "id": "count-1",
+          "kind": "countdown",
+          "at": {
+            "x": 8,
+            "y": 1
+          },
+          "initialCount": 4
+        }
+      ],
+      "deviceSupports": [
+        {
+          "point": {
+            "x": 8,
+            "y": 1
+          },
+          "arrowId": "r14-02",
+          "direction": [
+            1,
+            -1
+          ]
+        }
+      ],
+      "geometry": {
+        "routeUnits": 56.941,
+        "totalSegments": 47,
+        "occupiedIntersections": 61,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.7625,
+        "rawCellCoverage": 0.5781,
+        "usableCellCoverage": 0.5873,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 11,
+          "vertical": 12,
+          "diagonal": 24
+        },
+        "routeLengths": [
+          1.414,
+          2.414,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          3.414,
+          3.414,
+          3.828,
+          4.414,
+          5.243,
+          6.243,
+          7.243,
+          9.243
+        ]
+      },
+      "dependencies": {
+        "edges": 26,
+        "depth": 5,
+        "arrowsWithMultipleBlockers": 7,
+        "arrowsUnlockingMultiple": 8
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 52,
+        "transitions": 99,
+        "initialActions": 4,
+        "witness": [
+          {
+            "arrowId": "r14-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r14-09",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-1",
+            "initial": 4,
+            "afterSuccessfulRemovals": 4
+          }
+        ]
+      },
+      "geometryFingerprint": "d4ca0938795c0d1e826ab7d477a704dca3b4a075b2732009016c2319a517a2f4",
+      "contentFingerprint": "567e0372a6436b1ed334430532e48845253825df35574361fdf8289ae5b02c41",
+      "definition": {
+        "id": "first-flight-014",
+        "number": 14,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Against the Count",
+        "difficulty": "medium",
+        "composition": "abstract",
+        "designNote": "Round 17C dense reference-based alternative using the approved independent-route geometry of Level 5, with mechanic positions reserved and verified against that geometry.",
+        "mechanicIntroduction": "This solid blocker counts down after successful removals. Failed attempts do not advance it.",
+        "authoringSeed": 17714,
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        ],
+        "puzzle": {
+          "number": 14,
+          "width": 8,
+          "height": 8,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r14-01",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r14-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 1
+                },
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r14-03",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r14-04",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r14-05",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r14-06",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r14-07",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r14-08",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r14-09",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r14-10",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r14-11",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r14-12",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 8
+                },
+                {
+                  "x": 0,
+                  "y": 7
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r14-13",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 1
+                },
+                {
+                  "x": 0,
+                  "y": 2
+                },
+                {
+                  "x": 1,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r14-14",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "count-1",
+            "kind": "countdown",
+            "at": {
+              "x": 8,
+              "y": 1
+            },
+            "initialCount": 4
+          }
+        ],
+        "mechanicWitness": [
+          "r14-03",
+          "r14-10",
+          "r14-11",
+          "r14-13",
+          "r14-01",
+          "r14-02",
+          "r14-04",
+          "r14-14",
+          "r14-05",
+          "r14-06",
+          "r14-07",
+          "r14-08",
+          "r14-12",
+          "r14-09"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "number": 15,
+      "contentVersion": 2,
+      "sourceCampaignLevel": 7,
+      "method": "device-first alternative on a frozen, physically approved dense independent-route reference; full device placements were searched and runtime-proof screened",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 23,
+      "devices": [
+        {
+          "id": "count-1",
+          "kind": "countdown",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "initialCount": 4
+        },
+        {
+          "id": "count-2",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 12
+          },
+          "initialCount": 9
+        }
+      ],
+      "deviceSupports": [
+        {
+          "point": {
+            "x": 0,
+            "y": 0
+          },
+          "arrowId": "r15-20",
+          "direction": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "point": {
+            "x": 11,
+            "y": 12
+          },
+          "arrowId": "r15-21",
+          "direction": [
+            0,
+            1
+          ]
+        }
+      ],
+      "geometry": {
+        "routeUnits": 105.569,
+        "totalSegments": 89,
+        "occupiedIntersections": 112,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.6707,
+        "rawCellCoverage": 0.5208,
+        "usableCellCoverage": 0.5211,
+        "largestEmptyComponent": 17,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 27,
+          "vertical": 22,
+          "diagonal": 40
+        },
+        "routeLengths": [
+          1,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          2.828,
+          2.828,
+          3,
+          3.414,
+          3.414,
+          3.828,
+          4.414,
+          4.414,
+          4.828,
+          5.414,
+          5.828,
+          5.828,
+          5.828,
+          6.243,
+          6.828,
+          7.243,
+          8.657,
+          9.657
+        ]
+      },
+      "dependencies": {
+        "edges": 49,
+        "depth": 7,
+        "arrowsWithMultipleBlockers": 14,
+        "arrowsUnlockingMultiple": 13
+      },
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "initialActions": 3,
+        "witness": [
+          {
+            "arrowId": "r15-17",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-19",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-22",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-20",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-21",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-15",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-16",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-18",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r15-23",
+            "kind": "exit",
+            "portals": []
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-1",
+            "initial": 4,
+            "afterSuccessfulRemovals": 4
+          },
+          {
+            "id": "count-2",
+            "initial": 9,
+            "afterSuccessfulRemovals": 9
+          }
+        ]
+      },
+      "geometryFingerprint": "7e6f5d864a87529fff311ce98dedd2c7a90a402f13c424665769ed72952a4bc0",
+      "contentFingerprint": "8b273280af2affaf29ee37d5565f699cb586691bdebb60da366513e5f0fd6b40",
+      "definition": {
+        "id": "first-flight-015",
+        "number": 15,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Locked Paths",
+        "difficulty": "medium-hard",
+        "composition": "abstract",
+        "designNote": "Round 17C dense reference-based alternative using the approved independent-route geometry of Level 7, with mechanic positions reserved and verified against that geometry.",
+        "mechanicIntroduction": "Two countdown blockers open at different milestones. Every completed exit or absorption advances both.",
+        "authoringSeed": 17715,
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 0,
+              "y": 12
+            }
+          ]
+        ],
+        "puzzle": {
+          "number": 15,
+          "width": 12,
+          "height": 12,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r15-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r15-02",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 5
+                },
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 9,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r15-03",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                },
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 1,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r15-04",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 6,
+                  "y": 7
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                },
+                {
+                  "x": 7,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r15-05",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r15-06",
+              "path": [
+                {
+                  "x": 11,
+                  "y": 7
+                },
+                {
+                  "x": 11,
+                  "y": 8
+                },
+                {
+                  "x": 10,
+                  "y": 8
+                },
+                {
+                  "x": 10,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r15-07",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 10
+                },
+                {
+                  "x": 3,
+                  "y": 9
+                },
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r15-08",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r15-09",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r15-10",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 4
+                },
+                {
+                  "x": 11,
+                  "y": 4
+                },
+                {
+                  "x": 10,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r15-11",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 6
+                },
+                {
+                  "x": 11,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r15-12",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 10
+                },
+                {
+                  "x": 9,
+                  "y": 9
+                },
+                {
+                  "x": 8,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r15-13",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 9,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r15-14",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 10
+                },
+                {
+                  "x": 3,
+                  "y": 11
+                },
+                {
+                  "x": 4,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r15-15",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r15-16",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 12
+                },
+                {
+                  "x": 2,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r15-17",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                },
+                {
+                  "x": 0,
+                  "y": 8
+                },
+                {
+                  "x": 0,
+                  "y": 9
+                },
+                {
+                  "x": 1,
+                  "y": 9
+                },
+                {
+                  "x": 1,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r15-18",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 11
+                },
+                {
+                  "x": 7,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 11
+                },
+                {
+                  "x": 5,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r15-19",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r15-20",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r15-21",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 12
+                },
+                {
+                  "x": 12,
+                  "y": 11
+                },
+                {
+                  "x": 12,
+                  "y": 10
+                },
+                {
+                  "x": 11,
+                  "y": 9
+                },
+                {
+                  "x": 10,
+                  "y": 9
+                },
+                {
+                  "x": 11,
+                  "y": 10
+                },
+                {
+                  "x": 11,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r15-22",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 0
+                },
+                {
+                  "x": 8,
+                  "y": 1
+                },
+                {
+                  "x": 9,
+                  "y": 1
+                },
+                {
+                  "x": 10,
+                  "y": 2
+                },
+                {
+                  "x": 11,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r15-23",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 11
+                },
+                {
+                  "x": 8,
+                  "y": 12
+                },
+                {
+                  "x": 9,
+                  "y": 12
+                },
+                {
+                  "x": 10,
+                  "y": 12
+                },
+                {
+                  "x": 10,
+                  "y": 11
+                },
+                {
+                  "x": 9,
+                  "y": 10
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "count-1",
+            "kind": "countdown",
+            "at": {
+              "x": 0,
+              "y": 0
+            },
+            "initialCount": 4
+          },
+          {
+            "id": "count-2",
+            "kind": "countdown",
+            "at": {
+              "x": 11,
+              "y": 12
+            },
+            "initialCount": 9
+          }
+        ],
+        "mechanicWitness": [
+          "r15-17",
+          "r15-03",
+          "r15-08",
+          "r15-19",
+          "r15-22",
+          "r15-01",
+          "r15-02",
+          "r15-05",
+          "r15-06",
+          "r15-10",
+          "r15-20",
+          "r15-21",
+          "r15-04",
+          "r15-07",
+          "r15-09",
+          "r15-12",
+          "r15-14",
+          "r15-15",
+          "r15-16",
+          "r15-18",
+          "r15-11",
+          "r15-13",
+          "r15-23"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "number": 16,
+      "contentVersion": 2,
+      "sourceCampaignLevel": 5,
+      "method": "device-first alternative on a frozen, physically approved dense independent-route reference; full device placements were searched and runtime-proof screened",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 14,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 1,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 8
+          },
+          "partner": "P"
+        }
+      ],
+      "deviceSupports": [
+        {
+          "point": {
+            "x": 1,
+            "y": 0
+          },
+          "arrowId": "r16-06",
+          "direction": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "point": {
+            "x": 0,
+            "y": 8
+          },
+          "arrowId": "r16-09",
+          "direction": [
+            -1,
+            1
+          ]
+        }
+      ],
+      "geometry": {
+        "routeUnits": 56.941,
+        "totalSegments": 47,
+        "occupiedIntersections": 61,
+        "usableIntersections": 79,
+        "intersectionCoverage": 0.7722,
+        "rawCellCoverage": 0.5781,
+        "usableCellCoverage": 0.5806,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 11,
+          "vertical": 12,
+          "diagonal": 24
+        },
+        "routeLengths": [
+          1.414,
+          2.414,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          3.414,
+          3.414,
+          3.828,
+          4.414,
+          5.243,
+          6.243,
+          7.243,
+          9.243
+        ]
+      },
+      "dependencies": {
+        "edges": 27,
+        "depth": 5,
+        "arrowsWithMultipleBlockers": 7,
+        "arrowsUnlockingMultiple": 9
+      },
+      "proof": {
+        "method": "exact-reachable-state-enumeration",
+        "states": 86,
+        "transitions": 204,
+        "initialActions": 5,
+        "witness": [
+          {
+            "arrowId": "r16-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-06",
+            "kind": "exit",
+            "portals": [
+              "P"
+            ]
+          },
+          {
+            "arrowId": "r16-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r16-09",
+            "kind": "exit",
+            "portals": [
+              "Q"
+            ]
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r16-06",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r16-09",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "533d71079ebfcc0f1fc189900068aec1a26bf9ce7d21881be28aac4a7a1664ea",
+      "contentFingerprint": "721a1c2c7e4aeebfa26bd5ed7d24cb6d3dcf93654663787c537b934fa7ca0bc3",
+      "definition": {
+        "id": "first-flight-016",
+        "number": 16,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "The Other Side",
+        "difficulty": "medium",
+        "composition": "abstract",
+        "designNote": "Round 17C dense reference-based alternative using the approved independent-route geometry of Level 5, with mechanic positions reserved and verified against that geometry.",
+        "mechanicIntroduction": "Enter either linked portal. You emerge at its partner moving in the same direction.",
+        "authoringSeed": 17716,
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        ],
+        "puzzle": {
+          "number": 16,
+          "width": 8,
+          "height": 8,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r16-01",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 4,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r16-02",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 1
+                },
+                {
+                  "x": 6,
+                  "y": 1
+                },
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r16-03",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                },
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 6
+                },
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r16-04",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r16-05",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r16-06",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r16-07",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r16-08",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r16-09",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r16-10",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 2,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r16-11",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r16-12",
+              "path": [
+                {
+                  "x": 1,
+                  "y": 8
+                },
+                {
+                  "x": 0,
+                  "y": 7
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r16-13",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 1
+                },
+                {
+                  "x": 0,
+                  "y": 2
+                },
+                {
+                  "x": 1,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r16-14",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 5,
+                  "y": 2
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 1,
+              "y": 0
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 8
+            },
+            "partner": "P"
+          }
+        ],
+        "mechanicWitness": [
+          "r16-02",
+          "r16-03",
+          "r16-10",
+          "r16-11",
+          "r16-13",
+          "r16-01",
+          "r16-04",
+          "r16-14",
+          "r16-05",
+          "r16-06",
+          "r16-07",
+          "r16-08",
+          "r16-12",
+          "r16-09"
+        ]
+      }
+    },
+    {
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "number": 17,
+      "contentVersion": 2,
+      "sourceCampaignLevel": 7,
+      "method": "device-first alternative on a frozen, physically approved dense independent-route reference; full device placements were searched and runtime-proof screened",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 23,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 12,
+            "y": 8
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 1
+          },
+          "partner": "P"
+        }
+      ],
+      "deviceSupports": [
+        {
+          "point": {
+            "x": 12,
+            "y": 8
+          },
+          "arrowId": "r17-15",
+          "direction": [
+            1,
+            0
+          ]
+        },
+        {
+          "point": {
+            "x": 0,
+            "y": 1
+          },
+          "arrowId": "r17-23",
+          "direction": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      "geometry": {
+        "routeUnits": 105.569,
+        "totalSegments": 89,
+        "occupiedIntersections": 112,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.6707,
+        "rawCellCoverage": 0.5208,
+        "usableCellCoverage": 0.5282,
+        "largestEmptyComponent": 17,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 27,
+          "vertical": 22,
+          "diagonal": 40
+        },
+        "routeLengths": [
+          1,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          2.828,
+          2.828,
+          3,
+          3.414,
+          3.414,
+          3.828,
+          4.414,
+          4.414,
+          4.828,
+          5.414,
+          5.828,
+          5.828,
+          5.828,
+          6.243,
+          6.828,
+          7.243,
+          8.657,
+          9.657
+        ]
+      },
+      "dependencies": {
+        "edges": 57,
+        "depth": 8,
+        "arrowsWithMultipleBlockers": 14,
+        "arrowsUnlockingMultiple": 14
+      },
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "witness": [
+          {
+            "arrowId": "r17-17",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-03",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-08",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-19",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-21",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-04",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-22",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-01",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-02",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-05",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-06",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-10",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-20",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-07",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-09",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-12",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-14",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-15",
+            "kind": "exit",
+            "portals": [
+              "P"
+            ]
+          },
+          {
+            "arrowId": "r17-16",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-18",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-11",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-13",
+            "kind": "exit",
+            "portals": []
+          },
+          {
+            "arrowId": "r17-23",
+            "kind": "exit",
+            "portals": [
+              "Q"
+            ]
+          }
+        ],
+        "absorbed": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r17-15",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r17-23",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "08b8c7d8c51c1b152bfe844e2d9e8fcc9b8a99b2efcd312887e975f0f1a9b1a0",
+      "contentFingerprint": "a5cf41cb97d3cafd328d597f781cf98cf6b23b1fb126df5a39612e69208b6f59",
+      "definition": {
+        "id": "first-flight-017",
+        "number": 17,
+        "catalogVersion": "first-flight-r4-large-grid",
+        "contentVersion": 2,
+        "chapterId": "first-flight",
+        "title": "Crossroads",
+        "difficulty": "medium-hard",
+        "composition": "abstract",
+        "designNote": "Round 17C dense reference-based alternative using the approved independent-route geometry of Level 7, with mechanic positions reserved and verified against that geometry.",
+        "mechanicIntroduction": "The portal pair accepts approaches from every compass direction and preserves the travel direction.",
+        "authoringSeed": 17717,
+        "footprint": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 12
+            },
+            {
+              "x": 0,
+              "y": 12
+            }
+          ]
+        ],
+        "puzzle": {
+          "number": 17,
+          "width": 12,
+          "height": 12,
+          "grid": {
+            "spacing": 1,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "pathOffset": 0,
+            "includeOuterBoundary": true
+          },
+          "arrows": [
+            {
+              "id": "r17-01",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 5,
+                  "y": 4
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 3,
+                  "y": 4
+                },
+                {
+                  "x": 3,
+                  "y": 3
+                },
+                {
+                  "x": 4,
+                  "y": 2
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r17-02",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 6
+                },
+                {
+                  "x": 9,
+                  "y": 5
+                },
+                {
+                  "x": 8,
+                  "y": 5
+                },
+                {
+                  "x": 7,
+                  "y": 4
+                },
+                {
+                  "x": 6,
+                  "y": 4
+                },
+                {
+                  "x": 7,
+                  "y": 3
+                },
+                {
+                  "x": 8,
+                  "y": 2
+                },
+                {
+                  "x": 9,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r17-03",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 6
+                },
+                {
+                  "x": 3,
+                  "y": 7
+                },
+                {
+                  "x": 2,
+                  "y": 7
+                },
+                {
+                  "x": 2,
+                  "y": 8
+                },
+                {
+                  "x": 1,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r17-04",
+              "path": [
+                {
+                  "x": 5,
+                  "y": 6
+                },
+                {
+                  "x": 6,
+                  "y": 7
+                },
+                {
+                  "x": 7,
+                  "y": 6
+                },
+                {
+                  "x": 7,
+                  "y": 7
+                },
+                {
+                  "x": 8,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r17-05",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 5
+                },
+                {
+                  "x": 2,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 4
+                },
+                {
+                  "x": 1,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r17-06",
+              "path": [
+                {
+                  "x": 11,
+                  "y": 7
+                },
+                {
+                  "x": 11,
+                  "y": 8
+                },
+                {
+                  "x": 10,
+                  "y": 8
+                },
+                {
+                  "x": 10,
+                  "y": 7
+                },
+                {
+                  "x": 9,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-07",
+              "path": [
+                {
+                  "x": 3,
+                  "y": 10
+                },
+                {
+                  "x": 3,
+                  "y": 9
+                },
+                {
+                  "x": 4,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 8
+                },
+                {
+                  "x": 5,
+                  "y": 7
+                }
+              ]
+            },
+            {
+              "id": "r17-08",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 5
+                },
+                {
+                  "x": 1,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-09",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 8
+                },
+                {
+                  "x": 7,
+                  "y": 8
+                },
+                {
+                  "x": 6,
+                  "y": 9
+                },
+                {
+                  "x": 5,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-10",
+              "path": [
+                {
+                  "x": 10,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 4
+                },
+                {
+                  "x": 11,
+                  "y": 4
+                },
+                {
+                  "x": 10,
+                  "y": 3
+                }
+              ]
+            },
+            {
+              "id": "r17-11",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 6
+                },
+                {
+                  "x": 11,
+                  "y": 5
+                },
+                {
+                  "x": 10,
+                  "y": 6
+                }
+              ]
+            },
+            {
+              "id": "r17-12",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 10
+                },
+                {
+                  "x": 9,
+                  "y": 9
+                },
+                {
+                  "x": 8,
+                  "y": 9
+                }
+              ]
+            },
+            {
+              "id": "r17-13",
+              "path": [
+                {
+                  "x": 8,
+                  "y": 4
+                },
+                {
+                  "x": 8,
+                  "y": 3
+                },
+                {
+                  "x": 9,
+                  "y": 4
+                }
+              ]
+            },
+            {
+              "id": "r17-14",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 10
+                },
+                {
+                  "x": 3,
+                  "y": 11
+                },
+                {
+                  "x": 4,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r17-15",
+              "path": [
+                {
+                  "x": 4,
+                  "y": 7
+                },
+                {
+                  "x": 3,
+                  "y": 8
+                },
+                {
+                  "x": 4,
+                  "y": 8
+                }
+              ]
+            },
+            {
+              "id": "r17-16",
+              "path": [
+                {
+                  "x": 2,
+                  "y": 12
+                },
+                {
+                  "x": 2,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r17-17",
+              "path": [
+                {
+                  "x": 0,
+                  "y": 6
+                },
+                {
+                  "x": 1,
+                  "y": 7
+                },
+                {
+                  "x": 0,
+                  "y": 8
+                },
+                {
+                  "x": 0,
+                  "y": 9
+                },
+                {
+                  "x": 1,
+                  "y": 9
+                },
+                {
+                  "x": 1,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r17-18",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 11
+                },
+                {
+                  "x": 7,
+                  "y": 10
+                },
+                {
+                  "x": 6,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 11
+                },
+                {
+                  "x": 5,
+                  "y": 10
+                }
+              ]
+            },
+            {
+              "id": "r17-19",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 3
+                },
+                {
+                  "x": 7,
+                  "y": 2
+                },
+                {
+                  "x": 6,
+                  "y": 1
+                }
+              ]
+            },
+            {
+              "id": "r17-20",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 5
+                },
+                {
+                  "x": 6,
+                  "y": 6
+                },
+                {
+                  "x": 5,
+                  "y": 5
+                }
+              ]
+            },
+            {
+              "id": "r17-21",
+              "path": [
+                {
+                  "x": 12,
+                  "y": 12
+                },
+                {
+                  "x": 12,
+                  "y": 11
+                },
+                {
+                  "x": 12,
+                  "y": 10
+                },
+                {
+                  "x": 11,
+                  "y": 9
+                },
+                {
+                  "x": 10,
+                  "y": 9
+                },
+                {
+                  "x": 11,
+                  "y": 10
+                },
+                {
+                  "x": 11,
+                  "y": 11
+                }
+              ]
+            },
+            {
+              "id": "r17-22",
+              "path": [
+                {
+                  "x": 6,
+                  "y": 0
+                },
+                {
+                  "x": 7,
+                  "y": 0
+                },
+                {
+                  "x": 8,
+                  "y": 1
+                },
+                {
+                  "x": 9,
+                  "y": 1
+                },
+                {
+                  "x": 10,
+                  "y": 2
+                },
+                {
+                  "x": 11,
+                  "y": 2
+                }
+              ]
+            },
+            {
+              "id": "r17-23",
+              "path": [
+                {
+                  "x": 7,
+                  "y": 11
+                },
+                {
+                  "x": 8,
+                  "y": 12
+                },
+                {
+                  "x": 9,
+                  "y": 12
+                },
+                {
+                  "x": 10,
+                  "y": 12
+                },
+                {
+                  "x": 10,
+                  "y": 11
+                },
+                {
+                  "x": 9,
+                  "y": 10
+                }
+              ]
+            }
+          ]
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 12,
+              "y": 8
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 1
+            },
+            "partner": "P"
+          }
+        ],
+        "mechanicWitness": [
+          "r17-17",
+          "r17-03",
+          "r17-08",
+          "r17-19",
+          "r17-21",
+          "r17-04",
+          "r17-22",
+          "r17-01",
+          "r17-02",
+          "r17-05",
+          "r17-06",
+          "r17-10",
+          "r17-20",
+          "r17-07",
+          "r17-09",
+          "r17-12",
+          "r17-14",
+          "r17-15",
+          "r17-16",
+          "r17-18",
+          "r17-11",
+          "r17-13",
+          "r17-23"
+        ]
+      }
+    }
+  ],
+  "campaignCatalogValidation": "PASS",
+  "allProofWitnessReplays": "PASS"
+}

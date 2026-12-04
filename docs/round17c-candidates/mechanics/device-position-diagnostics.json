@@ -1,0 +1,370 @@
+{
+  "note": "Device-only feasibility diagnostic. These coordinates are open, clear exit-ray points, not accepted device placements. Candidate acceptance still requires full proof and simulator replay.",
+  "levels": [
+    {
+      "level": 13,
+      "grid": [
+        10,
+        10
+      ],
+      "kind": "hole",
+      "existingPairDistance": 3.606,
+      "clearExitRayPointCount": 7,
+      "clearExitRayPoints": [
+        {
+          "at": {
+            "x": 8,
+            "y": 4
+          },
+          "approachingArrowIds": [
+            "r13-04",
+            "r13-20"
+          ]
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 1
+          },
+          "approachingArrowIds": [
+            "r13-06"
+          ]
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r13-06"
+          ]
+        },
+        {
+          "at": {
+            "x": 8,
+            "y": 3
+          },
+          "approachingArrowIds": [
+            "r13-20"
+          ]
+        },
+        {
+          "at": {
+            "x": 8,
+            "y": 2
+          },
+          "approachingArrowIds": [
+            "r13-20"
+          ]
+        },
+        {
+          "at": {
+            "x": 8,
+            "y": 1
+          },
+          "approachingArrowIds": [
+            "r13-20"
+          ]
+        },
+        {
+          "at": {
+            "x": 8,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r13-20"
+          ]
+        }
+      ],
+      "maximumSeparatedPair": {
+        "a": {
+          "at": {
+            "x": 8,
+            "y": 4
+          },
+          "approachingArrowIds": [
+            "r13-04",
+            "r13-20"
+          ]
+        },
+        "b": {
+          "at": {
+            "x": 10,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r13-06"
+          ]
+        },
+        "distance": 4.472
+      },
+      "originalStrictThreshold": 5.657,
+      "relaxedThreshold": 4.606
+    },
+    {
+      "level": 15,
+      "grid": [
+        12,
+        12
+      ],
+      "kind": "countdown",
+      "existingPairDistance": 1.414,
+      "clearExitRayPointCount": 5,
+      "clearExitRayPoints": [
+        {
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r15-07",
+            "r15-21",
+            "r15-28"
+          ]
+        },
+        {
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "approachingArrowIds": [
+            "r15-13"
+          ]
+        },
+        {
+          "at": {
+            "x": 11,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r15-13"
+          ]
+        },
+        {
+          "at": {
+            "x": 9,
+            "y": 1
+          },
+          "approachingArrowIds": [
+            "r15-26"
+          ]
+        },
+        {
+          "at": {
+            "x": 9,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r15-26"
+          ]
+        }
+      ],
+      "maximumSeparatedPair": {
+        "a": {
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r15-07",
+            "r15-21",
+            "r15-28"
+          ]
+        },
+        "b": {
+          "at": {
+            "x": 9,
+            "y": 1
+          },
+          "approachingArrowIds": [
+            "r15-26"
+          ]
+        },
+        "distance": 3.162
+      },
+      "originalStrictThreshold": 6.788,
+      "relaxedThreshold": 5.091
+    },
+    {
+      "level": 16,
+      "grid": [
+        8,
+        8
+      ],
+      "kind": "portal",
+      "existingPairDistance": 3.162,
+      "clearExitRayPointCount": 2,
+      "clearExitRayPoints": [
+        {
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r16-02"
+          ]
+        },
+        {
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "approachingArrowIds": [
+            "r16-05"
+          ]
+        }
+      ],
+      "maximumSeparatedPair": {
+        "a": {
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r16-02"
+          ]
+        },
+        "b": {
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "approachingArrowIds": [
+            "r16-05"
+          ]
+        },
+        "distance": 3.162
+      },
+      "originalStrictThreshold": 5.162,
+      "relaxedThreshold": 4.162
+    },
+    {
+      "level": 17,
+      "grid": [
+        12,
+        12
+      ],
+      "kind": "portal",
+      "existingPairDistance": 4.123,
+      "clearExitRayPointCount": 10,
+      "clearExitRayPoints": [
+        {
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "approachingArrowIds": [
+            "r17-01"
+          ]
+        },
+        {
+          "at": {
+            "x": 6,
+            "y": 5
+          },
+          "approachingArrowIds": [
+            "r17-02",
+            "r17-12"
+          ]
+        },
+        {
+          "at": {
+            "x": 7,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r17-04"
+          ]
+        },
+        {
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "approachingArrowIds": [
+            "r17-07"
+          ]
+        },
+        {
+          "at": {
+            "x": 3,
+            "y": 7
+          },
+          "approachingArrowIds": [
+            "r17-07"
+          ]
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 11
+          },
+          "approachingArrowIds": [
+            "r17-09"
+          ]
+        },
+        {
+          "at": {
+            "x": 10,
+            "y": 12
+          },
+          "approachingArrowIds": [
+            "r17-09",
+            "r17-28"
+          ]
+        },
+        {
+          "at": {
+            "x": 4,
+            "y": 5
+          },
+          "approachingArrowIds": [
+            "r17-12"
+          ]
+        },
+        {
+          "at": {
+            "x": 5,
+            "y": 5
+          },
+          "approachingArrowIds": [
+            "r17-12"
+          ]
+        },
+        {
+          "at": {
+            "x": 7,
+            "y": 5
+          },
+          "approachingArrowIds": [
+            "r17-12"
+          ]
+        }
+      ],
+      "maximumSeparatedPair": {
+        "a": {
+          "at": {
+            "x": 7,
+            "y": 0
+          },
+          "approachingArrowIds": [
+            "r17-04"
+          ]
+        },
+        "b": {
+          "at": {
+            "x": 10,
+            "y": 12
+          },
+          "approachingArrowIds": [
+            "r17-09",
+            "r17-28"
+          ]
+        },
+        "distance": 12.369
+      },
+      "originalStrictThreshold": 6.788,
+      "relaxedThreshold": 5.123
+    }
+  ]
+}

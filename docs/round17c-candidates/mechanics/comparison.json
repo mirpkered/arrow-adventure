@@ -1,0 +1,828 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "candidateCount": 6,
+  "levels": [
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          7,
+          7
+        ],
+        "arrowCount": 10,
+        "geometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+        "contentFingerprint": "01336aaf061fc20b010bb2c64fe36020f18fcf09cdb6be0013fd4af55f26eac5",
+        "routeUnits": 49,
+        "totalSegments": 49,
+        "occupiedIntersections": 59,
+        "usableIntersections": 63,
+        "intersectionCoverage": 0.9365,
+        "rawCellCoverage": 0.7143,
+        "usableCellCoverage": 0.7292,
+        "occupiedCells": 35,
+        "availableCells": 48,
+        "largestEmptyComponent": 5,
+        "emptyComponentCount": 7,
+        "interiorEmptyRegionCount": 4,
+        "largeGapCellCount": 5,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 23,
+          "vertical": 26,
+          "diagonal": 0
+        },
+        "straightArrows": 0,
+        "routeLengthDistribution": [
+          2,
+          2,
+          3,
+          5,
+          5,
+          6,
+          6,
+          6,
+          7,
+          7
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 9,
+        "geometryFingerprint": "e422773a89854b5c8c7dd4d8f21d10fde84869dfb7dac7afbeabebe6bda2a82b",
+        "contentFingerprint": "7f84f19122c27a4a73b757d30616faae1d6c70f80a82a0a3744d767b26c6636d",
+        "routeUnits": 41.87,
+        "totalSegments": 34,
+        "occupiedIntersections": 43,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.5375,
+        "rawCellCoverage": 0.4375,
+        "usableCellCoverage": 0.4286,
+        "occupiedCells": 28,
+        "availableCells": 63,
+        "largestEmptyComponent": 13,
+        "emptyComponentCount": 6,
+        "interiorEmptyRegionCount": 1,
+        "largeGapCellCount": 32,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 7,
+          "vertical": 8,
+          "diagonal": 19
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          3.414,
+          3.828,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ],
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 3,
+              "y": 0
+            }
+          }
+        ],
+        "sourceDesign": "design-nested-tangle-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "exact-reachable-state-enumeration",
+        "proofStates": 49,
+        "initialActions": 3,
+        "absorptions": [
+          "r12-08"
+        ],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "gridDelta": [
+          1,
+          1
+        ],
+        "arrowDelta": -1,
+        "routeUnitDelta": -7.13,
+        "usableCellCoverageDelta": -0.3006,
+        "largestGapDelta": 8,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          10,
+          10
+        ],
+        "arrowCount": 20,
+        "geometryFingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+        "contentFingerprint": "f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e",
+        "routeUnits": 86,
+        "totalSegments": 86,
+        "occupiedIntersections": 106,
+        "usableIntersections": 119,
+        "intersectionCoverage": 0.8908,
+        "rawCellCoverage": 0.65,
+        "usableCellCoverage": 0.6633,
+        "occupiedCells": 65,
+        "availableCells": 98,
+        "largestEmptyComponent": 12,
+        "emptyComponentCount": 15,
+        "interiorEmptyRegionCount": 11,
+        "largeGapCellCount": 12,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 41,
+          "vertical": 45,
+          "diagonal": 0
+        },
+        "straightArrows": 2,
+        "routeLengthDistribution": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          10,
+          10
+        ],
+        "arrowCount": 15,
+        "geometryFingerprint": "39b5fcbc6b3700073d506cc67f6705649e3f6319c53d07ef1520cf248208cac6",
+        "contentFingerprint": "f997b0dbe00f637145e856f7253a615ecdd62b432d71ea3ee8c3e86697982db3",
+        "routeUnits": 58.527,
+        "totalSegments": 49,
+        "occupiedIntersections": 64,
+        "usableIntersections": 119,
+        "intersectionCoverage": 0.5378,
+        "rawCellCoverage": 0.4,
+        "usableCellCoverage": 0.4082,
+        "occupiedCells": 40,
+        "availableCells": 98,
+        "largestEmptyComponent": 20,
+        "emptyComponentCount": 12,
+        "interiorEmptyRegionCount": 5,
+        "largeGapCellCount": 48,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 13,
+          "vertical": 13,
+          "diagonal": 23
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2,
+          2,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          4.828,
+          5.243,
+          5.243,
+          5.414,
+          6.243,
+          7.657
+        ],
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 1,
+              "y": 0
+            }
+          },
+          {
+            "id": "hole-2",
+            "kind": "hole",
+            "at": {
+              "x": 6,
+              "y": 0
+            }
+          }
+        ],
+        "sourceDesign": "design-interlocking-maze-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "exact-reachable-state-enumeration",
+        "proofStates": 174,
+        "initialActions": 4,
+        "absorptions": [
+          "r13-08",
+          "r13-13"
+        ],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "gridDelta": [
+          0,
+          0
+        ],
+        "arrowDelta": -5,
+        "routeUnitDelta": -27.473,
+        "usableCellCoverageDelta": -0.2551,
+        "largestGapDelta": 8,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "geometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+        "contentFingerprint": "07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3",
+        "routeUnits": 61,
+        "totalSegments": 61,
+        "occupiedIntersections": 73,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.9125,
+        "rawCellCoverage": 0.6563,
+        "usableCellCoverage": 0.6667,
+        "occupiedCells": 42,
+        "availableCells": 63,
+        "largestEmptyComponent": 7,
+        "emptyComponentCount": 12,
+        "interiorEmptyRegionCount": 10,
+        "largeGapCellCount": 7,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 29,
+          "vertical": 32,
+          "diagonal": 0
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7,
+          8
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 10,
+        "geometryFingerprint": "6e59f7979b26201a768cf4f031ea0fa14f05704269735662649b1ece9bc2bc6b",
+        "contentFingerprint": "19810e8cf58d409bd4cdce8b6d907a48b58f4427a589ddb4f50485619d3ce598",
+        "routeUnits": 45.87,
+        "totalSegments": 38,
+        "occupiedIntersections": 48,
+        "usableIntersections": 80,
+        "intersectionCoverage": 0.6,
+        "rawCellCoverage": 0.4688,
+        "usableCellCoverage": 0.4762,
+        "occupiedCells": 30,
+        "availableCells": 63,
+        "largestEmptyComponent": 12,
+        "emptyComponentCount": 5,
+        "interiorEmptyRegionCount": 1,
+        "largeGapCellCount": 30,
+        "deviceReservedCells": 1,
+        "directionSegments": {
+          "horizontal": 8,
+          "vertical": 11,
+          "diagonal": 19
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          3.414,
+          3.828,
+          4,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ],
+        "devices": [
+          {
+            "id": "count-4",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 0
+            },
+            "initialCount": 4
+          }
+        ],
+        "sourceDesign": "design-nested-tangle-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "exact-reachable-state-enumeration",
+        "proofStates": 28,
+        "initialActions": 3,
+        "absorptions": [],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "gridDelta": [
+          0,
+          0
+        ],
+        "arrowDelta": -2,
+        "routeUnitDelta": -15.13,
+        "usableCellCoverageDelta": -0.1905,
+        "largestGapDelta": 5,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "geometryFingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+        "contentFingerprint": "a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba",
+        "routeUnits": 130,
+        "totalSegments": 130,
+        "occupiedIntersections": 160,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.9581,
+        "rawCellCoverage": 0.6667,
+        "usableCellCoverage": 0.669,
+        "occupiedCells": 96,
+        "availableCells": 142,
+        "largestEmptyComponent": 8,
+        "emptyComponentCount": 30,
+        "interiorEmptyRegionCount": 26,
+        "largeGapCellCount": 8,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 63,
+          "vertical": 67,
+          "diagonal": 0
+        },
+        "straightArrows": 3,
+        "routeLengthDistribution": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 20,
+        "geometryFingerprint": "e30defa8e870c6bf9b225617d3c79be447dfe2326d474b74ee6617bec113c39f",
+        "contentFingerprint": "5ab468d70471e112209b47ffbd0f8f9c7ddc710aefa5e34605c1b3baae2203c6",
+        "routeUnits": 88.497,
+        "totalSegments": 74,
+        "occupiedIntersections": 94,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.5629,
+        "rawCellCoverage": 0.4375,
+        "usableCellCoverage": 0.4437,
+        "occupiedCells": 63,
+        "availableCells": 142,
+        "largestEmptyComponent": 49,
+        "emptyComponentCount": 9,
+        "interiorEmptyRegionCount": 5,
+        "largeGapCellCount": 72,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 17,
+          "vertical": 22,
+          "diagonal": 35
+        },
+        "straightArrows": 2,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          3.414,
+          3.414,
+          3.828,
+          3.828,
+          3.828,
+          4.414,
+          4.828,
+          5.243,
+          5.828,
+          5.828,
+          6.657,
+          7.657,
+          8.243,
+          9.243
+        ],
+        "devices": [
+          {
+            "id": "countdown-1",
+            "kind": "countdown",
+            "at": {
+              "x": 8,
+              "y": 2
+            },
+            "initialCount": 4
+          },
+          {
+            "id": "countdown-2",
+            "kind": "countdown",
+            "at": {
+              "x": 2,
+              "y": 10
+            },
+            "initialCount": 9
+          }
+        ],
+        "sourceDesign": "design-locked-tangle-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "complete-monotonic-mechanics-certificate",
+        "initialActions": 7,
+        "absorptions": [],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "gridDelta": [
+          0,
+          0
+        ],
+        "arrowDelta": -10,
+        "routeUnitDelta": -41.503,
+        "usableCellCoverageDelta": -0.2253,
+        "largestGapDelta": 41,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+        "contentFingerprint": "a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745",
+        "routeUnits": 57,
+        "totalSegments": 57,
+        "occupiedIntersections": 69,
+        "usableIntersections": 79,
+        "intersectionCoverage": 0.8734,
+        "rawCellCoverage": 0.6406,
+        "usableCellCoverage": 0.6613,
+        "occupiedCells": 41,
+        "availableCells": 62,
+        "largestEmptyComponent": 7,
+        "emptyComponentCount": 11,
+        "interiorEmptyRegionCount": 7,
+        "largeGapCellCount": 7,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 29,
+          "vertical": 28,
+          "diagonal": 0
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          3,
+          3,
+          3,
+          5,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 10,
+        "geometryFingerprint": "5bbd8cb26cc92c5e72c40099f0f58de95bb90d374e9e51ebd055d0ecea73c2dd",
+        "contentFingerprint": "4caeae7cb6d92e8da4e4339acf6dbad4ccc8874d1293d977d260aee6674216ec",
+        "routeUnits": 44.698,
+        "totalSegments": 36,
+        "occupiedIntersections": 46,
+        "usableIntersections": 79,
+        "intersectionCoverage": 0.5823,
+        "rawCellCoverage": 0.4688,
+        "usableCellCoverage": 0.4839,
+        "occupiedCells": 30,
+        "availableCells": 62,
+        "largestEmptyComponent": 12,
+        "emptyComponentCount": 8,
+        "interiorEmptyRegionCount": 2,
+        "largeGapCellCount": 26,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 7,
+          "vertical": 8,
+          "diagonal": 21
+        },
+        "straightArrows": 2,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          2.828,
+          3.414,
+          3.828,
+          5.243,
+          6.243,
+          7.657,
+          10.071
+        ],
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 8,
+              "y": 7
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 4
+            },
+            "partner": "P"
+          }
+        ],
+        "sourceDesign": "design-nested-tangle-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "exact-reachable-state-enumeration",
+        "proofStates": 37,
+        "initialActions": 4,
+        "absorptions": [],
+        "portalInteractions": 2
+      },
+      "tradeoff": {
+        "gridDelta": [
+          0,
+          0
+        ],
+        "arrowDelta": -2,
+        "routeUnitDelta": -12.302,
+        "usableCellCoverageDelta": -0.1774,
+        "largestGapDelta": 5,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "geometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+        "contentFingerprint": "71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510",
+        "routeUnits": 122.414,
+        "totalSegments": 122,
+        "occupiedIntersections": 152,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.9102,
+        "rawCellCoverage": 0.6319,
+        "usableCellCoverage": 0.6408,
+        "occupiedCells": 91,
+        "availableCells": 142,
+        "largestEmptyComponent": 9,
+        "emptyComponentCount": 27,
+        "interiorEmptyRegionCount": 18,
+        "largeGapCellCount": 17,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 64,
+          "vertical": 57,
+          "diagonal": 1
+        },
+        "straightArrows": 3,
+        "routeLengthDistribution": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4.414,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 20,
+        "geometryFingerprint": "073d5d44cd820811359b0809fa0ce3c3d2c65cd5097e70a6aaf15b33086a0138",
+        "contentFingerprint": "7aad6f8019cb7f94ed465c23a6967de120ec1a54eaa9e8b80be83cd41b8d464b",
+        "routeUnits": 88.497,
+        "totalSegments": 74,
+        "occupiedIntersections": 94,
+        "usableIntersections": 167,
+        "intersectionCoverage": 0.5629,
+        "rawCellCoverage": 0.4028,
+        "usableCellCoverage": 0.4014,
+        "occupiedCells": 58,
+        "availableCells": 142,
+        "largestEmptyComponent": 36,
+        "emptyComponentCount": 9,
+        "interiorEmptyRegionCount": 4,
+        "largeGapCellCount": 77,
+        "deviceReservedCells": 2,
+        "directionSegments": {
+          "horizontal": 16,
+          "vertical": 23,
+          "diagonal": 35
+        },
+        "straightArrows": 1,
+        "routeLengthDistribution": [
+          1,
+          2,
+          2.414,
+          2.414,
+          2.414,
+          2.828,
+          3.414,
+          3.414,
+          3.414,
+          3.414,
+          3.828,
+          4.828,
+          4.828,
+          4.828,
+          5.414,
+          6.243,
+          6.243,
+          7.243,
+          8.243,
+          10.071
+        ],
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 11,
+              "y": 0
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 4,
+              "y": 12
+            },
+            "partner": "P"
+          }
+        ],
+        "sourceDesign": "design-branching-tangle-001",
+        "constructionMethod": "hybrid candidate: frozen independent-route reference with device positions searched against the actual authored geometry",
+        "proofMethod": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "absorptions": [],
+        "portalInteractions": 2
+      },
+      "tradeoff": {
+        "gridDelta": [
+          0,
+          0
+        ],
+        "arrowDelta": -10,
+        "routeUnitDelta": -33.917,
+        "usableCellCoverageDelta": -0.2394,
+        "largestGapDelta": 27,
+        "physicalStatus": "unreviewed candidate; not production content"
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "round17c-intro-review-v1",
+  "reviewScope": "Adventure Mode Levels 1-4 only",
+  "baselineRevision": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "catalogCopy": "docs/round17c-candidates/intro/round17b-baseline-copy.json",
+  "qualitySource": "docs/round17b-final-quality.json",
+  "catalogGeometryFingerprintsMatchQualitySource": true,
+  "activeCatalogModified": false,
+  "reviewSummary": "All four introductory puzzles were reviewed against frozen fingerprints, complete exact-state audits, route/dependency metrics, and actual static-renderer previews. They are already very compact. A deliberately simpler six-arrow Level 1 study was fully validated, rendered, and rejected because its lower coverage and weaker shared-board interactions did not improve the composition. Retain all four active definitions.",
+  "levels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "grid": [5, 5],
+      "arrows": 5,
+      "contentVersion": 2,
+      "fingerprint": "ecf01eceb6e93fc5dfbc90c11f9c0fd7c571711c73fd4f3617c9462117603fe2",
+      "currentConstruction": "Compact orthogonal independent paths with a mixture of route lengths and multiple opening options.",
+      "space": {
+        "totalRouteLength": 31,
+        "segments": 31,
+        "occupiedIntersections": 36,
+        "usableIntersections": 36,
+        "intersectionOccupancy": 1,
+        "cellCoverage": 0.88,
+        "largestEmptyRegion": 1,
+        "straightArrows": 0
+      },
+      "logical": {
+        "dependencies": 4,
+        "dependencyDepth": 3,
+        "initialLegalChoices": 2,
+        "sampledOrderDisagreement": 0.0762,
+        "sampledForcedMoveRate": 0.8,
+        "longestSampledForcedRun": 4
+      },
+      "solvability": {
+        "method": "exact reachable-state enumeration",
+        "complete": true,
+        "states": 8,
+        "transitions": 9,
+        "deadlocks": 0
+      },
+      "decision": "retain current version",
+      "reason": "The active small puzzle already uses every usable intersection, has 88% cell coverage, only single-cell empty components, and four blocker relationships. Its route complexity is high for an introduction, but an easier replacement tested here was substantially more open and less cohesive. Keep the existing player-facing definition rather than promote that weaker study. Consider easing difficulty only if future physical review specifically identifies Level 1 as too hard."
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "grid": [6, 6],
+      "arrows": 8,
+      "contentVersion": 2,
+      "fingerprint": "798fa1f333d20f63013465680e6c78bcbd0538929114231584dd8d33e6a3259b",
+      "currentConstruction": "Compact orthogonal paths with close local relationships and some straight-arrow contrast.",
+      "space": {
+        "totalRouteLength": 41,
+        "segments": 41,
+        "occupiedIntersections": 49,
+        "usableIntersections": 49,
+        "intersectionOccupancy": 1,
+        "cellCoverage": 0.8056,
+        "largestEmptyRegion": 2,
+        "straightArrows": 1
+      },
+      "logical": {
+        "dependencies": 9,
+        "dependencyDepth": 4,
+        "initialLegalChoices": 3,
+        "sampledOrderDisagreement": 0.1803,
+        "sampledForcedMoveRate": 0.25,
+        "longestSampledForcedRun": 2
+      },
+      "solvability": {
+        "method": "exact reachable-state enumeration",
+        "complete": true,
+        "states": 21,
+        "transitions": 35,
+        "deadlocks": 0
+      },
+      "decision": "retain current version",
+      "reason": "The current puzzle has 80.56% measured cell coverage, fills all usable intersections, has three opening choices, and exhibits the intended close-neighbor lesson without a long sampled forced run. No tested alternative demonstrated a meaningful improvement."
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "grid": [7, 7],
+      "arrows": 10,
+      "contentVersion": 3,
+      "fingerprint": "e540c7cf343eaf1db13a6241b04fc9f8367b6ad682f1ece43ff086d26cdfc910",
+      "currentConstruction": "Dense orthogonal winding paths with one straight route and increasing spatial interaction.",
+      "space": {
+        "totalRouteLength": 54,
+        "segments": 54,
+        "occupiedIntersections": 64,
+        "usableIntersections": 64,
+        "intersectionOccupancy": 1,
+        "cellCoverage": 0.7551,
+        "largestEmptyRegion": 1,
+        "straightArrows": 1
+      },
+      "logical": {
+        "dependencies": 12,
+        "dependencyDepth": 4,
+        "initialLegalChoices": 4,
+        "sampledOrderDisagreement": 0.2984,
+        "sampledForcedMoveRate": 0.1,
+        "longestSampledForcedRun": 1
+      },
+      "solvability": {
+        "method": "exact reachable-state enumeration",
+        "complete": true,
+        "states": 84,
+        "transitions": 212,
+        "deadlocks": 0
+      },
+      "decision": "retain current version",
+      "reason": "This already makes extensive use of its 7x7 footprint, with 75.51% measured cell coverage, a single-cell largest empty region, four opening choices, and the most varied sampled removal orders among the four introductions. Additional density would have little room to improve actual coverage without changing the composition substantially."
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "grid": [7, 8],
+      "arrows": 12,
+      "contentVersion": 2,
+      "fingerprint": "b79a8cb12ad4a27d54a84eccfc9e1b0817f1207a3ec68daf02b8c7266b724d1a",
+      "currentConstruction": "Compact orthogonal winding composition with straight-route contrast and a stronger dependency lesson.",
+      "space": {
+        "totalRouteLength": 60,
+        "segments": 60,
+        "occupiedIntersections": 72,
+        "usableIntersections": 72,
+        "intersectionOccupancy": 1,
+        "cellCoverage": 0.75,
+        "largestEmptyRegion": 3,
+        "straightArrows": 2
+      },
+      "logical": {
+        "dependencies": 16,
+        "dependencyDepth": 7,
+        "initialLegalChoices": 4,
+        "sampledOrderDisagreement": 0.1385,
+        "sampledForcedMoveRate": 0.5,
+        "longestSampledForcedRun": 6
+      },
+      "solvability": {
+        "method": "exact reachable-state enumeration",
+        "complete": true,
+        "states": 56,
+        "transitions": 124,
+        "deadlocks": 0
+      },
+      "decision": "retain current version",
+      "reason": "The board has 75% measured cell coverage and occupies all measured intersections. Its seven-deep dependency structure and six-step sampled forced run merit future difficulty review, but neither density nor construction appearance justifies a speculative geometry edit during this review."
+    }
+  ],
+  "level1StudyCandidate": {
+    "definition": "docs/round17c-candidates/intro/level-01-readable-candidate.json",
+    "proposedVersion": 3,
+    "candidateFingerprint": "3beec7187806e4356da2c3cd1cadd19676fc7ebb48a94ecad072b05c8e33318a",
+    "validation": "docs/round17c-candidates/intro/level-01-readable-candidate-validation.json",
+    "fullPreview": "docs/round17c-candidates/intro/level-01-readable-candidate-full.svg",
+    "phonePreview390x844": "docs/round17c-candidates/intro/level-01-readable-candidate-phone-390x844.svg",
+    "construction": "Manual, six arrows: four straight paths and two one-turn hooks; no direction quota; two opening moves.",
+    "exactAudit": {
+      "complete": true,
+      "reachableStates": 21,
+      "legalTransitions": 38,
+      "terminalStates": 1,
+      "deadlocks": 0,
+      "witnessReplay": ["a02", "a01", "a03", "a04", "a05", "a06"]
+    },
+    "space": {
+      "totalRouteLength": 13,
+      "occupiedIntersections": 19,
+      "usableIntersections": 36,
+      "intersectionOccupancy": 0.5278,
+      "cellCoverage": 0.48,
+      "largestEmptyRegion": 12,
+      "straightArrows": 4
+    },
+    "decision": "reject candidate; retain active Level 1",
+    "reason": "The candidate is valid and easier to read, but it loses the active puzzle's cohesive, highly occupied tangle and creates two regular dependency chains. Its 12-cell largest empty region and 48% cell coverage are substantially worse than the baseline's 1-cell largest region and 88% coverage."
+  },
+  "visualReview": {
+    "directlyInspected": [
+      "docs/round17c-candidates/intro/intro-review.png",
+      "docs/round17c-candidates/intro/candidate-review.png"
+    ],
+    "staticRendererPreviews": "docs/round17c-candidates/intro/previews/",
+    "limitations": "Previews are static renderer output, not device playtests. The source contact sheet's visible heading is stale, so use its individual Level 1-4 previews and the directly inspected image for this review. Levels 5-7 remain outside this subtask and are untouched."
+  },
+  "productionDisposition": "No intro-level geometry changes recommended. All current versions and fingerprints should remain unchanged."
+}

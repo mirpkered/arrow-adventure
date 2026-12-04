@@ -1,0 +1,47 @@
+{
+  "baselineSha": "cdb47f0ac1928eb174b7766b6df63f6e6acfa4bc",
+  "campaignLevels": 20,
+  "revisedLevels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "contentVersion": 2,
+      "arrows": 5
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "contentVersion": 2,
+      "arrows": 8
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "contentVersion": 3,
+      "arrows": 10
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "contentVersion": 2,
+      "arrows": 12
+    }
+  ],
+  "staticPreviews": [
+    "docs/round17c-candidates/intro/previews/campaign-before-contact-sheet.svg",
+    "docs/round17c-candidates/intro/previews/campaign-current-contact-sheet.svg",
+    "docs/round17c-candidates/intro/previews/revised-levels-contact-sheet.svg",
+    "docs/round17c-candidates/intro/previews/level-01-current-full.svg",
+    "docs/round17c-candidates/intro/previews/level-01-current-phone-390x844.svg",
+    "docs/round17c-candidates/intro/previews/level-02-current-full.svg",
+    "docs/round17c-candidates/intro/previews/level-02-current-phone-390x844.svg",
+    "docs/round17c-candidates/intro/previews/level-03-current-full.svg",
+    "docs/round17c-candidates/intro/previews/level-03-current-phone-390x844.svg",
+    "docs/round17c-candidates/intro/previews/level-04-current-full.svg",
+    "docs/round17c-candidates/intro/previews/level-04-current-phone-390x844.svg"
+  ]
+}

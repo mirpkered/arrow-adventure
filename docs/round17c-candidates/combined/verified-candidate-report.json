@@ -1,0 +1,154 @@
+{
+  "schema": "round17c-combined-verified-candidates-v1",
+  "proofNote": "Each complete witness was independently replayed through simulateLabMove and transitionLab. The monotonic certificate proves completion from every reachable state under its documented assumptions.",
+  "candidates": [
+    {
+      "id": "first-flight-018",
+      "fingerprint": "dd452646a5c36e4709abb9f80b879c172d0c000117519898259c82881e4c62fa",
+      "proofMethod": "complete-monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "catalogGate": {
+        "pass": true,
+        "candidateContentVersion": 2
+      },
+      "arrowCount": 21,
+      "initialLegalMoves": [
+        "c18-01",
+        "c18-03",
+        "c18-07",
+        "c18-09",
+        "c18-16",
+        "c18-17",
+        "c18-20",
+        "c18-extra-01"
+      ],
+      "replayedMoves": 21,
+      "ordinaryExits": 18,
+      "absorptions": 3,
+      "portalUses": 0,
+      "portalAbsorptions": [],
+      "countdownStageEvidence": [
+        {
+          "id": "countdown-upper",
+          "initialCount": 4,
+          "removalCountWhenExpired": 4,
+          "expired": true,
+          "firstBlockedAtSuccessfulRemoval": {
+            "c18-02": 0
+          },
+          "originallyBlockedNowLegal": [
+            "c18-02"
+          ]
+        },
+        {
+          "id": "countdown-lower",
+          "initialCount": 9,
+          "removalCountWhenExpired": 9,
+          "expired": true,
+          "firstBlockedAtSuccessfulRemoval": {
+            "c18-05": 0
+          },
+          "originallyBlockedNowLegal": [
+            "c18-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-flight-019",
+      "fingerprint": "cf1620b95c34e92ba71e1d258a0a17ca589da71dd4c3a9172de0e9330424a226",
+      "proofMethod": "complete-monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "catalogGate": {
+        "pass": true,
+        "candidateContentVersion": 2
+      },
+      "arrowCount": 20,
+      "initialLegalMoves": [
+        "c19-01",
+        "c19-02",
+        "c19-07",
+        "c19-11",
+        "c19-15",
+        "c19-extra-01"
+      ],
+      "replayedMoves": 20,
+      "ordinaryExits": 18,
+      "absorptions": 2,
+      "portalUses": 3,
+      "portalAbsorptions": [
+        {
+          "arrowId": "c19-03",
+          "outcome": "absorbed",
+          "portals": [
+            "Q"
+          ],
+          "successfulRemovalsAfter": 9
+        }
+      ],
+      "countdownStageEvidence": []
+    },
+    {
+      "id": "first-flight-020",
+      "fingerprint": "633acd592d141f71369dcab039ea01d908256b04695e0551bd47fb81099445f0",
+      "proofMethod": "complete-monotonic-mechanics-certificate",
+      "completeGuarantee": true,
+      "catalogGate": {
+        "pass": true,
+        "candidateContentVersion": 3
+      },
+      "arrowCount": 23,
+      "initialLegalMoves": [
+        "c20-03",
+        "c20-08",
+        "c20-10",
+        "c20-12",
+        "c20-17",
+        "c20-19",
+        "c20-extra-01"
+      ],
+      "replayedMoves": 23,
+      "ordinaryExits": 22,
+      "absorptions": 1,
+      "portalUses": 2,
+      "portalAbsorptions": [
+        {
+          "arrowId": "c20-09",
+          "outcome": "absorbed",
+          "portals": [
+            "Q"
+          ],
+          "successfulRemovalsAfter": 21
+        }
+      ],
+      "countdownStageEvidence": [
+        {
+          "id": "countdown-1",
+          "initialCount": 5,
+          "removalCountWhenExpired": 5,
+          "expired": true,
+          "firstBlockedAtSuccessfulRemoval": {
+            "c20-01": 0
+          },
+          "originallyBlockedNowLegal": [
+            "c20-01"
+          ]
+        },
+        {
+          "id": "countdown-2",
+          "initialCount": 15,
+          "removalCountWhenExpired": 15,
+          "expired": true,
+          "firstBlockedAtSuccessfulRemoval": {
+            "c20-04": 14,
+            "c20-15": 14
+          },
+          "originallyBlockedNowLegal": [
+            "c20-04",
+            "c20-15"
+          ]
+        }
+      ]
+    }
+  ]
+}

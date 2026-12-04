@@ -1,0 +1,229 @@
+{
+  "schema": "round17c-bounded-combined-refinement-v1",
+  "results": [
+    {
+      "number": 18,
+      "status": "one local route accepted",
+      "seed": 173118,
+      "proposals": 241,
+      "viable": 3,
+      "fullCertificatesTried": 1,
+      "arrow": {
+        "id": "c18-extra-01",
+        "path": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ]
+      },
+      "family": "straight",
+      "neighbors": 2,
+      "gain": {
+        "routeLength": 5,
+        "occupiedCells": 5,
+        "usableCoverage": 0.0355,
+        "largestEmptyComponent": -5
+      },
+      "newFingerprint": "dd452646a5c36e4709abb9f80b879c172d0c000117519898259c82881e4c62fa",
+      "proofWitnessLength": 21,
+      "portalAbsorptions": [],
+      "countdownEvidence": [
+        {
+          "id": "countdown-upper",
+          "initialCount": 4,
+          "blockedBeforeExpiry": [
+            "c18-02"
+          ],
+          "newlyLegalAfterExpiry": [
+            "c18-02"
+          ]
+        },
+        {
+          "id": "countdown-lower",
+          "initialCount": 9,
+          "blockedBeforeExpiry": [
+            "c18-05"
+          ],
+          "newlyLegalAfterExpiry": [
+            "c18-05"
+          ]
+        }
+      ],
+      "catalogGate": true
+    },
+    {
+      "number": 19,
+      "status": "one local route accepted",
+      "seed": 173119,
+      "proposals": 254,
+      "viable": 3,
+      "fullCertificatesTried": 1,
+      "arrow": {
+        "id": "c19-extra-01",
+        "path": [
+          {
+            "x": 2,
+            "y": 14
+          },
+          {
+            "x": 3,
+            "y": 14
+          },
+          {
+            "x": 4,
+            "y": 14
+          },
+          {
+            "x": 5,
+            "y": 14
+          },
+          {
+            "x": 6,
+            "y": 14
+          },
+          {
+            "x": 7,
+            "y": 14
+          },
+          {
+            "x": 8,
+            "y": 14
+          },
+          {
+            "x": 9,
+            "y": 14
+          }
+        ]
+      },
+      "family": "straight",
+      "neighbors": 2,
+      "gain": {
+        "routeLength": 7,
+        "occupiedCells": 6,
+        "usableCoverage": 0.0311,
+        "largestEmptyComponent": 0
+      },
+      "newFingerprint": "cf1620b95c34e92ba71e1d258a0a17ca589da71dd4c3a9172de0e9330424a226",
+      "proofWitnessLength": 20,
+      "portalAbsorptions": [
+        {
+          "arrowId": "c19-03",
+          "outcome": "absorbed",
+          "portals": [
+            "Q"
+          ],
+          "removalsAfter": 9
+        }
+      ],
+      "countdownEvidence": [],
+      "catalogGate": true
+    },
+    {
+      "number": 20,
+      "status": "one local route accepted",
+      "seed": 173120,
+      "proposals": 290,
+      "viable": 7,
+      "fullCertificatesTried": 5,
+      "arrow": {
+        "id": "c20-extra-01",
+        "path": [
+          {
+            "x": 13,
+            "y": 7
+          },
+          {
+            "x": 13,
+            "y": 8
+          },
+          {
+            "x": 13,
+            "y": 9
+          },
+          {
+            "x": 13,
+            "y": 10
+          },
+          {
+            "x": 14,
+            "y": 11
+          },
+          {
+            "x": 15,
+            "y": 12
+          },
+          {
+            "x": 15,
+            "y": 13
+          }
+        ]
+      },
+      "family": "winding",
+      "neighbors": 2,
+      "gain": {
+        "routeLength": 6.828,
+        "occupiedCells": 6,
+        "usableCoverage": 0.0239,
+        "largestEmptyComponent": -23
+      },
+      "newFingerprint": "633acd592d141f71369dcab039ea01d908256b04695e0551bd47fb81099445f0",
+      "proofWitnessLength": 23,
+      "portalAbsorptions": [
+        {
+          "arrowId": "c20-09",
+          "outcome": "absorbed",
+          "portals": [
+            "Q"
+          ],
+          "removalsAfter": 21
+        }
+      ],
+      "countdownEvidence": [
+        {
+          "id": "countdown-1",
+          "initialCount": 5,
+          "blockedBeforeExpiry": [
+            "c20-01"
+          ],
+          "newlyLegalAfterExpiry": [
+            "c20-01"
+          ]
+        },
+        {
+          "id": "countdown-2",
+          "initialCount": 15,
+          "blockedBeforeExpiry": [
+            "c20-04",
+            "c20-15"
+          ],
+          "newlyLegalAfterExpiry": [
+            "c20-04",
+            "c20-15"
+          ]
+        }
+      ],
+      "catalogGate": true
+    }
+  ]
+}

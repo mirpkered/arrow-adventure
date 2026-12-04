@@ -1,0 +1,187 @@
+{
+  "campaignCatalogValidation": "PASS",
+  "allGeometryValidation": "PASS",
+  "allProofAndSimulatorWitnessReplays": "PASS",
+  "levels": [
+    {
+      "number": 12,
+      "arrowCount": 9,
+      "grid": [
+        8,
+        8
+      ],
+      "method": "exact-reachable-state-enumeration",
+      "states": 49,
+      "initialActions": 3,
+      "absorbed": [
+        "r12-08"
+      ],
+      "portalInteractions": 0,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "arrowCount": 15,
+      "grid": [
+        10,
+        10
+      ],
+      "method": "exact-reachable-state-enumeration",
+      "states": 174,
+      "initialActions": 4,
+      "absorbed": [
+        "r13-08",
+        "r13-13"
+      ],
+      "portalInteractions": 0,
+      "devices": [
+        {
+          "id": "hole-1",
+          "kind": "hole",
+          "at": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "id": "hole-2",
+          "kind": "hole",
+          "at": {
+            "x": 6,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "arrowCount": 10,
+      "grid": [
+        8,
+        8
+      ],
+      "method": "exact-reachable-state-enumeration",
+      "states": 28,
+      "initialActions": 3,
+      "absorbed": [],
+      "portalInteractions": 0,
+      "devices": [
+        {
+          "id": "count-4",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 0
+          },
+          "initialCount": 4
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "arrowCount": 20,
+      "grid": [
+        12,
+        12
+      ],
+      "method": "complete-monotonic-mechanics-certificate",
+      "initialActions": 7,
+      "absorbed": [],
+      "portalInteractions": 0,
+      "devices": [
+        {
+          "id": "countdown-1",
+          "kind": "countdown",
+          "at": {
+            "x": 8,
+            "y": 2
+          },
+          "initialCount": 4
+        },
+        {
+          "id": "countdown-2",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 10
+          },
+          "initialCount": 9
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "arrowCount": 10,
+      "grid": [
+        8,
+        8
+      ],
+      "method": "exact-reachable-state-enumeration",
+      "states": 37,
+      "initialActions": 4,
+      "absorbed": [],
+      "portalInteractions": 2,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 8,
+            "y": 7
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 0,
+            "y": 4
+          },
+          "partner": "P"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "arrowCount": 20,
+      "grid": [
+        12,
+        12
+      ],
+      "method": "complete-monotonic-mechanics-certificate",
+      "initialActions": 4,
+      "absorbed": [],
+      "portalInteractions": 2,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 11,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 12
+          },
+          "partner": "P"
+        }
+      ]
+    }
+  ]
+}

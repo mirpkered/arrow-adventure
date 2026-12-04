@@ -1,0 +1,5381 @@
+{
+  "level": 20,
+  "id": "first-flight-020",
+  "title": "The Grand Escape",
+  "grid": [
+    20,
+    20
+  ],
+  "arrowCount": 70,
+  "routeFingerprint": "c2a2915407848a994ff0305ccd16496f342186473828e21c6b8f2df954fe3c51",
+  "routesChanged": false,
+  "currentContentVersion": 2,
+  "currentFingerprint": "67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109",
+  "currentDevices": [
+    {
+      "id": "count-10",
+      "kind": "countdown",
+      "at": {
+        "x": 14,
+        "y": 6
+      },
+      "initialCount": 10
+    },
+    {
+      "id": "count-25",
+      "kind": "countdown",
+      "at": {
+        "x": 13,
+        "y": 6
+      },
+      "initialCount": 25
+    },
+    {
+      "id": "count-50",
+      "kind": "countdown",
+      "at": {
+        "x": 12,
+        "y": 6
+      },
+      "initialCount": 50
+    },
+    {
+      "id": "P",
+      "kind": "portal",
+      "at": {
+        "x": 11,
+        "y": 6
+      },
+      "partner": "Q"
+    },
+    {
+      "id": "Q",
+      "kind": "portal",
+      "at": {
+        "x": 10,
+        "y": 6
+      },
+      "partner": "P"
+    },
+    {
+      "id": "void-1",
+      "kind": "hole",
+      "at": {
+        "x": 8,
+        "y": 6
+      }
+    }
+  ],
+  "currentDeviceSpread": {
+    "distinctQuadrants": 2,
+    "zones": [
+      "1:0",
+      "1:0",
+      "1:0",
+      "1:0",
+      "1:0",
+      "0:0"
+    ],
+    "minimumPairDistance": 1,
+    "maximumPairDistance": 6,
+    "allCollinear": true
+  },
+  "currentProof": {
+    "method": "complete-monotonic-mechanics-certificate",
+    "completeGuarantee": true,
+    "witnessLength": 70,
+    "initialLegalMoves": [
+      "r20-14",
+      "r20-41",
+      "r20-44",
+      "r20-51",
+      "r20-57",
+      "r20-61",
+      "r20-66",
+      "r20-70"
+    ],
+    "mechanicEvidence": {
+      "valid": false,
+      "countdowns": [
+        {
+          "id": "count-10",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "count": 10,
+          "blockedDuringActiveStage": {
+            "r20-01": 9
+          },
+          "unlockedAtExpiry": [],
+          "meaningful": false
+        },
+        {
+          "id": "count-25",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "count": 25,
+          "blockedDuringActiveStage": {
+            "r20-01": 24
+          },
+          "unlockedAtExpiry": [],
+          "meaningful": false
+        },
+        {
+          "id": "count-50",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "count": 50,
+          "blockedDuringActiveStage": {
+            "r20-01": 49
+          },
+          "unlockedAtExpiry": [
+            "r20-01"
+          ],
+          "meaningful": true
+        }
+      ],
+      "holes": [
+        {
+          "id": "void-1",
+          "at": {
+            "x": 8,
+            "y": 6
+          },
+          "absorbedArrows": [
+            "r20-14",
+            "r20-01"
+          ]
+        }
+      ],
+      "portalInteractions": [
+        {
+          "id": "r20-01",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 51
+        },
+        {
+          "id": "r20-03",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "holeIds": [],
+          "after": 67
+        }
+      ],
+      "portalAssistedAbsorptions": [
+        {
+          "id": "r20-01",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 51
+        }
+      ],
+      "witnessOutcomes": {
+        "exit": 68,
+        "absorbed": 2
+      }
+    },
+    "replay": {
+      "complete": true,
+      "steps": 70,
+      "outcomes": [
+        {
+          "arrowId": "r20-14",
+          "outcome": "absorbed",
+          "portals": [],
+          "remaining": 69
+        },
+        {
+          "arrowId": "r20-41",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 68
+        },
+        {
+          "arrowId": "r20-40",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 67
+        },
+        {
+          "arrowId": "r20-44",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 66
+        },
+        {
+          "arrowId": "r20-43",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 65
+        },
+        {
+          "arrowId": "r20-42",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 64
+        },
+        {
+          "arrowId": "r20-51",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 63
+        },
+        {
+          "arrowId": "r20-50",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 62
+        },
+        {
+          "arrowId": "r20-49",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 61
+        },
+        {
+          "arrowId": "r20-48",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 60
+        },
+        {
+          "arrowId": "r20-47",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 59
+        },
+        {
+          "arrowId": "r20-57",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 58
+        },
+        {
+          "arrowId": "r20-56",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 57
+        },
+        {
+          "arrowId": "r20-55",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 56
+        },
+        {
+          "arrowId": "r20-61",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 55
+        },
+        {
+          "arrowId": "r20-60",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 54
+        },
+        {
+          "arrowId": "r20-59",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 53
+        },
+        {
+          "arrowId": "r20-58",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 52
+        },
+        {
+          "arrowId": "r20-66",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 51
+        },
+        {
+          "arrowId": "r20-46",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 50
+        },
+        {
+          "arrowId": "r20-45",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 49
+        },
+        {
+          "arrowId": "r20-65",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 48
+        },
+        {
+          "arrowId": "r20-64",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 47
+        },
+        {
+          "arrowId": "r20-63",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 46
+        },
+        {
+          "arrowId": "r20-62",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 45
+        },
+        {
+          "arrowId": "r20-70",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 44
+        },
+        {
+          "arrowId": "r20-39",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 43
+        },
+        {
+          "arrowId": "r20-54",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 42
+        },
+        {
+          "arrowId": "r20-53",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 41
+        },
+        {
+          "arrowId": "r20-52",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 40
+        },
+        {
+          "arrowId": "r20-38",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 39
+        },
+        {
+          "arrowId": "r20-37",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 38
+        },
+        {
+          "arrowId": "r20-36",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 37
+        },
+        {
+          "arrowId": "r20-35",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 36
+        },
+        {
+          "arrowId": "r20-34",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 35
+        },
+        {
+          "arrowId": "r20-33",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 34
+        },
+        {
+          "arrowId": "r20-32",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 33
+        },
+        {
+          "arrowId": "r20-31",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 32
+        },
+        {
+          "arrowId": "r20-30",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 31
+        },
+        {
+          "arrowId": "r20-69",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 30
+        },
+        {
+          "arrowId": "r20-29",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 29
+        },
+        {
+          "arrowId": "r20-28",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 28
+        },
+        {
+          "arrowId": "r20-27",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 27
+        },
+        {
+          "arrowId": "r20-26",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 26
+        },
+        {
+          "arrowId": "r20-25",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 25
+        },
+        {
+          "arrowId": "r20-13",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 24
+        },
+        {
+          "arrowId": "r20-12",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 23
+        },
+        {
+          "arrowId": "r20-11",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 22
+        },
+        {
+          "arrowId": "r20-24",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 21
+        },
+        {
+          "arrowId": "r20-23",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 20
+        },
+        {
+          "arrowId": "r20-01",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 19
+        },
+        {
+          "arrowId": "r20-22",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 18
+        },
+        {
+          "arrowId": "r20-21",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 17
+        },
+        {
+          "arrowId": "r20-20",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 16
+        },
+        {
+          "arrowId": "r20-19",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 15
+        },
+        {
+          "arrowId": "r20-18",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 14
+        },
+        {
+          "arrowId": "r20-17",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 13
+        },
+        {
+          "arrowId": "r20-16",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 12
+        },
+        {
+          "arrowId": "r20-15",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 11
+        },
+        {
+          "arrowId": "r20-68",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 10
+        },
+        {
+          "arrowId": "r20-67",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 9
+        },
+        {
+          "arrowId": "r20-10",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 8
+        },
+        {
+          "arrowId": "r20-09",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 7
+        },
+        {
+          "arrowId": "r20-08",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 6
+        },
+        {
+          "arrowId": "r20-07",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 5
+        },
+        {
+          "arrowId": "r20-06",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 4
+        },
+        {
+          "arrowId": "r20-03",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "remaining": 3
+        },
+        {
+          "arrowId": "r20-02",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 2
+        },
+        {
+          "arrowId": "r20-05",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 1
+        },
+        {
+          "arrowId": "r20-04",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 0
+        }
+      ]
+    }
+  },
+  "baselineGeometry": {
+    "board": [
+      20,
+      20
+    ],
+    "arrowCount": 70,
+    "totalSegments": 338,
+    "totalRouteLength": 338.828,
+    "routeLengthDistribution": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3.414,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      12.414,
+      17,
+      17,
+      17
+    ],
+    "routeLengthBands": {
+      "short": 30,
+      "medium": 37,
+      "long": 3
+    },
+    "turnDistribution": {
+      "four-plus-turns": 2,
+      "two-to-three-turns": 10,
+      "one-turn": 12,
+      "straight": 46
+    },
+    "segmentsByDirection": {
+      "horizontal": 191,
+      "vertical": 145,
+      "diagonal": 2
+    },
+    "straightArrowCount": 46,
+    "occupiedIntersections": 408,
+    "usableIntersections": 435,
+    "occupiedUsableIntersections": 408,
+    "unoccupiedUsableIntersections": 27,
+    "unoccupiedIntersectionComponents": 6,
+    "intersectionOccupancy": 0.9379,
+    "occupiedCells": 305,
+    "availableCells": 394,
+    "cellCoverage": 0.7625,
+    "usableCellCoverage": 0.7741,
+    "adjacentEmptyCellCoverage": 1,
+    "emptyCellCount": 89,
+    "emptyComponentCount": 47,
+    "emptyComponentSizes": [
+      18,
+      8,
+      5,
+      5,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "emptyRegions": [
+      {
+        "size": 1,
+        "cells": [
+          "8:0"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-38",
+          "r20-42",
+          "r20-43"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-42"
+        ],
+        "exitRayCells": [
+          "8:0"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:0"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-37",
+          "r20-43",
+          "r20-44"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-42",
+          "r20-43"
+        ],
+        "exitRayCells": [
+          "14:0"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 8,
+        "cells": [
+          "2:3",
+          "3:1",
+          "3:2",
+          "3:3",
+          "4:1",
+          "5:1",
+          "5:2",
+          "6:1"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 1,
+          "width": 5,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-27",
+          "r20-33",
+          "r20-34",
+          "r20-38",
+          "r20-39",
+          "r20-40",
+          "r20-41",
+          "r20-42",
+          "r20-51"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-27",
+          "r20-33"
+        ],
+        "exitRayArrowIds": [
+          "r20-22",
+          "r20-22",
+          "r20-23",
+          "r20-23",
+          "r20-24",
+          "r20-24",
+          "r20-30",
+          "r20-31",
+          "r20-32",
+          "r20-33",
+          "r20-36",
+          "r20-36",
+          "r20-36",
+          "r20-36",
+          "r20-37",
+          "r20-37",
+          "r20-37",
+          "r20-37",
+          "r20-38",
+          "r20-38",
+          "r20-38",
+          "r20-38",
+          "r20-40"
+        ],
+        "exitRayCells": [
+          "2:3",
+          "3:1",
+          "3:3",
+          "4:1",
+          "5:1",
+          "5:2",
+          "6:1"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:1"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-35",
+          "r20-37",
+          "r20-38",
+          "r20-43"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-36",
+          "r20-37"
+        ],
+        "exitRayCells": [
+          "12:1"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "17:1",
+          "17:2",
+          "17:3"
+        ],
+        "bounds": {
+          "x": 17,
+          "y": 1,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-09",
+          "r20-22",
+          "r20-23",
+          "r20-35",
+          "r20-36",
+          "r20-37",
+          "r20-44"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-09"
+        ],
+        "exitRayArrowIds": [
+          "r20-07",
+          "r20-07",
+          "r20-07",
+          "r20-08",
+          "r20-08",
+          "r20-08",
+          "r20-22",
+          "r20-33",
+          "r20-34",
+          "r20-35",
+          "r20-36"
+        ],
+        "exitRayCells": [
+          "17:1",
+          "17:2",
+          "17:3"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:2"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-24",
+          "r20-34",
+          "r20-35",
+          "r20-38"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-33",
+          "r20-34"
+        ],
+        "exitRayCells": [
+          "11:2"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "9:3"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-14",
+          "r20-24",
+          "r20-25",
+          "r20-34"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-03",
+          "r20-14"
+        ],
+        "exitRayArrowIds": [
+          "r20-12",
+          "r20-13",
+          "r20-22",
+          "r20-23",
+          "r20-24"
+        ],
+        "exitRayCells": [
+          "9:3"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:3"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-03",
+          "r20-23",
+          "r20-24",
+          "r20-35"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-22",
+          "r20-23"
+        ],
+        "exitRayCells": [
+          "12:3"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "0:4",
+          "1:4"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 4,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-40",
+          "r20-50",
+          "r20-51",
+          "r20-52",
+          "r20-53"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-02",
+          "r20-02",
+          "r20-50",
+          "r20-52"
+        ],
+        "exitRayCells": [
+          "0:4",
+          "1:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:4"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 4,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-27",
+          "r20-28",
+          "r20-33"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-02",
+          "r20-27"
+        ],
+        "exitRayCells": [
+          "5:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:4"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 4,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-02",
+          "r20-03",
+          "r20-23"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-02"
+        ],
+        "exitRayArrowIds": [
+          "r20-02"
+        ],
+        "exitRayCells": [
+          "14:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 5,
+        "cells": [
+          "15:5",
+          "16:4",
+          "16:5",
+          "17:5",
+          "18:5"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 4,
+          "width": 4,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-01",
+          "r20-02",
+          "r20-08",
+          "r20-09",
+          "r20-10",
+          "r20-22",
+          "r20-23",
+          "r20-45"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-01",
+          "r20-02",
+          "r20-09"
+        ],
+        "exitRayArrowIds": [
+          "r20-07",
+          "r20-08",
+          "r20-09"
+        ],
+        "exitRayCells": [
+          "17:5",
+          "18:5"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:5"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 5,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-28",
+          "r20-32",
+          "r20-33",
+          "r20-39"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-30",
+          "r20-31",
+          "r20-32"
+        ],
+        "exitRayCells": [
+          "4:5"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "8:5"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 5,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-14",
+          "r20-25"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-14"
+        ],
+        "exitRayCells": [
+          "8:5"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 4,
+        "cells": [
+          "10:5",
+          "11:5",
+          "12:5",
+          "13:5"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 5,
+          "width": 4,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-02",
+          "r20-03",
+          "r20-14"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-03"
+        ],
+        "exitRayCells": [
+          "10:5"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:6"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-25",
+          "r20-26",
+          "r20-27"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-01",
+          "r20-25"
+        ],
+        "exitRayCells": [
+          "7:6"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:7"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-27",
+          "r20-28",
+          "r20-29",
+          "r20-32"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-27",
+          "r20-28"
+        ],
+        "exitRayCells": [
+          "5:7"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 18,
+        "cells": [
+          "10:7",
+          "10:8",
+          "10:9",
+          "11:10",
+          "11:8",
+          "11:9",
+          "12:8",
+          "7:12",
+          "8:10",
+          "8:11",
+          "8:12",
+          "8:13",
+          "8:7",
+          "8:8",
+          "8:9",
+          "9:10",
+          "9:13",
+          "9:7"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 7,
+          "width": 6,
+          "height": 7
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-01",
+          "r20-04",
+          "r20-05",
+          "r20-06",
+          "r20-12",
+          "r20-13",
+          "r20-14",
+          "r20-15",
+          "r20-18",
+          "r20-26",
+          "r20-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-01",
+          "r20-06",
+          "r20-12",
+          "r20-18"
+        ],
+        "exitRayArrowIds": [
+          "r20-03",
+          "r20-03",
+          "r20-03",
+          "r20-04",
+          "r20-04",
+          "r20-04",
+          "r20-05",
+          "r20-05",
+          "r20-05",
+          "r20-11",
+          "r20-11",
+          "r20-12",
+          "r20-12",
+          "r20-13",
+          "r20-14",
+          "r20-14",
+          "r20-14",
+          "r20-14",
+          "r20-14",
+          "r20-14",
+          "r20-14",
+          "r20-25",
+          "r20-26"
+        ],
+        "exitRayCells": [
+          "10:7",
+          "10:8",
+          "10:9",
+          "11:10",
+          "7:12",
+          "8:10",
+          "8:11",
+          "8:12",
+          "8:13",
+          "8:7",
+          "8:8",
+          "8:9",
+          "9:10",
+          "9:7"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:8"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-29",
+          "r20-31",
+          "r20-32",
+          "r20-39"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-30",
+          "r20-31"
+        ],
+        "exitRayCells": [
+          "4:8"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:8"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-01",
+          "r20-04"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-01"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "16:8"
+        ],
+        "bounds": {
+          "x": 16,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-01",
+          "r20-04",
+          "r20-08"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-01",
+          "r20-04"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:9"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-31",
+          "r20-39",
+          "r20-40"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-39"
+        ],
+        "exitRayCells": [
+          "3:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "17:9"
+        ],
+        "bounds": {
+          "x": 17,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-04",
+          "r20-07",
+          "r20-08",
+          "r20-10"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-07"
+        ],
+        "exitRayCells": [
+          "17:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "0:10"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-50",
+          "r20-53",
+          "r20-54"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-04",
+          "r20-05",
+          "r20-52",
+          "r20-53"
+        ],
+        "exitRayCells": [
+          "0:10"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:10"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-04",
+          "r20-05",
+          "r20-07"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-04"
+        ],
+        "exitRayCells": [
+          "14:10"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "16:10"
+        ],
+        "bounds": {
+          "x": 16,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-04",
+          "r20-07"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-04",
+          "r20-07"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "18:10"
+        ],
+        "bounds": {
+          "x": 18,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-07",
+          "r20-10",
+          "r20-11",
+          "r20-21",
+          "r20-46"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-09",
+          "r20-10"
+        ],
+        "exitRayCells": [
+          "18:10"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:11"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-05",
+          "r20-06",
+          "r20-07",
+          "r20-12"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-06"
+        ],
+        "exitRayCells": [
+          "12:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "17:11"
+        ],
+        "bounds": {
+          "x": 17,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-07",
+          "r20-11"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-07",
+          "r20-11"
+        ],
+        "exitRayArrowIds": [
+          "r20-06"
+        ],
+        "exitRayCells": [
+          "17:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:12"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-27",
+          "r20-29",
+          "r20-30",
+          "r20-31"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-11",
+          "r20-27",
+          "r20-28",
+          "r20-29"
+        ],
+        "exitRayCells": [
+          "5:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "13:12"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-07",
+          "r20-11",
+          "r20-12",
+          "r20-15"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-11"
+        ],
+        "exitRayCells": [
+          "13:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "18:12"
+        ],
+        "bounds": {
+          "x": 18,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-11",
+          "r20-16",
+          "r20-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-11",
+          "r20-16"
+        ],
+        "exitRayArrowIds": [
+          "r20-09",
+          "r20-10"
+        ],
+        "exitRayCells": [
+          "18:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:13"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-30",
+          "r20-31",
+          "r20-40"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-30"
+        ],
+        "exitRayCells": [
+          "4:13"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "15:13",
+          "15:14"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 13,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-11",
+          "r20-15",
+          "r20-16",
+          "r20-17",
+          "r20-20"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-15",
+          "r20-16"
+        ],
+        "exitRayCells": [
+          "15:13",
+          "15:14"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 5,
+        "cells": [
+          "0:14",
+          "0:15",
+          "0:16",
+          "0:17",
+          "1:17"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 14,
+          "width": 2,
+          "height": 4
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-50",
+          "r20-54",
+          "r20-55",
+          "r20-61"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-50"
+        ],
+        "exitRayArrowIds": [
+          "r20-16",
+          "r20-17",
+          "r20-47",
+          "r20-48",
+          "r20-49",
+          "r20-52",
+          "r20-52",
+          "r20-52",
+          "r20-52",
+          "r20-53",
+          "r20-53",
+          "r20-53",
+          "r20-53",
+          "r20-54",
+          "r20-54",
+          "r20-54",
+          "r20-54"
+        ],
+        "exitRayCells": [
+          "0:14",
+          "0:15",
+          "0:16",
+          "0:17"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:14"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 14,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-15",
+          "r20-17",
+          "r20-18",
+          "r20-19"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-16",
+          "r20-17"
+        ],
+        "exitRayCells": [
+          "11:14"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "18:14"
+        ],
+        "bounds": {
+          "x": 18,
+          "y": 14,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-16",
+          "r20-20",
+          "r20-47"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-16",
+          "r20-20"
+        ],
+        "exitRayArrowIds": [
+          "r20-09",
+          "r20-10"
+        ],
+        "exitRayCells": [
+          "18:14"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:15"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-30",
+          "r20-40",
+          "r20-50"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-30",
+          "r20-40"
+        ],
+        "exitRayArrowIds": [
+          "r20-39"
+        ],
+        "exitRayCells": [
+          "3:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:15"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-27",
+          "r20-30",
+          "r20-50"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-27",
+          "r20-30"
+        ],
+        "exitRayArrowIds": [
+          "r20-27",
+          "r20-28",
+          "r20-29"
+        ],
+        "exitRayCells": [
+          "5:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "7:15",
+          "7:16",
+          "7:17"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 15,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-18",
+          "r20-27",
+          "r20-49",
+          "r20-50",
+          "r20-55",
+          "r20-56",
+          "r20-60"
+        ],
+        "bendAdjacentArrowIds": [
+          "r20-18",
+          "r20-27"
+        ],
+        "exitRayArrowIds": [
+          "r20-25",
+          "r20-25",
+          "r20-25",
+          "r20-26",
+          "r20-26",
+          "r20-26",
+          "r20-47",
+          "r20-48",
+          "r20-49",
+          "r20-55"
+        ],
+        "exitRayCells": [
+          "7:15",
+          "7:16",
+          "7:17"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "9:15"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-18",
+          "r20-19",
+          "r20-49"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-18"
+        ],
+        "exitRayCells": [
+          "9:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:15"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-17",
+          "r20-19",
+          "r20-20",
+          "r20-48"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-18",
+          "r20-19"
+        ],
+        "exitRayCells": [
+          "14:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "13:16",
+          "13:17"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 16,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r20-19",
+          "r20-48",
+          "r20-49",
+          "r20-56",
+          "r20-57",
+          "r20-59"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-47",
+          "r20-48",
+          "r20-55",
+          "r20-56"
+        ],
+        "exitRayCells": [
+          "13:16",
+          "13:17"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "18:16"
+        ],
+        "bounds": {
+          "x": 18,
+          "y": 16,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-20",
+          "r20-47",
+          "r20-48",
+          "r20-57"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-09",
+          "r20-10",
+          "r20-47"
+        ],
+        "exitRayCells": [
+          "18:16"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:18"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 18,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-55",
+          "r20-60",
+          "r20-61",
+          "r20-69"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-27",
+          "r20-28",
+          "r20-29",
+          "r20-58",
+          "r20-59",
+          "r20-60"
+        ],
+        "exitRayCells": [
+          "5:18"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:18"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 18,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-56",
+          "r20-59",
+          "r20-60",
+          "r20-68"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-58",
+          "r20-59"
+        ],
+        "exitRayCells": [
+          "11:18"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "17:18"
+        ],
+        "bounds": {
+          "x": 17,
+          "y": 18,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r20-57",
+          "r20-58",
+          "r20-59",
+          "r20-66",
+          "r20-67"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r20-58"
+        ],
+        "exitRayCells": [
+          "17:18"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      }
+    ],
+    "interiorEmptyRegionCount": 42,
+    "narrowEmptyRegionCount": 6,
+    "recoverableGapRegionCount": 10,
+    "recoverableGapCells": 52,
+    "emptyCellsCrossedByExitRays": 74,
+    "largestEmptyComponent": 18,
+    "largeGapCellCount": 18,
+    "largeGapThreshold": 12,
+    "maximumInteriorEmptyRegion": 18,
+    "deviceCount": 6,
+    "deviceReservedCells": 6,
+    "deviceReservedIntersections": 6
+  },
+  "candidateSearch": {
+    "clearIntersections": 24,
+    "exitRayIntersections": 15,
+    "rolePoolSizes": {
+      "count-10": 15,
+      "count-25": 15,
+      "count-50": 15,
+      "void-1": 15,
+      "P": 39
+    },
+    "portalPairs": 31,
+    "combinationSamples": 746,
+    "distributionEligible": 746,
+    "completeCertificatesTried": 30,
+    "mechanicRejected": 0,
+    "catalogRejected": 0,
+    "mechanicFailureSamples": [],
+    "validationFailureSamples": [],
+    "certificateFailureSamples": [
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38",
+      "Error: Monotonic certificate found no legal continuation; remaining: r20-01, r20-02, r20-03, r20-04, r20-05, r20-06, r20-07, r20-08, r20-09, r20-10, r20-11, r20-12, r20-13, r20-15, r20-16, r20-17, r20-18, r20-19, r20-20, r20-21, r20-22, r20-23, r20-24, r20-25, r20-26, r20-27, r20-28, r20-29, r20-30, r20-31, r20-32, r20-33, r20-34, r20-35, r20-36, r20-37, r20-38"
+    ]
+  },
+  "eligibleDeviceSites": {
+    "count-10": [
+      {
+        "at": {
+          "x": 4,
+          "y": 1
+        },
+        "users": [
+          "r20-30",
+          "r20-31",
+          "r20-32",
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 3
+        },
+        "users": [
+          "r20-22",
+          "r20-23",
+          "r20-24"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "users": [
+          "r20-04",
+          "r20-05",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 12
+        },
+        "users": [
+          "r20-11",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 7
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 8
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 9
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 11
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 13
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 7
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 9
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      }
+    ],
+    "count-25": [
+      {
+        "at": {
+          "x": 4,
+          "y": 1
+        },
+        "users": [
+          "r20-30",
+          "r20-31",
+          "r20-32",
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 3
+        },
+        "users": [
+          "r20-22",
+          "r20-23",
+          "r20-24"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "users": [
+          "r20-04",
+          "r20-05",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 12
+        },
+        "users": [
+          "r20-11",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 7
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 8
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 9
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 11
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 13
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 7
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 9
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      }
+    ],
+    "count-50": [
+      {
+        "at": {
+          "x": 4,
+          "y": 1
+        },
+        "users": [
+          "r20-30",
+          "r20-31",
+          "r20-32",
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 3
+        },
+        "users": [
+          "r20-22",
+          "r20-23",
+          "r20-24"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "users": [
+          "r20-04",
+          "r20-05",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 12
+        },
+        "users": [
+          "r20-11",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 7
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 8
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 9
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 11
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 13
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 7
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 9
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      }
+    ],
+    "void-1": [
+      {
+        "at": {
+          "x": 4,
+          "y": 1
+        },
+        "users": [
+          "r20-30",
+          "r20-31",
+          "r20-32",
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 3
+        },
+        "users": [
+          "r20-22",
+          "r20-23",
+          "r20-24"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 1
+        },
+        "users": [
+          "r20-36",
+          "r20-37",
+          "r20-38"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "users": [
+          "r20-04",
+          "r20-05",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 12
+        },
+        "users": [
+          "r20-11",
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 7
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 8
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 9
+        },
+        "users": [
+          "r20-03"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 11
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 13
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 7
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 9
+        },
+        "users": [
+          "r20-14"
+        ],
+        "zone": "0:0"
+      }
+    ],
+    "P": [
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.704699910719626
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.649110640673518
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 9.848857801796104
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.704699910719626
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.649110640673518
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 9.848857801796104
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.704699910719626
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.649110640673518
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 8,
+            "y": 10
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.704699910719626
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 10.77032961426901
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 10
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.649110640673518
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 10.77032961426901
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 11
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.649110640673518
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 10.77032961426901
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 10,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 10
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 10
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.219544457292887
+      },
+      {
+        "at": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 7
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-31",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-32",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 8.485281374238571
+      },
+      {
+        "at": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 9.219544457292889
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 10.295630140987
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 9.486832980505138
+      },
+      {
+        "at": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 10
+          },
+          {
+            "x": 4,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-04",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-05",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 9.219544457292889
+      },
+      {
+        "at": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.180339887498947
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 12.08304597359457
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 3,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.40175425099138
+      },
+      {
+        "at": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 12
+          },
+          {
+            "x": 4,
+            "y": 1
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-11",
+            "entry": "Q",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.180339887498947
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 13
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 13
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-14",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "0:1"
+        ],
+        "distance": 11.180339887498949
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 10.63014581273465
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 10.63014581273465
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.899494936611665
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.899494936611665
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.433981132056603
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 7
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.219544457292887
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 7
+          },
+          {
+            "x": 8,
+            "y": 7
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.219544457292887
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-22",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-23",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-24",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 9.219544457292887
+      },
+      {
+        "at": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 9
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 8.94427190999916
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-22",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-23",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-24",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 8.602325267042627
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 8
+          }
+        ],
+        "users": [
+          {
+            "id": "r20-03",
+            "entry": "Q",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-36",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-37",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          },
+          {
+            "id": "r20-38",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:0"
+        ],
+        "distance": 8.602325267042627
+      }
+    ]
+  },
+  "candidate": null,
+  "disposition": "no sufficiently distributed candidate passed the bounded complete-proof and catalog gates; keep existing devices"
+}

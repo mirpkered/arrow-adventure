@@ -1,0 +1,50 @@
+{
+  "schema": "round17c-preview-index-v1",
+  "sourceBaseline": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "renderer": "existing game board renderer; static SVG outputs",
+  "physicalTesting": false,
+  "campaignContactSheets": {
+    "starting": "campaign/campaign-before-contact-sheet.svg",
+    "final": "campaign/campaign-current-contact-sheet.svg",
+    "changedLevels": "campaign/revised-levels-contact-sheet.svg"
+  },
+  "changedLevelPreviews": {
+    "8": {
+      "beforeAfter": "level-08-final-review/level-08-before-after.svg",
+      "full": "level-08-final-review/level-08-after-full.svg",
+      "phone390x844": "level-08-final-review/level-08-after-phone-390x844.svg",
+      "arrowIds": "level-08-final-review/level-08-arrow-ids.svg",
+      "gapMap": "dead-space-maps/level-08-dead-space.svg",
+      "directlyInspected": true
+    },
+    "9": {
+      "beforeAfter": "level-09-final-review/level-09-before-after.svg",
+      "full": "level-09-final-review/level-09-after-full.svg",
+      "phone390x844": "level-09-final-review/level-09-after-phone-390x844.svg",
+      "arrowIds": "level-09-final-review/level-09-arrow-ids.svg",
+      "gapMap": "dead-space-maps/level-09-dead-space.svg",
+      "directlyInspected": true
+    },
+    "10": {
+      "beforeAfter": "level-10-final-review/level-10-before-after.svg",
+      "full": "level-10-final-review/level-10-after-full.svg",
+      "phone390x844": "level-10-final-review/level-10-after-phone-390x844.svg",
+      "arrowIds": "level-10-final-review/level-10-arrow-ids.svg",
+      "gapMap": "dead-space-maps/level-10-dead-space.svg",
+      "directlyInspected": true
+    },
+    "17": {
+      "beforeAfter": null,
+      "full": "campaign/level-17-current-full.svg",
+      "phone390x844": "campaign/level-17-current-phone-390x844.svg",
+      "arrowIds": null,
+      "gapMap": "dead-space-maps/level-17-dead-space.svg",
+      "directlyInspected": false
+    }
+  },
+  "notes": [
+    "The Level 8, 9, and 10 before/after PNG comparisons were inspected directly with the local image viewer; they are static renderer captures, not gameplay or phone tests.",
+    "The Level 9 final hook candidate has generated full/phone/arrow-ID SVGs; the final tail-extension composition was not separately captured in a browser due local browser access limitations.",
+    "Level 17 device-relocation previews were generated but not directly inspected."
+  ]
+}

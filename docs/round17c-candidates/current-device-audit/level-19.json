@@ -1,0 +1,2997 @@
+{
+  "level": 19,
+  "id": "first-flight-019",
+  "title": "Through the Void",
+  "grid": [
+    16,
+    16
+  ],
+  "arrowCount": 50,
+  "routeFingerprint": "6f00f3e8770a16ed4a0b59bf5de41d5ee6bd361bab62949071e45fa79d6b1336",
+  "routesChanged": false,
+  "currentContentVersion": 1,
+  "currentFingerprint": "2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f",
+  "currentDevices": [
+    {
+      "id": "P",
+      "kind": "portal",
+      "at": {
+        "x": 16,
+        "y": 12
+      },
+      "partner": "Q"
+    },
+    {
+      "id": "Q",
+      "kind": "portal",
+      "at": {
+        "x": 16,
+        "y": 13
+      },
+      "partner": "P"
+    },
+    {
+      "id": "void-1",
+      "kind": "hole",
+      "at": {
+        "x": 16,
+        "y": 14
+      }
+    }
+  ],
+  "currentDeviceSpread": {
+    "distinctQuadrants": 1,
+    "zones": [
+      "1:1",
+      "1:1",
+      "1:1"
+    ],
+    "minimumPairDistance": 1,
+    "maximumPairDistance": 2,
+    "allCollinear": true
+  },
+  "currentProof": {
+    "method": "complete-monotonic-mechanics-certificate",
+    "completeGuarantee": true,
+    "witnessLength": 50,
+    "initialLegalMoves": [
+      "r19-01",
+      "r19-04",
+      "r19-05",
+      "r19-24",
+      "r19-34",
+      "r19-44",
+      "r19-45",
+      "r19-47",
+      "r19-48"
+    ],
+    "mechanicEvidence": {
+      "valid": true,
+      "countdowns": [],
+      "holes": [
+        {
+          "id": "void-1",
+          "at": {
+            "x": 16,
+            "y": 14
+          },
+          "absorbedArrows": [
+            "r19-34",
+            "r19-23",
+            "r19-16",
+            "r19-13",
+            "r19-09",
+            "r19-44"
+          ]
+        }
+      ],
+      "portalInteractions": [
+        {
+          "id": "r19-34",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 1
+        },
+        {
+          "id": "r19-23",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 2
+        },
+        {
+          "id": "r19-16",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 3
+        },
+        {
+          "id": "r19-13",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 4
+        },
+        {
+          "id": "r19-09",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 5
+        },
+        {
+          "id": "r19-39",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "holeIds": [],
+          "after": 41
+        }
+      ],
+      "portalAssistedAbsorptions": [
+        {
+          "id": "r19-34",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 1
+        },
+        {
+          "id": "r19-23",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 2
+        },
+        {
+          "id": "r19-16",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 3
+        },
+        {
+          "id": "r19-13",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 4
+        },
+        {
+          "id": "r19-09",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "holeIds": [
+            "void-1"
+          ],
+          "after": 5
+        }
+      ],
+      "witnessOutcomes": {
+        "exit": 44,
+        "absorbed": 6
+      }
+    },
+    "replay": {
+      "complete": true,
+      "steps": 50,
+      "outcomes": [
+        {
+          "arrowId": "r19-34",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 49
+        },
+        {
+          "arrowId": "r19-23",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 48
+        },
+        {
+          "arrowId": "r19-16",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 47
+        },
+        {
+          "arrowId": "r19-13",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 46
+        },
+        {
+          "arrowId": "r19-09",
+          "outcome": "absorbed",
+          "portals": [
+            "P"
+          ],
+          "remaining": 45
+        },
+        {
+          "arrowId": "r19-01",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 44
+        },
+        {
+          "arrowId": "r19-04",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 43
+        },
+        {
+          "arrowId": "r19-05",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 42
+        },
+        {
+          "arrowId": "r19-02",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 41
+        },
+        {
+          "arrowId": "r19-07",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 40
+        },
+        {
+          "arrowId": "r19-10",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 39
+        },
+        {
+          "arrowId": "r19-06",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 38
+        },
+        {
+          "arrowId": "r19-03",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 37
+        },
+        {
+          "arrowId": "r19-08",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 36
+        },
+        {
+          "arrowId": "r19-12",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 35
+        },
+        {
+          "arrowId": "r19-15",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 34
+        },
+        {
+          "arrowId": "r19-18",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 33
+        },
+        {
+          "arrowId": "r19-19",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 32
+        },
+        {
+          "arrowId": "r19-14",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 31
+        },
+        {
+          "arrowId": "r19-20",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 30
+        },
+        {
+          "arrowId": "r19-24",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 29
+        },
+        {
+          "arrowId": "r19-26",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 28
+        },
+        {
+          "arrowId": "r19-29",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 27
+        },
+        {
+          "arrowId": "r19-30",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 26
+        },
+        {
+          "arrowId": "r19-38",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 25
+        },
+        {
+          "arrowId": "r19-37",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 24
+        },
+        {
+          "arrowId": "r19-42",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 23
+        },
+        {
+          "arrowId": "r19-44",
+          "outcome": "absorbed",
+          "portals": [],
+          "remaining": 22
+        },
+        {
+          "arrowId": "r19-45",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 21
+        },
+        {
+          "arrowId": "r19-47",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 20
+        },
+        {
+          "arrowId": "r19-35",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 19
+        },
+        {
+          "arrowId": "r19-48",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 18
+        },
+        {
+          "arrowId": "r19-46",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 17
+        },
+        {
+          "arrowId": "r19-21",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 16
+        },
+        {
+          "arrowId": "r19-22",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 15
+        },
+        {
+          "arrowId": "r19-49",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 14
+        },
+        {
+          "arrowId": "r19-43",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 13
+        },
+        {
+          "arrowId": "r19-40",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 12
+        },
+        {
+          "arrowId": "r19-50",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 11
+        },
+        {
+          "arrowId": "r19-41",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 10
+        },
+        {
+          "arrowId": "r19-39",
+          "outcome": "exit",
+          "portals": [
+            "Q"
+          ],
+          "remaining": 9
+        },
+        {
+          "arrowId": "r19-28",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 8
+        },
+        {
+          "arrowId": "r19-25",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 7
+        },
+        {
+          "arrowId": "r19-17",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 6
+        },
+        {
+          "arrowId": "r19-11",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 5
+        },
+        {
+          "arrowId": "r19-31",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 4
+        },
+        {
+          "arrowId": "r19-33",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 3
+        },
+        {
+          "arrowId": "r19-27",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 2
+        },
+        {
+          "arrowId": "r19-36",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 1
+        },
+        {
+          "arrowId": "r19-32",
+          "outcome": "exit",
+          "portals": [],
+          "remaining": 0
+        }
+      ]
+    }
+  },
+  "baselineGeometry": {
+    "board": [
+      16,
+      16
+    ],
+    "arrowCount": 50,
+    "totalSegments": 219,
+    "totalRouteLength": 219,
+    "routeLengthDistribution": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "routeLengthBands": {
+      "short": 23,
+      "medium": 27,
+      "long": 0
+    },
+    "turnDistribution": {
+      "straight": 6,
+      "two-to-three-turns": 19,
+      "four-plus-turns": 23,
+      "one-turn": 2
+    },
+    "segmentsByDirection": {
+      "horizontal": 108,
+      "vertical": 111,
+      "diagonal": 0
+    },
+    "straightArrowCount": 6,
+    "occupiedIntersections": 269,
+    "usableIntersections": 286,
+    "occupiedUsableIntersections": 269,
+    "unoccupiedUsableIntersections": 17,
+    "unoccupiedIntersectionComponents": 4,
+    "intersectionOccupancy": 0.9406,
+    "occupiedCells": 161,
+    "availableCells": 253,
+    "cellCoverage": 0.6289,
+    "usableCellCoverage": 0.6364,
+    "adjacentEmptyCellCoverage": 0.9783,
+    "emptyCellCount": 92,
+    "emptyComponentCount": 54,
+    "emptyComponentSizes": [
+      14,
+      7,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "emptyRegions": [
+      {
+        "size": 1,
+        "cells": [
+          "2:0"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-02",
+          "r19-05",
+          "r19-10"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [
+          "r19-02",
+          "r19-07",
+          "r19-08",
+          "r19-10"
+        ],
+        "exitRayCells": [
+          "2:0"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:1"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-02",
+          "r19-07"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-02",
+          "r19-07"
+        ],
+        "exitRayArrowIds": [
+          "r19-03"
+        ],
+        "exitRayCells": [
+          "4:1"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:1"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-06",
+          "r19-07"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-06",
+          "r19-07"
+        ],
+        "exitRayArrowIds": [
+          "r19-03",
+          "r19-26"
+        ],
+        "exitRayCells": [
+          "6:1"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 14,
+        "cells": [
+          "3:3",
+          "4:3",
+          "5:2",
+          "5:3",
+          "6:3",
+          "6:4",
+          "6:5",
+          "7:2",
+          "7:3",
+          "7:4",
+          "8:1",
+          "8:2",
+          "8:3",
+          "9:2"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 1,
+          "width": 7,
+          "height": 5
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-03",
+          "r19-06",
+          "r19-07",
+          "r19-10",
+          "r19-11",
+          "r19-12",
+          "r19-14",
+          "r19-15",
+          "r19-18",
+          "r19-20"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-06",
+          "r19-07",
+          "r19-11",
+          "r19-14",
+          "r19-18",
+          "r19-20"
+        ],
+        "exitRayArrowIds": [
+          "r19-03",
+          "r19-06",
+          "r19-15",
+          "r19-15",
+          "r19-18",
+          "r19-18",
+          "r19-18",
+          "r19-20",
+          "r19-20",
+          "r19-20",
+          "r19-26",
+          "r19-26",
+          "r19-26",
+          "r19-30",
+          "r19-30",
+          "r19-31"
+        ],
+        "exitRayCells": [
+          "5:2",
+          "5:3",
+          "6:3",
+          "6:4",
+          "6:5",
+          "7:2",
+          "7:3",
+          "7:4",
+          "8:1",
+          "8:2",
+          "8:3",
+          "9:2"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "10:1"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-03",
+          "r19-04",
+          "r19-11"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-03",
+          "r19-04",
+          "r19-11"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:1"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-04",
+          "r19-08"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-04",
+          "r19-08"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:1"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-08",
+          "r19-09"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-08",
+          "r19-09"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:2"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-05",
+          "r19-10",
+          "r19-12"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-05",
+          "r19-10",
+          "r19-12"
+        ],
+        "exitRayArrowIds": [
+          "r19-06",
+          "r19-19"
+        ],
+        "exitRayCells": [
+          "1:2"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "13:2",
+          "13:3",
+          "14:3"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 2,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-08",
+          "r19-09",
+          "r19-13",
+          "r19-16"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-08",
+          "r19-09",
+          "r19-13",
+          "r19-16"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "15:2"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-09",
+          "r19-13"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-09",
+          "r19-13"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "10:3",
+          "10:4",
+          "11:3"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 3,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-08",
+          "r19-11",
+          "r19-17"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-08",
+          "r19-11",
+          "r19-17"
+        ],
+        "exitRayArrowIds": [
+          "r19-11"
+        ],
+        "exitRayCells": [
+          "10:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "1:4",
+          "2:4"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 4,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r19-12",
+          "r19-14",
+          "r19-19"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-12",
+          "r19-14"
+        ],
+        "exitRayArrowIds": [
+          "r19-19"
+        ],
+        "exitRayCells": [
+          "1:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "15:4"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 4,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-13",
+          "r19-16"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-16"
+        ],
+        "exitRayArrowIds": [
+          "r19-11"
+        ],
+        "exitRayCells": [
+          "15:4"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "3:5",
+          "4:5",
+          "4:6"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-14",
+          "r19-15",
+          "r19-20",
+          "r19-21"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-14",
+          "r19-15",
+          "r19-20",
+          "r19-21"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:5"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 5,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-17",
+          "r19-25"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-17",
+          "r19-25"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:6"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-19",
+          "r19-24"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-19",
+          "r19-24"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:6"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-18",
+          "r19-20",
+          "r19-26"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-20",
+          "r19-26"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "10:6",
+          "10:7",
+          "9:6"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 6,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-17",
+          "r19-18",
+          "r19-22",
+          "r19-25"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-18",
+          "r19-25"
+        ],
+        "exitRayArrowIds": [
+          "r19-17",
+          "r19-17",
+          "r19-31"
+        ],
+        "exitRayCells": [
+          "10:6",
+          "10:7",
+          "9:6"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "13:6"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-17",
+          "r19-23",
+          "r19-25"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-23"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "6:7"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-20",
+          "r19-26"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-20",
+          "r19-26"
+        ],
+        "exitRayArrowIds": [
+          "r19-22",
+          "r19-26"
+        ],
+        "exitRayCells": [
+          "6:7"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:7"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-23",
+          "r19-25",
+          "r19-28"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-25",
+          "r19-28"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "14:7"
+        ],
+        "bounds": {
+          "x": 14,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-23",
+          "r19-27"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-23",
+          "r19-27"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 7,
+        "cells": [
+          "1:10",
+          "2:10",
+          "2:8",
+          "2:9",
+          "3:8",
+          "3:9",
+          "4:8"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 8,
+          "width": 4,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-21",
+          "r19-24",
+          "r19-29",
+          "r19-30",
+          "r19-38"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-24",
+          "r19-29",
+          "r19-30",
+          "r19-38"
+        ],
+        "exitRayArrowIds": [
+          "r19-21",
+          "r19-27",
+          "r19-27"
+        ],
+        "exitRayCells": [
+          "2:9",
+          "3:9",
+          "4:8"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "8:8"
+        ],
+        "bounds": {
+          "x": 8,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-26",
+          "r19-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-26",
+          "r19-31"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:8"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-25",
+          "r19-28"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-25",
+          "r19-28"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "13:8"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-23",
+          "r19-27",
+          "r19-28",
+          "r19-33"
+        ],
+        "bendAdjacentArrowIds": [],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:9"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-26",
+          "r19-30",
+          "r19-37"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-26",
+          "r19-30",
+          "r19-32"
+        ],
+        "exitRayArrowIds": [
+          "r19-27"
+        ],
+        "exitRayCells": [
+          "5:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "7:10",
+          "7:11",
+          "7:9"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 9,
+          "width": 1,
+          "height": 3
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r19-26",
+          "r19-31",
+          "r19-32",
+          "r19-40"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-26",
+          "r19-31",
+          "r19-40"
+        ],
+        "exitRayArrowIds": [
+          "r19-27",
+          "r19-32"
+        ],
+        "exitRayCells": [
+          "7:11",
+          "7:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 2,
+        "cells": [
+          "10:9",
+          "9:9"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r19-25",
+          "r19-28",
+          "r19-31"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-28",
+          "r19-31"
+        ],
+        "exitRayArrowIds": [
+          "r19-17",
+          "r19-25",
+          "r19-27",
+          "r19-27"
+        ],
+        "exitRayCells": [
+          "10:9",
+          "9:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:9"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-28",
+          "r19-33"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-28",
+          "r19-33"
+        ],
+        "exitRayArrowIds": [
+          "r19-27"
+        ],
+        "exitRayCells": [
+          "12:9"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "15:9"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 9,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-23",
+          "r19-27",
+          "r19-34",
+          "r19-35"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-27",
+          "r19-35"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:10"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-30",
+          "r19-37"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-30",
+          "r19-37"
+        ],
+        "exitRayArrowIds": [
+          "r19-21"
+        ],
+        "exitRayCells": [
+          "4:10"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:10"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-28",
+          "r19-33"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-28",
+          "r19-33"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "13:10"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 10,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-33",
+          "r19-35",
+          "r19-36"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-33",
+          "r19-35"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "0:11"
+        ],
+        "bounds": {
+          "x": 0,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-29",
+          "r19-38"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-38"
+        ],
+        "exitRayArrowIds": [
+          "r19-38",
+          "r19-42"
+        ],
+        "exitRayCells": [
+          "0:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:11"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-30",
+          "r19-37",
+          "r19-38"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-37"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "5:11"
+        ],
+        "bounds": {
+          "x": 5,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-32",
+          "r19-37",
+          "r19-39"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-32",
+          "r19-37",
+          "r19-39"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "10:11",
+          "9:11"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 11,
+          "width": 2,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r19-28",
+          "r19-31",
+          "r19-33",
+          "r19-40"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-31",
+          "r19-33",
+          "r19-40"
+        ],
+        "exitRayArrowIds": [
+          "r19-17",
+          "r19-25",
+          "r19-28",
+          "r19-32",
+          "r19-32"
+        ],
+        "exitRayCells": [
+          "10:11",
+          "9:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "12:11"
+        ],
+        "bounds": {
+          "x": 12,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-33",
+          "r19-36"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-33",
+          "r19-36"
+        ],
+        "exitRayArrowIds": [
+          "r19-32"
+        ],
+        "exitRayCells": [
+          "12:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "15:11"
+        ],
+        "bounds": {
+          "x": 15,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-34",
+          "r19-35"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-35"
+        ],
+        "exitRayArrowIds": [
+          "r19-32"
+        ],
+        "exitRayCells": [
+          "15:11"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "2:12"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-37",
+          "r19-38"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-37",
+          "r19-38"
+        ],
+        "exitRayArrowIds": [
+          "r19-36"
+        ],
+        "exitRayCells": [
+          "2:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:12"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-37",
+          "r19-39",
+          "r19-45"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-37",
+          "r19-39"
+        ],
+        "exitRayArrowIds": [
+          "r19-21",
+          "r19-36"
+        ],
+        "exitRayCells": [
+          "4:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 3,
+        "cells": [
+          "6:12",
+          "6:13",
+          "7:13"
+        ],
+        "bounds": {
+          "x": 6,
+          "y": 12,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-32",
+          "r19-39",
+          "r19-40",
+          "r19-43",
+          "r19-46"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-40",
+          "r19-43",
+          "r19-46"
+        ],
+        "exitRayArrowIds": [
+          "r19-36",
+          "r19-39",
+          "r19-39",
+          "r19-40"
+        ],
+        "exitRayCells": [
+          "6:12",
+          "6:13",
+          "7:13"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:12"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 12,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-33",
+          "r19-36",
+          "r19-40",
+          "r19-41"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-41"
+        ],
+        "exitRayArrowIds": [
+          "r19-33",
+          "r19-36"
+        ],
+        "exitRayCells": [
+          "11:12"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 4,
+        "cells": [
+          "13:12",
+          "13:13",
+          "14:12",
+          "14:13"
+        ],
+        "bounds": {
+          "x": 13,
+          "y": 12,
+          "width": 2,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-35",
+          "r19-36",
+          "r19-41",
+          "r19-44"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-36",
+          "r19-44"
+        ],
+        "exitRayArrowIds": [
+          "r19-35",
+          "r19-35",
+          "r19-39",
+          "r19-39"
+        ],
+        "exitRayCells": [
+          "13:13",
+          "14:12",
+          "14:13"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:13"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-37",
+          "r19-38",
+          "r19-42"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-38",
+          "r19-42"
+        ],
+        "exitRayArrowIds": [
+          "r19-37"
+        ],
+        "exitRayCells": [
+          "1:13"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "3:13"
+        ],
+        "bounds": {
+          "x": 3,
+          "y": 13,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-37",
+          "r19-45"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-37",
+          "r19-45"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 2,
+        "cells": [
+          "10:13",
+          "10:14"
+        ],
+        "bounds": {
+          "x": 10,
+          "y": 13,
+          "width": 1,
+          "height": 2
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": true,
+        "adjacentArrowIds": [
+          "r19-40",
+          "r19-41",
+          "r19-43"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-40",
+          "r19-41"
+        ],
+        "exitRayArrowIds": [
+          "r19-17",
+          "r19-17",
+          "r19-25",
+          "r19-25",
+          "r19-28",
+          "r19-28",
+          "r19-39"
+        ],
+        "exitRayCells": [
+          "10:13",
+          "10:14"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": true
+      },
+      {
+        "size": 1,
+        "cells": [
+          "2:14"
+        ],
+        "bounds": {
+          "x": 2,
+          "y": 14,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-37",
+          "r19-42",
+          "r19-45"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-45"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "4:14"
+        ],
+        "bounds": {
+          "x": 4,
+          "y": 14,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": false,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-45",
+          "r19-46"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-45",
+          "r19-46"
+        ],
+        "exitRayArrowIds": [
+          "r19-21"
+        ],
+        "exitRayCells": [
+          "4:14"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "1:15"
+        ],
+        "bounds": {
+          "x": 1,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-42",
+          "r19-45",
+          "r19-48"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-42",
+          "r19-45"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "7:15"
+        ],
+        "bounds": {
+          "x": 7,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-43",
+          "r19-49"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-43"
+        ],
+        "exitRayArrowIds": [
+          "r19-40",
+          "r19-43"
+        ],
+        "exitRayCells": [
+          "7:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "9:15"
+        ],
+        "bounds": {
+          "x": 9,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-41",
+          "r19-43"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-41",
+          "r19-43"
+        ],
+        "exitRayArrowIds": [],
+        "exitRayCells": [],
+        "intersectsDynamicExitRay": false,
+        "recoverableOpportunity": false
+      },
+      {
+        "size": 1,
+        "cells": [
+          "11:15"
+        ],
+        "bounds": {
+          "x": 11,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        "touchesBoundary": true,
+        "narrowCorridor": false,
+        "adjacentArrowIds": [
+          "r19-41",
+          "r19-50"
+        ],
+        "bendAdjacentArrowIds": [
+          "r19-41"
+        ],
+        "exitRayArrowIds": [
+          "r19-33"
+        ],
+        "exitRayCells": [
+          "11:15"
+        ],
+        "intersectsDynamicExitRay": true,
+        "recoverableOpportunity": false
+      }
+    ],
+    "interiorEmptyRegionCount": 44,
+    "narrowEmptyRegionCount": 5,
+    "recoverableGapRegionCount": 13,
+    "recoverableGapCells": 51,
+    "emptyCellsCrossedByExitRays": 53,
+    "largestEmptyComponent": 14,
+    "largeGapCellCount": 14,
+    "largeGapThreshold": 8,
+    "maximumInteriorEmptyRegion": 14,
+    "deviceCount": 3,
+    "deviceReservedCells": 3,
+    "deviceReservedIntersections": 3
+  },
+  "candidateSearch": {
+    "clearIntersections": 15,
+    "exitRayIntersections": 12,
+    "rolePoolSizes": {
+      "void-1": 12,
+      "P": 12
+    },
+    "portalPairs": 30,
+    "combinationSamples": 4,
+    "distributionEligible": 4,
+    "completeCertificatesTried": 4,
+    "mechanicRejected": 0,
+    "catalogRejected": 0,
+    "mechanicFailureSamples": [],
+    "validationFailureSamples": [],
+    "certificateFailureSamples": [
+      "Error: Monotonic certificate found no legal continuation; remaining: r19-11, r19-15, r19-17, r19-21, r19-22, r19-26, r19-27, r19-30, r19-31, r19-32, r19-35",
+      "Error: Monotonic certificate found no legal continuation; remaining: r19-11, r19-15, r19-17, r19-21, r19-22, r19-26, r19-27, r19-30, r19-31, r19-32",
+      "Error: Monotonic certificate found no legal continuation; remaining: r19-11, r19-17, r19-22, r19-26, r19-27, r19-31, r19-32, r19-35",
+      "Error: Monotonic certificate found no legal continuation; remaining: r19-11, r19-17, r19-22, r19-26, r19-27, r19-31, r19-32"
+    ]
+  },
+  "eligibleDeviceSites": {
+    "void-1": [
+      {
+        "at": {
+          "x": 14,
+          "y": 13
+        },
+        "users": [
+          "r19-35",
+          "r19-39"
+        ],
+        "zone": "1:1"
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 3
+        },
+        "users": [
+          "r19-15",
+          "r19-30"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 15,
+          "y": 13
+        },
+        "users": [
+          "r19-39"
+        ],
+        "zone": "1:1"
+      },
+      {
+        "at": {
+          "x": 2,
+          "y": 9
+        },
+        "users": [
+          "r19-27"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 3,
+          "y": 9
+        },
+        "users": [
+          "r19-27"
+        ],
+        "zone": "0:1"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 3
+        },
+        "users": [
+          "r19-26"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 4
+        },
+        "users": [
+          "r19-26"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 7,
+          "y": 3
+        },
+        "users": [
+          "r19-20"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 7,
+          "y": 4
+        },
+        "users": [
+          "r19-20"
+        ],
+        "zone": "0:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 2
+        },
+        "users": [
+          "r19-18"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 3
+        },
+        "users": [
+          "r19-18"
+        ],
+        "zone": "1:0"
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 2
+        },
+        "users": [
+          "r19-31"
+        ],
+        "zone": "1:0"
+      }
+    ],
+    "P": [
+      {
+        "at": [
+          {
+            "x": 14,
+            "y": 13
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-15",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-30",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-35",
+            "entry": "P",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "P",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "1:1",
+          "0:0"
+        ],
+        "distance": 13.453624047073712
+      },
+      {
+        "at": [
+          {
+            "x": 14,
+            "y": 13
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 7,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-15",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-30",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-35",
+            "entry": "P",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "P",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "1:1",
+          "0:0"
+        ],
+        "distance": 13.453624047073712
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 15,
+            "y": 13
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-15",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "Q",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:1"
+        ],
+        "distance": 14.142135623730951
+      },
+      {
+        "at": [
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 15,
+            "y": 13
+          },
+          {
+            "x": 7,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-15",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-30",
+            "entry": "P",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "Q",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:0",
+          "1:1"
+        ],
+        "distance": 14.142135623730951
+      },
+      {
+        "at": [
+          {
+            "x": 14,
+            "y": 13
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-26",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-35",
+            "entry": "P",
+            "direction": "0,1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "P",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "1:1",
+          "0:0"
+        ],
+        "distance": 12.806248474865697
+      },
+      {
+        "at": [
+          {
+            "x": 15,
+            "y": 13
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-26",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-39",
+            "entry": "P",
+            "direction": "1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "1:1",
+          "0:0"
+        ],
+        "distance": 13.453624047073712
+      },
+      {
+        "at": [
+          {
+            "x": 2,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-18",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "1:0"
+        ],
+        "distance": 8.485281374238571
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-18",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "1:0"
+        ],
+        "distance": 7.810249675906656
+      },
+      {
+        "at": [
+          {
+            "x": 2,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-18",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "1:0"
+        ],
+        "distance": 8.485281374238571
+      },
+      {
+        "at": [
+          {
+            "x": 2,
+            "y": 9
+          },
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-20",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "0:0"
+        ],
+        "distance": 7.810249675906656
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-18",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "1:0"
+        ],
+        "distance": 7.810249675906656
+      },
+      {
+        "at": [
+          {
+            "x": 3,
+            "y": 9
+          },
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "users": [
+          {
+            "id": "r19-20",
+            "entry": "Q",
+            "direction": "0,-1",
+            "outcome": "exit"
+          },
+          {
+            "id": "r19-27",
+            "entry": "P",
+            "direction": "-1,0",
+            "outcome": "exit"
+          }
+        ],
+        "zones": [
+          "0:1",
+          "0:0"
+        ],
+        "distance": 7.211102550927979
+      }
+    ]
+  },
+  "candidate": null,
+  "disposition": "no sufficiently distributed candidate passed the bounded complete-proof and catalog gates; keep existing devices"
+}

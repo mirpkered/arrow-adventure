@@ -2714,13 +2714,12 @@
       "id": "first-flight-008",
       "number": 8,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 4,
+      "contentVersion": 5,
       "chapterId": "first-flight",
       "title": "Grand Weave",
       "difficulty": "hard",
       "composition": "abstract",
-      "designNote": "Round 17B space-first local refinement; 3 route addition(s) screened by board occupancy, gap reduction, neighboring relationships, and the complete static blocker-DAG certificate.",
-      "authoringSeed": 171813,
+      "designNote": "Round 17C local tail hook-extension on g01-21; selected by sampled occupancy, gap, and neighbor diagnostics, then fully geometry-validated and statically certified.",
       "footprint": [
         [
           {
@@ -3271,6 +3270,14 @@
             "id": "g01-21",
             "path": [
               {
+                "x": 0,
+                "y": 12
+              },
+              {
+                "x": 1,
+                "y": 13
+              },
+              {
                 "x": 2,
                 "y": 12
               },
@@ -3570,20 +3577,55 @@
                 "y": 14
               }
             ]
+          },
+          {
+            "id": "g01-33",
+            "path": [
+              {
+                "x": 0,
+                "y": 8
+              },
+              {
+                "x": 0,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "g01-34",
+            "path": [
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 1,
+                "y": 2
+              },
+              {
+                "x": 0,
+                "y": 2
+              }
+            ]
           }
         ]
-      }
+      },
+      "authoringSeed": 1718132
     },
     {
       "id": "first-flight-009",
       "number": 9,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 4,
+      "contentVersion": 5,
       "chapterId": "first-flight",
       "title": "The Vast Weave",
       "difficulty": "hard",
       "composition": "abstract",
-      "designNote": "Round 17B balanced space-first composition; route orientations selected by dependency diagnostics with no exit-direction score.",
+      "designNote": "Round 17C local tail hook-extension on h01-28; selected by sampled occupancy, gap, and neighbor diagnostics, then fully geometry-validated and statically certified.",
       "footprint": [
         [
           {
@@ -4281,6 +4323,14 @@
             "id": "h01-28",
             "path": [
               {
+                "x": 10,
+                "y": 5
+              },
+              {
+                "x": 11,
+                "y": 4
+              },
+              {
                 "x": 12,
                 "y": 5
               },
@@ -4616,22 +4666,59 @@
                 "y": 2
               }
             ]
+          },
+          {
+            "id": "h01-40",
+            "path": [
+              {
+                "x": 2,
+                "y": 4
+              },
+              {
+                "x": 1,
+                "y": 5
+              },
+              {
+                "x": 0,
+                "y": 6
+              }
+            ]
+          },
+          {
+            "id": "h01-41",
+            "path": [
+              {
+                "x": 13,
+                "y": 12
+              },
+              {
+                "x": 13,
+                "y": 13
+              },
+              {
+                "x": 13,
+                "y": 14
+              },
+              {
+                "x": 13,
+                "y": 15
+              }
+            ]
           }
         ]
       },
-      "authoringSeed": 171915
+      "authoringSeed": 1719142
     },
     {
       "id": "first-flight-010",
       "number": 10,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 3,
+      "contentVersion": 4,
       "chapterId": "first-flight",
       "title": "The Great Tangle",
       "difficulty": "hard",
       "composition": "abstract",
-      "designNote": "Round 17B balanced space-first composition; route orientations selected by dependency diagnostics with no exit-direction score.",
-      "authoringSeed": 171017,
+      "designNote": "Round 17C local tail hook-extension on g01-13; selected by sampled occupancy, gap, and neighbor diagnostics, then fully geometry-validated and statically certified.",
       "footprint": [
         [
           {
@@ -5169,6 +5256,14 @@
           {
             "id": "g01-13",
             "path": [
+              {
+                "x": 3,
+                "y": 4
+              },
+              {
+                "x": 4,
+                "y": 3
+              },
               {
                 "x": 5,
                 "y": 3
@@ -5872,9 +5967,48 @@
                 "y": 0
               }
             ]
+          },
+          {
+            "id": "g01-40",
+            "path": [
+              {
+                "x": 17,
+                "y": 5
+              },
+              {
+                "x": 17,
+                "y": 6
+              },
+              {
+                "x": 17,
+                "y": 7
+              }
+            ]
+          },
+          {
+            "id": "g01-41",
+            "path": [
+              {
+                "x": 17,
+                "y": 0
+              },
+              {
+                "x": 16,
+                "y": 1
+              },
+              {
+                "x": 15,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 3
+              }
+            ]
           }
         ]
-      }
+      },
+      "authoringSeed": 1710101
     },
     {
       "id": "first-flight-011",
@@ -10773,7 +10907,7 @@
       "id": "first-flight-017",
       "number": 17,
       "catalogVersion": "first-flight-r4-large-grid",
-      "contentVersion": 1,
+      "contentVersion": 2,
       "chapterId": "first-flight",
       "title": "Crossroads",
       "difficulty": "medium-hard",
@@ -11589,8 +11723,8 @@
           "id": "Q",
           "kind": "portal",
           "at": {
-            "x": 6,
-            "y": 5
+            "x": 10,
+            "y": 12
           },
           "partner": "P"
         }
@@ -11603,12 +11737,10 @@
         "r17-19",
         "r17-14",
         "r17-15",
+        "r17-12",
         "r17-17",
         "r17-18",
-        "r17-09",
-        "r17-08",
         "r17-16",
-        "r17-12",
         "r17-29",
         "r17-21",
         "r17-27",
@@ -11617,6 +11749,8 @@
         "r17-30",
         "r17-25",
         "r17-23",
+        "r17-09",
+        "r17-08",
         "r17-20",
         "r17-13",
         "r17-05",

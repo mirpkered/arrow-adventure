@@ -1,0 +1,26 @@
+{
+  "status": "rejected-after-review; original First Steps retained",
+  "sourceLevelId": "first-flight-001",
+  "proposedContentVersion": 3,
+  "title": "First Steps — readable study candidate",
+  "construction": "Manual space-first six-arrow composition. Two spatially separated opening removals; short straight and hooked routes; no diagonal or direction quotas.",
+  "puzzle": {
+    "number": 1,
+    "width": 5,
+    "height": 5,
+    "grid": {
+      "spacing": 1,
+      "origin": { "x": 0, "y": 0 },
+      "pathOffset": 0,
+      "includeOuterBoundary": true
+    },
+    "arrows": [
+      { "id": "a01", "path": [{ "x": 0, "y": 1 }, { "x": 1, "y": 1 }, { "x": 2, "y": 1 }] },
+      { "id": "a02", "path": [{ "x": 3, "y": 2 }, { "x": 3, "y": 1 }, { "x": 3, "y": 0 }] },
+      { "id": "a03", "path": [{ "x": 0, "y": 4 }, { "x": 1, "y": 4 }, { "x": 2, "y": 4 }, { "x": 2, "y": 3 }] },
+      { "id": "a04", "path": [{ "x": 5, "y": 3 }, { "x": 5, "y": 4 }, { "x": 5, "y": 5 }] },
+      { "id": "a05", "path": [{ "x": 5, "y": 0 }, { "x": 4, "y": 0 }] },
+      { "id": "a06", "path": [{ "x": 3, "y": 5 }, { "x": 3, "y": 4 }, { "x": 3, "y": 3 }, { "x": 4, "y": 3 }] }
+    ]
+  }
+}

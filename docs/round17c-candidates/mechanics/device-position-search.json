@@ -1,0 +1,800 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "method": "bounded deterministic enumeration of open integer points on actual authored arrow exit rays; paired devices are ranked by separation, checked for swept clearance and direct route relevance, then run through complete proof and simulator replay",
+  "pairCap": 100,
+  "campaignCatalogValidation": "PASS",
+  "entries": [
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "decision": "retain-current-single-device-placement",
+      "reason": "A single device has no pairwise spatial distribution to improve. Its current placement passes full validation and is used by the complete witness.",
+      "originalDevices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "proof": "exact-reachable-state-enumeration",
+      "interactions": {
+        "absorptions": [
+          "r12-03",
+          "r12-01"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      },
+      "arrowPathsUnchanged": true
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "decision": "retain-current-device-positions",
+      "reason": "No layout among 0 spatially separated exit-ray pairs passed device relevance, complete proof, witness replay, and interaction-use requirements.",
+      "originalDevices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 4
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 1
+          }
+        }
+      ],
+      "originalDistribution": {
+        "pairDistance": 3.606,
+        "nearestPairDistance": 3.606,
+        "distinctBoardRegions": 2
+      },
+      "minimumCandidateSeparation": 5.657,
+      "boundedPairCount": 0,
+      "provedSubstitutions": 0,
+      "directInteractionPairs": 0,
+      "originalProof": "complete-monotonic-mechanics-certificate",
+      "originalInteractions": {
+        "absorptions": [
+          "r13-04",
+          "r13-06",
+          "r13-20"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      },
+      "arrowPathsUnchanged": true
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "decision": "retain-current-single-device-placement",
+      "reason": "A single device has no pairwise spatial distribution to improve. Its current placement passes full validation and is used by the complete witness.",
+      "originalDevices": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "proof": "exact-reachable-state-enumeration",
+      "interactions": {
+        "absorptions": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-3",
+            "initial": 3,
+            "afterSuccessfulRemovals": 3
+          }
+        ]
+      },
+      "arrowPathsUnchanged": true
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "decision": "retain-current-device-positions",
+      "reason": "No layout among 0 spatially separated exit-ray pairs passed device relevance, complete proof, witness replay, and interaction-use requirements.",
+      "originalDevices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "originalDistribution": {
+        "pairDistance": 1.414,
+        "nearestPairDistance": 1.414,
+        "distinctBoardRegions": 1
+      },
+      "minimumCandidateSeparation": 6.788,
+      "boundedPairCount": 0,
+      "provedSubstitutions": 0,
+      "directInteractionPairs": 0,
+      "originalProof": "complete-monotonic-mechanics-certificate",
+      "originalInteractions": {
+        "absorptions": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-5",
+            "initial": 5,
+            "afterSuccessfulRemovals": 5
+          },
+          {
+            "id": "count-12",
+            "initial": 12,
+            "afterSuccessfulRemovals": 12
+          }
+        ]
+      },
+      "arrowPathsUnchanged": true
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "decision": "retain-current-device-positions",
+      "reason": "No layout among 0 spatially separated exit-ray pairs passed device relevance, complete proof, witness replay, and interaction-use requirements.",
+      "originalDevices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "originalDistribution": {
+        "pairDistance": 3.162,
+        "nearestPairDistance": 3.162,
+        "distinctBoardRegions": 2
+      },
+      "minimumCandidateSeparation": 5.162,
+      "boundedPairCount": 0,
+      "provedSubstitutions": 0,
+      "directInteractionPairs": 0,
+      "originalProof": "exact-reachable-state-enumeration",
+      "originalInteractions": {
+        "absorptions": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r16-02",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r16-05",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "arrowPathsUnchanged": true
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "decision": "validated-placement-improves-spatial-distribution",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "sourceContentVersion": 1,
+      "candidateContentVersion": 2,
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 12
+          },
+          "partner": "P"
+        }
+      ],
+      "originalDevices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 5
+          },
+          "partner": "P"
+        }
+      ],
+      "originalDistribution": {
+        "pairDistance": 4.123,
+        "nearestPairDistance": 4.123,
+        "distinctBoardRegions": 2
+      },
+      "candidateDistribution": {
+        "pairDistance": 10,
+        "nearestPairDistance": 10,
+        "distinctBoardRegions": 2
+      },
+      "distanceGain": 5.877,
+      "deviceGeometrySupport": [
+        {
+          "deviceId": "P",
+          "approachArrowIds": [
+            "r17-01"
+          ]
+        },
+        {
+          "deviceId": "Q",
+          "approachArrowIds": [
+            "r17-09",
+            "r17-28"
+          ]
+        }
+      ],
+      "proof": {
+        "method": "complete-monotonic-mechanics-certificate",
+        "complete": true,
+        "initialActions": 6,
+        "witness": [
+          {
+            "arrowId": "r17-03",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 1
+          },
+          {
+            "arrowId": "r17-10",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 2
+          },
+          {
+            "arrowId": "r17-22",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 3
+          },
+          {
+            "arrowId": "r17-26",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 4
+          },
+          {
+            "arrowId": "r17-19",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 5
+          },
+          {
+            "arrowId": "r17-14",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 6
+          },
+          {
+            "arrowId": "r17-15",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 7
+          },
+          {
+            "arrowId": "r17-12",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 8
+          },
+          {
+            "arrowId": "r17-17",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 9
+          },
+          {
+            "arrowId": "r17-18",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 10
+          },
+          {
+            "arrowId": "r17-16",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 11
+          },
+          {
+            "arrowId": "r17-29",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 12
+          },
+          {
+            "arrowId": "r17-21",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 13
+          },
+          {
+            "arrowId": "r17-27",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 14
+          },
+          {
+            "arrowId": "r17-24",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 15
+          },
+          {
+            "arrowId": "r17-28",
+            "outcome": "exit",
+            "portals": [
+              "Q"
+            ],
+            "removalsAfter": 16
+          },
+          {
+            "arrowId": "r17-30",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 17
+          },
+          {
+            "arrowId": "r17-25",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 18
+          },
+          {
+            "arrowId": "r17-23",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 19
+          },
+          {
+            "arrowId": "r17-09",
+            "outcome": "exit",
+            "portals": [
+              "Q"
+            ],
+            "removalsAfter": 20
+          },
+          {
+            "arrowId": "r17-08",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 21
+          },
+          {
+            "arrowId": "r17-20",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 22
+          },
+          {
+            "arrowId": "r17-13",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 23
+          },
+          {
+            "arrowId": "r17-05",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 24
+          },
+          {
+            "arrowId": "r17-11",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 25
+          },
+          {
+            "arrowId": "r17-02",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 26
+          },
+          {
+            "arrowId": "r17-01",
+            "outcome": "exit",
+            "portals": [
+              "P"
+            ],
+            "removalsAfter": 27
+          },
+          {
+            "arrowId": "r17-04",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 28
+          },
+          {
+            "arrowId": "r17-07",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 29
+          },
+          {
+            "arrowId": "r17-06",
+            "outcome": "exit",
+            "portals": [],
+            "removalsAfter": 30
+          }
+        ],
+        "absorptionArrows": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r17-28",
+            "portal": "Q"
+          },
+          {
+            "arrowId": "r17-09",
+            "portal": "Q"
+          },
+          {
+            "arrowId": "r17-01",
+            "portal": "P"
+          }
+        ],
+        "countdownUnlocks": []
+      },
+      "geometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "contentFingerprint": "f5221b24a8965c669ff72b575b1f3b88d7cdbd5d7b03cbd4c0c6465b8deac720",
+      "arrowPathsUnchanged": true,
+      "quality": {
+        "routeUnits": 122.414,
+        "cellCoverage": 0.8958,
+        "usableCellCoverage": 0.6319,
+        "dependencyEdges": 67,
+        "dependencyDepth": 9
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "geometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "contentFingerprint": "80568c60db3ac336eff4673b0f346b8b7084e3940279d604893de50471c5b790",
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "distribution": {
+        "pairDistance": null,
+        "nearestPairDistance": null,
+        "distinctBoardRegions": 1
+      },
+      "proof": "exact-reachable-state-enumeration",
+      "interactions": {
+        "absorptions": [
+          "r12-03",
+          "r12-01"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      }
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 20,
+      "geometryFingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+      "contentFingerprint": "55b91f16779dbf3145297f3a7556063838f14a1f7180f6621f1c91bd187239b4",
+      "devices": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 4
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 1
+          }
+        }
+      ],
+      "distribution": {
+        "pairDistance": 3.606,
+        "nearestPairDistance": 3.606,
+        "distinctBoardRegions": 2
+      },
+      "proof": "complete-monotonic-mechanics-certificate",
+      "interactions": {
+        "absorptions": [
+          "r13-04",
+          "r13-06",
+          "r13-20"
+        ],
+        "portalInteractions": [],
+        "countdownUnlocks": []
+      }
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "geometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "contentFingerprint": "cb6e4b7a4bc6d1b1a168f30fc46a49a4869ef080a34c74e9fe78e67b8ee4f3b6",
+      "devices": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "distribution": {
+        "pairDistance": null,
+        "nearestPairDistance": null,
+        "distinctBoardRegions": 1
+      },
+      "proof": "exact-reachable-state-enumeration",
+      "interactions": {
+        "absorptions": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-3",
+            "initial": 3,
+            "afterSuccessfulRemovals": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometryFingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+      "contentFingerprint": "6b37fa744f2dc8d0b494428d98504fb43f0f8fa28782acf5317957cbe18ca96f",
+      "devices": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "distribution": {
+        "pairDistance": 1.414,
+        "nearestPairDistance": 1.414,
+        "distinctBoardRegions": 1
+      },
+      "proof": "complete-monotonic-mechanics-certificate",
+      "interactions": {
+        "absorptions": [],
+        "portalInteractions": [],
+        "countdownUnlocks": [
+          {
+            "id": "count-5",
+            "initial": 5,
+            "afterSuccessfulRemovals": 5
+          },
+          {
+            "id": "count-12",
+            "initial": 12,
+            "afterSuccessfulRemovals": 12
+          }
+        ]
+      }
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "contentFingerprint": "b110bdbc3a94b251aa4515aa4462179028f0313fb0057858768dd2252ef97ae5",
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "distribution": {
+        "pairDistance": 3.162,
+        "nearestPairDistance": 3.162,
+        "distinctBoardRegions": 2
+      },
+      "proof": "exact-reachable-state-enumeration",
+      "interactions": {
+        "absorptions": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r16-02",
+            "portal": "P"
+          },
+          {
+            "arrowId": "r16-05",
+            "portal": "Q"
+          }
+        ],
+        "countdownUnlocks": []
+      }
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "geometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+      "contentFingerprint": "e8ccd628dd7ecf71e1b0f70a7f318574c87927a1e6fd5092a0cd3efc919e630c",
+      "devices": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 6,
+            "y": 5
+          },
+          "partner": "P"
+        }
+      ],
+      "distribution": {
+        "pairDistance": 4.123,
+        "nearestPairDistance": 4.123,
+        "distinctBoardRegions": 2
+      },
+      "proof": "complete-monotonic-mechanics-certificate",
+      "interactions": {
+        "absorptions": [],
+        "portalInteractions": [
+          {
+            "arrowId": "r17-12",
+            "portal": "Q"
+          },
+          {
+            "arrowId": "r17-02",
+            "portal": "Q"
+          },
+          {
+            "arrowId": "r17-01",
+            "portal": "P"
+          }
+        ],
+        "countdownUnlocks": []
+      }
+    }
+  ]
+}

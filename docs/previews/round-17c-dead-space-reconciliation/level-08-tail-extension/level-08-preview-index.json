@@ -1,0 +1,13 @@
+{
+  "source": "docs/round17c-candidates/level-08-tail-extension.json",
+  "level": 8,
+  "staticActualRendererPreviews": [
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-before-after.svg",
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-before-full.svg",
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-after-full.svg",
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-before-phone-390x844.svg",
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-after-phone-390x844.svg",
+    "docs/previews/round-17c-dead-space-reconciliation/level-08-tail-extension/level-08-arrow-ids.svg"
+  ],
+  "note": "Generated from frozen route coordinates using the production board grid and arrow/device renderer. These are static previews, not physical-device tests."
+}

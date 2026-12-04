@@ -18,9 +18,9 @@ const firstElevenPuzzleFingerprints = [
   'feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d',
   '3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6',
   '44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07',
-  '75e861cc1014c039cef4bc74ad52d3e08867b02a358c0cf6ae19fce6cd8b6406',
-  'cf95b6c3f5f7cdc6ca2fb4067df6c6b87cdfa1bb43f71d3a2cfbbda3c8916cbd',
-  '8dcf6c3e3bc68afd0a5a0e88c93976f33b10596ff65fd3d33e8622f0f22186e4',
+  'ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d',
+  '0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017',
+  'ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013',
   'c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036',
 ];
 const level12to20 = [
@@ -40,7 +40,7 @@ const mechanicContentFingerprints = [
   '07f64cb05b90a5aae3bf5d0807e8fcc2dd641965dd9a61932d8fb3d82d1620a3',
   'a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba',
   'a0fc2740ae9bdc53cf16cb0f147a98b394252126a3ab17eee96e0b691dcbd745',
-  '71fd86d4ffd6cfc99a688c028546d831a48f022dff7724385dba31f7622dc510',
+  '7b388dbe5aa626c6310bd9c360117be14cfa6bb55d373e64a5be74cceafc3ba2',
   '80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1',
   '2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f',
   '67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109',
@@ -73,11 +73,18 @@ function asLab(entry: (typeof CURATED_LEVELS)[number]): LabLevel {
 }
 
 describe('Round 16 permanent campaign mechanics', () => {
-  it('preserves eleven campaign identities, records the Round 17 geometry revisions, and appends nine contiguous levels', () => {
+  it('preserves campaign identities, records current revisions, and keeps nine contiguous mechanic levels', () => {
     expect(CURATED_LEVELS).toHaveLength(20);
     expect(CURATED_LEVELS.slice(0, 11).map(({ puzzle }) => sha(puzzle))).toEqual(firstElevenPuzzleFingerprints);
     expect(CURATED_LEVELS.slice(11).map(({ id, title, puzzle }) => [id, title, puzzle.width, puzzle.height, puzzle.arrows.length])).toEqual(level12to20);
     expect(CURATED_LEVELS.slice(11).map(contentFingerprint)).toEqual(mechanicContentFingerprints);
+    const crossroads = CURATED_LEVELS[16];
+    expect(crossroads.contentVersion).toBe(2);
+    expect(crossroads.devices).toEqual([
+      { id: 'P', kind: 'portal', at: { x: 2, y: 6 }, partner: 'Q' },
+      { id: 'Q', kind: 'portal', at: { x: 10, y: 12 }, partner: 'P' },
+    ]);
+    expect(crossroads.mechanicWitness).toHaveLength(crossroads.puzzle.arrows.length);
     expect(CURATED_LEVELS.map(({ number }) => number)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1));
     expect(CURATED_LEVELS.slice(11).every(({ mechanicWitness, puzzle }) => mechanicWitness?.length === puzzle.arrows.length)).toBe(true);
     expect(() => validateCuratedLevels()).not.toThrow();

@@ -122,7 +122,7 @@ describe('Round 14 Level 10 — The Great Tangle', () => {
     expect(getNextCuratedLevel(CURATED_LEVELS[10])?.id).toBe('first-flight-012');
     expect(CURATED_LEVELS.slice(0, 9).map(({ id, contentVersion }) => [id, contentVersion])).toEqual([
       ['first-flight-001', 2], ['first-flight-002', 2], ['first-flight-003', 3], ['first-flight-004', 2], ['first-flight-005', 3],
-      ['first-flight-006', 3], ['first-flight-007', 4], ['first-flight-008', 4], ['first-flight-009', 4],
+      ['first-flight-006', 3], ['first-flight-007', 4], ['first-flight-008', 5], ['first-flight-009', 5],
     ]);
   });
 });

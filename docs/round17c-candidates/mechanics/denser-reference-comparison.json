@@ -1,0 +1,445 @@
+{
+  "baselineSha": "47ca43cb314271bc3b289bff36cb2c15dd698037",
+  "levels": [
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          10,
+          10
+        ],
+        "arrowCount": 20,
+        "routeUnits": 86,
+        "occupiedIntersections": 106,
+        "usableCellCoverage": 0.6633,
+        "largestEmptyComponent": 12,
+        "geometryFingerprint": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85"
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "sourceCampaignLevel": 6,
+        "grid": [
+          10,
+          10
+        ],
+        "arrowCount": 19,
+        "routeUnits": 70.113,
+        "occupiedIntersections": 80,
+        "usableCellCoverage": 0.5,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 17,
+          "vertical": 22,
+          "diagonal": 22
+        },
+        "devices": [
+          {
+            "id": "hole-1",
+            "kind": "hole",
+            "at": {
+              "x": 0,
+              "y": 1
+            }
+          },
+          {
+            "id": "hole-2",
+            "kind": "hole",
+            "at": {
+              "x": 10,
+              "y": 10
+            }
+          }
+        ],
+        "deviceSupports": [
+          {
+            "point": {
+              "x": 0,
+              "y": 1
+            },
+            "arrowId": "r13-01"
+          },
+          {
+            "point": {
+              "x": 10,
+              "y": 10
+            },
+            "arrowId": "r13-04"
+          }
+        ],
+        "geometryFingerprint": "6ce6891be9c0954bfb7e9aaba61411727e85908c53ce17e290feb09a12377018",
+        "contentFingerprint": "1046074ee0c34fb9d0e72ae263db3ea2e42cd30076e90f36d41b3a1bf2c6b497",
+        "proof": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "absorbed": [
+          "r13-01",
+          "r13-04"
+        ],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "arrowDelta": -1,
+        "routeUnitDelta": -15.887,
+        "usableCellCoverageDelta": -0.1633,
+        "largestGapDelta": -2,
+        "visualStatus": "unreviewed alternative; source geometry duplicates a frozen approved campaign reference"
+      }
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "routeUnits": 61,
+        "occupiedIntersections": 73,
+        "usableCellCoverage": 0.6667,
+        "largestEmptyComponent": 7,
+        "geometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891"
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "sourceCampaignLevel": 5,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 14,
+        "routeUnits": 56.941,
+        "occupiedIntersections": 61,
+        "usableCellCoverage": 0.5873,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 11,
+          "vertical": 12,
+          "diagonal": 24
+        },
+        "devices": [
+          {
+            "id": "count-1",
+            "kind": "countdown",
+            "at": {
+              "x": 8,
+              "y": 1
+            },
+            "initialCount": 4
+          }
+        ],
+        "deviceSupports": [
+          {
+            "point": {
+              "x": 8,
+              "y": 1
+            },
+            "arrowId": "r14-02",
+            "direction": [
+              1,
+              -1
+            ]
+          }
+        ],
+        "geometryFingerprint": "d4ca0938795c0d1e826ab7d477a704dca3b4a075b2732009016c2319a517a2f4",
+        "contentFingerprint": "567e0372a6436b1ed334430532e48845253825df35574361fdf8289ae5b02c41",
+        "proof": "exact-reachable-state-enumeration",
+        "states": 52,
+        "initialActions": 4,
+        "absorbed": [],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "arrowDelta": 2,
+        "routeUnitDelta": -4.059,
+        "usableCellCoverageDelta": -0.0794,
+        "largestGapDelta": 3,
+        "visualStatus": "unreviewed alternative; source geometry duplicates a frozen approved campaign reference"
+      }
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "routeUnits": 130,
+        "occupiedIntersections": 160,
+        "usableCellCoverage": 0.669,
+        "largestEmptyComponent": 8,
+        "geometryFingerprint": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f"
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "sourceCampaignLevel": 7,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 23,
+        "routeUnits": 105.569,
+        "occupiedIntersections": 112,
+        "usableCellCoverage": 0.5211,
+        "largestEmptyComponent": 17,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 27,
+          "vertical": 22,
+          "diagonal": 40
+        },
+        "devices": [
+          {
+            "id": "count-1",
+            "kind": "countdown",
+            "at": {
+              "x": 0,
+              "y": 0
+            },
+            "initialCount": 4
+          },
+          {
+            "id": "count-2",
+            "kind": "countdown",
+            "at": {
+              "x": 11,
+              "y": 12
+            },
+            "initialCount": 9
+          }
+        ],
+        "deviceSupports": [
+          {
+            "point": {
+              "x": 0,
+              "y": 0
+            },
+            "arrowId": "r15-20",
+            "direction": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "point": {
+              "x": 11,
+              "y": 12
+            },
+            "arrowId": "r15-21",
+            "direction": [
+              0,
+              1
+            ]
+          }
+        ],
+        "geometryFingerprint": "7e6f5d864a87529fff311ce98dedd2c7a90a402f13c424665769ed72952a4bc0",
+        "contentFingerprint": "8b273280af2affaf29ee37d5565f699cb586691bdebb60da366513e5f0fd6b40",
+        "proof": "complete-monotonic-mechanics-certificate",
+        "initialActions": 3,
+        "absorbed": [],
+        "portalInteractions": 0
+      },
+      "tradeoff": {
+        "arrowDelta": -7,
+        "routeUnitDelta": -24.431,
+        "usableCellCoverageDelta": -0.1479,
+        "largestGapDelta": 9,
+        "visualStatus": "unreviewed alternative; source geometry duplicates a frozen approved campaign reference"
+      }
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 12,
+        "routeUnits": 57,
+        "occupiedIntersections": 69,
+        "usableCellCoverage": 0.6613,
+        "largestEmptyComponent": 7,
+        "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493"
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "sourceCampaignLevel": 5,
+        "grid": [
+          8,
+          8
+        ],
+        "arrowCount": 14,
+        "routeUnits": 56.941,
+        "occupiedIntersections": 61,
+        "usableCellCoverage": 0.5806,
+        "largestEmptyComponent": 10,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 11,
+          "vertical": 12,
+          "diagonal": 24
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 1,
+              "y": 0
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 8
+            },
+            "partner": "P"
+          }
+        ],
+        "deviceSupports": [
+          {
+            "point": {
+              "x": 1,
+              "y": 0
+            },
+            "arrowId": "r16-06",
+            "direction": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "point": {
+              "x": 0,
+              "y": 8
+            },
+            "arrowId": "r16-09",
+            "direction": [
+              -1,
+              1
+            ]
+          }
+        ],
+        "geometryFingerprint": "533d71079ebfcc0f1fc189900068aec1a26bf9ce7d21881be28aac4a7a1664ea",
+        "contentFingerprint": "721a1c2c7e4aeebfa26bd5ed7d24cb6d3dcf93654663787c537b934fa7ca0bc3",
+        "proof": "exact-reachable-state-enumeration",
+        "states": 86,
+        "initialActions": 5,
+        "absorbed": [],
+        "portalInteractions": 2
+      },
+      "tradeoff": {
+        "arrowDelta": 2,
+        "routeUnitDelta": -0.059,
+        "usableCellCoverageDelta": -0.0807,
+        "largestGapDelta": 3,
+        "visualStatus": "unreviewed alternative; source geometry duplicates a frozen approved campaign reference"
+      }
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "previous": {
+        "contentVersion": 1,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 30,
+        "routeUnits": 122.414,
+        "occupiedIntersections": 152,
+        "usableCellCoverage": 0.6408,
+        "largestEmptyComponent": 9,
+        "geometryFingerprint": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433"
+      },
+      "candidate": {
+        "contentVersion": 2,
+        "sourceCampaignLevel": 7,
+        "grid": [
+          12,
+          12
+        ],
+        "arrowCount": 23,
+        "routeUnits": 105.569,
+        "occupiedIntersections": 112,
+        "usableCellCoverage": 0.5282,
+        "largestEmptyComponent": 17,
+        "straightArrows": 1,
+        "directionSegments": {
+          "horizontal": 27,
+          "vertical": 22,
+          "diagonal": 40
+        },
+        "devices": [
+          {
+            "id": "P",
+            "kind": "portal",
+            "at": {
+              "x": 12,
+              "y": 8
+            },
+            "partner": "Q"
+          },
+          {
+            "id": "Q",
+            "kind": "portal",
+            "at": {
+              "x": 0,
+              "y": 1
+            },
+            "partner": "P"
+          }
+        ],
+        "deviceSupports": [
+          {
+            "point": {
+              "x": 12,
+              "y": 8
+            },
+            "arrowId": "r17-15",
+            "direction": [
+              1,
+              0
+            ]
+          },
+          {
+            "point": {
+              "x": 0,
+              "y": 1
+            },
+            "arrowId": "r17-23",
+            "direction": [
+              -1,
+              -1
+            ]
+          }
+        ],
+        "geometryFingerprint": "08b8c7d8c51c1b152bfe844e2d9e8fcc9b8a99b2efcd312887e975f0f1a9b1a0",
+        "contentFingerprint": "a5cf41cb97d3cafd328d597f781cf98cf6b23b1fb126df5a39612e69208b6f59",
+        "proof": "complete-monotonic-mechanics-certificate",
+        "initialActions": 4,
+        "absorbed": [],
+        "portalInteractions": 2
+      },
+      "tradeoff": {
+        "arrowDelta": -7,
+        "routeUnitDelta": -16.845,
+        "usableCellCoverageDelta": -0.1126,
+        "largestGapDelta": 8,
+        "visualStatus": "unreviewed alternative; source geometry duplicates a frozen approved campaign reference"
+      }
+    }
+  ]
+}
