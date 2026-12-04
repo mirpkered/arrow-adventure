@@ -22,13 +22,13 @@ jobs:
       source_sha: ${{ github.sha }}
     steps:
       - name: Checkout the exact production candidate
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
           fetch-depth: 1
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -125,10 +125,10 @@ jobs:
         run: node scripts/stamp-production-build.mjs dist "$SOURCE_SHA" "$PRODUCTION_WORKFLOW_RUN"
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload validated production artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: dist
 
@@ -142,16 +142,16 @@ jobs:
     steps:
       - name: Deploy the validated artifact
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
 
       - name: Checkout the deployed source for verification
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ needs.build.outputs.source_sha }}
           fetch-depth: 1
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 

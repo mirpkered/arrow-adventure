@@ -33,8 +33,13 @@ describe('production-only release pipeline', () => {
     expect(levelSelectBuildVerifier).toContain('Public-launch build');
     expect(pagesWorkflow).toContain('scripts/verify-production-build.mjs');
     expect(pagesWorkflow).toContain('scripts/stamp-production-build.mjs');
-    expect(pagesWorkflow).toContain('actions/upload-pages-artifact@v3');
-    expect(pagesWorkflow).toContain('actions/deploy-pages@v4');
+    expect(pagesWorkflow).toContain('actions/checkout@v7');
+    expect(pagesWorkflow).toContain('actions/setup-node@v7');
+    expect(pagesWorkflow).toContain('actions/configure-pages@v6');
+    expect(pagesWorkflow).toContain('actions/upload-pages-artifact@v5.0.0');
+    expect(pagesWorkflow).toContain('actions/deploy-pages@v5.0.1');
+    expect(pagesWorkflow).toContain('node-version: 22');
+    expect(pagesWorkflow).not.toMatch(/actions\/(?:checkout|setup-node)@v4|actions\/configure-pages@v5|actions\/upload-pages-artifact@v3|actions\/deploy-pages@v4/);
     expect(pagesWorkflow).toContain('scripts/verify-production-deployment.mjs');
     expect(pagesWorkflow).not.toContain('arrow-adventure-qa');
     expect(pagesWorkflow).not.toContain('qa-deployment.json');
