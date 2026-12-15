@@ -1,0 +1,51 @@
+{
+  "sourceRevision": "cd075c70cdfa4a564598928c73a6ae6865ca4d57",
+  "integratedCampaignLevels": [
+    {
+      "number": 12,
+      "stableId": "first-flight-012",
+      "contentVersion": 3,
+      "arrows": 10,
+      "geometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "catalogContentFingerprint": "be9d36e97fe4010571b8ffa0bc13c1bb7bfaa78c5d7f0f1c1e2f853ed986799e",
+      "diagonalSections": 0,
+      "diagonalAllowance": 4,
+      "neighborPairs": 15,
+      "nearSegmentContacts": 104,
+      "exactStateCount": 68,
+      "proof": "exact reachable-state enumeration",
+      "witnessReplayed": true
+    },
+    {
+      "number": 14,
+      "stableId": "first-flight-014",
+      "contentVersion": 3,
+      "arrows": 12,
+      "geometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "catalogContentFingerprint": "b6f504ae5fdda0bebb565679696a987432ba5184cba0993e573646219758ba32",
+      "diagonalSections": 0,
+      "diagonalAllowance": 4,
+      "neighborPairs": 23,
+      "nearSegmentContacts": 119,
+      "exactStateCount": 103,
+      "proof": "exact reachable-state enumeration",
+      "witnessReplayed": true
+    },
+    {
+      "number": 16,
+      "stableId": "first-flight-016",
+      "contentVersion": 3,
+      "arrows": 12,
+      "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "catalogContentFingerprint": "4dfa199725c7071a311fccdb24c7afe03087f8388b6ed69bd58ca9823b943839",
+      "diagonalSections": 0,
+      "diagonalAllowance": 4,
+      "neighborPairs": 20,
+      "nearSegmentContacts": 97,
+      "exactStateCount": 286,
+      "proof": "exact reachable-state enumeration",
+      "witnessReplayed": true
+    }
+  ],
+  "noGameplayOrPersistenceChanges": true
+}

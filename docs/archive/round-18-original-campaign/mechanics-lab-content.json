@@ -1,0 +1,2918 @@
+[
+  {
+    "id": "lab-countdown-001",
+    "title": "Countdown 5",
+    "group": "Countdown Blockers",
+    "purpose": "This exit opens after five arrows are fully removed. The blocked arrow does not affect the count.",
+    "devices": [
+      {
+        "id": "count-5",
+        "kind": "countdown",
+        "at": {
+          "x": 5,
+          "y": 3
+        },
+        "initialCount": 5
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 7,
+      "height": 7,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "locked",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "top-a",
+          "path": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "top-b",
+          "path": [
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "low-a",
+          "path": [
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "low-b",
+          "path": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "bottom",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-countdown-002",
+    "title": "Double Block",
+    "group": "Countdown Blockers",
+    "purpose": "Two exits open at different removal milestones: three, then six.",
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 6,
+          "y": 2
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-6",
+        "kind": "countdown",
+        "at": {
+          "x": 5,
+          "y": 7
+        },
+        "initialCount": 6
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 8,
+      "height": 8,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "lock-three",
+          "path": [
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "lock-six",
+          "path": [
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "path": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "path": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "path": [
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "path": [
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "path": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "f",
+          "path": [
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-countdown-003",
+    "title": "Locked Weave",
+    "group": "Countdown Blockers",
+    "purpose": "A compact 10×10 weave. Clear three arrows to open the west lane and seven to open the lower lane.",
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 8
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "count-7",
+        "kind": "countdown",
+        "at": {
+          "x": 8,
+          "y": 10
+        },
+        "initialCount": 7
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 10,
+      "height": 10,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01",
+          "path": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "path": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g06",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g07",
+          "path": [
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g08",
+          "path": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g09",
+          "path": [
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "path": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g13",
+          "path": [
+            {
+              "x": 10,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "g14",
+          "path": [
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "g15",
+          "path": [
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 3,
+              "y": 9
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g16",
+          "path": [
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-portal-cardinal-001",
+    "title": "Cardinal Portal",
+    "group": "Portals",
+    "purpose": "Try all four cardinal approaches. Each arrow enters P and keeps its incoming direction through the same linked pair.",
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 0,
+          "y": 0
+        },
+        "partner": "P"
+      }
+    ],
+    "portalDemonstrations": {
+      "east": "east",
+      "west": "west",
+      "north": "north",
+      "south": "south"
+    },
+    "puzzle": {
+      "number": 1,
+      "width": 9,
+      "height": 9,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "east",
+          "path": [
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "west",
+          "path": [
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "north",
+          "path": [
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "south",
+          "path": [
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-portal-diagonal-001",
+    "title": "Diagonal Portal",
+    "group": "Portals",
+    "purpose": "Each approach uses a true 45° route. Emergence preserves the arrow’s diagonal direction.",
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 7,
+          "y": 6
+        },
+        "partner": "P"
+      }
+    ],
+    "portalDemonstrations": {
+      "northeast": "northeast",
+      "northwest": "northwest",
+      "southeast": "southeast",
+      "southwest": "southwest"
+    },
+    "puzzle": {
+      "number": 1,
+      "width": 10,
+      "height": 10,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "northeast",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "northwest",
+          "path": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "southeast",
+          "path": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "southwest",
+          "path": [
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-portal-junction-001",
+    "title": "Portal Junction",
+    "group": "Portals",
+    "purpose": "Sixteen woven routes share one pair. Clear the nearby arrows before using the southbound portal approaches.",
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 6,
+          "y": 7
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 8,
+          "y": 8
+        },
+        "partner": "P"
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 12,
+      "height": 12,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01",
+          "path": [
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "path": [
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "path": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "path": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g06",
+          "path": [
+            {
+              "x": 11,
+              "y": 1
+            },
+            {
+              "x": 11,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g07",
+          "path": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g08",
+          "path": [
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g09",
+          "path": [
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "path": [
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "path": [
+            {
+              "x": 11,
+              "y": 3
+            },
+            {
+              "x": 11,
+              "y": 4
+            },
+            {
+              "x": 12,
+              "y": 4
+            },
+            {
+              "x": 12,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "path": [
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g13",
+          "path": [
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g14",
+          "path": [
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g15",
+          "path": [
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 6
+            },
+            {
+              "x": 12,
+              "y": 6
+            },
+            {
+              "x": 12,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g16",
+          "path": [
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-hole-001",
+    "title": "Into the Void",
+    "group": "Black Holes",
+    "purpose": "Arrows that reach the black hole head-first are absorbed without losing a heart. Clear the crossing arrow first.",
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 5,
+          "y": 2
+        }
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 6,
+      "height": 6,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "a",
+          "path": [
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "path": [
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "path": [
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-hole-weave-001",
+    "title": "The Hungry Weave",
+    "group": "Black Holes",
+    "purpose": "A dense weave with several ordinary exits and one arrow aimed into the black hole. The hole remains available.",
+    "devices": [
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 12,
+      "height": 12,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01",
+          "path": [
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "path": [
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "path": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "path": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g06",
+          "path": [
+            {
+              "x": 11,
+              "y": 1
+            },
+            {
+              "x": 11,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g07",
+          "path": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g08",
+          "path": [
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g09",
+          "path": [
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "path": [
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "path": [
+            {
+              "x": 11,
+              "y": 3
+            },
+            {
+              "x": 11,
+              "y": 4
+            },
+            {
+              "x": 12,
+              "y": 4
+            },
+            {
+              "x": 12,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "path": [
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g13",
+          "path": [
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g14",
+          "path": [
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g15",
+          "path": [
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 5
+            },
+            {
+              "x": 11,
+              "y": 6
+            },
+            {
+              "x": 12,
+              "y": 6
+            },
+            {
+              "x": 12,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g16",
+          "path": [
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-combined-countdown-hole-001",
+    "title": "Unlock the Void",
+    "group": "Combined Mechanics",
+    "purpose": "Every completed exit and absorption advances the countdown once. The west exit opens after three removals.",
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 0,
+          "y": 6
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 10,
+      "height": 10,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01",
+          "path": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "path": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g06",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g07",
+          "path": [
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g08",
+          "path": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g09",
+          "path": [
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "path": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lab-combined-all-001",
+    "title": "Beyond the Block",
+    "group": "Combined Mechanics",
+    "purpose": "Remove three arrows, including an upper-right black-hole absorption, to open the countdown blocker in front of the portal approach. Then portal-seeker travels through P→Q and into the lower black hole.",
+    "devices": [
+      {
+        "id": "count-3",
+        "kind": "countdown",
+        "at": {
+          "x": 6,
+          "y": 10
+        },
+        "initialCount": 3
+      },
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 7,
+          "y": 10
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 9,
+          "y": 10
+        },
+        "partner": "P"
+      },
+      {
+        "id": "void",
+        "kind": "hole",
+        "at": {
+          "x": 11,
+          "y": 10
+        }
+      },
+      {
+        "id": "void-side",
+        "kind": "hole",
+        "at": {
+          "x": 12,
+          "y": 0
+        }
+      }
+    ],
+    "puzzle": {
+      "number": 1,
+      "width": 12,
+      "height": 12,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "g01",
+          "path": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "path": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "g06",
+          "path": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "g07",
+          "path": [
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "g08",
+          "path": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g09",
+          "path": [
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "path": [
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "path": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "g13",
+          "path": [
+            {
+              "x": 10,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "g14",
+          "path": [
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "portal-seeker",
+          "path": [
+            {
+              "x": 3,
+              "y": 10
+            },
+            {
+              "x": 4,
+              "y": 10
+            },
+            {
+              "x": 5,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "id": "hole-relay",
+          "path": [
+            {
+              "x": 12,
+              "y": 3
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

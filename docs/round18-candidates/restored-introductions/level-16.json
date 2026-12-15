@@ -1,0 +1,1326 @@
+{
+  "schema": "round18-restored-introduction-candidate-v1",
+  "status": "complete-campaign-validation-and-exact-mechanics-audit-passed; physical-review-pending",
+  "number": 16,
+  "stableId": "first-flight-016",
+  "title": "The Other Side",
+  "construction": "restore exact archived pre-Round-17D composition after later physically rejected sparse rewrite; content version incremented",
+  "priorDefinition": {
+    "id": "first-flight-016",
+    "number": 16,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 2,
+    "chapterId": "first-flight",
+    "title": "The Other Side",
+    "difficulty": "easy-medium",
+    "composition": "abstract",
+    "designNote": "Round 17D manual-hybrid device-first composition: the separated reciprocal portal pair and portal-seeking backbone were fixed before witness-preserving independent routes were packed around them.",
+    "mechanicIntroduction": "Enter either linked portal. You emerge at its partner moving in the same direction.",
+    "authoringSeed": 1721614,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 8
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 16,
+      "width": 8,
+      "height": 8,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "r16-01",
+          "path": [
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r16-02",
+          "path": [
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r16-03",
+          "path": [
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "r16-04",
+          "path": [
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "r16-05",
+          "path": [
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r16-06",
+          "path": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "r16-07",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "h16-portal-route",
+          "path": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            }
+          ]
+        }
+      ]
+    },
+    "devices": [
+      {
+        "id": "P-17d",
+        "kind": "portal",
+        "at": {
+          "x": 3,
+          "y": 1
+        },
+        "partner": "Q-17d"
+      },
+      {
+        "id": "Q-17d",
+        "kind": "portal",
+        "at": {
+          "x": 6,
+          "y": 6
+        },
+        "partner": "P-17d"
+      }
+    ],
+    "mechanicWitness": [
+      "r16-01",
+      "r16-02",
+      "r16-03",
+      "r16-04",
+      "r16-05",
+      "r16-06",
+      "r16-07",
+      "h16-portal-route"
+    ]
+  },
+  "definition": {
+    "id": "first-flight-016",
+    "number": 16,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 3,
+    "chapterId": "first-flight",
+    "title": "The Other Side",
+    "difficulty": "medium",
+    "composition": "abstract",
+    "designNote": "Round 18 controlled-diagonal correction: the sparse Round 17D composition was rejected in physical review, so the archived pre-17D compact orthogonal weave is restored as the stronger playable candidate. This is a historical geometry restoration, not a claim of fresh manual composition; its zero diagonal sections reflect the routes as authored.",
+    "mechanicIntroduction": "Enter either linked portal. You emerge at its partner moving in the same direction.",
+    "authoringSeed": 16113,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 8
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 16,
+      "width": 8,
+      "height": 8,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "r16-01",
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "r16-02",
+          "path": [
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "r16-03",
+          "path": [
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "r16-04",
+          "path": [
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "r16-05",
+          "path": [
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "id": "r16-06",
+          "path": [
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r16-07",
+          "path": [
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "r16-08",
+          "path": [
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "r16-09",
+          "path": [
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "r16-10",
+          "path": [
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "id": "r16-11",
+          "path": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "r16-12",
+          "path": [
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 8
+            }
+          ]
+        }
+      ]
+    },
+    "devices": [
+      {
+        "id": "P",
+        "kind": "portal",
+        "at": {
+          "x": 5,
+          "y": 0
+        },
+        "partner": "Q"
+      },
+      {
+        "id": "Q",
+        "kind": "portal",
+        "at": {
+          "x": 4,
+          "y": 3
+        },
+        "partner": "P"
+      }
+    ],
+    "mechanicWitness": [
+      "r16-01",
+      "r16-02",
+      "r16-05",
+      "r16-09",
+      "r16-06",
+      "r16-10",
+      "r16-03",
+      "r16-11",
+      "r16-12",
+      "r16-04",
+      "r16-07",
+      "r16-08"
+    ]
+  },
+  "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+  "catalogContentFingerprint": "4dfa199725c7071a311fccdb24c7afe03087f8388b6ed69bd58ca9823b943839",
+  "proof": {
+    "method": "exact reachable-state enumeration",
+    "exact": true,
+    "states": 286,
+    "transitions": 951,
+    "initialActions": 4,
+    "deadlocks": [],
+    "terminalStates": 1,
+    "witness": [
+      "r16-01: exit",
+      "r16-02: exit via P",
+      "r16-05: exit via Q",
+      "r16-09: exit",
+      "r16-06: exit",
+      "r16-10: exit",
+      "r16-03: exit",
+      "r16-11: exit",
+      "r16-12: exit",
+      "r16-04: exit",
+      "r16-07: exit",
+      "r16-08: exit"
+    ],
+    "simulatorReplay": [
+      {
+        "arrowId": "r16-01",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-02",
+        "outcome": "exit",
+        "portals": [
+          "P"
+        ]
+      },
+      {
+        "arrowId": "r16-05",
+        "outcome": "exit",
+        "portals": [
+          "Q"
+        ]
+      },
+      {
+        "arrowId": "r16-09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-10",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-03",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-11",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-12",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r16-08",
+        "outcome": "exit",
+        "portals": []
+      }
+    ],
+    "completed": true
+  },
+  "diagnostics": {
+    "diagonalUsage": {
+      "grid": [
+        8,
+        8
+      ],
+      "maximumGridDimension": 8,
+      "allowance": 4,
+      "sectionCount": 0,
+      "arrowsWithDiagonals": 0,
+      "unitSegments": 0,
+      "euclideanLength": 0,
+      "longestSection": 0,
+      "withinAllowance": true,
+      "arrows": [
+        {
+          "arrowId": "r16-01",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-02",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-03",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-04",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-05",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-06",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-07",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-08",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-09",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-10",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-11",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r16-12",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        }
+      ]
+    },
+    "weaveRelationships": {
+      "method": "segment-distance neighbor pairs plus orthogonal U-pocket containment; descriptive only",
+      "contactDistance": 1.05,
+      "uniqueNeighborPairs": 20,
+      "nearSegmentContactCount": 97,
+      "bendAssociatedContactCount": 97,
+      "neighborPairsWithBendContacts": 20,
+      "repeatedNeighborPairs": 4,
+      "orthogonalUPocketCount": 14,
+      "nestedArrowPairs": 0,
+      "geometricNeighborComponents": [
+        [
+          "r16-01",
+          "r16-02",
+          "r16-03",
+          "r16-04",
+          "r16-05",
+          "r16-06",
+          "r16-07",
+          "r16-08",
+          "r16-09",
+          "r16-10",
+          "r16-11",
+          "r16-12"
+        ]
+      ],
+      "isolatedArrowIds": [],
+      "perArrow": {
+        "r16-01": {
+          "uniqueNeighborCount": 2,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-02": {
+          "uniqueNeighborCount": 2,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-03": {
+          "uniqueNeighborCount": 2,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-04": {
+          "uniqueNeighborCount": 5,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-05": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-06": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-07": {
+          "uniqueNeighborCount": 5,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-08": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-09": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-10": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-11": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r16-12": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        }
+      },
+      "pairReports": [
+        {
+          "arrows": [
+            "r16-01",
+            "r16-04"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-01",
+            "r16-06"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-02",
+            "r16-03"
+          ],
+          "contactCount": 4,
+          "bendAssociatedContacts": 4,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-02",
+            "r16-05"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-03",
+            "r16-05"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r16-04",
+            "r16-06"
+          ],
+          "contactCount": 7,
+          "bendAssociatedContacts": 7,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r16-04",
+            "r16-07"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-04",
+            "r16-08"
+          ],
+          "contactCount": 3,
+          "bendAssociatedContacts": 3,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-04",
+            "r16-09"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-05",
+            "r16-07"
+          ],
+          "contactCount": 10,
+          "bendAssociatedContacts": 10,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r16-05",
+            "r16-10"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-06",
+            "r16-09"
+          ],
+          "contactCount": 7,
+          "bendAssociatedContacts": 7,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r16-07",
+            "r16-08"
+          ],
+          "contactCount": 3,
+          "bendAssociatedContacts": 3,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-07",
+            "r16-10"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-07",
+            "r16-11"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-08",
+            "r16-09"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-08",
+            "r16-12"
+          ],
+          "contactCount": 1,
+          "bendAssociatedContacts": 1,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-09",
+            "r16-12"
+          ],
+          "contactCount": 6,
+          "bendAssociatedContacts": 6,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-10",
+            "r16-11"
+          ],
+          "contactCount": 4,
+          "bendAssociatedContacts": 4,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r16-11",
+            "r16-12"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        }
+      ],
+      "concavePockets": [
+        {
+          "arrowId": "r16-01",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 0,
+            "maxX": 1,
+            "minY": 1,
+            "maxY": 2
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-01",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 1,
+            "maxX": 2,
+            "minY": 0,
+            "maxY": 1
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-02",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 5,
+            "maxX": 6,
+            "minY": 1,
+            "maxY": 2
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-03",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 7,
+            "maxX": 8,
+            "minY": 2,
+            "maxY": 3
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-04",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 2,
+            "maxX": 3,
+            "minY": 2,
+            "maxY": 3
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-04",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 2,
+            "maxX": 3,
+            "minY": 3,
+            "maxY": 4
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-05",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 7,
+            "maxX": 8,
+            "minY": 4,
+            "maxY": 5
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-06",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 0,
+            "maxX": 1,
+            "minY": 3,
+            "maxY": 4
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-06",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 0,
+            "maxX": 1,
+            "minY": 4,
+            "maxY": 5
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-07",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 4,
+            "maxX": 5,
+            "minY": 5,
+            "maxY": 6
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-07",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 4,
+            "maxX": 5,
+            "minY": 4,
+            "maxY": 5
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-09",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 1,
+            "maxX": 2,
+            "minY": 6,
+            "maxY": 7
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-10",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 6,
+            "maxX": 7,
+            "minY": 7,
+            "maxY": 8
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r16-11",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 4,
+            "maxX": 5,
+            "minY": 7,
+            "maxY": 8
+          },
+          "nestedArrowIds": []
+        }
+      ],
+      "limitations": [
+        "Proximity does not prove that two routes visually weave around each other.",
+        "U-pocket containment detects only simple orthogonal three-sided pockets, not every hook or winding enclosure.",
+        "No aggregate score is interpreted as human enjoyment or design acceptance."
+      ]
+    }
+  },
+  "approvalStatus": "new active definition awaits physical review; archived historical layout itself was not represented as Round 18 approval"
+}

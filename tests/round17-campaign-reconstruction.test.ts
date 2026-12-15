@@ -18,6 +18,8 @@ import round17Level7Before from '../docs/archive/round-17/level-07-before.json';
 import round17Level8Before from '../docs/archive/round-17/level-08-before.json';
 import round17Level9Before from '../docs/archive/round-17/level-09-before.json';
 import round17dDecisions from '../docs/round17d-candidate-decisions.json';
+import round18Baseline from '../docs/archive/round-18-original-campaign/adventure-catalog.json';
+import round17dStartingCatalog from '../docs/archive/round-17d-before-campaign-completion/adventure-catalog.json';
 
 const sha = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const asLab = (entry: (typeof CURATED_LEVELS)[number]): LabLevel => ({
@@ -95,27 +97,33 @@ describe('Round 17A condensed campaign compositions', () => {
     expect(active.mechanicWitness).toHaveLength(active.puzzle.arrows.length);
   });
 
-  it('freezes the Round 17D device-first campaign candidates and their complete proofs', () => {
+  it('preserves the Round 17D rejected definitions and pins the Round 18 historical restorations', () => {
     expect(round17dDecisions.changedLevels.map(({ level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter }) =>
       [level, arrowsBefore, arrowsAfter, contentVersionBefore, contentVersionAfter])).toEqual([
       [12, 10, 9, 1, 2], [14, 12, 8, 1, 2], [16, 12, 8, 1, 2],
     ]);
     for (const decision of round17dDecisions.changedLevels) {
       const active = CURATED_LEVELS[decision.level - 1];
+      const round18Start = round18Baseline.levels[decision.level - 1] as CuratedLevel;
+      const archivedOriginal = round17dStartingCatalog.levels[decision.level - 1] as CuratedLevel;
+      expect(round18Start.id).toBe(decision.id);
+      expect(round18Start.contentVersion).toBe(decision.contentVersionAfter);
+      expect(sha(round18Start.puzzle)).toBe(decision.finalGeometryFingerprint);
+      expect(round18Start.puzzle.arrows).toHaveLength(decision.arrowsAfter);
       expect(active.id).toBe(decision.id);
-      expect(active.contentVersion).toBe(decision.contentVersionAfter);
-      expect(sha(active.puzzle)).toBe(decision.finalGeometryFingerprint);
-      expect(active.puzzle.arrows).toHaveLength(decision.arrowsAfter);
+      expect(active.contentVersion).toBe(round18Start.contentVersion + 1);
+      expect(sha(active.puzzle)).toBe(sha(archivedOriginal.puzzle));
+      expect(active.designNote).toContain('Round 18 controlled-diagonal correction');
       expect(active.mechanicWitness).toHaveLength(active.puzzle.arrows.length);
       expect(() => validateLevel(active.puzzle)).not.toThrow();
     }
     const introduction = CURATED_LEVELS[13];
     const countdown = introduction.devices!.find((device) => device.kind === 'countdown')!;
-    expect(countdown).toMatchObject({ id: 'count-17d', initialCount: 3, at: { x: 0, y: 0 } });
-    const target = introduction.puzzle.arrows.find(({ id }) => id === 'h14-blocked-route')!;
+    expect(countdown).toMatchObject({ id: 'count-3', initialCount: 3, at: { x: 1, y: 2 } });
+    const target = introduction.puzzle.arrows.find(({ id }) => id === 'r14-01')!;
     const targetLab = asLab(introduction);
     const initial = { remaining: introduction.puzzle.arrows.map(({ id }) => id) };
-    expect(simulateLabMove(targetLab, initial, target.id)).toMatchObject({ kind: 'blocked', blockedBy: 'count-17d' });
+    expect(simulateLabMove(targetLab, initial, target.id)).toMatchObject({ kind: 'blocked', blockedBy: 'count-3' });
     let state = initial;
     for (const id of introduction.mechanicWitness!.slice(0, 3)) {
       const move = simulateLabMove(targetLab, state, id);
@@ -126,7 +134,7 @@ describe('Round 17A condensed campaign compositions', () => {
     const portal = CURATED_LEVELS[15];
     const portalProof = certifyMonotonicMechanics(asLab(portal), portal.mechanicWitness);
     expect(portalProof.completeGuarantee).toBe(true);
-    expect(portalProof.portalInteractions.some(({ arrowId }) => arrowId === 'h16-portal-route')).toBe(true);
+    expect(new Set(portalProof.portalInteractions.flatMap(({ portals }) => portals))).toEqual(new Set(['P', 'Q']));
   });
 
   it('validates geometry, DAG certificates, and complete simulator witnesses for changed Levels 8–10', () => {

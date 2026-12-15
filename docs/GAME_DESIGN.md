@@ -74,3 +74,7 @@ The authoring standard is space first. Individual winding routes establish the t
 # Campaign composition update — Round 17C
 
 Campaign puzzles use independent route composition with natural shape and direction balance. Straight routes, diagonal routes, hooks, and longer winding paths are selected according to their fit and relationship to neighboring arrows; there are no direction quotas. A final dead-space review may improve an unnecessarily open region, but empty space can remain when it improves safety, device function, or readability. Geometry safety and complete solvability are mandatory, while occupancy and route-quality diagnostics remain design evidence rather than a substitute for human play review. See [Round 17C](ROUND_17C_DEAD_SPACE_RECONCILIATION.md).
+
+## Round 18 controlled-diagonal campaign status
+
+Round 18 uses a size-based maximum number of continuous diagonal sections as a construction guidepost, not a target or retroactive validity rule. The intended identity remains a set of independent arrows that genuinely weave together, with straight routes, hooks, orthogonal winding paths, and purposeful diagonals selected by the shared composition. No direction ratio is preferred. Levels 12, 14, and 16 currently use restored pre-Round-17D archived geometry at content version 3; the restorations pass exact mechanic proofs and await physical review. The remaining campaign was not reconstructed in Round 18. See [the campaign completion report](ROUND_18_CAMPAIGN_REBUILD.md).

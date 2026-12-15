@@ -1,0 +1,60 @@
+{
+  "schema": "round18-candidate-decisions-v1",
+  "startingProductionSha": "cd075c70cdfa4a564598928c73a6ae6865ca4d57",
+  "startingDevelopmentSha": "e4e076788f7de22e8ddab2aa44a40d3e45ad17cc",
+  "activeCampaignReplacements": [
+    {
+      "level": 12,
+      "id": "first-flight-012",
+      "decision": "restore-archived-denser-definition",
+      "freshRound18Composition": false,
+      "geometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+      "proof": "exact reachable-state enumeration; 68 states; complete witness replay; two head-first absorptions"
+    },
+    {
+      "level": 14,
+      "id": "first-flight-014",
+      "decision": "restore-archived-denser-definition",
+      "freshRound18Composition": false,
+      "geometryFingerprint": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+      "proof": "exact reachable-state enumeration; 103 states; complete witness replay; countdown route unlocks after three removals"
+    },
+    {
+      "level": 16,
+      "id": "first-flight-016",
+      "decision": "restore-archived-denser-definition",
+      "freshRound18Composition": false,
+      "geometryFingerprint": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+      "proof": "exact reachable-state enumeration; 286 states; complete witness replay; both portal endpoints traversed"
+    }
+  ],
+  "notPromoted": [
+    {
+      "level": 11,
+      "method": "bounded orthogonal independent-route growth without fixed backbones",
+      "result": "no candidate in one 25.6-second run",
+      "artifact": "docs/round18-candidates/level-11/orthogonal-hybrid.json"
+    },
+    {
+      "level": 14,
+      "method": "device-first orthogonal packing",
+      "result": "complete 10-arrow candidate passed math but was weaker than the restored 12-arrow composition by neighbor/contact measures",
+      "artifact": "docs/round18-candidates/level-14/candidate.json"
+    },
+    {
+      "level": 12,
+      "method": "device-first orthogonal packing",
+      "result": "12 bounded seeds failed route packing",
+      "artifact": "docs/round18-candidates/level-12/attempts.json"
+    },
+    {
+      "level": 16,
+      "method": "device-first orthogonal packing",
+      "result": "12 bounded seeds failed route packing",
+      "artifact": "docs/round18-candidates/level-16/attempts.json"
+    }
+  ],
+  "levelsRetainedWithoutRound18GeometryChange": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 18, 19, 20],
+  "allTwentyCampaignEntriesHaveCompleteProofAndWitnessReplay": true,
+  "claimLimit": "This is a partial campaign milestone, not a twenty-level reconstruction. Restored definitions await physical review."
+}

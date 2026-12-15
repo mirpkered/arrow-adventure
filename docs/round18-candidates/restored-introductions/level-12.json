@@ -1,0 +1,1114 @@
+{
+  "schema": "round18-restored-introduction-candidate-v1",
+  "status": "complete-campaign-validation-and-exact-mechanics-audit-passed; physical-review-pending",
+  "number": 12,
+  "stableId": "first-flight-012",
+  "title": "Into the Void",
+  "construction": "restore exact archived pre-Round-17D composition after later physically rejected sparse rewrite; content version incremented",
+  "priorDefinition": {
+    "id": "first-flight-012",
+    "number": 12,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 2,
+    "chapterId": "first-flight",
+    "title": "Into the Void",
+    "difficulty": "easy-medium",
+    "composition": "abstract",
+    "designNote": "Round 17D manual-hybrid study: a hand-authored absorption backbone was designed against a reserved black-hole position, then short independent routes were packed around its local clearances and reviewed as a shared composition.",
+    "mechanicIntroduction": "Arrows that reach a black hole head-first are absorbed. Clear the nearby route, then send an arrow into the void.",
+    "authoringSeed": 1721201,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 7
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 12,
+      "width": 7,
+      "height": 7,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "h12-backbone-a",
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "h12-02",
+          "path": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "h12-03",
+          "path": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "h12-04",
+          "path": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "h12-05",
+          "path": [
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "h12-06",
+          "path": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "h12-07",
+          "path": [
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "h12-08",
+          "path": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "h12-09",
+          "path": [
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 6
+            }
+          ]
+        }
+      ]
+    },
+    "devices": [
+      {
+        "id": "void-17d",
+        "kind": "hole",
+        "at": {
+          "x": 3,
+          "y": 0
+        }
+      }
+    ],
+    "mechanicWitness": [
+      "h12-03",
+      "h12-04",
+      "h12-05",
+      "h12-06",
+      "h12-09",
+      "h12-07",
+      "h12-08",
+      "h12-backbone-a",
+      "h12-02"
+    ]
+  },
+  "definition": {
+    "id": "first-flight-012",
+    "number": 12,
+    "catalogVersion": "first-flight-r4-large-grid",
+    "contentVersion": 3,
+    "chapterId": "first-flight",
+    "title": "Into the Void",
+    "difficulty": "easy-medium",
+    "composition": "abstract",
+    "designNote": "Round 18 controlled-diagonal correction: the sparse Round 17D composition was rejected in physical review, so the archived pre-17D compact orthogonal weave is restored as the stronger playable candidate. This is a historical geometry restoration, not a claim of fresh manual composition; its zero diagonal sections reflect the routes as authored.",
+    "mechanicIntroduction": "Arrows that reach a black hole head-first are absorbed. Clear the nearby route, then send an arrow into the void.",
+    "authoringSeed": 16012,
+    "footprint": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 7
+        }
+      ]
+    ],
+    "puzzle": {
+      "number": 12,
+      "width": 7,
+      "height": 7,
+      "grid": {
+        "spacing": 1,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "pathOffset": 0,
+        "includeOuterBoundary": true
+      },
+      "arrows": [
+        {
+          "id": "r12-01",
+          "path": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "r12-02",
+          "path": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "r12-03",
+          "path": [
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            }
+          ]
+        },
+        {
+          "id": "r12-04",
+          "path": [
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "r12-05",
+          "path": [
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "r12-06",
+          "path": [
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "r12-07",
+          "path": [
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "r12-08",
+          "path": [
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "r12-09",
+          "path": [
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "r12-10",
+          "path": [
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ]
+        }
+      ]
+    },
+    "devices": [
+      {
+        "id": "void-1",
+        "kind": "hole",
+        "at": {
+          "x": 3,
+          "y": 0
+        }
+      }
+    ],
+    "mechanicWitness": [
+      "r12-02",
+      "r12-03",
+      "r12-01",
+      "r12-04",
+      "r12-05",
+      "r12-07",
+      "r12-08",
+      "r12-09",
+      "r12-06",
+      "r12-10"
+    ]
+  },
+  "geometryFingerprint": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+  "catalogContentFingerprint": "be9d36e97fe4010571b8ffa0bc13c1bb7bfaa78c5d7f0f1c1e2f853ed986799e",
+  "proof": {
+    "method": "exact reachable-state enumeration",
+    "exact": true,
+    "states": 68,
+    "transitions": 161,
+    "initialActions": 2,
+    "deadlocks": [],
+    "terminalStates": 1,
+    "witness": [
+      "r12-02: exit",
+      "r12-03: absorbed",
+      "r12-01: absorbed",
+      "r12-04: exit",
+      "r12-05: exit",
+      "r12-07: exit",
+      "r12-08: exit",
+      "r12-09: exit",
+      "r12-06: exit",
+      "r12-10: exit"
+    ],
+    "simulatorReplay": [
+      {
+        "arrowId": "r12-02",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-03",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-01",
+        "outcome": "absorbed",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-04",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-05",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-07",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-08",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-09",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-06",
+        "outcome": "exit",
+        "portals": []
+      },
+      {
+        "arrowId": "r12-10",
+        "outcome": "exit",
+        "portals": []
+      }
+    ],
+    "completed": true
+  },
+  "diagnostics": {
+    "diagonalUsage": {
+      "grid": [
+        7,
+        7
+      ],
+      "maximumGridDimension": 7,
+      "allowance": 4,
+      "sectionCount": 0,
+      "arrowsWithDiagonals": 0,
+      "unitSegments": 0,
+      "euclideanLength": 0,
+      "longestSection": 0,
+      "withinAllowance": true,
+      "arrows": [
+        {
+          "arrowId": "r12-01",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-02",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-03",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-04",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-05",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-06",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-07",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-08",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-09",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        },
+        {
+          "arrowId": "r12-10",
+          "sectionCount": 0,
+          "unitSegments": 0,
+          "euclideanLength": 0,
+          "longestSection": 0,
+          "sections": []
+        }
+      ]
+    },
+    "weaveRelationships": {
+      "method": "segment-distance neighbor pairs plus orthogonal U-pocket containment; descriptive only",
+      "contactDistance": 1.05,
+      "uniqueNeighborPairs": 15,
+      "nearSegmentContactCount": 104,
+      "bendAssociatedContactCount": 104,
+      "neighborPairsWithBendContacts": 15,
+      "repeatedNeighborPairs": 9,
+      "orthogonalUPocketCount": 7,
+      "nestedArrowPairs": 0,
+      "geometricNeighborComponents": [
+        [
+          "r12-01",
+          "r12-02",
+          "r12-03",
+          "r12-04",
+          "r12-05",
+          "r12-06",
+          "r12-07",
+          "r12-08",
+          "r12-09",
+          "r12-10"
+        ]
+      ],
+      "isolatedArrowIds": [],
+      "perArrow": {
+        "r12-01": {
+          "uniqueNeighborCount": 1,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-02": {
+          "uniqueNeighborCount": 2,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-03": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-04": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-05": {
+          "uniqueNeighborCount": 5,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-06": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-07": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-08": {
+          "uniqueNeighborCount": 3,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-09": {
+          "uniqueNeighborCount": 4,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        },
+        "r12-10": {
+          "uniqueNeighborCount": 1,
+          "nestedWithinArrowIds": [],
+          "arrowsNestedInside": []
+        }
+      },
+      "pairReports": [
+        {
+          "arrows": [
+            "r12-01",
+            "r12-03"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-02",
+            "r12-05"
+          ],
+          "contactCount": 10,
+          "bendAssociatedContacts": 10,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-02",
+            "r12-07"
+          ],
+          "contactCount": 1,
+          "bendAssociatedContacts": 1,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-03",
+            "r12-04"
+          ],
+          "contactCount": 20,
+          "bendAssociatedContacts": 20,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-03",
+            "r12-08"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-04",
+            "r12-05"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-04",
+            "r12-06"
+          ],
+          "contactCount": 9,
+          "bendAssociatedContacts": 9,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-04",
+            "r12-08"
+          ],
+          "contactCount": 5,
+          "bendAssociatedContacts": 5,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-05",
+            "r12-06"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-05",
+            "r12-07"
+          ],
+          "contactCount": 10,
+          "bendAssociatedContacts": 10,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-05",
+            "r12-09"
+          ],
+          "contactCount": 2,
+          "bendAssociatedContacts": 2,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-06",
+            "r12-09"
+          ],
+          "contactCount": 3,
+          "bendAssociatedContacts": 3,
+          "repeatedAtSeparateLocations": false
+        },
+        {
+          "arrows": [
+            "r12-07",
+            "r12-09"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-07",
+            "r12-10"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": true
+        },
+        {
+          "arrows": [
+            "r12-08",
+            "r12-09"
+          ],
+          "contactCount": 8,
+          "bendAssociatedContacts": 8,
+          "repeatedAtSeparateLocations": true
+        }
+      ],
+      "concavePockets": [
+        {
+          "arrowId": "r12-02",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 0,
+            "maxX": 1,
+            "minY": 1,
+            "maxY": 2
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-04",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 5,
+            "maxX": 6,
+            "minY": 3,
+            "maxY": 4
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-05",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 1,
+            "maxX": 2,
+            "minY": 3,
+            "maxY": 4
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-06",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 3,
+            "maxX": 4,
+            "minY": 3,
+            "maxY": 4
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-08",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 6,
+            "maxX": 7,
+            "minY": 5,
+            "maxY": 6
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-08",
+          "orientation": "vertical",
+          "bounds": {
+            "minX": 5,
+            "maxX": 6,
+            "minY": 5,
+            "maxY": 6
+          },
+          "nestedArrowIds": []
+        },
+        {
+          "arrowId": "r12-09",
+          "orientation": "horizontal",
+          "bounds": {
+            "minX": 3,
+            "maxX": 4,
+            "minY": 5,
+            "maxY": 6
+          },
+          "nestedArrowIds": []
+        }
+      ],
+      "limitations": [
+        "Proximity does not prove that two routes visually weave around each other.",
+        "U-pocket containment detects only simple orthogonal three-sided pockets, not every hook or winding enclosure.",
+        "No aggregate score is interpreted as human enjoyment or design acceptance."
+      ]
+    }
+  },
+  "approvalStatus": "new active definition awaits physical review; archived historical layout itself was not represented as Round 18 approval"
+}

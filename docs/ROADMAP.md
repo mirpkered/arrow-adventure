@@ -71,3 +71,7 @@ Round 10 established the true-grid foundation; Round 11 refined compactness and 
 # Round 17C update
 
 Round 17C's modest refinements to Levels 8–10 and Level 17 portal placement are complete, mathematically validated, and pending incremental physical review. Levels 1–4, 11–16, and 18–20 were reviewed; the existing definitions were retained where tested alternatives were weaker or failed complete proof. The twenty-level campaign is therefore not fully reconstructed. Level 11 and combined-mechanic levels 18–20 remain the largest authoring challenges. Detailed status and the candidate decisions are in [Round 17C](ROUND_17C_DEAD_SPACE_RECONCILIATION.md).
+
+## Round 18 status
+
+The Round 18 release restores the more compact archived layouts for Levels 12, 14, and 16 after the Round 17D versions were physically rejected as sparse. They use no diagonal sections and pass fresh exact reachable-state checks; new iPhone review remains outstanding. The controlled-diagonal and weave diagnostics are available offline. This is a partial correction, not the campaign-wide reconstruction target: fresh compositions for Levels 12–16 and reconstructions for Levels 11 and 17–20 remain open. Preserve the existing approved levels until a stronger fully validated candidate is available. See [Round 18](ROUND_18_CAMPAIGN_REBUILD.md).

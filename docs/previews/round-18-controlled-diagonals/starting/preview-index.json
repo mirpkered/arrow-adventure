@@ -1,0 +1,191 @@
+{
+  "baselineSha": "e4e076788f7de22e8ddab2aa44a40d3e45ad17cc",
+  "campaignLevels": 20,
+  "revisedLevels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "contentVersion": 2,
+      "arrows": 5
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "contentVersion": 2,
+      "arrows": 8
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "contentVersion": 3,
+      "arrows": 10
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "contentVersion": 2,
+      "arrows": 12
+    },
+    {
+      "number": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "contentVersion": 3,
+      "arrows": 14
+    },
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "contentVersion": 3,
+      "arrows": 19
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "contentVersion": 4,
+      "arrows": 23
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "contentVersion": 5,
+      "arrows": 34
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "contentVersion": 5,
+      "arrows": 41
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "contentVersion": 4,
+      "arrows": 41
+    },
+    {
+      "number": 11,
+      "id": "first-flight-011",
+      "title": "The Labyrinth",
+      "contentVersion": 1,
+      "arrows": 75
+    },
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "contentVersion": 2,
+      "arrows": 9
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "contentVersion": 1,
+      "arrows": 20
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "contentVersion": 2,
+      "arrows": 8
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "contentVersion": 1,
+      "arrows": 30
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "contentVersion": 2,
+      "arrows": 8
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "contentVersion": 2,
+      "arrows": 30
+    },
+    {
+      "number": 18,
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "contentVersion": 1,
+      "arrows": 40
+    },
+    {
+      "number": 19,
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "contentVersion": 1,
+      "arrows": 50
+    },
+    {
+      "number": 20,
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "contentVersion": 2,
+      "arrows": 70
+    }
+  ],
+  "staticPreviews": [
+    "docs/previews/round-18-controlled-diagonals/starting/campaign-before-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/campaign-current-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/revised-levels-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-01-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-01-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-02-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-02-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-03-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-03-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-04-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-04-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-05-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-05-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-06-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-06-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-07-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-07-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-08-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-08-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-09-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-09-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-10-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-10-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-11-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-11-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-12-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-12-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-13-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-13-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-14-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-14-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-15-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-15-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-16-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-16-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-17-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-17-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-18-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-18-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-19-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-19-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-20-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/starting/level-20-current-phone-390x844.svg"
+  ]
+}

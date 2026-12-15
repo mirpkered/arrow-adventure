@@ -1,0 +1,12 @@
+{
+  "number": 14,
+  "attempts": [
+    {
+      "seed": 181401,
+      "outcome": "complete-proof-campaign-gate-passed",
+      "geometryFingerprint": "ff2110f15f6b70759cddf6a7eefeb3f6c8d1a14e0f50f65ca020c8d5ba8403a7",
+      "arrows": 10,
+      "elapsedMs": 31531.39
+    }
+  ]
+}

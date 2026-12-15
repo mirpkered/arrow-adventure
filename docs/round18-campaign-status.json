@@ -1,0 +1,637 @@
+{
+  "compatibility": {
+    "campaignCount": 20,
+    "stableIdsPreserved": true,
+    "changedLevels": [
+      {
+        "number": 12,
+        "id": "first-flight-012"
+      },
+      {
+        "number": 14,
+        "id": "first-flight-014"
+      },
+      {
+        "number": 16,
+        "id": "first-flight-016"
+      }
+    ],
+    "approvedLevels5Through10Unchanged": true,
+    "mechanicsLabCount": 10,
+    "mechanicsLabFingerprintUnchanged": true,
+    "designLabCount": 6,
+    "designLabFingerprintUnchanged": true,
+    "saveSchemaVersion": 5
+  },
+  "levels": [
+    {
+      "number": 1,
+      "id": "first-flight-001",
+      "title": "First Steps",
+      "contentVersion": 2,
+      "grid": [
+        5,
+        5
+      ],
+      "arrowCount": 5,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "37cbe680ff4584bb62ce00e0b339cccfcba84b684e2067e9c785f9cc3f2d9faa",
+        "catalogContent": "ecf01eceb6e93fc5dfbc90c11f9c0fd7c571711c73fd4f3617c9462117603fe2"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 2
+    },
+    {
+      "number": 2,
+      "id": "first-flight-002",
+      "title": "Close Quarters",
+      "contentVersion": 2,
+      "grid": [
+        6,
+        6
+      ],
+      "arrowCount": 8,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "9d1363d47f6ab4fe8f3ac389037123f94491934739fe5c23af31bbcad6b0515e",
+        "catalogContent": "798fa1f333d20f63013465680e6c78bcbd0538929114231584dd8d33e6a3259b"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 2
+    },
+    {
+      "number": 3,
+      "id": "first-flight-003",
+      "title": "Winding Paths",
+      "contentVersion": 3,
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "fbdf1b1a9a9d0c4bf770fa3c4d998ebdcc82524a2290588b4f45375963361dd1",
+        "catalogContent": "e540c7cf343eaf1db13a6241b04fc9f8367b6ad682f1ece43ff086d26cdfc910"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 4,
+      "id": "first-flight-004",
+      "title": "The Weave",
+      "contentVersion": 2,
+      "grid": [
+        7,
+        8
+      ],
+      "arrowCount": 12,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "80ecd915ed11398c641c227aa20ccab6a72d633a3cfa0d6cc45af5fda796a66d",
+        "catalogContent": "b79a8cb12ad4a27d54a84eccfc9e1b0817f1207a3ec68daf02b8c7266b724d1a"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 5,
+      "id": "first-flight-005",
+      "title": "First Challenge",
+      "contentVersion": 3,
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 14,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "feb9d145cfe08f0727d658e237bf1967c01f08f5d550c9038e91d14ab86d911d",
+        "catalogContent": "d12bb33569c90801561e4df10db93a62cb42e8abd3fb0db9a8ab221bc7907f14"
+      },
+      "diagonalSections": 23,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 6,
+      "id": "first-flight-006",
+      "title": "Larger Weave",
+      "contentVersion": 3,
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 19,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "3c9d31aacd0655d56ab83ecdd8a81e7b123c762650b8f85bfc691be1f95f26c6",
+        "catalogContent": "2cec8bb89c2e15c1e1b4cb8bf6ed83339da7d36e5a520a98b5fbf787fbd766d8"
+      },
+      "diagonalSections": 21,
+      "diagonalAllowance": 8
+    },
+    {
+      "number": 7,
+      "id": "first-flight-007",
+      "title": "The Deep Weave",
+      "contentVersion": 4,
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 23,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "44f7b5a85a4d99d1ce148fcff0ca9c633c23514016cf45c920213269bdb16d07",
+        "catalogContent": "7e07c53ccb48d8f0e53e941ba01a012fe9c4218dfc2807a5fa3f3a4b029cc750"
+      },
+      "diagonalSections": 39,
+      "diagonalAllowance": 8
+    },
+    {
+      "number": 8,
+      "id": "first-flight-008",
+      "title": "Grand Weave",
+      "contentVersion": 5,
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 34,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "ede02d056c4a03569d6de3bb453ef11805d6acfc9b86f2d37856173eb4ab5c7d",
+        "catalogContent": "c1fc78ec8b0cb9a7a922805e705f9b8aa23f1f38f985e332221464e0caf940b4"
+      },
+      "diagonalSections": 59,
+      "diagonalAllowance": 12
+    },
+    {
+      "number": 9,
+      "id": "first-flight-009",
+      "title": "The Vast Weave",
+      "contentVersion": 5,
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 41,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "0e290edee0c2800c27bcc333023fa79fadd1190721b17358f1b5655d38e46017",
+        "catalogContent": "5bc54d6e0300f9fb01a19dbe18769852f8ac319661b84207e33f49a5026af597"
+      },
+      "diagonalSections": 66,
+      "diagonalAllowance": 12
+    },
+    {
+      "number": 10,
+      "id": "first-flight-010",
+      "title": "The Great Tangle",
+      "contentVersion": 4,
+      "grid": [
+        18,
+        18
+      ],
+      "arrowCount": 41,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "ba8800501a3d441642813d3fc46fdaafea2a77973689a57594ff99455ee42013",
+        "catalogContent": "f6a4962f5288bb1644d7795899a1e97cda142a2e08b3b8e4f4555b04fc9e0caf"
+      },
+      "diagonalSections": 92,
+      "diagonalAllowance": 16
+    },
+    {
+      "number": 11,
+      "id": "first-flight-011",
+      "title": "The Labyrinth",
+      "contentVersion": 1,
+      "grid": [
+        20,
+        20
+      ],
+      "arrowCount": 75,
+      "mechanics": [],
+      "proofMethod": "complete static blocker-DAG",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036",
+        "catalogContent": "267aa5634d347293f87d670f0f24b95d2c5b7f6bca5c9e7b704560aef6fb1200"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 16
+    },
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "contentVersion": 3,
+      "grid": [
+        7,
+        7
+      ],
+      "arrowCount": 10,
+      "mechanics": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      ],
+      "proofMethod": "exact reachable-state enumeration",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "203e0666acbbf2752f6503e79f87031a0be3e2e4c49384c5bc5d0a88a5bd975f",
+        "catalogContent": "be9d36e97fe4010571b8ffa0bc13c1bb7bfaa78c5d7f0f1c1e2f853ed986799e"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 13,
+      "id": "first-flight-013",
+      "title": "The Hungry Weave",
+      "contentVersion": 1,
+      "grid": [
+        10,
+        10
+      ],
+      "arrowCount": 20,
+      "mechanics": [
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 4
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 10,
+            "y": 1
+          }
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "2613cd5f884da1cf15bc6b22bacbca5df482e9171279f43225bbece9d25b9d85",
+        "catalogContent": "f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 8
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "contentVersion": 3,
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "mechanics": [
+        {
+          "id": "count-3",
+          "kind": "countdown",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "initialCount": 3
+        }
+      ],
+      "proofMethod": "exact reachable-state enumeration",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "287c72d4846934a6908c73b4eca12e4825205035b4a54f49f8f3be2bf66a4891",
+        "catalogContent": "b6f504ae5fdda0bebb565679696a987432ba5184cba0993e573646219758ba32"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 15,
+      "id": "first-flight-015",
+      "title": "Locked Paths",
+      "contentVersion": 1,
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "mechanics": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 0
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-12",
+          "kind": "countdown",
+          "at": {
+            "x": 11,
+            "y": 1
+          },
+          "initialCount": 12
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "0452567708fe593f4574ed1919612f9d82ac434fa86827ccd804c26ed79efd3f",
+        "catalogContent": "a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 8
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "contentVersion": 3,
+      "grid": [
+        8,
+        8
+      ],
+      "arrowCount": 12,
+      "mechanics": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "partner": "P"
+        }
+      ],
+      "proofMethod": "exact reachable-state enumeration",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "e9073376e9564b0f3bf6eab9f0e3a1f1026a223d2d71d265e6a4f1724b427493",
+        "catalogContent": "4dfa199725c7071a311fccdb24c7afe03087f8388b6ed69bd58ca9823b943839"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 4
+    },
+    {
+      "number": 17,
+      "id": "first-flight-017",
+      "title": "Crossroads",
+      "contentVersion": 2,
+      "grid": [
+        12,
+        12
+      ],
+      "arrowCount": 30,
+      "mechanics": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 12
+          },
+          "partner": "P"
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "e68c9e8c7fb1a0a0d5f21f2bef021fd3e58c2ad70906fbbc5df3f73b33548433",
+        "catalogContent": "7b388dbe5aa626c6310bd9c360117be14cfa6bb55d373e64a5be74cceafc3ba2"
+      },
+      "diagonalSections": 1,
+      "diagonalAllowance": 8
+    },
+    {
+      "number": 18,
+      "id": "first-flight-018",
+      "title": "The Gathering",
+      "contentVersion": 1,
+      "grid": [
+        14,
+        14
+      ],
+      "arrowCount": 40,
+      "mechanics": [
+        {
+          "id": "count-5",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "initialCount": 5
+        },
+        {
+          "id": "count-20",
+          "kind": "countdown",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "initialCount": 20
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        {
+          "id": "void-2",
+          "kind": "hole",
+          "at": {
+            "x": 2,
+            "y": 7
+          }
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "e0a6b5976d9b0d6efa586f308cafcd9132d4a5d9b367725bafe0a94b2728f933",
+        "catalogContent": "80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 12
+    },
+    {
+      "number": 19,
+      "id": "first-flight-019",
+      "title": "Through the Void",
+      "contentVersion": 1,
+      "grid": [
+        16,
+        16
+      ],
+      "arrowCount": 50,
+      "mechanics": [
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 12
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 16,
+            "y": 13
+          },
+          "partner": "P"
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 16,
+            "y": 14
+          }
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "6f00f3e8770a16ed4a0b59bf5de41d5ee6bd361bab62949071e45fa79d6b1336",
+        "catalogContent": "2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f"
+      },
+      "diagonalSections": 0,
+      "diagonalAllowance": 12
+    },
+    {
+      "number": 20,
+      "id": "first-flight-020",
+      "title": "The Grand Escape",
+      "contentVersion": 2,
+      "grid": [
+        20,
+        20
+      ],
+      "arrowCount": 70,
+      "mechanics": [
+        {
+          "id": "count-10",
+          "kind": "countdown",
+          "at": {
+            "x": 14,
+            "y": 6
+          },
+          "initialCount": 10
+        },
+        {
+          "id": "count-25",
+          "kind": "countdown",
+          "at": {
+            "x": 13,
+            "y": 6
+          },
+          "initialCount": 25
+        },
+        {
+          "id": "count-50",
+          "kind": "countdown",
+          "at": {
+            "x": 12,
+            "y": 6
+          },
+          "initialCount": 50
+        },
+        {
+          "id": "P",
+          "kind": "portal",
+          "at": {
+            "x": 11,
+            "y": 6
+          },
+          "partner": "Q"
+        },
+        {
+          "id": "Q",
+          "kind": "portal",
+          "at": {
+            "x": 10,
+            "y": 6
+          },
+          "partner": "P"
+        },
+        {
+          "id": "void-1",
+          "kind": "hole",
+          "at": {
+            "x": 8,
+            "y": 6
+          }
+        }
+      ],
+      "proofMethod": "monotonic-mechanics-certificate",
+      "proofComplete": true,
+      "fingerprints": {
+        "geometry": "c2a2915407848a994ff0305ccd16496f342186473828e21c6b8f2df954fe3c51",
+        "catalogContent": "67004360972060b6cc573e59cec946ca57a06af21445006e7b6eb4d0aece4109"
+      },
+      "diagonalSections": 2,
+      "diagonalAllowance": 16
+    }
+  ]
+}

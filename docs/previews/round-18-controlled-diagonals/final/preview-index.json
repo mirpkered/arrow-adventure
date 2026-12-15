@@ -1,0 +1,38 @@
+{
+  "baselineSha": "e4e076788f7de22e8ddab2aa44a40d3e45ad17cc",
+  "campaignLevels": 20,
+  "revisedLevels": [
+    {
+      "number": 12,
+      "id": "first-flight-012",
+      "title": "Into the Void",
+      "contentVersion": 3,
+      "arrows": 10
+    },
+    {
+      "number": 14,
+      "id": "first-flight-014",
+      "title": "Against the Count",
+      "contentVersion": 3,
+      "arrows": 12
+    },
+    {
+      "number": 16,
+      "id": "first-flight-016",
+      "title": "The Other Side",
+      "contentVersion": 3,
+      "arrows": 12
+    }
+  ],
+  "staticPreviews": [
+    "docs/previews/round-18-controlled-diagonals/final/campaign-before-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/final/campaign-current-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/final/revised-levels-contact-sheet.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-12-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-12-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-14-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-14-current-phone-390x844.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-16-current-full.svg",
+    "docs/previews/round-18-controlled-diagonals/final/level-16-current-phone-390x844.svg"
+  ]
+}

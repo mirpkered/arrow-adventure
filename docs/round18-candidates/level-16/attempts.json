@@ -1,0 +1,65 @@
+{
+  "number": 16,
+  "attempts": [
+    {
+      "seed": 181601,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 16070.34
+    },
+    {
+      "seed": 181602,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 12758.08
+    },
+    {
+      "seed": 181603,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 10975.68
+    },
+    {
+      "seed": 181604,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 9020.72
+    },
+    {
+      "seed": 181605,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 9880.7
+    },
+    {
+      "seed": 181606,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 9499.91
+    },
+    {
+      "seed": 181607,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 10160.89
+    },
+    {
+      "seed": 181608,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 8446.85
+    },
+    {
+      "seed": 181609,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 7653.57
+    },
+    {
+      "seed": 181610,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 8297.75
+    },
+    {
+      "seed": 181611,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 8801.01
+    },
+    {
+      "seed": 181612,
+      "outcome": "bounded-orthogonal-pack-failed",
+      "elapsedMs": 9801.65
+    }
+  ]
+}

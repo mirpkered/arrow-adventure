@@ -24,22 +24,22 @@ const firstElevenPuzzleFingerprints = [
   'c0a0d090a1080b538e29fa5eafcf1dab7f8c906c680c34cf0c8bf920abda4036',
 ];
 const level12to20 = [
-  ['first-flight-012', 'Into the Void', 7, 7, 9],
+  ['first-flight-012', 'Into the Void', 7, 7, 10],
   ['first-flight-013', 'The Hungry Weave', 10, 10, 20],
-  ['first-flight-014', 'Against the Count', 8, 8, 8],
+  ['first-flight-014', 'Against the Count', 8, 8, 12],
   ['first-flight-015', 'Locked Paths', 12, 12, 30],
-  ['first-flight-016', 'The Other Side', 8, 8, 8],
+  ['first-flight-016', 'The Other Side', 8, 8, 12],
   ['first-flight-017', 'Crossroads', 12, 12, 30],
   ['first-flight-018', 'The Gathering', 14, 14, 40],
   ['first-flight-019', 'Through the Void', 16, 16, 50],
   ['first-flight-020', 'The Grand Escape', 20, 20, 70],
 ] as const;
 const mechanicContentFingerprints = [
-  'b778ecd1eb3c13996b4cc1fed5864367f367c63c2eb7642345d909cb0cd6383e',
+  'be9d36e97fe4010571b8ffa0bc13c1bb7bfaa78c5d7f0f1c1e2f853ed986799e',
   'f4d68c19e6742512179de23af4118fb6fdaeed761fb463b92e371e545f69948e',
-  '3a07ec6ea18b13cea19ae95e7c72e74cd2c995a2f84c614359defb2cf6ce9e11',
+  'b6f504ae5fdda0bebb565679696a987432ba5184cba0993e573646219758ba32',
   'a123a7d6ad673a29e712113ada6e8fe218978923eed1b674475a5e28304071ba',
-  '308a902193894813f30ebe27bf9ffcb98074c10c894742dd0c0e36d65f692164',
+  '4dfa199725c7071a311fccdb24c7afe03087f8388b6ed69bd58ca9823b943839',
   '7b388dbe5aa626c6310bd9c360117be14cfa6bb55d373e64a5be74cceafc3ba2',
   '80f7dca9fc3a1d7366234eb6f6c537b267d22035f6db12c9be6898e9518ac2f1',
   '2ff6e9a8b645ee7fe4fcb9de9bb79f222e5bbfcbf4ce47e7f828881da1174c4f',
