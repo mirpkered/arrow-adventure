@@ -10,7 +10,7 @@ import { boardGridMarkup } from '../src/app/boardGrid';
 import { measureBoardDensity, measureComposition } from '../src/game/density';
 import { completeLevel, directionName, exitDirection, MOVE_SUBSTEPS, movedPathIsOffBoard, moveArrowDistance, nearestArrowAt, simulateMove, solveLevel, TOUCH_PICK_RADIUS, validateArrow, validateLevel } from '../src/game/rules';
 import { advanceSession, createRun, createSession, loseHeart } from '../src/game/session';
-import { createActionGate } from '../src/game/input';
+import { createActionGate, isTapPointerCompletion } from '../src/game/input';
 import { movementDuration, NORMAL_MOVE_SPEED, RETURN_MOVE_SPEED } from '../src/app/motion';
 import { auditReachableStates } from '../src/game/stateAudit';
 import type { Arrow, Level, Point } from '../src/game/types';
@@ -487,5 +487,14 @@ describe('QA presentation controls and mobile shell', () => {
     expect(gate.accept(1220)).toBe(true);
     gate.reset();
     expect(gate.accept(0)).toBe(true);
+  });
+
+  it('never activates a board arrow for a cancelled pointer, but preserves a stationary single tap', () => {
+    expect(isTapPointerCompletion('pointercancel', 1, false)).toBe(false);
+    expect(isTapPointerCompletion('pointerup', 1, false)).toBe(true);
+    expect(isTapPointerCompletion('pointerup', 2, false)).toBe(false);
+    expect(isTapPointerCompletion('pointerup', 1, true)).toBe(false);
+    expect(appSource).toContain("app.addEventListener('pointercancel', handleBoardPointerUp)");
+    expect(appSource).toContain('isTapPointerCompletion(event.type, activePointers.size, pointerMoved)');
   });
 });

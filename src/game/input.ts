@@ -10,3 +10,8 @@ export function createActionGate(cooldownMs = 220): { accept: (now: number) => b
     reset() { nextActionAt = 0; },
   };
 }
+
+/** A cancelled pointer sequence is never an activation, even when it did not move. */
+export function isTapPointerCompletion(eventType: string, activePointerCount: number, pointerMoved: boolean): boolean {
+  return eventType === 'pointerup' && activePointerCount === 1 && !pointerMoved;
+}

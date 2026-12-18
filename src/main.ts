@@ -1,6 +1,6 @@
 import { CURATED_LEVELS, getCuratedLevel, getNextCuratedLevel } from './game/catalog';
 import { completeLevel, directionName, exitDirection, moveArrowDistance, nearestArrowAt, simulateMove, solveLevel } from './game/rules';
-import { createActionGate } from './game/input';
+import { createActionGate, isTapPointerCompletion } from './game/input';
 import { advanceSession, createRun, loseHeart, shouldPersistProgress, type PrototypeSession } from './game/session';
 import { ARROW_STROKE_WIDTH, PATH_POINT_OFFSET, arrowHeadTriangle, toBoardPoint, toPathPoint } from './game/geometry';
 import { GameAudio } from './app/audio';
@@ -626,7 +626,7 @@ function handleBoardPointerMove(event: PointerEvent): void {
 function handleBoardPointerUp(event: PointerEvent): void {
   if (!activePointers.has(event.pointerId)) return;
   const board = (event.target as Element).closest<SVGSVGElement>('.board') ?? app.querySelector<SVGSVGElement>('.board');
-  const isTap = activePointers.size === 1 && !pointerMoved;
+  const isTap = isTapPointerCompletion(event.type, activePointers.size, pointerMoved);
   activePointers.delete(event.pointerId);
   if (isTap && board && screen === 'game' && !busy) {
     const point = eventBoardPoint(event, board);
