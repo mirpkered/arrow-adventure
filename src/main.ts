@@ -24,6 +24,7 @@ const QA_MODE = import.meta.env.DEV || import.meta.env.VITE_QA_MODE === 'true';
 const PRELAUNCH_LEVEL_SELECT = import.meta.env.VITE_ENABLE_PRELAUNCH_LEVEL_SELECT === 'true';
 const MECHANICS_LAB = PRELAUNCH_LEVEL_SELECT && import.meta.env.VITE_ENABLE_MECHANICS_LAB === 'true';
 const DESIGN_LAB = PRELAUNCH_LEVEL_SELECT && import.meta.env.VITE_ENABLE_DESIGN_LAB === 'true';
+const CONSTRUCTION_LAB = PRELAUNCH_LEVEL_SELECT && import.meta.env.VITE_ENABLE_CONSTRUCTION_LAB === 'true';
 let labSettingsResume: (() => void) | undefined;
 const BASE = import.meta.env.BASE_URL;
 const storageKeys = storageKeysFor(import.meta.env.VITE_QA_MODE === 'true' ? 'qa' : 'production');
@@ -709,6 +710,7 @@ function renderLevelSelection(): void {
   const launchers: string[] = [];
   if (MECHANICS_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="mechanics-lab"><span><strong>Mechanics Lab</strong><small>Test approved gameplay mechanics</small></span><span aria-hidden="true">›</span></button>');
   if (DESIGN_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="design-lab"><span><strong>Design Lab</strong><small>Play independent-route experiments</small></span><span aria-hidden="true">›</span></button>');
+  if (CONSTRUCTION_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="construction-lab"><span><strong>Construction Lab</strong><small>Play five manual weave prototypes</small></span><span aria-hidden="true">›</span></button>');
   const labSectionMarkup = launchers.length ? `<section class="level-select-section"><h2>Testing Labs</h2><div class="level-select-labs">${launchers.join('')}</div></section>` : '';
   const markup = renderLevelSelect(CURATED_LEVELS, completedIds, PRELAUNCH_LEVEL_SELECT, labSectionMarkup);
   if (!markup) { screen = 'title'; renderTitle(); return; }
@@ -860,6 +862,13 @@ app.addEventListener('click', (event) => {
     void import('./game/designLab/ui').then(({ mountDesignLab }) => {
       if (screen !== 'level-select' || !app.querySelector('[data-action="design-lab"]')) return;
       mountDesignLab(app, renderLevelSelection, effect => audio.play(effect), resume => { labSettingsResume = resume; openSettings(); });
+    });
+    return;
+  }
+  if (action === 'construction-lab' && CONSTRUCTION_LAB && screen === 'level-select') {
+    void import('./game/constructionLab/ui').then(({ mountConstructionLab }) => {
+      if (screen !== 'level-select' || !app.querySelector('[data-action="construction-lab"]')) return;
+      mountConstructionLab(app, renderLevelSelection, effect => audio.play(effect), resume => { labSettingsResume = resume; openSettings(); });
     });
     return;
   }

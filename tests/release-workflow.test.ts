@@ -10,6 +10,7 @@ const productionDeployVerifier = read('../scripts/verify-production-deployment.m
 const productionStamp = read('../scripts/stamp-production-build.mjs');
 const levelSelectBuildVerifier = read('../scripts/verify-prelaunch-level-select.mjs');
 const designLabBuildVerifier = read('../scripts/verify-design-lab-build.mjs');
+const constructionLabBuildVerifier = read('../scripts/verify-construction-lab-build.mjs');
 
 describe('production-only release pipeline', () => {
   it('tests, typechecks, builds, and deploys the exact main revision without consulting QA', () => {
@@ -24,10 +25,15 @@ describe('production-only release pipeline', () => {
     expect(pagesWorkflow.match(/VITE_ENABLE_DESIGN_LAB:/g)?.length).toBeGreaterThanOrEqual(4);
     expect(pagesWorkflow).toContain("VITE_ENABLE_DESIGN_LAB: 'true'");
     expect(pagesWorkflow).toContain("VITE_ENABLE_DESIGN_LAB: 'false'");
+    expect(pagesWorkflow).toContain("VITE_ENABLE_CONSTRUCTION_LAB: 'false'");
+    expect(pagesWorkflow).toContain("VITE_ENABLE_CONSTRUCTION_LAB: 'true'");
     expect(pagesWorkflow).toMatch(/name: Build with labs requested[\s\S]*?env:\s+VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'\s+VITE_ENABLE_MECHANICS_LAB: 'true'\s+VITE_ENABLE_DESIGN_LAB: 'true'/);
     expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist-labs-without-selector disabled');
     expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist enabled');
     expect(pagesWorkflow).toContain('verify-design-lab-build.mjs dist-prelaunch-disabled disabled');
+    expect(pagesWorkflow).toContain('verify-construction-lab-build.mjs dist-prelaunch-disabled disabled');
+    expect(pagesWorkflow).toContain('verify-construction-lab-build.mjs dist enabled');
+    expect(pagesWorkflow).toContain('dist-selector-without-construction-lab');
     expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled');
     expect(pagesWorkflow).toContain('verify-prelaunch-level-select.mjs dist enabled');
     expect(levelSelectBuildVerifier).toContain('Public-launch build');
@@ -77,5 +83,12 @@ describe('production-only release pipeline', () => {
     expect(designLabBuildVerifier).toContain('design-nested-tangle-001');
     expect(designLabBuildVerifier).toContain('design-ultimate-knot-001');
     expect(designLabBuildVerifier).toContain("content.includes('data-action=\"design-lab\"')");
+  });
+
+  it('keeps Construction Lab independently flag-gated and out of public-launch builds', () => {
+    expect(constructionLabBuildVerifier).toContain('construction-compact-tangle');
+    expect(constructionLabBuildVerifier).toContain('construction-large-tangle');
+    expect(constructionLabBuildVerifier).toContain('data-action="construction-lab"');
+    expect(pagesWorkflow).toContain('verify-construction-lab-build.mjs dist-labs-without-selector disabled');
   });
 });

@@ -47,6 +47,7 @@ jobs:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'
           VITE_ENABLE_MECHANICS_LAB: 'false'
           VITE_ENABLE_DESIGN_LAB: 'false'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'false'
         run: npm run build -- --base=/arrow-adventure/ --outDir dist-prelaunch-disabled
 
       - name: Confirm public-launch variant has no Level Select flow
@@ -54,6 +55,7 @@ jobs:
           node scripts/verify-prelaunch-level-select.mjs dist-prelaunch-disabled disabled
           node scripts/verify-mechanics-lab-build.mjs dist-prelaunch-disabled disabled
           node scripts/verify-design-lab-build.mjs dist-prelaunch-disabled disabled
+          node scripts/verify-construction-lab-build.mjs dist-prelaunch-disabled disabled
           node scripts/verify-campaign-mechanics-build.mjs dist-prelaunch-disabled
 
       - name: Build the prelaunch production Pages path
@@ -61,6 +63,7 @@ jobs:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
           VITE_ENABLE_MECHANICS_LAB: 'true'
           VITE_ENABLE_DESIGN_LAB: 'true'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'true'
         run: npm run build -- --base=/arrow-adventure/
 
       - name: Confirm prelaunch production includes Level Select
@@ -69,12 +72,14 @@ jobs:
           node scripts/verify-campaign-mechanics-build.mjs dist
           node scripts/verify-mechanics-lab-build.mjs dist enabled
           node scripts/verify-design-lab-build.mjs dist enabled
+          node scripts/verify-construction-lab-build.mjs dist enabled
 
       - name: Build the prelaunch selector without Mechanics Lab
         env:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
           VITE_ENABLE_MECHANICS_LAB: 'false'
           VITE_ENABLE_DESIGN_LAB: 'true'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'true'
         run: npm run build -- --base=/arrow-adventure/ --outDir dist-selector-without-lab
 
       - name: Confirm Mechanics Lab can be disabled independently
@@ -82,6 +87,7 @@ jobs:
           node scripts/verify-prelaunch-level-select.mjs dist-selector-without-lab enabled
           node scripts/verify-mechanics-lab-build.mjs dist-selector-without-lab disabled
           node scripts/verify-design-lab-build.mjs dist-selector-without-lab enabled
+          node scripts/verify-construction-lab-build.mjs dist-selector-without-lab enabled
           node scripts/verify-campaign-mechanics-build.mjs dist-selector-without-lab
 
       - name: Build the prelaunch selector without Design Lab
@@ -89,6 +95,7 @@ jobs:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
           VITE_ENABLE_MECHANICS_LAB: 'true'
           VITE_ENABLE_DESIGN_LAB: 'false'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'true'
         run: npm run build -- --base=/arrow-adventure/ --outDir dist-selector-without-design-lab
 
       - name: Confirm Design Lab can be disabled independently
@@ -96,13 +103,31 @@ jobs:
           node scripts/verify-prelaunch-level-select.mjs dist-selector-without-design-lab enabled
           node scripts/verify-mechanics-lab-build.mjs dist-selector-without-design-lab enabled
           node scripts/verify-design-lab-build.mjs dist-selector-without-design-lab disabled
+          node scripts/verify-construction-lab-build.mjs dist-selector-without-design-lab enabled
           node scripts/verify-campaign-mechanics-build.mjs dist-selector-without-design-lab
+
+      - name: Build the selector without Construction Lab
+        env:
+          VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'true'
+          VITE_ENABLE_MECHANICS_LAB: 'true'
+          VITE_ENABLE_DESIGN_LAB: 'true'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'false'
+        run: npm run build -- --base=/arrow-adventure/ --outDir dist-selector-without-construction-lab
+
+      - name: Confirm Construction Lab can be disabled independently
+        run: |
+          node scripts/verify-prelaunch-level-select.mjs dist-selector-without-construction-lab enabled
+          node scripts/verify-mechanics-lab-build.mjs dist-selector-without-construction-lab enabled
+          node scripts/verify-design-lab-build.mjs dist-selector-without-construction-lab enabled
+          node scripts/verify-construction-lab-build.mjs dist-selector-without-construction-lab disabled
+          node scripts/verify-campaign-mechanics-build.mjs dist-selector-without-construction-lab
 
       - name: Build with labs requested while Level Select is disabled
         env:
           VITE_ENABLE_PRELAUNCH_LEVEL_SELECT: 'false'
           VITE_ENABLE_MECHANICS_LAB: 'true'
           VITE_ENABLE_DESIGN_LAB: 'true'
+          VITE_ENABLE_CONSTRUCTION_LAB: 'true'
         run: npm run build -- --base=/arrow-adventure/ --outDir dist-labs-without-selector
 
       - name: Confirm Level Select disables both lab routes
@@ -110,6 +135,7 @@ jobs:
           node scripts/verify-prelaunch-level-select.mjs dist-labs-without-selector disabled
           node scripts/verify-mechanics-lab-build.mjs dist-labs-without-selector disabled
           node scripts/verify-design-lab-build.mjs dist-labs-without-selector disabled
+          node scripts/verify-construction-lab-build.mjs dist-labs-without-selector disabled
           node scripts/verify-campaign-mechanics-build.mjs dist-labs-without-selector
 
       - name: Verify production artifact and exclude QA tools
@@ -117,6 +143,7 @@ jobs:
           node scripts/verify-production-build.mjs dist
           node scripts/verify-mechanics-lab-build.mjs dist enabled
           node scripts/verify-design-lab-build.mjs dist enabled
+          node scripts/verify-construction-lab-build.mjs dist enabled
 
       - name: Stamp production source revision
         env:
