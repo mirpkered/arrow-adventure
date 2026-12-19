@@ -10,7 +10,7 @@ export function mountConstructionLab(
 ): () => void {
   return mountExperimentLab(host, {
     title: 'Construction Lab',
-    intro: 'Play five hand-built ordinary-arrow tangles. These fresh runs stay separate from campaign progress.',
+    intro: 'Play hand-built ordinary-arrow tangles. These fresh runs stay separate from campaign progress.',
     levels: CONSTRUCTION_LEVELS,
     groups: CONSTRUCTION_GROUPS,
     completeTitle: 'Tangle cleared',

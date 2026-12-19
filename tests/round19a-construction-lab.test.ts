@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import content from '../src/game/constructionLab/content.json';
 import { auditBlockerGraph, auditReachableStates } from '../src/game/stateAudit';
-import { simulateMove, validateLevel } from '../src/game/rules';
+import { buildExitBlockers, simulateMove, validateLevel } from '../src/game/rules';
 import type { LabLevel } from '../src/game/mechanicsLab/types';
 import { initialLabState } from '../src/game/mechanicsLab/types';
 import { simulateLabMove, transitionLab } from '../src/game/mechanicsLab/engine';
@@ -13,6 +13,7 @@ const expected = [
   ['Mixed Tangle', 8, 8, 8, 4],
   ['Deep Weave', 12, 12, 9, 8],
   ['Large Tangle', 16, 16, 12, 12],
+  ['Cross Stitch', 12, 12, 9, 5],
 ] as const;
 
 function diagonalSections(entry: LabLevel): number {
@@ -31,7 +32,7 @@ function diagonalSections(entry: LabLevel): number {
 }
 
 describe('Round 19A manual construction prototypes', () => {
-  it('publishes the five intended prototype sizes and stays within diagonal ceilings', () => {
+  it('publishes the intended prototype sizes and stays within diagonal ceilings', () => {
     expect(prototypes.map(({ title, puzzle, diagonalCeiling }) => [title, puzzle.width, puzzle.height, puzzle.arrows.length, diagonalCeiling])).toEqual(expected);
     for (const entry of prototypes) {
       expect(entry.devices).toEqual([]);
@@ -42,6 +43,18 @@ describe('Round 19A manual construction prototypes', () => {
         expect(Number.isInteger(point.y)).toBe(true);
       }
     }
+  });
+
+  it('makes the two sides of Cross Stitch depend on one another without a deadlock', () => {
+    const board = prototypes.find(item => item.id === 'construction-cross-stitch')!.puzzle;
+    const blockers = buildExitBlockers(board);
+    expect(blockers.get('cs-east-thread')).toContain('cs-north-thread');
+    expect(blockers.get('cs-north-thread')).toContain('cs-west-thread');
+    expect(blockers.get('cs-west-thread')).toContain('cs-south-thread');
+    const exact = auditReachableStates(board);
+    expect(exact.initialLegalMoves).toEqual(['cs-southwest-thread', 'cs-south-thread']);
+    expect(exact.reachableStates).toBe(22);
+    expect(exact.deadlocks).toEqual([]);
   });
 
   it('validates each authored board and replays a complete blocker-DAG witness', () => {

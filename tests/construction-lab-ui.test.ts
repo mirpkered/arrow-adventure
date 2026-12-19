@@ -11,7 +11,7 @@ function click(host: HTMLElement, selector: string): void {
   element.click();
 }
 
-it('opens five isolated manual prototypes through the Construction Lab flag', async () => {
+it('opens six isolated manual prototypes through the Construction Lab flag', async () => {
   vi.useFakeTimers();
   vi.resetModules();
   vi.stubEnv('VITE_ENABLE_PRELAUNCH_LEVEL_SELECT', 'true');
@@ -26,13 +26,23 @@ it('opens five isolated manual prototypes through the Construction Lab flag', as
   const host = document.querySelector<HTMLElement>('#app')!;
   click(host, '[data-action="level-select"]');
   click(host, '[data-action="construction-lab"]');
-  await vi.waitFor(() => expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(5));
-  for (const title of ['Compact Tangle', 'Nested Weave', 'Mixed Tangle', 'Deep Weave', 'Large Tangle']) expect(host.textContent).toContain(title);
-  click(host, '[data-lab-id="construction-large-tangle"]');
-  expect(host.querySelector('.lab-board')?.getAttribute('aria-label')).toBe('Large Tangle');
-  expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(12);
+  await vi.waitFor(() => expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(6));
+  for (const title of ['Compact Tangle', 'Nested Weave', 'Mixed Tangle', 'Deep Weave', 'Large Tangle', 'Cross Stitch']) expect(host.textContent).toContain(title);
+  click(host, '[data-lab-id="construction-cross-stitch"]');
+  expect(host.querySelector('.lab-board')?.getAttribute('aria-label')).toBe('Cross Stitch');
+  expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(9);
   expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');
-  click(host, '[data-lab="pause"]');
+  for (const id of ['southwest-thread', 'south-thread', 'west-thread', 'north-thread',
+    'east-thread', 'northeast-fold', 'center-riser', 'east-fold', 'west-filler']) {
+    const arrow = host.querySelector(`[data-lab-arrow="cs-${id}"]`);
+    expect(arrow).not.toBeNull();
+    arrow!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true }));
+    await vi.advanceTimersByTimeAsync(3000);
+    expect(host.querySelector(`[data-lab-arrow="cs-${id}"]`)).toBeNull();
+  }
+  expect(host.querySelector('[role="dialog"]')?.textContent).toContain('Tangle cleared');
+  expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');
+  expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');
   click(host, '[data-lab="exit"]');
   expect(host.textContent).toContain('Adventure Mode');
   expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');

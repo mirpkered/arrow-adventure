@@ -74,6 +74,21 @@ const prototypes = [
       ['lt-east-channel', [[11, 7], [12, 7]]],
     ],
   },
+  {
+    id: 'construction-cross-stitch', title: 'Cross Stitch', group: 'Manual Weaves',
+    purpose: 'Follow the paths into the center. An open edge does not always mean the arrow can leave.', width: 12, height: 12, diagonals: 5,
+    routes: [
+      ['cs-north-thread', [[0,4],[0,1],[5,1],[5,2],[7,2],[7,4],[6,4],[6,5],[5,5]]],
+      ['cs-east-thread', [[12,4],[12,8],[11,9],[8,9],[7,8],[7,6],[8,5],[9,5],[9,4],[8,4]]],
+      ['cs-southwest-thread', [[0,11],[4,11],[4,8],[2,8],[2,5],[1,5]]],
+      ['cs-west-thread', [[1,2],[4,2],[4,3],[1,3],[1,4],[3,4],[3,6],[4,6],[4,7],[5,7],[5,9]]],
+      ['cs-northeast-fold', [[6,1],[11,1],[11,2],[8,2],[8,3],[10,3],[10,4],[11,4]]],
+      ['cs-south-thread', [[0,12],[6,12],[6,10],[8,10],[8,11],[10,11],[10,10],[12,10]]],
+      ['cs-center-riser', [[6,9],[6,6],[7,5]]],
+      ['cs-east-fold', [[9,8],[10,8],[10,6],[11,5],[11,7]]],
+      ['cs-west-filler', [[1,6],[1,9],[2,9],[2,10]]],
+    ],
+  },
 ];
 
 function expandLeg(a, b) {

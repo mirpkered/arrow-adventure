@@ -710,7 +710,7 @@ function renderLevelSelection(): void {
   const launchers: string[] = [];
   if (MECHANICS_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="mechanics-lab"><span><strong>Mechanics Lab</strong><small>Test approved gameplay mechanics</small></span><span aria-hidden="true">›</span></button>');
   if (DESIGN_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="design-lab"><span><strong>Design Lab</strong><small>Play independent-route experiments</small></span><span aria-hidden="true">›</span></button>');
-  if (CONSTRUCTION_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="construction-lab"><span><strong>Construction Lab</strong><small>Play five manual weave prototypes</small></span><span aria-hidden="true">›</span></button>');
+  if (CONSTRUCTION_LAB) launchers.push('<button class="secondary-button lab-launch" data-action="construction-lab"><span><strong>Construction Lab</strong><small>Play hand-built arrow puzzles</small></span><span aria-hidden="true">›</span></button>');
   const labSectionMarkup = launchers.length ? `<section class="level-select-section"><h2>Testing Labs</h2><div class="level-select-labs">${launchers.join('')}</div></section>` : '';
   const markup = renderLevelSelect(CURATED_LEVELS, completedIds, PRELAUNCH_LEVEL_SELECT, labSectionMarkup);
   if (!markup) { screen = 'title'; renderTitle(); return; }
