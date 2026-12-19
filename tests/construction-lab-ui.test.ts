@@ -31,6 +31,7 @@ it('opens six isolated manual prototypes through the Construction Lab flag', asy
   click(host, '[data-lab-id="construction-cross-stitch"]');
   expect(host.querySelector('.lab-board')?.getAttribute('aria-label')).toBe('Cross Stitch');
   expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(9);
+  expect(host.querySelector('[data-lab-arrow="cs-southwest-thread"]')?.getAttribute('aria-label')).toBe('Arrow facing west, 14 path points');
   expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');
   for (const id of ['southwest-thread', 'south-thread', 'west-thread', 'north-thread',
     'east-thread', 'northeast-fold', 'center-riser', 'east-fold', 'west-filler']) {
