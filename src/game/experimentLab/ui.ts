@@ -26,7 +26,7 @@ export function mountExperimentLab(host:HTMLElement,options:ExperimentLabOptions
  let level:LabLevel|undefined,state:LabState={remaining:[]},hearts=3,red=new Set<string>(),token=0,busy=false,paused=false,notice='';
  let camera=new BoardViewport(8,8);const gate=createActionGate(220);let movingId='',movingParts:Point[][]|undefined,hideHead=false;
  const vanishing=new Set<string>(),changedCounts=new Set<string>(),blockedDevices=new Set<string>();let vanishTimer=0,blockFeedbackTimer=0;
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const pointers=new Map<number,Point>();let origin:Point|undefined,gesture=false,last:Point|undefined;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const pointers=new Map<number,Point>();let origin:Point|undefined,gesture=false;
  const button=(action:string,label:string)=>`<button class="secondary-button" data-lab="${action}">${label}</button>`;
  function deviceLabels(entry:LabLevel){return [...new Set(entry.devices.map(device=>device.kind==='countdown'?'COUNTDOWN':device.kind==='hole'?'BLACK HOLE':'PORTAL'))].join(' · ')||'ARROWS';}
  function menu(){token++;busy=false;level=undefined;clearTimeout(vanishTimer);clearTimeout(blockFeedbackTimer);vanishing.clear();changedCounts.clear();blockedDevices.clear();host.innerHTML=`<main class="app-screen sub-screen level-select-screen"><header class="sub-header"><button class="icon-button" data-lab="exit" aria-label="Back to level selector">‹</button><div><span class="eyebrow">PRELAUNCH EXPERIMENTS</span><h1>${escapeHtml(title)}</h1></div><span class="header-spacer"></span></header><p class="level-select-intro">${escapeHtml(options.intro)} Fresh runs · Campaign progress stays separate.</p><div class="experiment-list">${groups.filter(group=>levels.some(l=>l.group===group)).map(group=>`<section class="experiment-group"><h2>${escapeHtml(group)}</h2><div class="level-select-list">${levels.filter(l=>l.group===group).map(l=>`<button class="level-select-item" data-lab-id="${escapeHtml(l.id)}"><span class="level-select-number">${String(levels.indexOf(l)+1).padStart(2,'0')}</span><span class="level-select-copy"><strong>${escapeHtml(l.title)}</strong><small>${l.puzzle.width} × ${l.puzzle.height} · ${l.puzzle.arrows.length} arrows</small><small>${deviceLabels(l)}</small></span><span>›</span></button>`).join('')}</div></section>`).join('')}</div></main>`;}
@@ -55,11 +55,33 @@ export function mountExperimentLab(host:HTMLElement,options:ExperimentLabOptions
   if(action==='pause'&&!busy){paused=true;render();}if(action==='resume'){paused=false;render();}if(action==='help'&&level){notice=level.devices.some(device=>device.kind==='countdown')?`An arrow turns red when its path is blocked. Numbered blocks do not cost hearts. ${level.purpose}`:level.purpose;paused=false;render();}
   if(action==='settings'){paused=true;onSettings(()=>{render();fit(true);});}
  }
- function point(event:PointerEvent):Point|undefined{const svg=host.querySelector<SVGSVGElement>('.lab-board');const matrix=svg?.getScreenCTM();if(!svg||!matrix)return;const p=svg.createSVGPoint();p.x=event.clientX;p.y=event.clientY;return p.matrixTransform(matrix.inverse());}
- function down(e:PointerEvent){if(!level||paused||!hearts||!(e.target as Element).closest('.lab-board'))return;e.preventDefault();pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});try{(e.target as Element).closest('svg')?.setPointerCapture(e.pointerId);}catch{/*optional*/}if(pointers.size===1){origin={x:e.clientX,y:e.clientY};last=origin;gesture=false;}else gesture=true;}
- function drag(e:PointerEvent){if(!pointers.has(e.pointerId))return;const previous=[...pointers.values()];const old=previous.length===2?Math.hypot(previous[1].x-previous[0].x,previous[1].y-previous[0].y):0;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});const values=[...pointers.values()];if(values.length===2){gesture=true;const dist=Math.hypot(values[1].x-values[0].x,values[1].y-values[0].y);const focal=point(e);if(old&&focal)camera.zoomAt(dist/old,focal);board();return;}
-  if(origin&&Math.hypot(e.clientX-origin.x,e.clientY-origin.y)>9)gesture=true;
-  if(gesture&&last){const rect=host.querySelector('.lab-board')!.getBoundingClientRect(),box=camera.viewBox;camera.panBy((e.clientX-last.x)/rect.width*box.width,(e.clientY-last.y)/rect.height*box.height);board();}last={x:e.clientX,y:e.clientY};
+ function point(event:Pick<PointerEvent,'clientX'|'clientY'>):Point|undefined{const svg=host.querySelector<SVGSVGElement>('.lab-board');const matrix=svg?.getScreenCTM();if(!svg||!matrix)return;const p=svg.createSVGPoint();p.x=event.clientX;p.y=event.clientY;return p.matrixTransform(matrix.inverse());}
+ function down(e:PointerEvent){if(!level||paused||!hearts||!(e.target as Element).closest('.lab-board'))return;e.preventDefault();pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});try{(e.target as Element).closest('svg')?.setPointerCapture(e.pointerId);}catch{/*optional*/}if(pointers.size===1){origin={x:e.clientX,y:e.clientY};gesture=false;}else gesture=true;}
+ function midpoint(a:Point,b:Point):Point { return {x:(a.x+b.x)/2,y:(a.y+b.y)/2}; }
+ function distance(a:Point,b:Point):number { return Math.hypot(a.x-b.x,a.y-b.y); }
+ function panPixels(dx:number,dy:number) {
+  const rect=host.querySelector('.lab-board')?.getBoundingClientRect(),box=camera.viewBox;
+  if(rect?.width&&rect.height)camera.panBy(dx/rect.width*box.width,dy/rect.height*box.height);
+ }
+ function drag(e:PointerEvent) {
+  const previous=pointers.get(e.pointerId);
+  if(!previous)return;
+  const current={x:e.clientX,y:e.clientY};
+  pointers.set(e.pointerId,current);
+  if(pointers.size===2){
+   gesture=true;
+   const other=[...pointers.entries()].find(([id])=>id!==e.pointerId)![1];
+   const before=midpoint(previous,other),after=midpoint(current,other);
+   const oldDistance=distance(previous,other),newDistance=distance(current,other);
+   const focal=point({clientX:before.x,clientY:before.y});
+   if(oldDistance&&newDistance&&focal)camera.zoomAt(newDistance/oldDistance,focal);
+   panPixels(after.x-before.x,after.y-before.y);
+   board();return;
+  }
+  if(pointers.size!==1)return;
+  if(origin&&distance(current,origin)>9)gesture=true;
+  // Use this finger's previous position, including after a pinch ends.
+  if(gesture){panPixels(current.x-previous.x,current.y-previous.y);board();}
  }
  function up(e:PointerEvent){if(!pointers.has(e.pointerId))return;const p=point(e);pointers.delete(e.pointerId);if(!pointers.size&&!gesture&&e.type!=='pointercancel'&&p&&level){const id=nearestArrowAt(p,level.puzzle.arrows.filter(a=>state.remaining.includes(a.id)),.75,0);if(id)attempt(id);}}
  function key(e:KeyboardEvent){const id=(e.target as Element).closest<HTMLElement>('[data-lab-arrow]')?.dataset.labArrow;if(id&&(e.key==='Enter'||e.key===' ')){e.preventDefault();attempt(id);}if(e.key==='Escape'&&level&&!busy){paused=!paused;render();}}
