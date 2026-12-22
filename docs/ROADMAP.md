@@ -1,5 +1,11 @@
 # Arrow Adventure Roadmap
 
+## December 21, 2026 status
+
+**Live Construction Lab.** Cross Stitch is Lab board 06. Lab arrows have descriptive labels ([#1](https://github.com/mirpkered/arrow-adventure/pull/1)); pinch zoom stays anchored and lifting one finger no longer jumps the board ([#2](https://github.com/mirpkered/arrow-adventure/pull/2)). These updates did not change campaign puzzles or saves.
+
+**Next verification.** Use Cross Stitch and a dense Lab board for a physical iPhone check of tapping, pinching, and panning. Keep Lab results separate from campaign release decisions.
+
 ## Round 17B: balanced space-filling composition
 
 Round 17B converts the developer's clarification into the space-first authoring standard: fit straight, hooked, diagonal, and winding arrows to the shared composition without directional quotas. It removes turn and exit-direction preferences from offline ranking, measures occupied intersections separately from route length, and uses connected empty-region data to find broad gaps. Levels 8–10 are the current reconstruction targets; Levels 5–7 and the six approved Design Lab references stay frozen. The new geometry remains pending physical review. See [Round 17B](ROUND_17B_BALANCED_SPACE_FILLING.md), [candidate decisions](round17b-candidate-decisions.json), and [comparison previews](previews/round-17b-balanced-space-filling/).
