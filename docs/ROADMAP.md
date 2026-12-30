@@ -1,6 +1,10 @@
 # Arrow Adventure Roadmap
 
-## December 21, 2026 status
+## December 30, 2026 documentation status
+
+The current prelaunch production build has twenty campaign levels and three isolated labs: Mechanics (10), Design (6), and Construction (6). Cross Stitch is Construction Lab board 06, not a campaign level. All require Level Select plus their individual flags; QA Pages remain paused. The current campaign counts for Levels 5–11 are 14, 19, 23, 34, 41, 41, and 75 arrows. Round 18 restored Levels 12, 14, and 16 after sparse variants were rejected. Automated proof is not physical approval; review of the restored layouts remains open. See [Round 18](ROUND_18_CAMPAIGN_REBUILD.md).
+
+## December 21, 2026 status (historical)
 
 **Live Construction Lab.** Cross Stitch is Lab board 06. Lab arrows have descriptive labels ([#1](https://github.com/mirpkered/arrow-adventure/pull/1)); pinch zoom stays anchored and lifting one finger no longer jumps the board ([#2](https://github.com/mirpkered/arrow-adventure/pull/2)). These updates did not change campaign puzzles or saves.
 
@@ -38,13 +42,13 @@ The active prelaunch lab contains ten isolated experiments across countdown bloc
 
 Completion persists; unfinished board state does not. Continue opens a fresh current unfinished level. Schema v5 migrates explicit completion credit from v3/v4 while preserving independent settings. Pause and Settings retain the live board in memory. Level Select stays isolated. See [Persistence](PERSISTENCE.md).
 
-## Current foundation — Round 14 prelaunch development
+## Historical foundation — Round 14 prelaunch development
 
 Round 14 adds a temporary production **Select Level** menu so each active campaign level can be tested without replaying earlier boards. Selected levels run in memory and do not overwrite normal Continue progress or completed-level credit. `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT` is enabled for current production and has an explicit disabled build check for public launch. The production-only workflow and paused QA environment remain unchanged.
 
 At the Round 14 foundation, the campaign contained eleven levels through Level 11 — The Labyrinth (20×20, 75 arrows). Round 16 appends nine mechanic-enabled levels without changing those eleven definitions.
 
-## Current foundation — Round 13A
+## Historical foundation — Round 13A
 
 The production-only release workflow is active. QA Pages and the temporary QA-to-production synchronizer are paused; validated development branches move to `main`, where Actions independently validates and deploys the production build. Recovery and restoration instructions are in [QA environment and release procedures](QA_ENVIRONMENT.md).
 
