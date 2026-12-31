@@ -14,6 +14,7 @@ const expected = [
   ['Deep Weave', 12, 12, 9, 8],
   ['Large Tangle', 16, 16, 12, 12],
   ['Cross Stitch', 12, 12, 9, 5],
+  ['Seam Junction', 12, 12, 9, 4],
 ] as const;
 
 function diagonalSections(entry: LabLevel): number {

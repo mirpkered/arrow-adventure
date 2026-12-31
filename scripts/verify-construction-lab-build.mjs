@@ -10,7 +10,7 @@ const bundle = readdirSync(join(output, 'assets')).filter(file => file.endsWith(
 // Use unique IDs: the campaign also uses the words "Deep Weave".
 const markers = [
   'construction-compact-tangle', 'construction-nested-weave', 'construction-mixed-tangle',
-  'construction-deep-weave', 'construction-large-tangle', 'construction-cross-stitch',
+  'construction-deep-weave', 'construction-large-tangle', 'construction-cross-stitch', 'construction-seam-junction',
 ];
 const found = markers.filter(marker => bundle.includes(marker));
 const contentPresent = found.length === markers.length;
@@ -21,4 +21,4 @@ if (expected === 'enabled' && (!contentPresent || !navigationPresent)) {
 if (expected === 'disabled' && (found.length > 0 || navigationPresent)) {
   throw new Error(`Construction Lab leaked into a disabled build. Markers: ${found.join(', ')}; navigation: ${navigationPresent}`);
 }
-console.log(JSON.stringify({ constructionLab: expected, verified: true, prototypeCount: expected === 'enabled' ? 6 : 0 }, null, 2));
+console.log(JSON.stringify({ constructionLab: expected, verified: true, prototypeCount: expected === 'enabled' ? 7 : 0 }, null, 2));

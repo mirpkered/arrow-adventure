@@ -11,7 +11,7 @@ function click(host: HTMLElement, selector: string): void {
   element.click();
 }
 
-it('opens six isolated manual prototypes through the Construction Lab flag', async () => {
+it('opens seven isolated manual prototypes through the Construction Lab flag', async () => {
   vi.useFakeTimers();
   vi.resetModules();
   vi.stubEnv('VITE_ENABLE_PRELAUNCH_LEVEL_SELECT', 'true');
@@ -26,8 +26,8 @@ it('opens six isolated manual prototypes through the Construction Lab flag', asy
   const host = document.querySelector<HTMLElement>('#app')!;
   click(host, '[data-action="level-select"]');
   click(host, '[data-action="construction-lab"]');
-  await vi.waitFor(() => expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(6));
-  for (const title of ['Compact Tangle', 'Nested Weave', 'Mixed Tangle', 'Deep Weave', 'Large Tangle', 'Cross Stitch']) expect(host.textContent).toContain(title);
+  await vi.waitFor(() => expect(host.querySelectorAll('[data-lab-id]')).toHaveLength(7));
+  for (const title of ['Compact Tangle', 'Nested Weave', 'Mixed Tangle', 'Deep Weave', 'Large Tangle', 'Cross Stitch', 'Seam Junction']) expect(host.textContent).toContain(title);
   click(host, '[data-lab-id="construction-cross-stitch"]');
   expect(host.querySelector('.lab-board')?.getAttribute('aria-label')).toBe('Cross Stitch');
   expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(9);
@@ -44,6 +44,13 @@ it('opens six isolated manual prototypes through the Construction Lab flag', asy
   expect(host.querySelector('[role="dialog"]')?.textContent).toContain('Tangle cleared');
   expect(host.querySelector('.hearts')?.getAttribute('aria-label')).toBe('3 of 3 hearts remaining');
   expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');
+  click(host, '[data-lab="menu"]');
+  await vi.waitFor(() => expect(host.querySelector('[data-lab-id="construction-seam-junction"]')).not.toBeNull());
+  click(host, '[data-lab-id="construction-seam-junction"]');
+  expect(host.querySelector('.lab-board')?.getAttribute('aria-label')).toBe('Seam Junction');
+  expect(host.querySelectorAll('[data-lab-arrow]')).toHaveLength(9);
+  expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');
+  click(host, '[data-lab="pause"]');
   click(host, '[data-lab="exit"]');
   expect(host.textContent).toContain('Adventure Mode');
   expect(localStorage.getItem('arrow-adventure.production.game.v5')).toBe('existing-campaign-save');

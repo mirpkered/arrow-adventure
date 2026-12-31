@@ -4,6 +4,8 @@
 
 The current prelaunch production build has twenty campaign levels and three isolated labs: Mechanics (10), Design (6), and Construction (6). Cross Stitch is Construction Lab board 06, not a campaign level. All require Level Select plus their individual flags; QA Pages remain paused. The current campaign counts for Levels 5–11 are 14, 19, 23, 34, 41, 41, and 75 arrows. Round 18 restored Levels 12, 14, and 16 after sparse variants were rejected. Automated proof is not physical approval; review of the restored layouts remains open. See [Round 18](ROUND_18_CAMPAIGN_REBUILD.md).
 
+**Unreleased Lab candidate:** Seam Junction is the seventh Construction Lab board in this branch (12×12, nine arrows). Both openings and all 19 reachable states pass automated checks. It is not a campaign level or physically approved.
+
 ## December 21, 2026 status (historical)
 
 **Live Construction Lab.** Cross Stitch is Lab board 06. Lab arrows have descriptive labels ([#1](https://github.com/mirpkered/arrow-adventure/pull/1)); pinch zoom stays anchored and lifting one finger no longer jumps the board ([#2](https://github.com/mirpkered/arrow-adventure/pull/2)). These updates did not change campaign puzzles or saves.
