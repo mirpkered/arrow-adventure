@@ -34,7 +34,7 @@ The Mechanics Lab remains a separate collection of ten isolated experiments. The
 
 ## Construction Lab (prelaunch)
 
-**Select Level → Construction Lab** opens six hand-built ordinary-arrow boards: Compact Tangle (6×6/5), Nested Weave (8×8/6), Mixed Tangle (8×8/8), Deep Weave (12×12/9), Large Tangle (16×16/12), and Cross Stitch (12×12/9). Counts are arrows. Runs start fresh and do not affect campaign progress. The lab requires both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_CONSTRUCTION_LAB=true`; the production workflow enables it and checks independent removal and the all-disabled launch build. The offline Seam Junction prototype is not part of the live lab.
+**Select Level → Construction Lab** opens seven hand-built ordinary-arrow boards: Compact Tangle (6×6/5), Nested Weave (8×8/6), Mixed Tangle (8×8/8), Deep Weave (12×12/9), Large Tangle (16×16/12), Cross Stitch (12×12/9), and Seam Junction (12×12/9). Counts are arrows. Runs start fresh and do not affect campaign progress. The lab requires both `VITE_ENABLE_PRELAUNCH_LEVEL_SELECT=true` and `VITE_ENABLE_CONSTRUCTION_LAB=true`; the production workflow enables it and checks independent removal and the all-disabled launch build. Seam Junction is a Lab-only candidate; automated validation does not establish physical-device approval.
 
 ## Local development and validation
 

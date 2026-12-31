@@ -81,4 +81,4 @@ Round 18 uses a size-based maximum number of continuous diagonal sections as a c
 
 ## Current lab and campaign boundary
 
-The live prelaunch build enables Level Select and all three labs. Construction Lab boards are experiments, not campaign levels. Round 18 restored archived layouts for Levels 12, 14 and 16; exact mechanic proofs passed, but physical review of the restorations remains outstanding. See [Round 18](ROUND_18_CAMPAIGN_REBUILD.md). The standalone Seam Junction prototype is not integrated into the live lab.
+The live prelaunch build enables Level Select and all three labs. Construction Lab boards are experiments, not campaign levels. Round 18 restored archived layouts for Levels 12, 14 and 16; exact mechanic proofs passed, but physical review of the restorations remains outstanding. See [Round 18](ROUND_18_CAMPAIGN_REBUILD.md). Seam Junction is integrated in this branch as a seventh Construction Lab candidate only; physical approval remains separate.

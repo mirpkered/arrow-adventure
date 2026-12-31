@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 // These waypoint sequences are hand-authored compositions. This file only
 // expands each explicitly drawn straight/45-degree leg into the unit-grid
@@ -128,6 +128,9 @@ function countDiagonalSections(routes) {
   }
   return total;
 }
+
+// Preserve the separately reviewed Seam Junction prototype when rebuilding the catalog.
+output.push(JSON.parse(readFileSync(new URL('./seam-junction.json', import.meta.url), 'utf8')));
 
 mkdirSync('src/game/constructionLab', { recursive: true });
 writeFileSync('src/game/constructionLab/content.json', `${JSON.stringify(output, null, 2)}\n`);

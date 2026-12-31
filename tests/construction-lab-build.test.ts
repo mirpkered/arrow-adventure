@@ -18,7 +18,7 @@ function verify(js: string, mode: 'enabled' | 'disabled') {
 
 it('rejects even one leaked Construction Lab identifier or launcher in a disabled build', () => {
   expect(JSON.parse(verify('const campaign = "Deep Weave"', 'disabled')).prototypeCount).toBe(0);
-  for (const marker of ['construction-nested-weave', 'construction-cross-stitch', 'data-action="construction-lab"']) {
+  for (const marker of ['construction-nested-weave', 'construction-cross-stitch', 'construction-seam-junction', 'data-action="construction-lab"']) {
     expect(() => verify(marker, 'disabled')).toThrow(/Construction Lab leaked/);
     expect(() => verify(marker, 'enabled')).toThrow(/Construction Lab is incomplete/);
   }
